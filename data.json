@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T12:35:27-05:00",
+  "asof": "2026-11-30T12:40:27-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.38,
+   "price": 22.27,
    "prev": 23.81,
-   "chg_pct": -6.0,
-   "move": "Down 6.0% from yesterday's close of 23.8.",
-   "why": "Down 6.0% from yesterday's close of 23.8.",
+   "chg_pct": -6.5,
+   "move": "Down 6.5% from yesterday's close of 23.8.",
+   "why": "Down 6.5% from yesterday's close of 23.8.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.8,
+   "price": 83.62,
    "prev": 84.1,
-   "chg_pct": -0.4,
-   "move": "Down 0.4% from yesterday's close of 84.10.",
+   "chg_pct": -0.6,
+   "move": "Down 0.6% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 0.4% from yesterday's close of 84.10. Investing.com: Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern",
+   "why": "Down 0.6% from yesterday's close of 84.10. Investing.com: Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern",
    "headline": {
     "source": "Investing.com",
     "title": "Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern"
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "12:40 PM",
+ "next_check": "12:45 PM",
  "mode": "paper",
- "updated": "2026-11-30T12:35:27-05:00",
+ "updated": "2026-11-30T12:40:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -317,7 +317,8 @@
      "12:15",
      "12:20",
      "12:25",
-     "12:30"
+     "12:30",
+     "12:35"
     ],
     "closes": [
      731.95,
@@ -354,9 +355,10 @@
      732.5,
      733.07,
      732.82,
-     733.08,
+     733.09,
      732.48,
-     732.14
+     732.14,
+     732.74
     ],
     "box": {
      "hi": 733.47,
@@ -657,8 +659,8 @@
       "o": 732.81,
       "h": 733.11,
       "l": 732.26,
-      "c": 733.08,
-      "v": 148405.0
+      "c": 733.09,
+      "v": 278623.0
      },
      {
       "t": "12:25",
@@ -675,6 +677,14 @@
       "l": 731.97,
       "c": 732.14,
       "v": 96179.0
+     },
+     {
+      "t": "12:35",
+      "o": 732.1,
+      "h": 732.86,
+      "l": 731.98,
+      "c": 732.74,
+      "v": 114705.0
      }
     ],
     "opens": [
@@ -714,7 +724,8 @@
      733.09,
      732.81,
      733.02,
-     732.5
+     732.5,
+     732.1
     ],
     "highs": [
      733.47,
@@ -753,7 +764,8 @@
      733.3,
      733.11,
      733.23,
-     732.5
+     732.5,
+     732.86
     ],
     "lows": [
      730.97,
@@ -792,7 +804,8 @@
      732.62,
      732.26,
      732.28,
-     731.97
+     731.97,
+     731.98
     ],
     "volumes": [
      1164508.515666,
@@ -829,9 +842,10 @@
      184732.904238,
      272733.25,
      255986.352,
-     148405.0,
+     278623.0,
      136185.10868,
-     96179.0
+     96179.0,
+     114705.0
     ],
     "shadows": [
      {
@@ -877,9 +891,10 @@
      731.4525,
      731.4844,
      731.5137,
-     731.529,
-     731.5411,
-     731.5461
+     731.5422,
+     731.5541,
+     731.5589,
+     731.5673
     ]
    },
    "levels": [
@@ -1098,7 +1113,8 @@
      "12:15",
      "12:20",
      "12:25",
-     "12:30"
+     "12:30",
+     "12:35"
     ],
     "closes": [
      656.59,
@@ -1137,7 +1153,8 @@
      658.96,
      659.35,
      658.61,
-     658.21
+     658.21,
+     658.69
     ],
     "box": {
      "hi": 658.3,
@@ -1449,7 +1466,7 @@
       "h": 659.35,
       "l": 658.26,
       "c": 659.35,
-      "v": 151860.0
+      "v": 253751.0
      },
      {
       "t": "12:25",
@@ -1466,6 +1483,14 @@
       "l": 657.95,
       "c": 658.21,
       "v": 127357.0
+     },
+     {
+      "t": "12:35",
+      "o": 658.15,
+      "h": 658.86,
+      "l": 657.82,
+      "c": 658.69,
+      "v": 140961.0
      }
     ],
     "opens": [
@@ -1505,7 +1530,8 @@
      659.17,
      658.97,
      659.3,
-     658.61
+     658.61,
+     658.15
     ],
     "highs": [
      657.41,
@@ -1544,7 +1570,8 @@
      659.51,
      659.35,
      659.6,
-     658.62
+     658.62,
+     658.86
     ],
     "lows": [
      654.19,
@@ -1583,7 +1610,8 @@
      658.67,
      658.26,
      658.4,
-     657.95
+     657.95,
+     657.82
     ],
     "volumes": [
      1191566.30424,
@@ -1620,9 +1648,10 @@
      222561.99635,
      319976.0,
      221398.16492,
-     151860.0,
+     253751.0,
      249412.60926,
-     127357.0
+     127357.0,
+     140961.0
     ],
     "shadows": [
      {
@@ -1668,9 +1697,10 @@
      656.3046,
      656.3574,
      656.3959,
-     656.4211,
-     656.4596,
-     656.4739
+     656.4377,
+     656.4757,
+     656.4899,
+     656.5069
     ]
    },
    "levels": [
