@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T15:15:30-05:00",
+  "asof": "2026-11-30T15:20:27-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.9% and the 10-year is down 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.6% and the 10-year is down 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.9%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.9%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.6%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.6%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.99,
+   "price": 21.96,
    "prev": 23.81,
-   "chg_pct": -7.6,
-   "move": "Down 7.6% from yesterday's close of 23.8.",
-   "why": "Down 7.6% from yesterday's close of 23.8.",
+   "chg_pct": -7.8,
+   "move": "Down 7.8% from yesterday's close of 23.8.",
+   "why": "Down 7.8% from yesterday's close of 23.8.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 82.52,
+   "price": 82.74,
    "prev": 84.1,
-   "chg_pct": -1.9,
-   "move": "Down 1.9% from yesterday's close of 84.10.",
+   "chg_pct": -1.6,
+   "move": "Down 1.6% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 1.9% from yesterday's close of 84.10. Insider Monkey: Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity",
+   "why": "Down 1.6% from yesterday's close of 84.10. Insider Monkey: Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity",
    "headline": {
     "source": "Insider Monkey",
     "title": "Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity"
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "3:20 PM",
+ "next_check": "3:25 PM",
  "mode": "paper",
- "updated": "2026-11-30T15:15:30-05:00",
+ "updated": "2026-11-30T15:20:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -349,7 +349,8 @@
      "14:55",
      "15:00",
      "15:05",
-     "15:10"
+     "15:10",
+     "15:15"
     ],
     "closes": [
      731.95,
@@ -420,7 +421,8 @@
      732.89,
      733.51,
      732.83,
-     733.13
+     733.13,
+     733.38
     ],
     "box": {
      "hi": 733.47,
@@ -979,11 +981,11 @@
      },
      {
       "t": "15:00",
-      "o": 732.91,
+      "o": 732.9,
       "h": 733.7,
       "l": 732.84,
       "c": 733.51,
-      "v": 199436.0
+      "v": 395732.0
      },
      {
       "t": "15:05",
@@ -1000,6 +1002,14 @@
       "l": 732.64,
       "c": 733.13,
       "v": 393587.0
+     },
+     {
+      "t": "15:15",
+      "o": 733.13,
+      "h": 733.52,
+      "l": 732.93,
+      "c": 733.38,
+      "v": 288960.0
      }
     ],
     "opens": [
@@ -1069,9 +1079,10 @@
      732.94,
      733.01,
      733.3,
-     732.91,
+     732.9,
      733.5,
-     732.81
+     732.81,
+     733.13
     ],
     "highs": [
      733.47,
@@ -1142,7 +1153,8 @@
      733.59,
      733.7,
      733.53,
-     733.15
+     733.15,
+     733.52
     ],
     "lows": [
      730.97,
@@ -1213,7 +1225,8 @@
      732.68,
      732.84,
      732.72,
-     732.64
+     732.64,
+     732.93
     ],
     "volumes": [
      1164508.515666,
@@ -1282,9 +1295,10 @@
      695325.6733,
      566770.0,
      641375.0,
-     199436.0,
+     395732.0,
      214309.0,
-     393587.0
+     393587.0,
+     288960.0
     ],
     "shadows": [
      {
@@ -1362,9 +1376,10 @@
      732.3154,
      732.3397,
      732.3602,
-     732.369,
-     732.3752,
-     732.3854
+     732.3775,
+     732.3836,
+     732.3936,
+     732.4044
     ]
    },
    "levels": [
@@ -1481,7 +1496,7 @@
     "option": "calls, paper context only",
     "date": "2026-11-30",
     "planned_exit": "15:30",
-    "last_c": 733.13
+    "last_c": 733.38
    },
    "action": {
     "word": "NO BUY",
@@ -1630,7 +1645,8 @@
      "14:55",
      "15:00",
      "15:05",
-     "15:10"
+     "15:10",
+     "15:15"
     ],
     "closes": [
      656.59,
@@ -1701,7 +1717,8 @@
      658.68,
      659.07,
      658.0,
-     658.28
+     658.28,
+     658.36
     ],
     "box": {
      "hi": 658.3,
@@ -2266,10 +2283,10 @@
      {
       "t": "15:00",
       "o": 658.67,
-      "h": 659.37,
-      "l": 658.61,
+      "h": 659.39,
+      "l": 658.6,
       "c": 659.07,
-      "v": 72866.0
+      "v": 130718.0
      },
      {
       "t": "15:05",
@@ -2286,6 +2303,14 @@
       "l": 657.79,
       "c": 658.28,
       "v": 130902.0
+     },
+     {
+      "t": "15:15",
+      "o": 658.31,
+      "h": 658.69,
+      "l": 658.1,
+      "c": 658.36,
+      "v": 109631.547711
      }
     ],
     "opens": [
@@ -2357,7 +2382,8 @@
      659.12,
      658.67,
      659.03,
-     658.0
+     658.0,
+     658.31
     ],
     "highs": [
      657.41,
@@ -2426,9 +2452,10 @@
      659.05,
      659.51,
      659.46,
-     659.37,
+     659.39,
      659.1,
-     658.34
+     658.34,
+     658.69
     ],
     "lows": [
      654.19,
@@ -2497,9 +2524,10 @@
      658.16,
      658.39,
      658.35,
-     658.61,
+     658.6,
      657.87,
-     657.79
+     657.79,
+     658.1
     ],
     "volumes": [
      1191566.30424,
@@ -2568,9 +2596,10 @@
      260665.769675,
      203982.0,
      212141.045528,
-     72866.0,
+     130718.0,
      130599.503482,
-     130902.0
+     130902.0,
+     109631.547711
     ],
     "shadows": [
      {
@@ -2648,9 +2677,10 @@
      657.4392,
      657.4531,
      657.4656,
-     657.4705,
-     657.4752,
-     657.4789
+     657.4743,
+     657.479,
+     657.4827,
+     657.4868
     ]
    },
    "levels": [
