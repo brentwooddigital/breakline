@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T13:25:30-05:00",
+  "asof": "2026-11-30T13:30:28-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.1% and the 10-year is up 1.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.0% and the 10-year is up 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.1%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.1%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.0%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.0%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.99,
+   "price": 22.11,
    "prev": 23.81,
-   "chg_pct": -7.6,
-   "move": "Down 7.6% from yesterday's close of 23.8.",
-   "why": "Down 7.6% from yesterday's close of 23.8.",
+   "chg_pct": -7.1,
+   "move": "Down 7.1% from yesterday's close of 23.8.",
+   "why": "Down 7.1% from yesterday's close of 23.8.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.17,
+   "price": 83.23,
    "prev": 84.1,
-   "chg_pct": -1.1,
-   "move": "Down 1.1% from yesterday's close of 84.10.",
+   "chg_pct": -1.0,
+   "move": "Down 1.0% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 1.1% from yesterday's close of 84.10. MT Newswires: Iran War to Dictate Oil Market Dynamics in Near Term, RBC Says",
+   "why": "Down 1.0% from yesterday's close of 84.10. MT Newswires: Iran War to Dictate Oil Market Dynamics in Near Term, RBC Says",
    "headline": {
     "source": "MT Newswires",
     "title": "Iran War to Dictate Oil Market Dynamics in Near Term, RBC Says"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.952,
-   "chg_bps": 1.6,
-   "move": "10-year is 4.95%, up 1.6 bp."
+   "price": 4.949,
+   "chg_bps": 1.3,
+   "move": "10-year is 4.95%, up 1.3 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "1:30 PM",
+ "next_check": "1:35 PM",
  "mode": "paper",
- "updated": "2026-11-30T13:25:27-05:00",
+ "updated": "2026-11-30T13:30:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -327,7 +327,8 @@
      "13:05",
      "13:10",
      "13:15",
-     "13:20"
+     "13:20",
+     "13:25"
     ],
     "closes": [
      731.95,
@@ -376,7 +377,8 @@
      734.59,
      733.77,
      735.1,
-     734.53
+     734.53,
+     734.11
     ],
     "box": {
      "hi": 733.47,
@@ -763,7 +765,7 @@
       "h": 734.65,
       "l": 733.59,
       "c": 733.77,
-      "v": 128822.0
+      "v": 278790.0
      },
      {
       "t": "13:15",
@@ -780,6 +782,14 @@
       "l": 734.29,
       "c": 734.53,
       "v": 115243.955439
+     },
+     {
+      "t": "13:25",
+      "o": 734.55,
+      "h": 734.82,
+      "l": 733.98,
+      "c": 734.11,
+      "v": 105159.868402
      }
     ],
     "opens": [
@@ -829,7 +839,8 @@
      734.14,
      734.6,
      733.8,
-     735.09
+     735.09,
+     734.55
     ],
     "highs": [
      733.47,
@@ -878,7 +889,8 @@
      734.73,
      734.65,
      735.27,
-     735.18
+     735.18,
+     734.82
     ],
     "lows": [
      730.97,
@@ -927,7 +939,8 @@
      733.78,
      733.59,
      733.63,
-     734.29
+     734.29,
+     733.98
     ],
     "volumes": [
      1164508.515666,
@@ -974,9 +987,10 @@
      445037.0,
      230409.0,
      276140.0,
-     128822.0,
+     278790.0,
      208476.0,
-     115243.955439
+     115243.955439,
+     105159.868402
     ],
     "shadows": [
      {
@@ -1032,9 +1046,10 @@
      731.775,
      731.8124,
      731.8586,
-     731.8766,
-     731.9138,
-     731.934
+     731.8971,
+     731.9337,
+     731.9536,
+     731.969
     ]
    },
    "levels": [
@@ -1151,7 +1166,7 @@
     "option": "calls, paper context only",
     "date": "2026-11-30",
     "planned_exit": "15:30",
-    "last_c": 734.53
+    "last_c": 734.11
    },
    "action": {
     "word": "NO BUY",
@@ -1278,7 +1293,8 @@
      "13:05",
      "13:10",
      "13:15",
-     "13:20"
+     "13:20",
+     "13:25"
     ],
     "closes": [
      656.59,
@@ -1327,7 +1343,8 @@
      660.77,
      659.81,
      661.48,
-     660.75
+     660.75,
+     660.18
     ],
     "box": {
      "hi": 658.3,
@@ -1715,11 +1732,11 @@
      },
      {
       "t": "13:10",
-      "o": 660.75,
-      "h": 660.78,
+      "o": 660.77,
+      "h": 660.8,
       "l": 659.58,
       "c": 659.81,
-      "v": 135731.0
+      "v": 268226.0
      },
      {
       "t": "13:15",
@@ -1736,6 +1753,14 @@
       "l": 660.35,
       "c": 660.75,
       "v": 211194.0
+     },
+     {
+      "t": "13:25",
+      "o": 660.78,
+      "h": 661.08,
+      "l": 660.02,
+      "c": 660.18,
+      "v": 199424.0
      }
     ],
     "opens": [
@@ -1783,9 +1808,10 @@
      660.56,
      660.8,
      660.23,
-     660.75,
+     660.77,
      659.82,
-     661.48
+     661.48,
+     660.78
     ],
     "highs": [
      657.41,
@@ -1832,9 +1858,10 @@
      661.44,
      661.04,
      661.01,
-     660.78,
+     660.8,
      661.74,
-     661.59
+     661.59,
+     661.08
     ],
     "lows": [
      654.19,
@@ -1883,7 +1910,8 @@
      659.76,
      659.58,
      659.51,
-     660.35
+     660.35,
+     660.02
     ],
     "volumes": [
      1191566.30424,
@@ -1930,9 +1958,10 @@
      396418.0,
      239242.619424,
      282966.0,
-     135731.0,
+     268226.0,
      215092.48517,
-     211194.0
+     211194.0,
+     199424.0
     ],
     "shadows": [
      {
@@ -1988,9 +2017,10 @@
      656.7573,
      656.8062,
      656.8639,
-     656.8875,
-     656.9342,
-     656.9788
+     656.9103,
+     656.9564,
+     657.0005,
+     657.0363
     ]
    },
    "levels": [
