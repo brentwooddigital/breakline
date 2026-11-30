@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T13:05:37-05:00",
+  "asof": "2026-11-30T13:10:28-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.25,
+   "price": 21.96,
    "prev": 23.81,
-   "chg_pct": -6.6,
-   "move": "Down 6.6% from yesterday's close of 23.8.",
-   "why": "Down 6.6% from yesterday's close of 23.8.",
+   "chg_pct": -7.8,
+   "move": "Down 7.8% from yesterday's close of 23.8.",
+   "why": "Down 7.8% from yesterday's close of 23.8.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.52,
+   "price": 83.41,
    "prev": 84.1,
-   "chg_pct": -0.7,
-   "move": "Down 0.7% from yesterday's close of 84.10.",
+   "chg_pct": -0.8,
+   "move": "Down 0.8% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 0.7% from yesterday's close of 84.10. Investing.com: Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern",
+   "why": "Down 0.8% from yesterday's close of 84.10. Investing.com: Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern",
    "headline": {
     "source": "Investing.com",
     "title": "Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.955,
-   "chg_bps": 1.9,
-   "move": "10-year is 4.95%, up 1.9 bp."
+   "price": 4.96,
+   "chg_bps": 2.4,
+   "move": "10-year is 4.96%, up 2.4 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "1:10 PM",
+ "next_check": "1:15 PM",
  "mode": "paper",
- "updated": "2026-11-30T13:05:36-05:00",
+ "updated": "2026-11-30T13:10:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -323,7 +323,8 @@
      "12:45",
      "12:50",
      "12:55",
-     "13:00"
+     "13:00",
+     "13:05"
     ],
     "closes": [
      731.95,
@@ -368,7 +369,8 @@
      732.77,
      734.5,
      734.4,
-     734.12
+     734.12,
+     734.59
     ],
     "box": {
      "hi": 733.47,
@@ -720,10 +722,10 @@
      {
       "t": "12:50",
       "o": 732.81,
-      "h": 734.55,
+      "h": 734.56,
       "l": 732.81,
       "c": 734.5,
-      "v": 176618.0
+      "v": 347386.0
      },
      {
       "t": "12:55",
@@ -740,6 +742,14 @@
       "l": 733.9,
       "c": 734.12,
       "v": 96010.0
+     },
+     {
+      "t": "13:05",
+      "o": 734.14,
+      "h": 734.73,
+      "l": 733.79,
+      "c": 734.59,
+      "v": 118958.0
      }
     ],
     "opens": [
@@ -785,7 +795,8 @@
      732.92,
      732.81,
      734.57,
-     734.4
+     734.4,
+     734.14
     ],
     "highs": [
      733.47,
@@ -828,9 +839,10 @@
      732.86,
      733.07,
      733.0,
-     734.55,
+     734.56,
      734.97,
-     734.62
+     734.62,
+     734.73
     ],
     "lows": [
      730.97,
@@ -875,7 +887,8 @@
      732.35,
      732.81,
      734.12,
-     733.9
+     733.9,
+     733.79
     ],
     "volumes": [
      1164508.515666,
@@ -918,9 +931,10 @@
      238184.0,
      239897.0,
      271957.0,
-     176618.0,
+     347386.0,
      230351.0,
-     96010.0
+     96010.0,
+     118958.0
     ],
     "shadows": [
      {
@@ -972,9 +986,10 @@
      731.5905,
      731.6128,
      731.6341,
-     731.6631,
-     731.7085,
-     731.7251
+     731.6905,
+     731.7349,
+     731.7511,
+     731.7722
     ]
    },
    "levels": [
@@ -1091,7 +1106,7 @@
     "option": "calls, paper context only",
     "date": "2026-11-30",
     "planned_exit": "15:30",
-    "last_c": 734.12
+    "last_c": 734.59
    },
    "action": {
     "word": "NO BUY",
@@ -1214,7 +1229,8 @@
      "12:45",
      "12:50",
      "12:55",
-     "13:00"
+     "13:00",
+     "13:05"
     ],
     "closes": [
      656.59,
@@ -1259,7 +1275,8 @@
      658.49,
      660.54,
      660.81,
-     660.24
+     660.24,
+     660.77
     ],
     "box": {
      "hi": 658.3,
@@ -1616,10 +1633,10 @@
      {
       "t": "12:50",
       "o": 658.51,
-      "h": 660.66,
+      "h": 660.67,
       "l": 658.51,
       "c": 660.54,
-      "v": 233981.0
+      "v": 412719.0
      },
      {
       "t": "12:55",
@@ -1636,6 +1653,14 @@
       "l": 659.97,
       "c": 660.24,
       "v": 129570.619424
+     },
+     {
+      "t": "13:05",
+      "o": 660.23,
+      "h": 661.01,
+      "l": 659.77,
+      "c": 660.77,
+      "v": 156820.0
      }
     ],
     "opens": [
@@ -1681,7 +1706,8 @@
      658.93,
      658.51,
      660.56,
-     660.85
+     660.85,
+     660.23
     ],
     "highs": [
      657.41,
@@ -1724,9 +1750,10 @@
      658.86,
      659.02,
      659.03,
-     660.66,
+     660.67,
      661.44,
-     661.04
+     661.04,
+     661.01
     ],
     "lows": [
      654.19,
@@ -1771,7 +1798,8 @@
      658.04,
      658.51,
      660.15,
-     659.97
+     659.97,
+     659.77
     ],
     "volumes": [
      1191566.30424,
@@ -1814,9 +1842,10 @@
      227475.0,
      163807.0,
      192752.0,
-     233981.0,
+     412719.0,
      248375.0,
-     129570.619424
+     129570.619424,
+     156820.0
     ],
     "shadows": [
      {
@@ -1868,9 +1897,10 @@
      656.5407,
      656.563,
      656.5853,
-     656.6307,
-     656.6904,
-     656.7181
+     656.6647,
+     656.7233,
+     656.7504,
+     656.7836
     ]
    },
    "levels": [
