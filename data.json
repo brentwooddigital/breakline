@@ -39,7 +39,7 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T11:15:27-05:00",
+  "asof": "2026-11-30T11:20:27-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
@@ -64,23 +64,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 84.03,
+   "price": 83.99,
    "prev": 84.1,
    "chg_pct": -0.1,
    "move": "Down 0.1% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 0.1% from yesterday's close of 84.10. Insider Monkey: PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
+   "why": "Down 0.1% from yesterday's close of 84.10. Zacks: 4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota",
    "headline": {
-    "source": "Insider Monkey",
-    "title": "PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline"
+    "source": "Zacks",
+    "title": "4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.978,
-   "chg_bps": 4.2,
-   "move": "10-year is 4.98%, up 4.2 bp."
+   "price": 4.982,
+   "chg_bps": 4.6,
+   "move": "10-year is 4.98%, up 4.6 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "11:20 AM",
+ "next_check": "11:25 AM",
  "mode": "paper",
- "updated": "2026-11-30T11:15:26-05:00",
+ "updated": "2026-11-30T11:20:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -301,7 +301,8 @@
      "10:55",
      "11:00",
      "11:05",
-     "11:10"
+     "11:10",
+     "11:15"
     ],
     "closes": [
      731.95,
@@ -322,9 +323,10 @@
      731.88,
      732.11,
      731.46,
-     731.08,
+     731.07,
      731.4,
-     732.65
+     732.65,
+     732.98
     ],
     "box": {
      "hi": 733.47,
@@ -494,11 +496,11 @@
      },
      {
       "t": "11:00",
-      "o": 731.41,
+      "o": 731.44,
       "h": 731.57,
-      "l": 730.04,
-      "c": 731.08,
-      "v": 184744.365784
+      "l": 730.01,
+      "c": 731.07,
+      "v": 386623.365784
      },
      {
       "t": "11:05",
@@ -515,6 +517,14 @@
       "l": 731.16,
       "c": 732.65,
       "v": 108790.02353
+     },
+     {
+      "t": "11:15",
+      "o": 732.61,
+      "h": 733.52,
+      "l": 732.1,
+      "c": 732.98,
+      "v": 352165.0
      }
     ],
     "opens": [
@@ -536,9 +546,10 @@
      731.29,
      731.87,
      732.16,
-     731.41,
+     731.44,
      731.1,
-     731.35
+     731.35,
+     732.61
     ],
     "highs": [
      733.47,
@@ -561,7 +572,8 @@
      732.61,
      731.57,
      731.78,
-     732.67
+     732.67,
+     733.52
     ],
     "lows": [
      730.97,
@@ -582,9 +594,10 @@
      730.89,
      731.29,
      731.46,
-     730.04,
+     730.01,
      730.45,
-     731.16
+     731.16,
+     732.1
     ],
     "volumes": [
      1164508.515666,
@@ -605,9 +618,10 @@
      247642.120661,
      245799.0,
      266368.0,
-     184744.365784,
+     386623.365784,
      120078.05798,
-     108790.02353
+     108790.02353,
+     352165.0
     ],
     "shadows": [
      {
@@ -637,9 +651,10 @@
      731.3408,
      731.358,
      731.3744,
-     731.3635,
-     731.3612,
-     731.3717
+     731.3515,
+     731.3495,
+     731.3598,
+     731.4196
     ]
    },
    "levels": [
@@ -842,7 +857,8 @@
      "10:55",
      "11:00",
      "11:05",
-     "11:10"
+     "11:10",
+     "11:15"
     ],
     "closes": [
      656.59,
@@ -865,7 +881,8 @@
      656.85,
      656.38,
      656.6,
-     658.17
+     658.17,
+     658.75
     ],
     "box": {
      "hi": 658.3,
@@ -886,6 +903,11 @@
       "i": 8,
       "label": "passed",
       "kind": "skip"
+     },
+     {
+      "i": 21,
+      "kind": "move",
+      "label": "MOVE \u2191"
      }
     ],
     "bars": [
@@ -1039,7 +1061,7 @@
       "h": 657.04,
       "l": 655.32,
       "c": 656.38,
-      "v": 222547.0
+      "v": 424298.0
      },
      {
       "t": "11:05",
@@ -1056,6 +1078,14 @@
       "l": 656.31,
       "c": 658.17,
       "v": 185968.95666
+     },
+     {
+      "t": "11:15",
+      "o": 658.15,
+      "h": 659.4,
+      "l": 657.45,
+      "c": 658.75,
+      "v": 282732.657
      }
     ],
     "opens": [
@@ -1079,7 +1109,8 @@
      657.67,
      656.82,
      656.3,
-     656.58
+     656.58,
+     658.15
     ],
     "highs": [
      657.41,
@@ -1102,7 +1133,8 @@
      658.16,
      657.04,
      657.12,
-     658.25
+     658.25,
+     659.4
     ],
     "lows": [
      654.19,
@@ -1125,7 +1157,8 @@
      656.85,
      655.32,
      655.66,
-     656.31
+     656.31,
+     657.45
     ],
     "volumes": [
      1191566.30424,
@@ -1146,9 +1179,10 @@
      262915.583683,
      292816.920829,
      368800.167645,
-     222547.0,
+     424298.0,
      173479.358957,
-     185968.95666
+     185968.95666,
+     282732.657
     ],
     "shadows": [
      {
@@ -1178,9 +1212,10 @@
      655.8774,
      655.9213,
      655.9731,
-     655.9792,
-     655.9875,
-     656.0162
+     655.9845,
+     655.9925,
+     656.0206,
+     656.0865
     ]
    },
    "levels": [
@@ -1288,7 +1323,22 @@
      "50 trades \u00b7 profit factor 1.82 on the stock \u00b7 options est. -9%/trade"
     ]
    ],
-   "late": null,
+   "late": {
+    "signal_time": "11:20",
+    "side": 1,
+    "level": 658.3,
+    "entry": 658.75,
+    "stop": 656.25,
+    "status": "open",
+    "exit_time": null,
+    "exit": null,
+    "result": null,
+    "reason": null,
+    "option": "calls, paper context only",
+    "date": "2026-11-30",
+    "planned_exit": "15:30",
+    "last_c": 658.75
+   },
    "action": {
     "word": "NO BUY",
     "tone": "none",
