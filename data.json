@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T13:55:28-05:00",
+  "asof": "2026-11-30T14:00:31-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.3% and the 10-year is up 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.6% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.3%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.3%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.6%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.6%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.23,
+   "price": 22.16,
    "prev": 23.81,
-   "chg_pct": -6.6,
-   "move": "Down 6.6% from yesterday's close of 23.8.",
-   "why": "Down 6.6% from yesterday's close of 23.8.",
+   "chg_pct": -6.9,
+   "move": "Down 6.9% from yesterday's close of 23.8.",
+   "why": "Down 6.9% from yesterday's close of 23.8.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 82.99,
+   "price": 82.79,
    "prev": 84.1,
-   "chg_pct": -1.3,
-   "move": "Down 1.3% from yesterday's close of 84.10.",
+   "chg_pct": -1.6,
+   "move": "Down 1.6% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 1.3% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
+   "why": "Down 1.6% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
    "headline": {
     "source": "Reuters",
     "title": "Oil gains but heads for first monthly loss since June on Middle East exports"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.944,
-   "chg_bps": 0.8,
-   "move": "10-year is 4.94%, up 0.8 bp."
+   "price": 4.938,
+   "chg_bps": 0.2,
+   "move": "10-year is 4.94%, flat."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "2:00 PM",
+ "next_check": "2:05 PM",
  "mode": "paper",
- "updated": "2026-11-30T13:55:27-05:00",
+ "updated": "2026-11-30T14:00:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -333,7 +333,8 @@
      "13:35",
      "13:40",
      "13:45",
-     "13:50"
+     "13:50",
+     "13:55"
     ],
     "closes": [
      731.95,
@@ -388,7 +389,8 @@
      733.32,
      733.62,
      733.38,
-     733.6
+     733.6,
+     732.68
     ],
     "box": {
      "hi": 733.47,
@@ -823,7 +825,7 @@
       "h": 733.92,
       "l": 733.28,
       "c": 733.62,
-      "v": 109392.983642
+      "v": 199737.983642
      },
      {
       "t": "13:45",
@@ -840,6 +842,14 @@
       "l": 733.38,
       "c": 733.6,
       "v": 132177.720293
+     },
+     {
+      "t": "13:55",
+      "o": 733.65,
+      "h": 733.73,
+      "l": 732.67,
+      "c": 732.68,
+      "v": 112596.0
      }
     ],
     "opens": [
@@ -895,7 +905,8 @@
      733.32,
      733.3,
      733.65,
-     733.41
+     733.41,
+     733.65
     ],
     "highs": [
      733.47,
@@ -950,7 +961,8 @@
      733.69,
      733.92,
      733.67,
-     734.12
+     734.12,
+     733.73
     ],
     "lows": [
      730.97,
@@ -1005,7 +1017,8 @@
      732.57,
      733.28,
      733.18,
-     733.38
+     733.38,
+     732.67
     ],
     "volumes": [
      1164508.515666,
@@ -1058,9 +1071,10 @@
      215565.868402,
      321328.78986,
      275558.0,
-     109392.983642,
+     199737.983642,
      105282.0,
-     132177.720293
+     132177.720293,
+     112596.0
     ],
     "shadows": [
      {
@@ -1122,9 +1136,10 @@
      732.0322,
      732.0607,
      732.0791,
-     732.0888,
-     732.0969,
-     732.1092
+     732.0968,
+     732.1048,
+     732.1169,
+     732.1228
     ]
    },
    "levels": [
@@ -1241,7 +1256,7 @@
     "option": "calls, paper context only",
     "date": "2026-11-30",
     "planned_exit": "15:30",
-    "last_c": 733.6
+    "last_c": 732.68
    },
    "action": {
     "word": "NO BUY",
@@ -1260,8 +1275,8 @@
    },
    "walls": {
     "expiration": "2026-11-30",
-    "price": 734.53,
-    "at": "2026-11-30T13:25:29-05:00",
+    "price": 732.68,
+    "at": "2026-11-30T14:00:29-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 15469
@@ -1277,7 +1292,7 @@
     },
     "busiest": {
      "strike": 732.0,
-     "vol": 677827
+     "vol": 741008
     }
    },
    "odds": {
@@ -1374,7 +1389,8 @@
      "13:35",
      "13:40",
      "13:45",
-     "13:50"
+     "13:50",
+     "13:55"
     ],
     "closes": [
      656.59,
@@ -1429,7 +1445,8 @@
      659.43,
      659.85,
      659.3,
-     659.6
+     659.6,
+     658.48
     ],
     "box": {
      "hi": 658.3,
@@ -1865,11 +1882,11 @@
      },
      {
       "t": "13:40",
-      "o": 659.5,
+      "o": 659.4,
       "h": 660.09,
-      "l": 659.49,
+      "l": 659.4,
       "c": 659.85,
-      "v": 96232.291192
+      "v": 155911.291192
      },
      {
       "t": "13:45",
@@ -1886,6 +1903,14 @@
       "l": 659.31,
       "c": 659.6,
       "v": 142063.0
+     },
+     {
+      "t": "13:55",
+      "o": 659.64,
+      "h": 659.75,
+      "l": 658.48,
+      "c": 658.48,
+      "v": 133983.620169
      }
     ],
     "opens": [
@@ -1939,9 +1964,10 @@
      660.77,
      660.19,
      659.48,
-     659.5,
+     659.4,
      659.83,
-     659.31
+     659.31,
+     659.64
     ],
     "highs": [
      657.41,
@@ -1996,7 +2022,8 @@
      659.83,
      660.09,
      659.87,
-     660.16
+     660.16,
+     659.75
     ],
     "lows": [
      654.19,
@@ -2049,9 +2076,10 @@
      660.01,
      659.0,
      658.62,
-     659.49,
+     659.4,
      659.16,
-     659.31
+     659.31,
+     658.48
     ],
     "volumes": [
      1191566.30424,
@@ -2104,9 +2132,10 @@
      352615.0,
      360567.0,
      316508.625354,
-     96232.291192,
+     155911.291192,
      133940.0,
-     142063.0
+     142063.0,
+     133983.620169
     ],
     "shadows": [
      {
@@ -2168,19 +2197,15 @@
      657.1151,
      657.1614,
      657.1949,
-     657.2073,
-     657.222,
-     657.239
+     657.2147,
+     657.2293,
+     657.2462,
+     657.2569
     ]
    },
    "levels": [
     [
      "Call wall",
-     675.0,
-     false
-    ],
-    [
-     "Busiest strike",
      660.0,
      false
     ],
@@ -2212,6 +2237,11 @@
     [
      "Pre-market low",
      650.5,
+     false
+    ],
+    [
+     "Magnet",
+     650.0,
      false
     ],
     [
@@ -2306,24 +2336,24 @@
    },
    "walls": {
     "expiration": "2026-11-30",
-    "price": 660.75,
-    "at": "2026-11-30T13:25:30-05:00",
+    "price": 658.48,
+    "at": "2026-11-30T14:00:31-05:00",
     "call_wall": {
-     "strike": 675.0,
-     "oi": 34793
+     "strike": 660.0,
+     "oi": 18957
     },
     "put_wall": {
      "strike": 647.0,
      "oi": 24900
     },
     "magnet": {
-     "strike": 675.0,
-     "oi": 53684,
-     "share": 19
+     "strike": 650.0,
+     "oi": 37942,
+     "share": 17
     },
     "busiest": {
      "strike": 660.0,
-     "vol": 451771
+     "vol": 554766
     }
    }
   }
