@@ -39,48 +39,48 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T10:10:27-05:00",
+  "asof": "2026-11-30T10:15:31-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.94,
+   "price": 23.43,
    "prev": 23.81,
-   "chg_pct": -3.7,
-   "move": "Down 3.7% from yesterday's close of 23.8.",
-   "why": "Down 3.7% from yesterday's close of 23.8.",
+   "chg_pct": -1.6,
+   "move": "Down 1.6% from yesterday's close of 23.8.",
+   "why": "Down 1.6% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.0,
+   "price": 83.86,
    "prev": 84.1,
-   "chg_pct": -0.1,
-   "move": "Down 0.1% from yesterday's close of 84.10.",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 0.1% from yesterday's close of 84.10. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 0.3% from yesterday's close of 84.10. Insider Monkey: PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
    "headline": {
-    "source": "Associated Press",
-    "title": "BC-Crude Oil Futures"
+    "source": "Insider Monkey",
+    "title": "PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.968,
-   "chg_bps": 3.2,
-   "move": "10-year is 4.97%, up 3.2 bp."
+   "price": 4.972,
+   "chg_bps": 3.6,
+   "move": "10-year is 4.97%, up 3.6 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "10:15 AM",
+ "next_check": "10:20 AM",
  "mode": "paper",
- "updated": "2026-11-30T10:10:27-05:00",
+ "updated": "2026-11-30T10:15:30-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -273,11 +273,11 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "waiting",
-   "label": "Wait for a break",
+   "status": "skip",
+   "label": "Passed",
    "result": null,
-   "headline": "Waiting for a 5-minute close outside the SPY box.",
-   "sub": "Box $730.53 to $733.47. Entries allowed until 11:00.",
+   "headline": "SPY broke down at 10:15, but we skipped it.",
+   "sub": "Reason: no fair value gap on the breakout candle. It's tracked silently so we learn whether the skip was right.",
    "chart": {
     "symbol": "SPY",
     "times": [
@@ -288,7 +288,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      731.95,
@@ -298,14 +299,30 @@
      732.43,
      730.79,
      730.59,
-     730.84
+     730.84,
+     729.95
     ],
     "box": {
      "hi": 733.47,
      "lo": 730.53
     },
-    "lines": [],
-    "marks": [],
+    "lines": [
+     {
+      "name": "P",
+      "price": 725.81
+     },
+     {
+      "name": "S1",
+      "price": 722.48
+     }
+    ],
+    "marks": [
+     {
+      "i": 8,
+      "label": "passed",
+      "kind": "skip"
+     }
+    ],
     "bars": [
      {
       "t": "9:30",
@@ -353,7 +370,7 @@
       "h": 732.61,
       "l": 730.69,
       "c": 730.79,
-      "v": 273424.0
+      "v": 404616.0
      },
      {
       "t": "10:00",
@@ -370,6 +387,14 @@
       "l": 730.76,
       "c": 730.84,
       "v": 167262.329867
+     },
+     {
+      "t": "10:10",
+      "o": 730.78,
+      "h": 731.16,
+      "l": 729.83,
+      "c": 729.95,
+      "v": 211730.0
      }
     ],
     "opens": [
@@ -380,7 +405,8 @@
      732.43,
      732.42,
      730.85,
-     730.9
+     730.9,
+     730.78
     ],
     "highs": [
      733.47,
@@ -390,7 +416,8 @@
      733.02,
      732.61,
      732.3,
-     731.66
+     731.66,
+     731.16
     ],
     "lows": [
      730.97,
@@ -400,7 +427,8 @@
      731.05,
      730.69,
      730.49,
-     730.76
+     730.76,
+     729.83
     ],
     "volumes": [
      1164508.515666,
@@ -408,11 +436,19 @@
      667695.319,
      359031.0,
      427312.0,
-     273424.0,
+     404616.0,
      264544.458488,
-     167262.329867
+     167262.329867,
+     211730.0
     ],
-    "shadows": [],
+    "shadows": [
+     {
+      "t": "10:15",
+      "price": 729.95,
+      "label": "passed",
+      "note": "no fair value gap on the breakout candle"
+     }
+    ],
     "strategy_b": [],
     "vwap": [
      732.13,
@@ -420,9 +456,10 @@
      731.8891,
      731.9592,
      731.9854,
-     731.9389,
-     731.8842,
-     731.8516
+     731.919,
+     731.8673,
+     731.8364,
+     731.7637
     ]
    },
    "levels": [
@@ -500,6 +537,16 @@
      "annualized, from daily closes"
     ],
     [
+     "Option at the break",
+     "IV 29%",
+     "vs 32% realized \u00b7 fair"
+    ],
+    [
+     "Option spread",
+     "0%",
+     "of mid at entry (max 15%)"
+    ],
+    [
      "Paper record",
      "4 trades",
      "0% win \u00b7 avg -32% \u00b7 best -24%"
@@ -512,21 +559,17 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait for a break",
+    "word": "NO BUY",
+    "tone": "none",
+    "tile": "Passed",
     "lines": [
      [
-      "Buy calls if",
-      "a 5-minute candle closes above 733.47"
+      "What happened",
+      "It broke down at 10:15."
      ],
      [
-      "Buy puts if",
-      "a 5-minute candle closes below 730.53"
-     ],
-     [
-      "Until",
-      "11:00. No break by then means no trade today."
+      "Why we passed",
+      "no fair value gap on the breakout candle"
      ]
     ]
    },
@@ -553,10 +596,10 @@
     }
    },
    "odds": {
-    "at": "10:10",
-    "px": 730.84,
+    "at": "10:15",
+    "px": 729.95,
     "h14": 719.87,
-    "e8": 730.75,
+    "e8": 730.57,
     "e14": 729.95,
     "relvol": 0.7,
     "vix": 23.81,
@@ -574,8 +617,8 @@
      "early": false,
      "vixhi": true
     },
-    "dir": null,
-    "shadow": false,
+    "dir": -1,
+    "shadow": true,
     "rates": {
      "base": 30,
      "0-2": 27,
@@ -586,11 +629,11 @@
    }
   },
   "QQQ": {
-   "status": "waiting",
-   "label": "Wait for a break",
+   "status": "skip",
+   "label": "Passed",
    "result": null,
-   "headline": "Waiting for a 5-minute close outside the QQQ box.",
-   "sub": "Box $654.21 to $658.30. Entries allowed until 11:00.",
+   "headline": "QQQ broke down at 10:15, but we skipped it.",
+   "sub": "Reason: no fair value gap on the breakout candle. It's tracked silently so we learn whether the skip was right.",
    "chart": {
     "symbol": "QQQ",
     "times": [
@@ -601,7 +644,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      656.59,
@@ -611,14 +655,30 @@
      656.88,
      654.88,
      655.2,
-     654.69
+     654.69,
+     654.14
     ],
     "box": {
      "hi": 658.3,
      "lo": 654.21
     },
-    "lines": [],
-    "marks": [],
+    "lines": [
+     {
+      "name": "P",
+      "price": 646.35
+     },
+     {
+      "name": "S1",
+      "price": 641.36
+     }
+    ],
+    "marks": [
+     {
+      "i": 8,
+      "label": "passed",
+      "kind": "skip"
+     }
+    ],
     "bars": [
      {
       "t": "9:30",
@@ -666,7 +726,7 @@
       "h": 657.0,
       "l": 654.85,
       "c": 654.88,
-      "v": 348625.0
+      "v": 620034.0
      },
      {
       "t": "10:00",
@@ -683,6 +743,14 @@
       "l": 654.66,
       "c": 654.69,
       "v": 193960.0
+     },
+     {
+      "t": "10:10",
+      "o": 654.71,
+      "h": 655.39,
+      "l": 654.03,
+      "c": 654.14,
+      "v": 286141.036214
      }
     ],
     "opens": [
@@ -693,7 +761,8 @@
      656.96,
      656.8,
      654.93,
-     655.17
+     655.17,
+     654.71
     ],
     "highs": [
      657.41,
@@ -703,7 +772,8 @@
      657.88,
      657.0,
      656.97,
-     656.5
+     656.5,
+     655.39
     ],
     "lows": [
      654.19,
@@ -713,7 +783,8 @@
      655.24,
      654.85,
      654.37,
-     654.66
+     654.66,
+     654.03
     ],
     "volumes": [
      1191566.30424,
@@ -721,11 +792,19 @@
      825207.0,
      659833.0,
      464366.09296,
-     348625.0,
+     620034.0,
      332714.52217,
-     193960.0
+     193960.0,
+     286141.036214
     ],
-    "shadows": [],
+    "shadows": [
+     {
+      "t": "10:15",
+      "price": 654.14,
+      "label": "passed",
+      "note": "no fair value gap on the breakout candle"
+     }
+    ],
     "strategy_b": [],
     "vwap": [
      656.0633,
@@ -733,9 +812,10 @@
      656.2817,
      656.3978,
      656.4278,
-     656.3621,
-     656.3038,
-     656.2646
+     656.3175,
+     656.2653,
+     656.2294,
+     656.1421
     ]
    },
    "levels": [
@@ -813,6 +893,16 @@
      "annualized, from daily closes"
     ],
     [
+     "Option at the break",
+     "IV 39%",
+     "vs 49% realized \u00b7 fair"
+    ],
+    [
+     "Option spread",
+     "1%",
+     "of mid at entry (max 15%)"
+    ],
+    [
      "Paper record",
      "4 trades",
      "25% win \u00b7 avg -15% \u00b7 best +9%"
@@ -825,21 +915,17 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait for a break",
+    "word": "NO BUY",
+    "tone": "none",
+    "tile": "Passed",
     "lines": [
      [
-      "Buy calls if",
-      "a 5-minute candle closes above 658.30"
+      "What happened",
+      "It broke down at 10:15."
      ],
      [
-      "Buy puts if",
-      "a 5-minute candle closes below 654.21"
-     ],
-     [
-      "Until",
-      "11:00. No break by then means no trade today."
+      "Why we passed",
+      "no fair value gap on the breakout candle"
      ]
     ]
    },
