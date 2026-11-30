@@ -39,48 +39,48 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T07:00:15-05:00",
+  "asof": "2026-11-30T09:20:31-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.63,
+   "price": 23.77,
    "prev": 23.81,
-   "chg_pct": -0.8,
-   "move": "Down 0.8% from yesterday's close of 23.8.",
-   "why": "Down 0.8% from yesterday's close of 23.8.",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 23.8.",
+   "why": "Down 0.2% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.65,
+   "price": 84.36,
    "prev": 84.1,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 84.10.",
+   "chg_pct": 0.3,
+   "move": "Up 0.3% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 0.5% from yesterday's close of 84.10. CCN: Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone\u2019s Crash Call",
+   "why": "Up 0.3% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
    "headline": {
-    "source": "CCN",
-    "title": "Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone\u2019s Crash Call"
+    "source": "Reuters",
+    "title": "Oil gains but heads for first monthly loss since June on Middle East exports"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.936,
-   "chg_bps": 8.8,
-   "move": "10-year is 4.94%, up 8.8 bp."
+   "price": 4.944,
+   "chg_bps": 0.8,
+   "move": "10-year is 4.94%, up 0.8 bp."
   }
  },
  "curve": [
@@ -255,18 +255,17 @@
    ]
   }
  ],
- "session": false,
- "next_check": null,
+ "session": true,
+ "next_check": "9:25 AM",
  "mode": "paper",
- "updated": "2026-11-30T07:00:15-05:00",
+ "updated": "2026-11-30T09:20:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
-   "Paper",
-   "New day"
+   "Paper"
   ],
   "headline": "No trades yet. The box forms 9:30\u20139:45.",
-  "sub": "Levels and targets are on the Plan tab. Buy alerts can start at 9:45."
+  "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
   "SPY",
@@ -277,12 +276,63 @@
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Call wall",
+     740.0,
+     false
+    ],
+    [
+     "Pre-market high",
+     734.57,
+     false
+    ],
+    [
+     "R1 pivot",
+     732.0166666666668,
+     true
+    ],
+    [
+     "Pre-market low",
+     729.26,
+     false
+    ],
+    [
+     "Prior-day high",
+     729.15,
+     false
+    ],
+    [
+     "Put wall",
+     727.0,
+     false
+    ],
+    [
+     "S1 pivot",
+     722.4766666666668,
+     true
+    ],
+    [
+     "Prior-day low",
+     719.61,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.28%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "32%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "4 trades",
@@ -302,21 +352,99 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-11-30",
+    "price": 730.7,
+    "at": "2026-11-30T09:20:29-05:00",
+    "call_wall": {
+     "strike": 740.0,
+     "oi": 15469
+    },
+    "put_wall": {
+     "strike": 727.0,
+     "oi": 16654
+    },
+    "magnet": {
+     "strike": 740.0,
+     "oi": 24806,
+     "share": 9
+    },
+    "busiest": {
+     "strike": 740.0,
+     "vol": 4189
+    }
    }
   },
   "QQQ": {
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Call wall",
+     660.0,
+     false
+    ],
+    [
+     "Pre-market high",
+     659.8,
+     false
+    ],
+    [
+     "R1 pivot",
+     655.98,
+     true
+    ],
+    [
+     "Prior-day high",
+     651.34,
+     false
+    ],
+    [
+     "Pre-market low",
+     650.5,
+     false
+    ],
+    [
+     "Magnet",
+     650.0,
+     false
+    ],
+    [
+     "Put wall",
+     647.0,
+     false
+    ],
+    [
+     "S1 pivot",
+     641.36,
+     true
+    ],
+    [
+     "Prior-day low",
+     636.72,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.60%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "49%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "4 trades",
@@ -336,9 +464,31 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-11-30",
+    "price": 654.39,
+    "at": "2026-11-30T09:20:31-05:00",
+    "call_wall": {
+     "strike": 660.0,
+     "oi": 18957
+    },
+    "put_wall": {
+     "strike": 647.0,
+     "oi": 24900
+    },
+    "magnet": {
+     "strike": 650.0,
+     "oi": 37942,
+     "share": 16
+    },
+    "busiest": {
+     "strike": 660.0,
+     "vol": 2328
+    }
    }
   }
  },
