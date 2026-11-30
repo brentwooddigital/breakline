@@ -39,22 +39,22 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T15:50:27-05:00",
+  "asof": "2026-11-30T15:55:27-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.6% and the 10-year is down 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is down 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.6%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.6%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.9,
+   "price": 21.91,
    "prev": 23.81,
    "chg_pct": -8.0,
    "move": "Down 8.0% from yesterday's close of 23.8.",
@@ -64,12 +64,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.74,
+   "price": 82.82,
    "prev": 84.1,
-   "chg_pct": -1.6,
-   "move": "Down 1.6% from yesterday's close of 84.10.",
+   "chg_pct": -1.5,
+   "move": "Down 1.5% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 1.6% from yesterday's close of 84.10. Reuters: Oil falls and marks first monthly loss since June on Middle East exports",
+   "why": "Down 1.5% from yesterday's close of 84.10. Reuters: Oil falls and marks first monthly loss since June on Middle East exports",
    "headline": {
     "source": "Reuters",
     "title": "Oil falls and marks first monthly loss since June on Middle East exports"
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "3:55 PM",
+ "next_check": "4:00 PM",
  "mode": "paper",
- "updated": "2026-11-30T15:50:27-05:00",
+ "updated": "2026-11-30T15:55:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -356,7 +356,8 @@
      "15:30",
      "15:35",
      "15:40",
-     "15:45"
+     "15:45",
+     "15:50"
     ],
     "closes": [
      731.95,
@@ -434,7 +435,8 @@
      734.19,
      734.02,
      734.78,
-     733.69
+     733.69,
+     734.96
     ],
     "box": {
      "hi": 733.47,
@@ -1054,11 +1056,11 @@
      },
      {
       "t": "15:35",
-      "o": 734.22,
+      "o": 734.21,
       "h": 734.56,
       "l": 733.87,
       "c": 734.02,
-      "v": 205312.0
+      "v": 470591.0
      },
      {
       "t": "15:40",
@@ -1075,6 +1077,14 @@
       "l": 733.69,
       "c": 733.69,
       "v": 680829.0
+     },
+     {
+      "t": "15:50",
+      "o": 733.77,
+      "h": 735.74,
+      "l": 733.74,
+      "c": 734.96,
+      "v": 799943.04957
      }
     ],
     "opens": [
@@ -1151,9 +1161,10 @@
      733.35,
      734.08,
      733.42,
-     734.22,
+     734.21,
      734.01,
-     734.78
+     734.78,
+     733.77
     ],
     "highs": [
      733.47,
@@ -1231,7 +1242,8 @@
      734.21,
      734.56,
      734.97,
-     734.8
+     734.8,
+     735.74
     ],
     "lows": [
      730.97,
@@ -1309,7 +1321,8 @@
      733.38,
      733.87,
      733.97,
-     733.69
+     733.69,
+     733.74
     ],
     "volumes": [
      1164508.515666,
@@ -1385,9 +1398,10 @@
      844199.0,
      618692.0,
      596318.0,
-     205312.0,
+     470591.0,
      305480.31,
-     680829.0
+     680829.0,
+     799943.04957
     ],
     "shadows": [
      {
@@ -1472,9 +1486,10 @@
      732.4738,
      732.5022,
      732.5344,
-     732.5469,
-     732.5699,
-     732.6067
+     732.5627,
+     732.5853,
+     732.6214,
+     732.6826
     ]
    },
    "levels": [
@@ -1747,7 +1762,8 @@
      "15:30",
      "15:35",
      "15:40",
-     "15:45"
+     "15:45",
+     "15:50"
     ],
     "closes": [
      656.59,
@@ -1825,7 +1841,8 @@
      659.56,
      659.39,
      660.37,
-     659.12
+     659.12,
+     660.54
     ],
     "box": {
      "hi": 658.3,
@@ -2446,10 +2463,10 @@
      {
       "t": "15:35",
       "o": 659.57,
-      "h": 659.97,
+      "h": 659.99,
       "l": 659.25,
       "c": 659.39,
-      "v": 219006.0
+      "v": 362163.0
      },
      {
       "t": "15:40",
@@ -2466,6 +2483,14 @@
       "l": 659.06,
       "c": 659.12,
       "v": 269608.0
+     },
+     {
+      "t": "15:50",
+      "o": 659.16,
+      "h": 661.76,
+      "l": 659.13,
+      "c": 660.54,
+      "v": 687270.802416
      }
     ],
     "opens": [
@@ -2544,7 +2569,8 @@
      658.41,
      659.57,
      659.39,
-     660.32
+     660.32,
+     659.16
     ],
     "highs": [
      657.41,
@@ -2620,9 +2646,10 @@
      659.15,
      659.28,
      659.56,
-     659.97,
+     659.99,
      660.5,
-     660.44
+     660.44,
+     661.76
     ],
     "lows": [
      654.19,
@@ -2700,7 +2727,8 @@
      658.38,
      659.25,
      659.34,
-     659.06
+     659.06,
+     659.13
     ],
     "volumes": [
      1191566.30424,
@@ -2776,9 +2804,10 @@
      152019.0,
      246586.0,
      303953.496595,
-     219006.0,
+     362163.0,
      193658.0,
-     269608.0
+     269608.0,
+     687270.802416
     ],
     "shadows": [
      {
@@ -2863,9 +2892,10 @@
      657.5034,
      657.5155,
      657.5359,
-     657.5534,
-     657.5728,
-     657.5937
+     657.5649,
+     657.5841,
+     657.6047,
+     657.68
     ]
    },
    "levels": [
