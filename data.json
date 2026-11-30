@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T10:35:27-05:00",
+  "asof": "2026-11-30T10:40:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.0%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.24,
+   "price": 23.32,
    "prev": 23.81,
-   "chg_pct": -2.4,
-   "move": "Down 2.4% from yesterday's close of 23.8.",
-   "why": "Down 2.4% from yesterday's close of 23.8.",
+   "chg_pct": -2.1,
+   "move": "Down 2.1% from yesterday's close of 23.8.",
+   "why": "Down 2.1% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.13,
+   "price": 84.23,
    "prev": 84.1,
-   "chg_pct": 0.0,
-   "move": "Flat from yesterday's close of 84.10.",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Flat from yesterday's close of 84.10. Insider Monkey: PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
+   "why": "Up 0.2% from yesterday's close of 84.10. Insider Monkey: PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
    "headline": {
     "source": "Insider Monkey",
     "title": "PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.976,
-   "chg_bps": 4.0,
-   "move": "10-year is 4.98%, up 4.0 bp."
+   "price": 4.982,
+   "chg_bps": 4.6,
+   "move": "10-year is 4.98%, up 4.6 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "10:40 AM",
+ "next_check": "10:45 AM",
  "mode": "paper",
- "updated": "2026-11-30T10:35:27-05:00",
+ "updated": "2026-11-30T10:40:30-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -293,7 +293,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      731.95,
@@ -308,7 +309,8 @@
      731.04,
      730.74,
      730.52,
-     729.8
+     729.8,
+     731.24
     ],
     "box": {
      "hi": 733.47,
@@ -415,10 +417,10 @@
      {
       "t": "10:20",
       "o": 731.06,
-      "h": 731.86,
+      "h": 731.91,
       "l": 730.46,
       "c": 730.74,
-      "v": 144812.0
+      "v": 277280.0
      },
      {
       "t": "10:25",
@@ -435,6 +437,14 @@
       "l": 728.83,
       "c": 729.8,
       "v": 228236.056071
+     },
+     {
+      "t": "10:35",
+      "o": 729.72,
+      "h": 731.73,
+      "l": 729.47,
+      "c": 731.24,
+      "v": 197452.41348
      }
     ],
     "opens": [
@@ -450,7 +460,8 @@
      729.94,
      731.06,
      730.77,
-     730.58
+     730.58,
+     729.72
     ],
     "highs": [
      733.47,
@@ -463,9 +474,10 @@
      731.66,
      731.2,
      731.55,
-     731.86,
+     731.91,
      730.8,
-     730.67
+     730.67,
+     731.73
     ],
     "lows": [
      730.97,
@@ -480,7 +492,8 @@
      729.72,
      730.46,
      729.78,
-     728.83
+     728.83,
+     729.47
     ],
     "volumes": [
      1164508.515666,
@@ -493,9 +506,10 @@
      349864.329867,
      398495.0,
      297240.273,
-     144812.0,
+     277280.0,
      201647.56793,
-     228236.056071
+     228236.056071,
+     197452.41348
     ],
     "shadows": [
      {
@@ -517,9 +531,10 @@
      731.7809,
      731.6657,
      731.6156,
-     731.5998,
-     731.5559,
-     731.4865
+     731.5869,
+     731.5444,
+     731.477,
+     731.456
     ]
    },
    "levels": [
@@ -714,7 +729,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      656.59,
@@ -727,9 +743,10 @@
      654.69,
      654.13,
      655.55,
-     655.62,
+     655.59,
      655.3,
-     654.57
+     654.57,
+     656.49
     ],
     "box": {
      "hi": 658.3,
@@ -835,11 +852,11 @@
      },
      {
       "t": "10:20",
-      "o": 655.66,
-      "h": 656.59,
+      "o": 655.68,
+      "h": 656.6,
       "l": 655.18,
-      "c": 655.62,
-      "v": 214562.414641
+      "c": 655.59,
+      "v": 359672.414641
      },
      {
       "t": "10:25",
@@ -856,6 +873,14 @@
       "l": 653.39,
       "c": 654.57,
       "v": 268156.0
+     },
+     {
+      "t": "10:35",
+      "o": 654.57,
+      "h": 657.2,
+      "l": 654.09,
+      "c": 656.49,
+      "v": 296633.0
      }
     ],
     "opens": [
@@ -869,9 +894,10 @@
      655.16,
      654.71,
      654.12,
-     655.66,
+     655.68,
      655.62,
-     655.37
+     655.37,
+     654.57
     ],
     "highs": [
      657.41,
@@ -884,9 +910,10 @@
      656.5,
      655.39,
      656.16,
-     656.59,
+     656.6,
      655.75,
-     655.5
+     655.5,
+     657.2
     ],
     "lows": [
      654.19,
@@ -901,7 +928,8 @@
      653.61,
      655.18,
      654.54,
-     653.39
+     653.39,
+     654.09
     ],
     "volumes": [
      1191566.30424,
@@ -914,9 +942,10 @@
      365431.0,
      522234.036214,
      474279.722,
-     214562.414641,
+     359672.414641,
      229052.809219,
-     268156.0
+     268156.0,
+     296633.0
     ],
     "shadows": [
      {
@@ -938,9 +967,10 @@
      656.1655,
      656.0287,
      655.9641,
-     655.959,
-     655.9348,
-     655.8829
+     655.9553,
+     655.9317,
+     655.8809,
+     655.8826
     ]
    },
    "levels": [
