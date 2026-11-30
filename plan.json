@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-11-30T08:00:01-05:00",
+ "built": "2026-11-30T08:15:01-05:00",
  "for": "2026-11-30",
  "for_label": "Monday, Nov 30",
  "title": "Today's plan",
@@ -26,25 +26,25 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 23.62,
+   "price": 23.5,
    "prev": 23.81,
-   "chg_pct": -0.8,
-   "move": "Down 0.8% from yesterday's close of 23.8.",
-   "why": "Down 0.8% from yesterday's close of 23.8.",
+   "chg_pct": -1.3,
+   "move": "Down 1.3% from yesterday's close of 23.8.",
+   "why": "Down 1.3% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.74,
+   "price": 83.92,
    "prev": 84.1,
-   "chg_pct": -0.4,
-   "move": "Down 0.4% from yesterday's close of 84.10.",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 0.4% from yesterday's close of 84.10. CCN: Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone\u2019s Crash Call",
+   "why": "Down 0.2% from yesterday's close of 84.10. CCN: Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone\u2019s Crash Call",
    "headline": {
     "source": "CCN",
     "title": "Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone\u2019s Crash Call"
@@ -57,7 +57,7 @@
    "chg_bps": 8.8,
    "move": "10-year is 4.94%, up 8.8 bp."
   },
-  "asof": "2026-11-30T08:00:02-05:00"
+  "asof": "2026-11-30T08:15:02-05:00"
  },
  "market_news": [
   {
@@ -67,32 +67,31 @@
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
   },
   {
+   "title": "US Equity Futures Rise Pre-Bell as Tech Stocks Continue Momentum From Last Week's Rally",
+   "source": "MT Newswires",
+   "time": "Mon 8:05 AM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130506367.html"
+  },
+  {
+   "title": "Premarket movers: Microchip, Circle and Globus Medical gain",
+   "source": "Investing.com",
+   "time": "Mon 7:51 AM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-microchip-circle-globus-125153065.html"
+  },
+  {
    "title": "Morgan Stanley sees \u2018go time\u2019 for U.S. stocks, adds these stocks to buy list",
    "source": "Investing.com",
    "time": "Mon 7:23 AM",
    "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-time-u-122331388.html"
-  },
-  {
-   "title": "11 Stocks Turn $100,000 Into $44.9 Million In 11 Months",
-   "source": "Investor's Business Daily",
-   "time": "Mon 7:21 AM",
-   "url": "https://www.investors.com/etfs-and-funds/sectors/sp500-stocks-turn-100000-into-11-months-2026/?src=A00220&yptr=yahoo"
-  },
-  {
-   "title": "Dollar nears 20-month peak; US data, stocks in focus",
-   "source": "Reuters",
-   "time": "Mon 7:47 AM",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-hovers-near-20-month-014426914.html"
   }
  ],
  "tickers": {
   "SPY": {
    "walls": {
     "Call wall": 740.0,
-    "Put wall": 727.0,
-    "Busiest strike": 725.0
+    "Put wall": 727.0
    },
-   "last": 731.92,
+   "last": 731.63,
    "pc": 728.68,
    "ph": 729.15,
    "pl": 719.61,
@@ -106,7 +105,7 @@
     "R2": 735.35,
     "R3": 741.56
    },
-   "gap_pct": 0.44,
+   "gap_pct": 0.4,
    "pmh": 734.57,
    "pml": 729.32,
    "typ_box_pct": 0.283,
@@ -131,9 +130,9 @@
     "Call wall": 660.0,
     "Put wall": 647.0,
     "Magnet": 650.0,
-    "Busiest strike": 645.0
+    "Busiest strike": 644.0
    },
-   "last": 656.71,
+   "last": 656.03,
    "pc": 650.99,
    "ph": 651.34,
    "pl": 636.72,
@@ -147,9 +146,9 @@
     "R2": 660.97,
     "R3": 670.6
    },
-   "gap_pct": 0.88,
+   "gap_pct": 0.77,
    "pmh": 659.8,
-   "pml": 653.39,
+   "pml": 650.5,
    "typ_box_pct": 0.6,
    "typ_box_usd": 3.91,
    "trend5": -1.5,
@@ -163,7 +162,7 @@
    "watch": [
     "Break up: take 1/3 at R2 660.97, then R3 670.60.",
     "Break down: take 1/3 at R1 655.98, then P 646.35.",
-    "Gapping up 0.9%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Gapping up 0.8%. Expect a wide box; over 2\u00d7 normal means size down.",
     "Options: call wall 660 (18,957 calls open), put wall 647 (24,900 puts open). Most open interest at 650; price often drifts toward or stalls there."
    ],
    "news": []
