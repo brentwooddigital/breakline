@@ -1325,7 +1325,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
    const col=m.kind==='buy'?T('--win'):m.kind==='sell'?(partial?T('--warn'):(stock.result>0?T('--win'):T('--loss'))):m.kind==='move'?(moveDn?T('--loss'):T('--win')):m.kind==='moveexit'?T('--teal'):T('--faint');
    const text=m.kind==='buy'?'BUY':m.kind==='sell'?(partial?'1/3':('EXIT '+(stock.result==null?'':sgn(stock.result)))):m.kind==='move'?(moveDn?'Potential SELL':'Potential BUY'):(m.label||'');
    const g=mk('g',{'data-mark':m.kind,'data-t':fmtHM(b.t1)},svg);
-   const evLabel=m.kind==='buy'?(trade.dir<0?'Bought puts':'Bought calls'):m.kind==='sell'?(partial?'Sold a third':(stock.result!=null?'Out, '+sgn(stock.result):'Out')):m.kind==='move'?(moveDn?'Potential SELL':'Potential BUY'):('Held to 3:30, stock '+(m.label||''));
+   const evLabel=m.kind==='buy'?(trade.dir<0?'Bought puts':'Bought calls'):m.kind==='sell'?(partial?'Sold a third':(stock.result!=null?'Out, '+sgn(stock.result):'Out')):m.kind==='move'?(moveDn?'Potential SELL':'Potential BUY'):m.kind==='skip'?'Broke out, we passed':('Held to 3:30, stock '+(m.label||''));
    if(!simple)EVS.push({t:b.t1, px:b.c, x, y, kind:m.kind, col, label:evLabel});
    if(simple){
     const fill=m.kind==='buy'||m.kind==='move'?T('--accent'):(m.kind==='sell'&&!partial?T('--text'):T('--ink'));
