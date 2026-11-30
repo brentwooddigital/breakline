@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T09:45:27-05:00",
+  "asof": "2026-11-30T09:50:28-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.0%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.0%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.0%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.6,
+   "price": 23.38,
    "prev": 23.81,
-   "chg_pct": -0.9,
-   "move": "Down 0.9% from yesterday's close of 23.8.",
-   "why": "Down 0.9% from yesterday's close of 23.8.",
+   "chg_pct": -1.8,
+   "move": "Down 1.8% from yesterday's close of 23.8.",
+   "why": "Down 1.8% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.65,
+   "price": 84.14,
    "prev": 84.1,
-   "chg_pct": 0.7,
-   "move": "Up 0.7% from yesterday's close of 84.10.",
+   "chg_pct": 0.0,
+   "move": "Flat from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Up 0.7% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
+   "why": "Flat from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
    "headline": {
     "source": "Reuters",
     "title": "Oil gains but heads for first monthly loss since June on Middle East exports"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.944,
-   "chg_bps": 0.8,
-   "move": "10-year is 4.94%, up 0.8 bp."
+   "price": 4.947,
+   "chg_bps": 1.1,
+   "move": "10-year is 4.95%, up 1.1 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "9:50 AM",
+ "next_check": "9:55 AM",
  "mode": "paper",
- "updated": "2026-11-30T09:45:27-05:00",
+ "updated": "2026-11-30T09:50:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -283,12 +283,14 @@
     "times": [
      "9:30",
      "9:35",
-     "9:40"
+     "9:40",
+     "9:45"
     ],
     "closes": [
      731.95,
      731.04,
-     732.33
+     732.33,
+     732.38
     ],
     "box": {
      "hi": 733.47,
@@ -299,11 +301,11 @@
     "bars": [
      {
       "t": "9:30",
-      "o": 731.83,
+      "o": 731.85,
       "h": 733.47,
-      "l": 730.99,
+      "l": 730.97,
       "c": 731.95,
-      "v": 507472.515666
+      "v": 1164508.515666
      },
      {
       "t": "9:35",
@@ -320,34 +322,47 @@
       "l": 730.53,
       "c": 732.33,
       "v": 291790.319
+     },
+     {
+      "t": "9:45",
+      "o": 732.29,
+      "h": 733.16,
+      "l": 731.86,
+      "c": 732.38,
+      "v": 169081.0
      }
     ],
     "opens": [
-     731.83,
+     731.85,
      731.95,
-     731.1
+     731.1,
+     732.29
     ],
     "highs": [
      733.47,
      733.11,
-     732.44
+     732.44,
+     733.16
     ],
     "lows": [
-     730.99,
+     730.97,
      730.76,
-     730.53
+     730.53,
+     731.86
     ],
     "volumes": [
-     507472.515666,
+     1164508.515666,
      363080.80977,
-     291790.319
+     291790.319,
+     169081.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
-     732.1367,
-     731.9281,
-     731.8876
+     732.13,
+     732.0127,
+     731.9733,
+     732.0152
     ]
    },
    "levels": [
@@ -471,6 +486,38 @@
      "strike": 740.0,
      "vol": 4189
     }
+   },
+   "odds": {
+    "at": "09:50",
+    "px": 732.38,
+    "h14": 719.87,
+    "e8": 730.28,
+    "e14": 729.08,
+    "relvol": 0.7,
+    "vix": 23.81,
+    "up": {
+     "h14": true,
+     "e814": true,
+     "relvol": false,
+     "early": true,
+     "vixhi": true
+    },
+    "down": {
+     "h14": false,
+     "e814": false,
+     "relvol": false,
+     "early": true,
+     "vixhi": true
+    },
+    "dir": null,
+    "shadow": false,
+    "rates": {
+     "base": 30,
+     "0-2": 27,
+     "3": 30,
+     "4-5": 47,
+     "n": 711
+    }
    }
   },
   "QQQ": {
@@ -484,12 +531,14 @@
     "times": [
      "9:30",
      "9:35",
-     "9:40"
+     "9:40",
+     "9:45"
     ],
     "closes": [
      656.59,
      656.05,
-     656.43
+     656.43,
+     656.99
     ],
     "box": {
      "hi": 658.3,
@@ -501,10 +550,10 @@
      {
       "t": "9:30",
       "o": 655.79,
-      "h": 657.4,
-      "l": 654.21,
+      "h": 657.41,
+      "l": 654.19,
       "c": 656.59,
-      "v": 700904.30424
+      "v": 1191566.30424
      },
      {
       "t": "9:35",
@@ -521,34 +570,47 @@
       "l": 654.96,
       "c": 656.43,
       "v": 379854.0
+     },
+     {
+      "t": "9:45",
+      "o": 656.39,
+      "h": 657.93,
+      "l": 655.97,
+      "c": 656.99,
+      "v": 325168.0
      }
     ],
     "opens": [
      655.79,
      656.55,
-     656.06
+     656.06,
+     656.39
     ],
     "highs": [
-     657.4,
+     657.41,
      658.3,
-     657.09
+     657.09,
+     657.93
     ],
     "lows": [
-     654.21,
+     654.19,
      655.55,
-     654.96
+     654.96,
+     655.97
     ],
     "volumes": [
-     700904.30424,
+     1191566.30424,
      517563.0,
-     379854.0
+     379854.0,
+     325168.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
-     656.0667,
-     656.3074,
-     656.2723
+     656.0633,
+     656.2359,
+     656.2221,
+     656.322
     ]
    },
    "levels": [
