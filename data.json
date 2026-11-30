@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T11:00:28-05:00",
+  "asof": "2026-11-30T11:05:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.29,
+   "price": 23.11,
    "prev": 23.81,
-   "chg_pct": -2.2,
-   "move": "Down 2.2% from yesterday's close of 23.8.",
-   "why": "Down 2.2% from yesterday's close of 23.8.",
+   "chg_pct": -2.9,
+   "move": "Down 2.9% from yesterday's close of 23.8.",
+   "why": "Down 2.9% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.25,
+   "price": 84.04,
    "prev": 84.1,
-   "chg_pct": 0.2,
-   "move": "Up 0.2% from yesterday's close of 84.10.",
+   "chg_pct": -0.1,
+   "move": "Down 0.1% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Up 0.2% from yesterday's close of 84.10. Insider Monkey: PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
+   "why": "Down 0.1% from yesterday's close of 84.10. Insider Monkey: PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
    "headline": {
     "source": "Insider Monkey",
     "title": "PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.978,
-   "chg_bps": 4.2,
-   "move": "10-year is 4.98%, up 4.2 bp."
+   "price": 4.976,
+   "chg_bps": 4.0,
+   "move": "10-year is 4.98%, up 4.0 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "11:05 AM",
+ "next_check": "11:10 AM",
  "mode": "paper",
- "updated": "2026-11-30T11:00:27-05:00",
+ "updated": "2026-11-30T11:05:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -298,7 +298,8 @@
      "10:40",
      "10:45",
      "10:50",
-     "10:55"
+     "10:55",
+     "11:00"
     ],
     "closes": [
      731.95,
@@ -316,9 +317,10 @@
      729.8,
      731.24,
      731.25,
-     731.86,
+     731.88,
      732.03,
-     731.46
+     731.46,
+     731.08
     ],
     "box": {
      "hi": 733.47,
@@ -467,8 +469,8 @@
       "o": 731.29,
       "h": 732.03,
       "l": 730.89,
-      "c": 731.86,
-      "v": 134047.120661
+      "c": 731.88,
+      "v": 247642.120661
      },
      {
       "t": "10:50",
@@ -485,6 +487,14 @@
       "l": 731.46,
       "c": 731.46,
       "v": 136768.0
+     },
+     {
+      "t": "11:00",
+      "o": 731.41,
+      "h": 731.57,
+      "l": 730.04,
+      "c": 731.08,
+      "v": 184744.365784
      }
     ],
     "opens": [
@@ -505,7 +515,8 @@
      731.22,
      731.29,
      731.84,
-     732.16
+     732.16,
+     731.41
     ],
     "highs": [
      733.47,
@@ -525,7 +536,8 @@
      731.64,
      732.03,
      732.23,
-     732.61
+     732.61,
+     731.57
     ],
     "lows": [
      730.97,
@@ -545,7 +557,8 @@
      730.64,
      730.89,
      731.29,
-     731.46
+     731.46,
+     730.04
     ],
     "volumes": [
      1164508.515666,
@@ -563,9 +576,10 @@
      509552.056071,
      402569.41348,
      249824.0,
-     134047.120661,
+     247642.120661,
      117826.0,
-     136768.0
+     136768.0,
+     184744.365784
     ],
     "shadows": [
      {
@@ -592,9 +606,10 @@
      731.3695,
      731.3375,
      731.3318,
-     731.3367,
-     731.3448,
-     731.3539
+     731.3408,
+     731.3488,
+     731.3576,
+     731.3468
     ]
    },
    "levels": [
@@ -715,8 +730,8 @@
    },
    "walls": {
     "expiration": "2026-11-30",
-    "price": 730.52,
-    "at": "2026-11-30T10:30:29-05:00",
+    "price": 731.08,
+    "at": "2026-11-30T11:05:29-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 15469
@@ -728,11 +743,11 @@
     "magnet": {
      "strike": 740.0,
      "oi": 24806,
-     "share": 8
+     "share": 9
     },
     "busiest": {
      "strike": 731.0,
-     "vol": 187329
+     "vol": 303649
     }
    },
    "odds": {
@@ -794,7 +809,8 @@
      "10:40",
      "10:45",
      "10:50",
-     "10:55"
+     "10:55",
+     "11:00"
     ],
     "closes": [
      656.59,
@@ -814,7 +830,8 @@
      656.4,
      657.08,
      657.65,
-     656.85
+     656.85,
+     656.38
     ],
     "box": {
      "hi": 658.3,
@@ -962,9 +979,9 @@
       "t": "10:45",
       "o": 656.38,
       "h": 657.25,
-      "l": 655.91,
+      "l": 655.88,
       "c": 657.08,
-      "v": 170716.583683
+      "v": 262915.583683
      },
      {
       "t": "10:50",
@@ -981,6 +998,14 @@
       "l": 656.85,
       "c": 656.85,
       "v": 220396.167645
+     },
+     {
+      "t": "11:00",
+      "o": 656.82,
+      "h": 657.04,
+      "l": 655.32,
+      "c": 656.38,
+      "v": 222547.0
      }
     ],
     "opens": [
@@ -1001,7 +1026,8 @@
      656.41,
      656.38,
      657.07,
-     657.67
+     657.67,
+     656.82
     ],
     "highs": [
      657.41,
@@ -1021,7 +1047,8 @@
      656.9,
      657.25,
      657.69,
-     658.15
+     658.15,
+     657.04
     ],
     "lows": [
      654.19,
@@ -1039,9 +1066,10 @@
      653.39,
      654.08,
      655.64,
-     655.91,
+     655.88,
      656.49,
-     656.85
+     656.85,
+     655.32
     ],
     "volumes": [
      1191566.30424,
@@ -1059,9 +1087,10 @@
      469505.0,
      530677.0,
      277226.68129,
-     170716.583683,
+     262915.583683,
      190871.920829,
-     220396.167645
+     220396.167645,
+     222547.0
     ],
     "shadows": [
      {
@@ -1088,9 +1117,10 @@
      655.8323,
      655.8367,
      655.8518,
-     655.8688,
-     655.8981,
-     655.9307
+     655.8774,
+     655.9063,
+     655.9384,
+     655.9455
     ]
    },
    "levels": [
@@ -1216,8 +1246,8 @@
    },
    "walls": {
     "expiration": "2026-11-30",
-    "price": 655.3,
-    "at": "2026-11-30T10:30:30-05:00",
+    "price": 656.38,
+    "at": "2026-11-30T11:05:30-05:00",
     "call_wall": {
      "strike": 660.0,
      "oi": 18957
@@ -1233,7 +1263,7 @@
     },
     "busiest": {
      "strike": 655.0,
-     "vol": 124252
+     "vol": 179670
     }
    }
   }
