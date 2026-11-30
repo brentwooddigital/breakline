@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T09:20:31-05:00",
+  "asof": "2026-11-30T09:30:27-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.77,
+   "price": 23.7,
    "prev": 23.81,
-   "chg_pct": -0.2,
-   "move": "Down 0.2% from yesterday's close of 23.8.",
-   "why": "Down 0.2% from yesterday's close of 23.8.",
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 23.8.",
+   "why": "Down 0.5% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.36,
+   "price": 84.51,
    "prev": 84.1,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 84.10.",
+   "chg_pct": 0.5,
+   "move": "Up 0.5% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Up 0.3% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
+   "why": "Up 0.5% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
    "headline": {
     "source": "Reuters",
     "title": "Oil gains but heads for first monthly loss since June on Middle East exports"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.944,
-   "chg_bps": 0.8,
-   "move": "10-year is 4.94%, up 0.8 bp."
+   "price": 4.939,
+   "chg_bps": 0.3,
+   "move": "10-year is 4.94%, flat."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "9:25 AM",
+ "next_check": "9:35 AM",
  "mode": "paper",
- "updated": "2026-11-30T09:20:27-05:00",
+ "updated": "2026-11-30T09:30:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
