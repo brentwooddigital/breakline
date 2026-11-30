@@ -1,16 +1,11 @@
 {
  "v": 1,
- "built": "2026-11-29T16:20:01-05:00",
+ "built": "2026-11-30T07:00:01-05:00",
  "for": "2026-11-30",
  "for_label": "Monday, Nov 30",
- "title": "Tomorrow's plan",
- "phase": "evening",
- "flags": [
-  {
-   "tone": "info",
-   "text": "VIX down 11% to 23.8. Calmer tape, cheaper options."
-  }
- ],
+ "title": "Today's plan",
+ "phase": "premarket",
+ "flags": [],
  "timeline": [
   [
    "9:30",
@@ -30,31 +25,31 @@
   ]
  ],
  "tape": {
-  "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is down 1.6% and the 10-year is up 8.8 bp, so they disagree. The opening-range close picks the side.",
+  "label": "Oil quiet",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 23.81,
-   "prev": 26.8,
-   "chg_pct": -11.2,
-   "move": "Down 11.2% from yesterday's close of 26.8.",
-   "why": "Down 11.2% from yesterday's close of 26.8.",
+   "price": 23.63,
+   "prev": 23.81,
+   "chg_pct": -0.8,
+   "move": "Down 0.8% from yesterday's close of 23.8.",
+   "why": "Down 0.8% from yesterday's close of 23.8.",
    "headline": null,
-   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.08,
-   "prev": 84.42,
-   "chg_pct": -1.6,
-   "move": "Down 1.6% from yesterday's close of 84.42.",
+   "price": 83.67,
+   "prev": 84.1,
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 1.6% from yesterday's close of 84.42. Barrons.com: OPEC Meets But Delays Setting 2027 Production Goals. What It Means for Oil Prices.",
+   "why": "Down 0.5% from yesterday's close of 84.10. CCN: Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone\u2019s Crash Call",
    "headline": {
-    "source": "Barrons.com",
-    "title": "OPEC Meets But Delays Setting 2027 Production Goals. What It Means for Oil Prices."
+    "source": "CCN",
+    "title": "Bitcoin to $10K and Oil to $40? OPEC+ Supply Warning Tests Mike McGlone\u2019s Crash Call"
    },
-   "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
+   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
@@ -62,40 +57,42 @@
    "chg_bps": 8.8,
    "move": "10-year is 4.94%, up 8.8 bp."
   },
-  "asof": "2026-11-29T16:20:02-05:00"
+  "asof": "2026-11-30T07:00:02-05:00"
  },
  "market_news": [
   {
-   "title": "Why the 60/40 portfolio feels broken in the AI age: Chart of the Day",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
    "source": "Yahoo Finance",
-   "time": "Sun 8:24 AM",
-   "url": "https://finance.yahoo.com/markets/article/why-the-6040-portfolio-feels-broken-in-the-ai-age-chart-of-the-day-132431758.html"
+   "time": "Mon 4:05 AM",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
   },
   {
-   "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
-   "source": "Investor's Business Daily",
-   "time": "Sun 3:28 PM",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo"
+   "title": "Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up",
+   "source": "MT Newswires",
+   "time": "Mon 6:19 AM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chip-still-hip-wall-street-111906913.html"
   },
   {
-   "title": "Shockingly few Americans have claimed $250 in Trump accounts for their kids, Michael Dell says \u2014 how to do it explained",
-   "source": "NY Post",
-   "time": "Sun 3:08 PM",
-   "url": "https://nypost.com/2026/11/29/us-news/shockingly-few-americans-have-claimed-250-in-trump-accounts-for-their-kids-michael-dell-says/"
+   "title": "Sterling today: Pound slips as strong U.S. jobs outlook buoys dollar",
+   "source": "Investing.com",
+   "time": "Mon 6:14 AM",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-slips-strong-111408729.html"
   },
   {
-   "title": "Tesla\u2019s Annual Meeting Is This Week. What Investors Should Know.",
+   "title": "All We Want for December Is a Santa Rally. 2 Things Stand in the Way.",
    "source": "Barrons.com",
-   "time": "Sun 2:15 PM",
-   "url": "https://www.barrons.com/articles/tesla-annual-meeting-stock-what-to-know-4bf9026b?siteid=yhoof2&yptr=yahoo"
+   "time": "Mon 5:15 AM",
+   "url": "https://www.barrons.com/articles/stock-market-december-ai-fed-rates-7694de7a?siteid=yhoof2&yptr=yahoo"
   }
  ],
  "tickers": {
   "SPY": {
    "walls": {
+    "Call wall": 740.0,
+    "Put wall": 727.0,
     "Busiest strike": 725.0
    },
-   "last": 728.68,
+   "last": 730.51,
    "pc": 728.68,
    "ph": 729.15,
    "pl": 719.61,
@@ -109,13 +106,13 @@
     "R2": 735.35,
     "R3": 741.56
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 0.25,
+   "pmh": 734.57,
+   "pml": 730.51,
    "typ_box_pct": 0.283,
    "typ_box_usd": 2.06,
-   "trend5": 2.1,
-   "trend_days": 5,
+   "trend5": -0.6,
+   "trend_days": 7,
    "earnings": null,
    "last_result": {
     "date": "2026-11-27",
@@ -123,17 +120,20 @@
     "r": -35.5
    },
    "watch": [
-    "Break up: take 1/3 at R1 732.02, then R2 735.35. Prior-day high 729.15 is in the way.",
+    "Break up: take 1/3 at R1 732.02, then R2 735.35.",
     "Break down: take 1/3 at P 725.81, then S1 722.48.",
-    "(Nearest expiry Mon Nov 30.)"
+    "Options: call wall 740 (15,469 calls open), put wall 727 (16,654 puts open). Most open interest at 740; price often drifts toward or stalls there."
    ],
    "news": []
   },
   "QQQ": {
    "walls": {
+    "Call wall": 660.0,
+    "Put wall": 647.0,
+    "Magnet": 650.0,
     "Busiest strike": 645.0
    },
-   "last": 650.99,
+   "last": 655.43,
    "pc": 650.99,
    "ph": 651.34,
    "pl": 636.72,
@@ -147,13 +147,13 @@
     "R2": 660.97,
     "R3": 670.6
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 0.68,
+   "pmh": 659.8,
+   "pml": 654.64,
    "typ_box_pct": 0.6,
    "typ_box_usd": 3.91,
-   "trend5": 1.9,
-   "trend_days": 5,
+   "trend5": -1.5,
+   "trend_days": 7,
    "earnings": null,
    "last_result": {
     "date": "2026-11-27",
@@ -161,9 +161,10 @@
     "r": 8.9
    },
    "watch": [
-    "Break up: take 1/3 at R1 655.98, then R2 660.97. Prior-day high 651.34 is in the way.",
+    "Break up: take 1/3 at R1 655.98, then R2 660.97.",
     "Break down: take 1/3 at P 646.35, then S1 641.36.",
-    "(Nearest expiry Mon Nov 30.)"
+    "Gapping up 0.7%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Options: call wall 660 (18,957 calls open), put wall 647 (24,900 puts open). Most open interest at 650; price often drifts toward or stalls there."
    ],
    "news": []
   }
