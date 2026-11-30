@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T10:40:30-05:00",
+  "asof": "2026-11-30T10:45:27-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.32,
+   "price": 23.43,
    "prev": 23.81,
-   "chg_pct": -2.1,
-   "move": "Down 2.1% from yesterday's close of 23.8.",
-   "why": "Down 2.1% from yesterday's close of 23.8.",
+   "chg_pct": -1.6,
+   "move": "Down 1.6% from yesterday's close of 23.8.",
+   "why": "Down 1.6% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.23,
+   "price": 84.17,
    "prev": 84.1,
-   "chg_pct": 0.2,
-   "move": "Up 0.2% from yesterday's close of 84.10.",
+   "chg_pct": 0.1,
+   "move": "Up 0.1% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Up 0.2% from yesterday's close of 84.10. Insider Monkey: PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
+   "why": "Up 0.1% from yesterday's close of 84.10. Insider Monkey: PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
    "headline": {
     "source": "Insider Monkey",
     "title": "PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.982,
-   "chg_bps": 4.6,
-   "move": "10-year is 4.98%, up 4.6 bp."
+   "price": 4.98,
+   "chg_bps": 4.4,
+   "move": "10-year is 4.98%, up 4.4 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "10:45 AM",
+ "next_check": "10:50 AM",
  "mode": "paper",
- "updated": "2026-11-30T10:40:30-05:00",
+ "updated": "2026-11-30T10:45:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -294,7 +294,8 @@
      "10:20",
      "10:25",
      "10:30",
-     "10:35"
+     "10:35",
+     "10:40"
     ],
     "closes": [
      731.95,
@@ -308,9 +309,10 @@
      729.96,
      731.04,
      730.74,
-     730.52,
+     730.54,
      729.8,
-     731.24
+     731.24,
+     731.25
     ],
     "box": {
      "hi": 733.47,
@@ -427,8 +429,8 @@
       "o": 730.77,
       "h": 730.8,
       "l": 729.78,
-      "c": 730.52,
-      "v": 201647.56793
+      "c": 730.54,
+      "v": 400249.56793
      },
      {
       "t": "10:30",
@@ -445,6 +447,14 @@
       "l": 729.47,
       "c": 731.24,
       "v": 197452.41348
+     },
+     {
+      "t": "10:40",
+      "o": 731.22,
+      "h": 731.64,
+      "l": 730.64,
+      "c": 731.25,
+      "v": 145651.0
      }
     ],
     "opens": [
@@ -461,7 +471,8 @@
      731.06,
      730.77,
      730.58,
-     729.72
+     729.72,
+     731.22
     ],
     "highs": [
      733.47,
@@ -477,7 +488,8 @@
      731.91,
      730.8,
      730.67,
-     731.73
+     731.73,
+     731.64
     ],
     "lows": [
      730.97,
@@ -493,7 +505,8 @@
      730.46,
      729.78,
      728.83,
-     729.47
+     729.47,
+     730.64
     ],
     "volumes": [
      1164508.515666,
@@ -507,9 +520,10 @@
      398495.0,
      297240.273,
      277280.0,
-     201647.56793,
+     400249.56793,
      228236.056071,
-     197452.41348
+     197452.41348,
+     145651.0
     ],
     "shadows": [
      {
@@ -532,9 +546,10 @@
      731.6657,
      731.6156,
      731.5869,
-     731.5444,
-     731.477,
-     731.456
+     731.5058,
+     731.442,
+     731.4227,
+     731.4172
     ]
    },
    "levels": [
@@ -730,7 +745,8 @@
      "10:20",
      "10:25",
      "10:30",
-     "10:35"
+     "10:35",
+     "10:40"
     ],
     "closes": [
      656.59,
@@ -746,7 +762,8 @@
      655.59,
      655.3,
      654.57,
-     656.49
+     656.49,
+     656.4
     ],
     "box": {
      "hi": 658.3,
@@ -864,7 +881,7 @@
       "h": 655.75,
       "l": 654.54,
       "c": 655.3,
-      "v": 229052.809219
+      "v": 385978.809219
      },
      {
       "t": "10:30",
@@ -881,6 +898,14 @@
       "l": 654.09,
       "c": 656.49,
       "v": 296633.0
+     },
+     {
+      "t": "10:40",
+      "o": 656.39,
+      "h": 656.9,
+      "l": 655.66,
+      "c": 656.4,
+      "v": 164745.68129
      }
     ],
     "opens": [
@@ -897,7 +922,8 @@
      655.68,
      655.62,
      655.37,
-     654.57
+     654.57,
+     656.39
     ],
     "highs": [
      657.41,
@@ -913,7 +939,8 @@
      656.6,
      655.75,
      655.5,
-     657.2
+     657.2,
+     656.9
     ],
     "lows": [
      654.19,
@@ -929,7 +956,8 @@
      655.18,
      654.54,
      653.39,
-     654.09
+     654.09,
+     655.66
     ],
     "volumes": [
      1191566.30424,
@@ -943,9 +971,10 @@
      522234.036214,
      474279.722,
      359672.414641,
-     229052.809219,
+     385978.809219,
      268156.0,
-     296633.0
+     296633.0,
+     164745.68129
     ],
     "shadows": [
      {
@@ -968,9 +997,10 @@
      656.0287,
      655.9641,
      655.9553,
-     655.9317,
-     655.8809,
-     655.8826
+     655.9164,
+     655.8671,
+     655.8693,
+     655.8783
     ]
    },
    "levels": [
