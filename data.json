@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T11:25:27-05:00",
+  "asof": "2026-11-30T11:30:28-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.04,
+   "price": 22.71,
    "prev": 23.81,
-   "chg_pct": -3.2,
-   "move": "Down 3.2% from yesterday's close of 23.8.",
-   "why": "Down 3.2% from yesterday's close of 23.8.",
+   "chg_pct": -4.6,
+   "move": "Down 4.6% from yesterday's close of 23.8.",
+   "why": "Down 4.6% from yesterday's close of 23.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.99,
+   "price": 83.97,
    "prev": 84.1,
-   "chg_pct": -0.1,
-   "move": "Down 0.1% from yesterday's close of 84.10.",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 0.1% from yesterday's close of 84.10. Zacks: 4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota",
+   "why": "Down 0.2% from yesterday's close of 84.10. Zacks: 4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota",
    "headline": {
     "source": "Zacks",
     "title": "4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.98,
-   "chg_bps": 4.4,
-   "move": "10-year is 4.98%, up 4.4 bp."
+   "price": 4.976,
+   "chg_bps": 4.0,
+   "move": "10-year is 4.98%, up 4.0 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "11:30 AM",
+ "next_check": "11:35 AM",
  "mode": "paper",
- "updated": "2026-11-30T11:25:27-05:00",
+ "updated": "2026-11-30T11:30:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -303,7 +303,8 @@
      "11:05",
      "11:10",
      "11:15",
-     "11:20"
+     "11:20",
+     "11:25"
     ],
     "closes": [
      731.95,
@@ -328,7 +329,8 @@
      731.37,
      732.65,
      732.98,
-     732.06
+     732.06,
+     731.14
     ],
     "box": {
      "hi": 733.47,
@@ -514,11 +516,11 @@
      },
      {
       "t": "11:10",
-      "o": 731.35,
+      "o": 731.38,
       "h": 732.67,
       "l": 731.16,
       "c": 732.65,
-      "v": 108790.02353
+      "v": 211449.02353
      },
      {
       "t": "11:15",
@@ -535,6 +537,14 @@
       "l": 732.06,
       "c": 732.06,
       "v": 152759.0
+     },
+     {
+      "t": "11:25",
+      "o": 732.07,
+      "h": 732.5,
+      "l": 730.97,
+      "c": 731.14,
+      "v": 185269.0
      }
     ],
     "opens": [
@@ -558,9 +568,10 @@
      732.16,
      731.44,
      731.08,
-     731.35,
+     731.38,
      732.61,
-     732.99
+     732.99,
+     732.07
     ],
     "highs": [
      733.47,
@@ -585,7 +596,8 @@
      731.78,
      732.67,
      733.52,
-     733.21
+     733.21,
+     732.5
     ],
     "lows": [
      730.97,
@@ -610,7 +622,8 @@
      730.45,
      731.16,
      732.1,
-     732.06
+     732.06,
+     730.97
     ],
     "volumes": [
      1164508.515666,
@@ -633,9 +646,10 @@
      266368.0,
      386623.365784,
      231697.05798,
-     108790.02353,
+     211449.02353,
      352165.0,
-     152759.0
+     152759.0,
+     185269.0
     ],
     "shadows": [
      {
@@ -667,9 +681,10 @@
      731.3744,
      731.3515,
      731.3474,
-     731.3576,
-     731.4167,
-     731.4339
+     731.367,
+     731.4251,
+     731.4419,
+     731.4438
     ]
    },
    "levels": [
@@ -874,7 +889,8 @@
      "11:05",
      "11:10",
      "11:15",
-     "11:20"
+     "11:20",
+     "11:25"
     ],
     "closes": [
      656.59,
@@ -899,7 +915,8 @@
      656.61,
      658.17,
      658.75,
-     657.76
+     657.76,
+     656.25
     ],
     "box": {
      "hi": 658.3,
@@ -1090,11 +1107,11 @@
      },
      {
       "t": "11:10",
-      "o": 656.58,
-      "h": 658.25,
+      "o": 656.59,
+      "h": 658.27,
       "l": 656.31,
       "c": 658.17,
-      "v": 185968.95666
+      "v": 348920.95666
      },
      {
       "t": "11:15",
@@ -1111,6 +1128,14 @@
       "l": 657.71,
       "c": 657.76,
       "v": 238270.0
+     },
+     {
+      "t": "11:25",
+      "o": 657.77,
+      "h": 658.09,
+      "l": 656.07,
+      "c": 656.25,
+      "v": 337459.0
      }
     ],
     "opens": [
@@ -1134,9 +1159,10 @@
      657.67,
      656.82,
      656.41,
-     656.58,
+     656.59,
      658.15,
-     658.77
+     658.77,
+     657.77
     ],
     "highs": [
      657.41,
@@ -1159,9 +1185,10 @@
      658.16,
      657.04,
      657.14,
-     658.25,
+     658.27,
      659.4,
-     659.12
+     659.12,
+     658.09
     ],
     "lows": [
      654.19,
@@ -1186,7 +1213,8 @@
      655.66,
      656.31,
      657.45,
-     657.71
+     657.71,
+     656.07
     ],
     "volumes": [
      1191566.30424,
@@ -1209,9 +1237,10 @@
      368800.167645,
      424298.0,
      351869.358957,
-     185968.95666,
+     348920.95666,
      282732.657,
-     238270.0
+     238270.0,
+     337459.0
     ],
     "shadows": [
      {
@@ -1243,9 +1272,10 @@
      655.9731,
      655.9845,
      656.0008,
-     656.0282,
-     656.0929,
-     656.1376
+     656.0517,
+     656.1148,
+     656.1584,
+     656.177
     ]
    },
    "levels": [
@@ -1367,7 +1397,7 @@
     "option": "calls, paper context only",
     "date": "2026-11-30",
     "planned_exit": "15:30",
-    "last_c": 657.76
+    "last_c": 656.25
    },
    "action": {
     "word": "NO BUY",
