@@ -39,37 +39,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T14:05:27-05:00",
+  "asof": "2026-11-30T14:10:27-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.2% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.2%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.2%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.19,
+   "price": 22.12,
    "prev": 23.81,
-   "chg_pct": -6.8,
-   "move": "Down 6.8% from yesterday's close of 23.8.",
-   "why": "Down 6.8% from yesterday's close of 23.8.",
+   "chg_pct": -7.1,
+   "move": "Down 7.1% from yesterday's close of 23.8.",
+   "why": "Down 7.1% from yesterday's close of 23.8.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 82.83,
+   "price": 83.06,
    "prev": 84.1,
-   "chg_pct": -1.5,
-   "move": "Down 1.5% from yesterday's close of 84.10.",
+   "chg_pct": -1.2,
+   "move": "Down 1.2% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 1.5% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
+   "why": "Down 1.2% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
    "headline": {
     "source": "Reuters",
     "title": "Oil gains but heads for first monthly loss since June on Middle East exports"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.936,
-   "chg_bps": 0.0,
-   "move": "10-year is 4.94%, flat."
+   "price": 4.932,
+   "chg_bps": -0.4,
+   "move": "10-year is 4.93%, flat."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "2:10 PM",
+ "next_check": "2:15 PM",
  "mode": "paper",
- "updated": "2026-11-30T14:05:27-05:00",
+ "updated": "2026-11-30T14:10:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -335,7 +335,8 @@
      "13:45",
      "13:50",
      "13:55",
-     "14:00"
+     "14:00",
+     "14:05"
     ],
     "closes": [
      731.95,
@@ -392,7 +393,8 @@
      733.38,
      733.6,
      732.68,
-     733.86
+     733.86,
+     733.5
     ],
     "box": {
      "hi": 733.47,
@@ -843,7 +845,7 @@
       "h": 734.12,
       "l": 733.38,
       "c": 733.6,
-      "v": 132177.720293
+      "v": 252805.720293
      },
      {
       "t": "13:55",
@@ -860,6 +862,14 @@
       "l": 732.69,
       "c": 733.86,
       "v": 159976.968184
+     },
+     {
+      "t": "14:05",
+      "o": 733.84,
+      "h": 733.98,
+      "l": 733.31,
+      "c": 733.5,
+      "v": 108631.72083
      }
     ],
     "opens": [
@@ -917,7 +927,8 @@
      733.65,
      733.41,
      733.65,
-     732.73
+     732.73,
+     733.84
     ],
     "highs": [
      733.47,
@@ -974,7 +985,8 @@
      733.67,
      734.12,
      733.73,
-     733.94
+     733.94,
+     733.98
     ],
     "lows": [
      730.97,
@@ -1031,7 +1043,8 @@
      733.17,
      733.38,
      732.67,
-     732.69
+     732.69,
+     733.31
     ],
     "volumes": [
      1164508.515666,
@@ -1086,9 +1099,10 @@
      275558.0,
      199737.983642,
      217649.0,
-     132177.720293,
+     252805.720293,
      112596.0,
-     159976.968184
+     159976.968184,
+     108631.72083
     ],
     "shadows": [
      {
@@ -1152,9 +1166,10 @@
      732.0791,
      732.0968,
      732.1132,
-     732.1252,
-     732.1309,
-     732.1432
+     732.1359,
+     732.1416,
+     732.1537,
+     732.1624
     ]
    },
    "levels": [
@@ -1271,7 +1286,7 @@
     "option": "calls, paper context only",
     "date": "2026-11-30",
     "planned_exit": "15:30",
-    "last_c": 733.86
+    "last_c": 733.5
    },
    "action": {
     "word": "NO BUY",
@@ -1406,7 +1421,8 @@
      "13:45",
      "13:50",
      "13:55",
-     "14:00"
+     "14:00",
+     "14:05"
     ],
     "closes": [
      656.59,
@@ -1463,7 +1479,8 @@
      659.3,
      659.6,
      658.48,
-     659.79
+     659.79,
+     659.51
     ],
     "box": {
      "hi": 658.3,
@@ -1919,7 +1936,7 @@
       "h": 660.16,
       "l": 659.31,
       "c": 659.6,
-      "v": 142063.0
+      "v": 208012.0
      },
      {
       "t": "13:55",
@@ -1936,6 +1953,14 @@
       "l": 658.5,
       "c": 659.79,
       "v": 146258.0
+     },
+     {
+      "t": "14:05",
+      "o": 659.78,
+      "h": 659.94,
+      "l": 659.3,
+      "c": 659.51,
+      "v": 85118.01875
      }
     ],
     "opens": [
@@ -1993,7 +2018,8 @@
      659.83,
      659.31,
      659.64,
-     658.53
+     658.53,
+     659.78
     ],
     "highs": [
      657.41,
@@ -2050,7 +2076,8 @@
      659.87,
      660.16,
      659.75,
-     659.89
+     659.89,
+     659.94
     ],
     "lows": [
      654.19,
@@ -2107,7 +2134,8 @@
      659.16,
      659.31,
      658.48,
-     658.5
+     658.5,
+     659.3
     ],
     "volumes": [
      1191566.30424,
@@ -2162,9 +2190,10 @@
      316508.625354,
      155911.291192,
      206995.0,
-     142063.0,
+     208012.0,
      133983.620169,
-     146258.0
+     146258.0,
+     85118.01875
     ],
     "shadows": [
      {
@@ -2228,9 +2257,10 @@
      657.1949,
      657.2147,
      657.2371,
-     657.254,
-     657.2646,
-     657.2795
+     657.2617,
+     657.2723,
+     657.287,
+     657.2963
     ]
    },
    "levels": [
