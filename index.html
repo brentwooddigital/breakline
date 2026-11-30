@@ -1418,7 +1418,9 @@ html[data-skin=ledger]{--wall:#d39a6a}
    if(t==null||px==null||!inScale(px))return;
    const x=xAt(t), y=yP(px), col=it._k==='b'?T('--paper'):T('--faint');
    mk('circle',{cx:x,cy:y,r:5,fill:'none',stroke:col,'stroke-opacity':.7,'stroke-dasharray':it._k==='skip'?'2 2':null,'data-extra':it._k},svg);
-   mk('text',{x:x+8,y:y-8,fill:col,opacity:.8},svg,it.label||(it._k==='b'?'B':'skip'));
+   // A skipped break is already drawn and labelled as a chart mark; don't write "passed" twice.
+   const dupSkip=it._k==='skip'&&(trade.marks||[]).some(m=>m.kind==='skip');
+   if(!dupSkip)mk('text',{x:x+8,y:y-8,fill:col,opacity:.8},svg,it.label||(it._k==='b'?'B':'skip'));
    hits.marks.push({x, y, r:12, html:tipHTML(it._k==='b'?'Strategy B':'Skipped', [['Note', it.note||it.label||''], ['Price', pxFmt(px)], ['Time', fmtHM(t)]])});
   });
 
