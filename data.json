@@ -39,22 +39,22 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T09:30:27-05:00",
+  "asof": "2026-11-30T09:35:27-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.7,
+   "price": 23.69,
    "prev": 23.81,
    "chg_pct": -0.5,
    "move": "Down 0.5% from yesterday's close of 23.8.",
@@ -64,12 +64,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 84.51,
+   "price": 84.7,
    "prev": 84.1,
-   "chg_pct": 0.5,
-   "move": "Up 0.5% from yesterday's close of 84.10.",
+   "chg_pct": 0.7,
+   "move": "Up 0.7% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Up 0.5% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
+   "why": "Up 0.7% from yesterday's close of 84.10. Reuters: Oil gains but heads for first monthly loss since June on Middle East exports",
    "headline": {
     "source": "Reuters",
     "title": "Oil gains but heads for first monthly loss since June on Middle East exports"
@@ -78,9 +78,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.939,
-   "chg_bps": 0.3,
-   "move": "10-year is 4.94%, flat."
+   "price": 4.941,
+   "chg_bps": 0.5,
+   "move": "10-year is 4.94%, up 0.5 bp."
   }
  },
  "curve": [
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "9:35 AM",
+ "next_check": "9:40 AM",
  "mode": "paper",
- "updated": "2026-11-30T09:30:27-05:00",
+ "updated": "2026-11-30T09:35:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
