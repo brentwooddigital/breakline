@@ -39,7 +39,7 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-11-30T13:20:27-05:00",
+  "asof": "2026-11-30T13:25:30-05:00",
   "lean": "bullish",
   "label": "Lean up",
   "strategy": "Calls and puts both stay open. Oil is down 1.1% and the 10-year is up 1.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
@@ -54,25 +54,25 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.15,
+   "price": 21.99,
    "prev": 23.81,
-   "chg_pct": -7.0,
-   "move": "Down 7.0% from yesterday's close of 23.8.",
-   "why": "Down 7.0% from yesterday's close of 23.8.",
+   "chg_pct": -7.6,
+   "move": "Down 7.6% from yesterday's close of 23.8.",
+   "why": "Down 7.6% from yesterday's close of 23.8.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.21,
+   "price": 83.17,
    "prev": 84.1,
    "chg_pct": -1.1,
    "move": "Down 1.1% from yesterday's close of 84.10.",
    "range": "Inside the last month, 79.07 to 104.99.",
-   "why": "Down 1.1% from yesterday's close of 84.10. Investing.com: Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern",
+   "why": "Down 1.1% from yesterday's close of 84.10. MT Newswires: Iran War to Dictate Oil Market Dynamics in Near Term, RBC Says",
    "headline": {
-    "source": "Investing.com",
-    "title": "Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern"
+    "source": "MT Newswires",
+    "title": "Iran War to Dictate Oil Market Dynamics in Near Term, RBC Says"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
@@ -256,9 +256,9 @@
   }
  ],
  "session": true,
- "next_check": "1:25 PM",
+ "next_check": "1:30 PM",
  "mode": "paper",
- "updated": "2026-11-30T13:20:27-05:00",
+ "updated": "2026-11-30T13:25:27-05:00",
  "date": "Mon \u00b7 Nov 30",
  "day": {
   "pills": [
@@ -326,7 +326,8 @@
      "13:00",
      "13:05",
      "13:10",
-     "13:15"
+     "13:15",
+     "13:20"
     ],
     "closes": [
      731.95,
@@ -374,7 +375,8 @@
      734.12,
      734.59,
      733.77,
-     735.1
+     735.1,
+     734.53
     ],
     "box": {
      "hi": 733.47,
@@ -751,9 +753,9 @@
       "t": "13:05",
       "o": 734.14,
       "h": 734.73,
-      "l": 733.79,
+      "l": 733.78,
       "c": 734.59,
-      "v": 118958.0
+      "v": 276140.0
      },
      {
       "t": "13:10",
@@ -770,6 +772,14 @@
       "l": 733.63,
       "c": 735.1,
       "v": 208476.0
+     },
+     {
+      "t": "13:20",
+      "o": 735.09,
+      "h": 735.18,
+      "l": 734.29,
+      "c": 734.53,
+      "v": 115243.955439
      }
     ],
     "opens": [
@@ -818,7 +828,8 @@
      734.4,
      734.14,
      734.6,
-     733.8
+     733.8,
+     735.09
     ],
     "highs": [
      733.47,
@@ -866,7 +877,8 @@
      734.62,
      734.73,
      734.65,
-     735.27
+     735.27,
+     735.18
     ],
     "lows": [
      730.97,
@@ -912,9 +924,10 @@
      732.81,
      734.11,
      733.9,
-     733.79,
+     733.78,
      733.59,
-     733.63
+     733.63,
+     734.29
     ],
     "volumes": [
      1164508.515666,
@@ -960,9 +973,10 @@
      347386.0,
      445037.0,
      230409.0,
-     118958.0,
+     276140.0,
      128822.0,
-     208476.0
+     208476.0,
+     115243.955439
     ],
     "shadows": [
      {
@@ -1017,9 +1031,10 @@
      731.6905,
      731.775,
      731.8124,
-     731.8326,
-     731.8509,
-     731.8889
+     731.8586,
+     731.8766,
+     731.9138,
+     731.934
     ]
    },
    "levels": [
@@ -1136,7 +1151,7 @@
     "option": "calls, paper context only",
     "date": "2026-11-30",
     "planned_exit": "15:30",
-    "last_c": 735.1
+    "last_c": 734.53
    },
    "action": {
     "word": "NO BUY",
@@ -1155,8 +1170,8 @@
    },
    "walls": {
     "expiration": "2026-11-30",
-    "price": 732.77,
-    "at": "2026-11-30T12:50:29-05:00",
+    "price": 734.53,
+    "at": "2026-11-30T13:25:29-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 15469
@@ -1172,7 +1187,7 @@
     },
     "busiest": {
      "strike": 732.0,
-     "vol": 610610
+     "vol": 677827
     }
    },
    "odds": {
@@ -1262,7 +1277,8 @@
      "13:00",
      "13:05",
      "13:10",
-     "13:15"
+     "13:15",
+     "13:20"
     ],
     "closes": [
      656.59,
@@ -1310,7 +1326,8 @@
      660.24,
      660.77,
      659.81,
-     661.48
+     661.48,
+     660.75
     ],
     "box": {
      "hi": 658.3,
@@ -1692,9 +1709,9 @@
       "t": "13:05",
       "o": 660.23,
       "h": 661.01,
-      "l": 659.77,
+      "l": 659.76,
       "c": 660.77,
-      "v": 156820.0
+      "v": 282966.0
      },
      {
       "t": "13:10",
@@ -1711,6 +1728,14 @@
       "l": 659.51,
       "c": 661.48,
       "v": 215092.48517
+     },
+     {
+      "t": "13:20",
+      "o": 661.48,
+      "h": 661.59,
+      "l": 660.35,
+      "c": 660.75,
+      "v": 211194.0
      }
     ],
     "opens": [
@@ -1759,7 +1784,8 @@
      660.8,
      660.23,
      660.75,
-     659.82
+     659.82,
+     661.48
     ],
     "highs": [
      657.41,
@@ -1807,7 +1833,8 @@
      661.04,
      661.01,
      660.78,
-     661.74
+     661.74,
+     661.59
     ],
     "lows": [
      654.19,
@@ -1853,9 +1880,10 @@
      658.51,
      660.13,
      659.97,
-     659.77,
+     659.76,
      659.58,
-     659.51
+     659.51,
+     660.35
     ],
     "volumes": [
      1191566.30424,
@@ -1901,9 +1929,10 @@
      412719.0,
      396418.0,
      239242.619424,
-     156820.0,
+     282966.0,
      135731.0,
-     215092.48517
+     215092.48517,
+     211194.0
     ],
     "shadows": [
      {
@@ -1958,14 +1987,20 @@
      656.6647,
      656.7573,
      656.8062,
-     656.8384,
-     656.8624,
-     656.9097
+     656.8639,
+     656.8875,
+     656.9342,
+     656.9788
     ]
    },
    "levels": [
     [
      "Call wall",
+     675.0,
+     false
+    ],
+    [
+     "Busiest strike",
      660.0,
      false
     ],
@@ -1997,11 +2032,6 @@
     [
      "Pre-market low",
      650.5,
-     false
-    ],
-    [
-     "Magnet",
-     650.0,
      false
     ],
     [
@@ -2096,24 +2126,24 @@
    },
    "walls": {
     "expiration": "2026-11-30",
-    "price": 658.49,
-    "at": "2026-11-30T12:50:30-05:00",
+    "price": 660.75,
+    "at": "2026-11-30T13:25:30-05:00",
     "call_wall": {
-     "strike": 660.0,
-     "oi": 18957
+     "strike": 675.0,
+     "oi": 34793
     },
     "put_wall": {
      "strike": 647.0,
      "oi": 24900
     },
     "magnet": {
-     "strike": 650.0,
-     "oi": 37942,
-     "share": 17
+     "strike": 675.0,
+     "oi": 53684,
+     "share": 19
     },
     "busiest": {
      "strike": 660.0,
-     "vol": 334086
+     "vol": 451771
     }
    }
   }
