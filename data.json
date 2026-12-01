@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T14:45:28-05:00",
+  "asof": "2026-12-01T14:50:28-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 2.9% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.1% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 2.9% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 2.9% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 3.1% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 3.1% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.43,
+   "price": 19.41,
    "prev": 21.93,
-   "chg_pct": -11.4,
-   "move": "Down 11.4% from yesterday's close of 21.9.",
-   "why": "Down 11.4% from yesterday's close of 21.9. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -11.5,
+   "move": "Down 11.5% from yesterday's close of 21.9.",
+   "why": "Down 11.5% from yesterday's close of 21.9. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 86.2,
+   "price": 86.35,
    "prev": 83.76,
-   "chg_pct": 2.9,
-   "move": "Up 2.9% from yesterday's close of 83.76.",
+   "chg_pct": 3.1,
+   "move": "Up 3.1% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 2.9% from yesterday's close of 83.76. BeInCrypto: Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect",
+   "why": "Up 3.1% from yesterday's close of 83.76. BeInCrypto: Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect",
    "headline": {
     "source": "BeInCrypto",
     "title": "Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect"
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "2:50 PM",
+ "next_check": "2:55 PM",
  "mode": "paper",
- "updated": "2026-12-01T14:45:27-05:00",
+ "updated": "2026-12-01T14:50:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
@@ -372,7 +372,8 @@
      "14:25",
      "14:30",
      "14:35",
-     "14:40"
+     "14:40",
+     "14:45"
     ],
     "closes": [
      735.21,
@@ -435,9 +436,10 @@
      739.51,
      739.24,
      738.93,
-     738.79,
+     738.8,
      739.09,
-     738.97
+     738.97,
+     739.23
     ],
     "box": {
      "hi": 736.62,
@@ -951,9 +953,9 @@
       "t": "14:30",
       "o": 738.94,
       "h": 739.02,
-      "l": 738.68,
-      "c": 738.79,
-      "v": 96721.0
+      "l": 738.67,
+      "c": 738.8,
+      "v": 181598.0
      },
      {
       "t": "14:35",
@@ -970,6 +972,14 @@
       "l": 738.74,
       "c": 738.97,
       "v": 118592.0
+     },
+     {
+      "t": "14:45",
+      "o": 738.95,
+      "h": 739.26,
+      "l": 738.83,
+      "c": 739.23,
+      "v": 175585.0
      }
     ],
     "opens": [
@@ -1035,7 +1045,8 @@
      739.24,
      738.94,
      738.8,
-     739.08
+     739.08,
+     738.95
     ],
     "highs": [
      736.62,
@@ -1100,7 +1111,8 @@
      739.26,
      739.02,
      739.12,
-     739.15
+     739.15,
+     739.26
     ],
     "lows": [
      735.0,
@@ -1163,9 +1175,10 @@
      738.77,
      739.11,
      738.76,
-     738.68,
+     738.67,
      738.56,
-     738.74
+     738.74,
+     738.83
     ],
     "volumes": [
      1148324.656645,
@@ -1228,9 +1241,10 @@
      202535.0,
      248044.0,
      198512.0,
-     96721.0,
+     181598.0,
      117582.0,
-     118592.0
+     118592.0,
+     175585.0
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -1312,9 +1326,10 @@
      737.3348,
      737.3633,
      737.3815,
-     737.3893,
-     737.3994,
-     737.4097
+     737.3962,
+     737.4062,
+     737.4163,
+     737.4326
     ]
    },
    "levels": [
@@ -1599,7 +1614,8 @@
      "14:25",
      "14:30",
      "14:35",
-     "14:40"
+     "14:40",
+     "14:45"
     ],
     "closes": [
      660.43,
@@ -1664,7 +1680,8 @@
      669.08,
      669.28,
      669.62,
-     669.41
+     669.41,
+     669.81
     ],
     "box": {
      "hi": 662.51,
@@ -2186,11 +2203,11 @@
      },
      {
       "t": "14:30",
-      "o": 669.09,
+      "o": 669.1,
       "h": 669.43,
       "l": 668.95,
       "c": 669.28,
-      "v": 99968.0
+      "v": 186077.0
      },
      {
       "t": "14:35",
@@ -2207,6 +2224,14 @@
       "l": 669.26,
       "c": 669.41,
       "v": 127232.0
+     },
+     {
+      "t": "14:45",
+      "o": 669.4,
+      "h": 669.86,
+      "l": 669.39,
+      "c": 669.81,
+      "v": 182330.0
      }
     ],
     "opens": [
@@ -2270,9 +2295,10 @@
      668.64,
      669.56,
      669.27,
-     669.09,
+     669.1,
      669.28,
-     669.58
+     669.58,
+     669.4
     ],
     "highs": [
      662.51,
@@ -2337,7 +2363,8 @@
      669.35,
      669.43,
      669.62,
-     669.64
+     669.64,
+     669.86
     ],
     "lows": [
      660.23,
@@ -2402,7 +2429,8 @@
      668.86,
      668.95,
      668.95,
-     669.26
+     669.26,
+     669.39
     ],
     "volumes": [
      1230843.336075,
@@ -2465,9 +2493,10 @@
      202606.0,
      226087.0,
      173306.824623,
-     99968.0,
+     186077.0,
      145035.272262,
-     127232.0
+     127232.0,
+     182330.0
     ],
     "option": {
      "contract": "QQQ 665 call",
@@ -2554,9 +2583,10 @@
      665.2181,
      665.2613,
      665.2914,
-     665.3091,
-     665.3356,
-     665.3589
+     665.3242,
+     665.3506,
+     665.3736,
+     665.4082
     ]
    },
    "levels": [
@@ -2699,7 +2729,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-01",
     "planned_exit": "15:30",
-    "last_c": 669.41
+    "last_c": 669.81
    },
    "action": {
     "word": "SOLD +4%",
