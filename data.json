@@ -39,22 +39,22 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T13:50:32-05:00",
+  "asof": "2026-12-01T13:55:28-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 2.9% and the 10-year is up 14 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 2.8% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 2.9% and the 10-year is up 14 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 2.9% and the 10-year is up 14 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 2.8% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 2.8% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.51,
+   "price": 19.52,
    "prev": 21.93,
    "chg_pct": -11.0,
    "move": "Down 11.0% from yesterday's close of 21.9.",
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 86.17,
+   "price": 86.12,
    "prev": 83.76,
-   "chg_pct": 2.9,
-   "move": "Up 2.9% from yesterday's close of 83.76.",
+   "chg_pct": 2.8,
+   "move": "Up 2.8% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 2.9% from yesterday's close of 83.76. Bloomberg: Exxon's Windfall Oil Profits Reward Its CEO's Contrarian Bets",
+   "why": "Up 2.8% from yesterday's close of 83.76. Bloomberg: Exxon's Windfall Oil Profits Reward Its CEO's Contrarian Bets",
    "headline": {
     "source": "Bloomberg",
     "title": "Exxon's Windfall Oil Profits Reward Its CEO's Contrarian Bets"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.058,
-   "chg_bps": 13.5,
-   "move": "10-year is 5.06%, up 14 bp."
+   "price": 5.056,
+   "chg_bps": 13.3,
+   "move": "10-year is 5.06%, up 13 bp."
   }
  },
  "curve": [
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "1:55 PM",
+ "next_check": "2:00 PM",
  "mode": "paper",
- "updated": "2026-12-01T13:50:28-05:00",
+ "updated": "2026-12-01T13:55:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
@@ -361,7 +361,8 @@
      "13:30",
      "13:35",
      "13:40",
-     "13:45"
+     "13:45",
+     "13:50"
     ],
     "closes": [
      735.21,
@@ -415,7 +416,8 @@
      738.26,
      738.3,
      738.73,
-     738.93
+     738.93,
+     738.95
     ],
     "box": {
      "hi": 736.62,
@@ -840,10 +842,10 @@
      {
       "t": "13:35",
       "o": 738.28,
-      "h": 738.7,
+      "h": 738.71,
       "l": 737.99,
       "c": 738.3,
-      "v": 75385.0
+      "v": 146998.0
      },
      {
       "t": "13:40",
@@ -860,6 +862,14 @@
       "l": 738.58,
       "c": 738.93,
       "v": 69573.0
+     },
+     {
+      "t": "13:50",
+      "o": 738.94,
+      "h": 739.01,
+      "l": 738.62,
+      "c": 738.95,
+      "v": 98276.0
      }
     ],
     "opens": [
@@ -914,7 +924,8 @@
      738.22,
      738.28,
      738.3,
-     738.76
+     738.76,
+     738.94
     ],
     "highs": [
      736.62,
@@ -966,9 +977,10 @@
      738.45,
      738.33,
      738.44,
-     738.7,
+     738.71,
      738.96,
-     739.05
+     739.05,
+     739.01
     ],
     "lows": [
      735.0,
@@ -1022,7 +1034,8 @@
      738.14,
      737.99,
      737.85,
-     738.58
+     738.58,
+     738.62
     ],
     "volumes": [
      1148324.656645,
@@ -1074,9 +1087,10 @@
      104882.0,
      119476.0,
      115615.0,
-     75385.0,
+     146998.0,
      76913.0,
-     69573.0
+     69573.0,
+     98276.0
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -1147,9 +1161,10 @@
      737.1342,
      737.1424,
      737.1509,
-     737.1567,
-     737.1633,
-     737.1708
+     737.1621,
+     737.1687,
+     737.1761,
+     737.1866
     ]
    },
    "levels": [
@@ -1423,7 +1438,8 @@
      "13:30",
      "13:35",
      "13:40",
-     "13:45"
+     "13:45",
+     "13:50"
     ],
     "closes": [
      660.43,
@@ -1477,7 +1493,8 @@
      667.5,
      667.47,
      667.8,
-     668.38
+     668.38,
+     668.32
     ],
     "box": {
      "hi": 662.51,
@@ -1915,7 +1932,7 @@
       "h": 668.07,
       "l": 667.01,
       "c": 667.47,
-      "v": 185758.851184
+      "v": 323731.851184
      },
      {
       "t": "13:40",
@@ -1932,6 +1949,14 @@
       "l": 667.72,
       "c": 668.38,
       "v": 140952.0
+     },
+     {
+      "t": "13:50",
+      "o": 668.39,
+      "h": 668.59,
+      "l": 667.89,
+      "c": 668.32,
+      "v": 219873.0
      }
     ],
     "opens": [
@@ -1986,7 +2011,8 @@
      667.56,
      667.5,
      667.51,
-     667.92
+     667.92,
+     668.39
     ],
     "highs": [
      662.51,
@@ -2040,7 +2066,8 @@
      667.8,
      668.07,
      668.21,
-     668.45
+     668.45,
+     668.59
     ],
     "lows": [
      660.23,
@@ -2094,7 +2121,8 @@
      667.34,
      667.01,
      666.82,
-     667.72
+     667.72,
+     667.89
     ],
     "volumes": [
      1230843.336075,
@@ -2146,9 +2174,10 @@
      177594.0,
      152888.0,
      137804.0,
-     185758.851184,
+     323731.851184,
      166901.0,
-     140952.0
+     140952.0,
+     219873.0
     ],
     "option": {
      "contract": "QQQ 665 call",
@@ -2224,9 +2253,10 @@
      664.7732,
      664.7949,
      664.8146,
-     664.8405,
-     664.8641,
-     664.8879
+     664.8594,
+     664.8827,
+     664.9062,
+     664.943
     ]
    },
    "levels": [
@@ -2369,7 +2399,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-01",
     "planned_exit": "15:30",
-    "last_c": 668.38
+    "last_c": 668.32
    },
    "action": {
     "word": "SOLD +4%",
