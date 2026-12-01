@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T11:35:31-05:00",
+  "asof": "2026-12-01T11:40:28-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 3.1% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.5% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 3.1% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 3.1% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 3.5% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 3.5% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.0,
+   "price": 20.02,
    "prev": 21.93,
-   "chg_pct": -8.8,
-   "move": "Down 8.8% from yesterday's close of 21.9.",
-   "why": "Down 8.8% from yesterday's close of 21.9. 24/7 Wall St.: Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street\u2019s Fear Gauge",
+   "chg_pct": -8.7,
+   "move": "Down 8.7% from yesterday's close of 21.9.",
+   "why": "Down 8.7% from yesterday's close of 21.9. 24/7 Wall St.: Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street\u2019s Fear Gauge",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street\u2019s Fear Gauge"
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 86.34,
+   "price": 86.65,
    "prev": 83.76,
-   "chg_pct": 3.1,
-   "move": "Up 3.1% from yesterday's close of 83.76.",
+   "chg_pct": 3.5,
+   "move": "Up 3.5% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 3.1% from yesterday's close of 83.76. Reuters: Dollar climbs after data as oil prices jump",
+   "why": "Up 3.5% from yesterday's close of 83.76. Reuters: Dollar climbs after data as oil prices jump",
    "headline": {
     "source": "Reuters",
     "title": "Dollar climbs after data as oil prices jump"
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "11:40 AM",
+ "next_check": "11:45 AM",
  "mode": "paper",
- "updated": "2026-12-01T11:35:27-05:00",
+ "updated": "2026-12-01T11:40:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
@@ -334,7 +334,8 @@
      "11:15",
      "11:20",
      "11:25",
-     "11:30"
+     "11:30",
+     "11:35"
     ],
     "closes": [
      735.21,
@@ -361,7 +362,8 @@
      737.95,
      737.75,
      738.54,
-     738.61
+     738.61,
+     737.81
     ],
     "box": {
      "hi": 736.62,
@@ -573,7 +575,7 @@
       "h": 738.34,
       "l": 737.5,
       "c": 737.75,
-      "v": 173795.0
+      "v": 320736.0
      },
      {
       "t": "11:25",
@@ -590,6 +592,14 @@
       "l": 737.95,
       "c": 738.61,
       "v": 113455.0
+     },
+     {
+      "t": "11:35",
+      "o": 738.65,
+      "h": 738.89,
+      "l": 737.12,
+      "c": 737.81,
+      "v": 136506.985898
      }
     ],
     "opens": [
@@ -617,7 +627,8 @@
      738.71,
      737.91,
      737.77,
-     738.54
+     738.54,
+     738.65
     ],
     "highs": [
      736.62,
@@ -644,7 +655,8 @@
      738.93,
      738.34,
      738.93,
-     738.63
+     738.63,
+     738.89
     ],
     "lows": [
      735.0,
@@ -671,7 +683,8 @@
      737.78,
      737.5,
      737.63,
-     737.95
+     737.95,
+     737.12
     ],
     "volumes": [
      1148324.656645,
@@ -696,9 +709,10 @@
      217103.327,
      217454.888585,
      245472.82875,
-     173795.0,
+     320736.0,
      137642.0,
-     113455.0
+     113455.0,
+     136506.985898
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -742,9 +756,10 @@
      736.504,
      736.5511,
      736.5904,
-     736.6112,
-     736.6337,
-     736.6521
+     736.6283,
+     736.6503,
+     736.6683,
+     736.6839
     ]
    },
    "levels": [
@@ -991,7 +1006,8 @@
      "11:15",
      "11:20",
      "11:25",
-     "11:30"
+     "11:30",
+     "11:35"
     ],
     "closes": [
      660.43,
@@ -1018,7 +1034,8 @@
      666.49,
      666.25,
      667.3,
-     667.56
+     667.56,
+     666.45
     ],
     "box": {
      "hi": 662.51,
@@ -1240,7 +1257,7 @@
       "h": 667.05,
       "l": 665.91,
       "c": 666.25,
-      "v": 237274.0
+      "v": 369606.0
      },
      {
       "t": "11:25",
@@ -1257,6 +1274,14 @@
       "l": 666.63,
       "c": 667.56,
       "v": 171470.0
+     },
+     {
+      "t": "11:35",
+      "o": 667.59,
+      "h": 667.89,
+      "l": 665.37,
+      "c": 666.45,
+      "v": 250007.99957
      }
     ],
     "opens": [
@@ -1284,7 +1309,8 @@
      667.52,
      666.47,
      666.27,
-     667.35
+     667.35,
+     667.59
     ],
     "highs": [
      662.51,
@@ -1311,7 +1337,8 @@
      667.87,
      667.05,
      667.68,
-     667.6
+     667.6,
+     667.89
     ],
     "lows": [
      660.23,
@@ -1338,7 +1365,8 @@
      666.31,
      665.91,
      666.03,
-     666.63
+     666.63,
+     665.37
     ],
     "volumes": [
      1230843.336075,
@@ -1363,9 +1391,10 @@
      279604.08705,
      334824.179734,
      344604.0,
-     237274.0,
+     369606.0,
      171817.0,
-     171470.0
+     171470.0,
+     250007.99957
     ],
     "option": {
      "contract": "QQQ 665 call",
@@ -1414,9 +1443,10 @@
      663.3325,
      663.4478,
      663.5425,
-     663.5956,
-     663.6409,
-     663.6883
+     663.6244,
+     663.6689,
+     663.7154,
+     663.7683
     ]
    },
    "levels": [
@@ -1554,7 +1584,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-01",
     "planned_exit": "15:30",
-    "last_c": 667.56
+    "last_c": 666.45
    },
    "action": {
     "word": "SOLD +4%",
