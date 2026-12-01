@@ -22,8 +22,8 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap">
-<script>try{var q=new URLSearchParams(location.search).get('theme');var k=q||localStorage.getItem('bl.skin');if(k==='ledger'||k==='ember')document.documentElement.dataset.skin=k}catch(e){}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Literata:opsz,wght@7..72,500;7..72,600&family=Space+Grotesk:wght@400..700&display=swap">
+<script>try{var q=new URLSearchParams(location.search).get('theme');var k=q||localStorage.getItem('bl.skin');if(k==='ledger'||k==='ember'||k==='field')document.documentElement.dataset.skin=k;var tc={ledger:'#14120b',ember:'#0e0e0e',field:'#f4f6f8'}[k];if(tc){var m=document.querySelector('meta[name=theme-color]');if(m)m.content=tc}}catch(e){}</script>
 <!-- Page source. publish.py should commit data.json only. Chart reads closes, and OHLCV when chart_payload.py adds it. -->
 <style>
 :root{
@@ -452,7 +452,7 @@ h2,.sh h2{font:500 22px/1.2 var(--display);letter-spacing:-.03em}
  .tk .s{font-size:12.5px}
  .pflag{font-size:13.5px}
 }
-/* ---------- theme toggle: Haze (default) / Ledger (warm, editorial) ---------- */
+/* ---------- theme toggle: Haze (default) / Ledger / Ember / Field ---------- */
 .skinbtn{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:6px 12px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--dim);font:500 12.5px/1 var(--display);cursor:pointer}
 .skinbtn:hover{color:var(--text);border-color:var(--text)}
 .skinbtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6}
@@ -523,6 +523,45 @@ html[data-skin=ember] .kpi .kbar i,html[data-skin=ember] .ck .bar i{background:l
 html[data-skin=ember] .pill.paper{background:rgba(255,138,61,.1)}
 html[data-skin=ember] .seg button[aria-pressed=true]{background:#fff;color:#0e0e0e}
 html[data-skin=ledger]{--wall:#d39a6a}
+/* Field: flat cool daylight. Space Grotesk for words, Geist Mono for prices, percents, times, and chart figures (Space Grotesk has no tabular numerals). */
+html[data-skin=field]{
+ --ink:#f4f6f8; --panel:#ffffff; --panel-2:#e8edf2;
+ --line:rgba(20,24,29,.10); --line-2:rgba(20,24,29,.16);
+ --text:#14181d; --dim:#3c4a58; --faint:#536170;
+ --silver-hi:#14181d; --silver-lo:#536170;
+ --teal:#1d4e9a; --paper:#1d4e9a; --teal-soft:rgba(29,78,154,.10); --accent:#1d4e9a;
+ --win:#0a6e42; --loss:#c4233c; --warn:#8a5800; --info:#0f6e86; --pm:#6448b5; --vwap:#4e6280; --wall:#7a6248;
+ --on-signal:#ffffff; --hair:#3c4a58;
+ --display:"Space Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --mono:"Geist Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+ color-scheme:light;
+}
+html[data-skin=field] body{background:var(--ink)}
+html[data-skin=field] .sky{display:none}
+html[data-skin=field] .panel,html[data-skin=field] .tk,html[data-skin=field] .stat,html[data-skin=field] .chip,html[data-skin=field] .day,
+html[data-skin=field] .kpi,html[data-skin=field] .pflag,html[data-skin=field] .tip,html[data-skin=field] .sidewrap>summary{backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-skin=field] .panel,html[data-skin=field] .kpi,html[data-skin=field] .tk,html[data-skin=field] .stat,html[data-skin=field] .calls,html[data-skin=field] .act,html[data-skin=field] .odds{border-radius:12px}
+html[data-skin=field] header.top{backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-skin=field] header.top::before{background:var(--ink)}
+html[data-skin=field] .tabbar{background:#f4f6f8;backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-skin=field] .word{font-weight:600;letter-spacing:-.045em;background:none;-webkit-text-fill-color:var(--text);color:var(--text)}
+html[data-skin=field] .brand svg{filter:none}
+html[data-skin=field] .brand svg rect{stroke:#536170;fill:rgba(20,24,29,.04)}
+html[data-skin=field] .brand svg path{stroke:#14181d}
+html[data-skin=field] .brand svg circle{fill:#1d4e9a}
+html[data-skin=field] .brand svg circle:first-of-type{fill:rgba(29,78,154,.16)}
+html[data-skin=field] h2,html[data-skin=field] .sh h2,html[data-skin=field] #dayHead{font-weight:500;letter-spacing:-.03em}
+html[data-skin=field] .kpi .kv,html[data-skin=field] .stat .n,html[data-skin=field] .rh-x,html[data-skin=field] .stripmeta,html[data-skin=field] .asofbig,html[data-skin=field] #acctNow b{font-family:var(--mono);font-weight:500;letter-spacing:-.02em}
+html[data-skin=field] .tip{background:#fff;font-family:var(--mono);box-shadow:0 10px 28px rgba(20,24,29,.12)}
+html[data-skin=field] nav.links{background:#fff;border-color:var(--line)}
+html[data-skin=field] nav.links a.on{background:#14181d;color:#f4f6f8;box-shadow:none}
+html[data-skin=field] nav.links a:not(.on):hover{background:rgba(20,24,29,.05);color:var(--text)}
+html[data-skin=field] .tline li{background:rgba(29,78,154,.06);border-left-color:rgba(29,78,154,.7)}
+html[data-skin=field] .kpi .kbar i,html[data-skin=field] .ck .bar i{background:var(--accent)}
+html[data-skin=field] .pill.paper{background:rgba(29,78,154,.08)}
+html[data-skin=field] .act,html[data-skin=field] .odds{background:#fff}
+html[data-skin=field] .sw.vol{background:rgba(20,24,29,.28)}
+html[data-skin=field] tr.on td,html[data-skin=field] .ptlayers button.on,html[data-skin=field] .ptstory li.on{background:rgba(20,24,29,.05)}
 .sw.wall{background:var(--wall);height:2px}
 .ladder .wall dt,.ladder .wall dd{color:var(--wall)}
 /* glossary: Learn tab + hover explanations */
@@ -703,7 +742,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   <nav class="links" aria-label="Sections">
    <a href="#today" data-go="today">Today</a><a href="#plan" data-go="plan">Plan</a><a href="#record" data-go="record">Record</a><a href="#how" data-go="how">Learn</a>
   </nav>
-  <button type="button" class="skinbtn" id="skinBtn" aria-label="Switch look" title="Switch look (Haze / Ledger / Ember)">
+  <button type="button" class="skinbtn" id="skinBtn" aria-label="Switch look" title="Switch look (Haze / Ledger / Ember / Field)">
    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" class="half"/></svg>
    <span id="skinName">Haze</span>
   </button>
@@ -1432,14 +1471,14 @@ html[data-skin=ledger]{--wall:#d39a6a}
   const now=live?sessionNow(dayIso):null;
   if(now!=null){
    const x=xAt(now);
-   mk('line',{x1:x,x2:x,y1:plotTop,y2:priceH-2,stroke:'rgba(232,234,237,.7)','stroke-width':1,'stroke-dasharray':'2 3'},svg);
+   mk('line',{x1:x,x2:x,y1:plotTop,y2:priceH-2,stroke:T('--hair')||'rgba(232,234,237,.7)','stroke-width':1,'stroke-dasharray':'2 3'},svg);
    mk('text',{x:Math.min(Math.max(x+4, L), plotRight-28),y:plotTop-1,fill:T('--text'),'font-weight':'600'},svg,'now');
   }
   const last=ohlc[ohlc.length-1], prev=ohlc.length>1?ohlc[ohlc.length-2].c:last.o;
   const tagW=58, tagH=16, ty=Math.min(plotBottom-tagH, Math.max(plotTop, yP(last.c)-tagH/2));
   const tagX=plotRight-tagW-3, tagCol=last.c>=prev?T('--win'):T('--loss');
   mk('rect',{x:tagX,y:ty,width:tagW,height:tagH,rx:3,fill:tagCol},svg);
-  mk('text',{x:tagX+tagW/2,y:ty+12,fill:'#08110c','text-anchor':'middle','font-weight':'600'},svg,pxFmt(last.c));
+  mk('text',{x:tagX+tagW/2,y:ty+12,fill:T('--on-signal')||'#08110c','text-anchor':'middle','font-weight':'600'},svg,pxFmt(last.c));
 
   if(showOpt){
    const oTop=priceH+8, oBot=oTop+optH-8;
@@ -2485,11 +2524,11 @@ html[data-skin=ledger]{--wall:#d39a6a}
  document.addEventListener('pointerout',ev=>{const el=ev.target.closest&&ev.target.closest('[data-g]');if(el&&ev.pointerType!=='touch'&&!el.contains(ev.relatedTarget))tip.hidden=true});
  document.addEventListener('click',ev=>{const el=ev.target.closest&&ev.target.closest('[data-g]');if(!el||el.closest('button,a'))return;moveTip(ev,gTip(el));clearTimeout(window.__gt);window.__gt=setTimeout(()=>{tip.hidden=true},4500)});
 
- /* look switch: Haze <-> Ledger, remembered on this device */
+ /* look switch: Haze -> Ledger -> Ember -> Field, remembered on this device */
  const skinBtn=document.getElementById('skinBtn');
- function paintSkin(){const k=document.documentElement.dataset.skin||'haze';document.getElementById('skinName').textContent={haze:'Haze',ledger:'Ledger',ember:'Ember'}[k]||'Haze';
-  const m=document.querySelector('meta[name=theme-color]');if(m)m.content={ledger:'#14120b',ember:'#0e0e0e'}[k]||'#060708'}
- skinBtn.addEventListener('click',()=>{const r=document.documentElement, nx={haze:'ledger',ledger:'ember',ember:'haze'}[r.dataset.skin||'haze'];if(nx==='haze')delete r.dataset.skin;else r.dataset.skin=nx;
+ function paintSkin(){const k=document.documentElement.dataset.skin||'haze';document.getElementById('skinName').textContent={haze:'Haze',ledger:'Ledger',ember:'Ember',field:'Field'}[k]||'Haze';
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.content={ledger:'#14120b',ember:'#0e0e0e',field:'#f4f6f8'}[k]||'#060708'}
+ skinBtn.addEventListener('click',()=>{const r=document.documentElement, nx={haze:'ledger',ledger:'ember',ember:'field',field:'haze'}[r.dataset.skin||'haze'];if(nx==='haze')delete r.dataset.skin;else r.dataset.skin=nx;
   try{localStorage.setItem('bl.skin',r.dataset.skin||'haze')}catch(e){}paintSkin();if(LAST)render(LAST);try{renderPlan()}catch(e){}});
  paintSkin();
 
