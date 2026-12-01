@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Literata:opsz,wght@7..72,500;7..72,600&family=Space+Grotesk:wght@400..700&display=swap">
-<script>try{var q=new URLSearchParams(location.search).get('theme');var k=q||localStorage.getItem('bl.skin');if(k==='ledger'||k==='ember'||k==='field')document.documentElement.dataset.skin=k;var tc={ledger:'#14120b',ember:'#0e0e0e',field:'#f4f6f8'}[k];if(tc){var m=document.querySelector('meta[name=theme-color]');if(m)m.content=tc}}catch(e){}</script>
+<script>try{var q=new URLSearchParams(location.search).get('theme');var k=q||localStorage.getItem('bl.skin');if(k==='ledger'||k==='ember'||k==='field')document.documentElement.dataset.skin=k;var tc={ledger:'#14120b',ember:'#0e0e0e',field:'#0c1220'}[k];if(tc){var m=document.querySelector('meta[name=theme-color]');if(m)m.content=tc}}catch(e){}</script>
 <!-- Page source. publish.py should commit data.json only. Chart reads closes, and OHLCV when chart_payload.py adds it. -->
 <style>
 :root{
@@ -523,45 +523,45 @@ html[data-skin=ember] .kpi .kbar i,html[data-skin=ember] .ck .bar i{background:l
 html[data-skin=ember] .pill.paper{background:rgba(255,138,61,.1)}
 html[data-skin=ember] .seg button[aria-pressed=true]{background:#fff;color:#0e0e0e}
 html[data-skin=ledger]{--wall:#d39a6a}
-/* Field: flat cool daylight. Space Grotesk for words, Geist Mono for prices, percents, times, and chart figures (Space Grotesk has no tabular numerals). */
+/* Field: flat navy, one periwinkle accent. Space Grotesk for words, Geist Mono for prices, percents, times, and chart figures. */
 html[data-skin=field]{
- --ink:#f4f6f8; --panel:#ffffff; --panel-2:#e8edf2;
- --line:rgba(20,24,29,.10); --line-2:rgba(20,24,29,.16);
- --text:#14181d; --dim:#3c4a58; --faint:#536170;
- --silver-hi:#14181d; --silver-lo:#536170;
- --teal:#1d4e9a; --paper:#1d4e9a; --teal-soft:rgba(29,78,154,.10); --accent:#1d4e9a;
- --win:#0a6e42; --loss:#c4233c; --warn:#8a5800; --info:#0f6e86; --pm:#6448b5; --vwap:#4e6280; --wall:#7a6248;
- --on-signal:#ffffff; --hair:#3c4a58;
+ --ink:#0c1220; --panel:#141b2c; --panel-2:#1c263b;
+ --line:rgba(231,237,248,.10); --line-2:rgba(231,237,248,.18);
+ --text:#e7edf8; --dim:#b6c0d4; --faint:#8e9bb3;
+ --silver-hi:#e7edf8; --silver-lo:#8e9bb3;
+ --teal:#9aafff; --paper:#9aafff; --teal-soft:rgba(154,175,255,.14); --accent:#9aafff;
+ --win:#3dce97; --loss:#ff7d8a; --warn:#e8b84a; --info:#5ec8d8; --pm:#b7a6f5; --vwap:#cbb98a; --wall:#a89880;
+ --on-signal:#08110c; --hair:#d5deee;
  --display:"Space Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
  --mono:"Geist Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
- color-scheme:light;
+ color-scheme:dark;
 }
 html[data-skin=field] body{background:var(--ink)}
 html[data-skin=field] .sky{display:none}
 html[data-skin=field] .panel,html[data-skin=field] .tk,html[data-skin=field] .stat,html[data-skin=field] .chip,html[data-skin=field] .day,
 html[data-skin=field] .kpi,html[data-skin=field] .pflag,html[data-skin=field] .tip,html[data-skin=field] .sidewrap>summary{backdrop-filter:none;-webkit-backdrop-filter:none}
-html[data-skin=field] .panel,html[data-skin=field] .kpi,html[data-skin=field] .tk,html[data-skin=field] .stat,html[data-skin=field] .calls,html[data-skin=field] .act,html[data-skin=field] .odds{border-radius:12px}
+html[data-skin=field] .panel,html[data-skin=field] .kpi,html[data-skin=field] .tk,html[data-skin=field] .stat,html[data-skin=field] .calls,html[data-skin=field] .act,html[data-skin=field] .odds{border-radius:8px}
 html[data-skin=field] header.top{backdrop-filter:none;-webkit-backdrop-filter:none}
 html[data-skin=field] header.top::before{background:var(--ink)}
-html[data-skin=field] .tabbar{background:#f4f6f8;backdrop-filter:none;-webkit-backdrop-filter:none}
-html[data-skin=field] .word{font-weight:600;letter-spacing:-.045em;background:none;-webkit-text-fill-color:var(--text);color:var(--text)}
+html[data-skin=field] .tabbar{background:#0c1220;backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-skin=field] .word{font-weight:600;letter-spacing:-.04em;background:none;-webkit-text-fill-color:var(--text);color:var(--text)}
 html[data-skin=field] .brand svg{filter:none}
-html[data-skin=field] .brand svg rect{stroke:#536170;fill:rgba(20,24,29,.04)}
-html[data-skin=field] .brand svg path{stroke:#14181d}
-html[data-skin=field] .brand svg circle{fill:#1d4e9a}
-html[data-skin=field] .brand svg circle:first-of-type{fill:rgba(29,78,154,.16)}
+html[data-skin=field] .brand svg rect{stroke:#8e9bb3;fill:rgba(231,237,248,.04)}
+html[data-skin=field] .brand svg path{stroke:#e7edf8}
+html[data-skin=field] .brand svg circle{fill:#9aafff}
+html[data-skin=field] .brand svg circle:first-of-type{fill:rgba(154,175,255,.22)}
 html[data-skin=field] h2,html[data-skin=field] .sh h2,html[data-skin=field] #dayHead{font-weight:500;letter-spacing:-.03em}
 html[data-skin=field] .kpi .kv,html[data-skin=field] .stat .n,html[data-skin=field] .rh-x,html[data-skin=field] .stripmeta,html[data-skin=field] .asofbig,html[data-skin=field] #acctNow b{font-family:var(--mono);font-weight:500;letter-spacing:-.02em}
-html[data-skin=field] .tip{background:#fff;font-family:var(--mono);box-shadow:0 10px 28px rgba(20,24,29,.12)}
-html[data-skin=field] nav.links{background:#fff;border-color:var(--line)}
-html[data-skin=field] nav.links a.on{background:#14181d;color:#f4f6f8;box-shadow:none}
-html[data-skin=field] nav.links a:not(.on):hover{background:rgba(20,24,29,.05);color:var(--text)}
-html[data-skin=field] .tline li{background:rgba(29,78,154,.06);border-left-color:rgba(29,78,154,.7)}
+html[data-skin=field] .tip{background:var(--panel-2);font-family:var(--mono);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+html[data-skin=field] nav.links{background:transparent;border-color:var(--line)}
+html[data-skin=field] nav.links a.on{background:#e7edf8;color:#0c1220;box-shadow:none}
+html[data-skin=field] nav.links a:not(.on):hover{background:rgba(231,237,248,.06);color:var(--text)}
+html[data-skin=field] .tline li{background:rgba(154,175,255,.08);border-left-color:rgba(154,175,255,.75)}
 html[data-skin=field] .kpi .kbar i,html[data-skin=field] .ck .bar i{background:var(--accent)}
-html[data-skin=field] .pill.paper{background:rgba(29,78,154,.08)}
-html[data-skin=field] .act,html[data-skin=field] .odds{background:#fff}
-html[data-skin=field] .sw.vol{background:rgba(20,24,29,.28)}
-html[data-skin=field] tr.on td,html[data-skin=field] .ptlayers button.on,html[data-skin=field] .ptstory li.on{background:rgba(20,24,29,.05)}
+html[data-skin=field] .pill.paper{background:rgba(154,175,255,.12)}
+html[data-skin=field] .act,html[data-skin=field] .odds{background:var(--panel)}
+html[data-skin=field] .sw.vol{background:rgba(231,237,248,.32)}
+html[data-skin=field] tr.on td,html[data-skin=field] .ptlayers button.on,html[data-skin=field] .ptstory li.on{background:rgba(231,237,248,.05)}
 .sw.wall{background:var(--wall);height:2px}
 .ladder .wall dt,.ladder .wall dd{color:var(--wall)}
 /* glossary: Learn tab + hover explanations */
@@ -2527,7 +2527,7 @@ html[data-skin=field] tr.on td,html[data-skin=field] .ptlayers button.on,html[da
  /* look switch: Haze -> Ledger -> Ember -> Field, remembered on this device */
  const skinBtn=document.getElementById('skinBtn');
  function paintSkin(){const k=document.documentElement.dataset.skin||'haze';document.getElementById('skinName').textContent={haze:'Haze',ledger:'Ledger',ember:'Ember',field:'Field'}[k]||'Haze';
-  const m=document.querySelector('meta[name=theme-color]');if(m)m.content={ledger:'#14120b',ember:'#0e0e0e',field:'#f4f6f8'}[k]||'#060708'}
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.content={ledger:'#14120b',ember:'#0e0e0e',field:'#0c1220'}[k]||'#060708'}
  skinBtn.addEventListener('click',()=>{const r=document.documentElement, nx={haze:'ledger',ledger:'ember',ember:'field',field:'haze'}[r.dataset.skin||'haze'];if(nx==='haze')delete r.dataset.skin;else r.dataset.skin=nx;
   try{localStorage.setItem('bl.skin',r.dataset.skin||'haze')}catch(e){}paintSkin();if(LAST)render(LAST);try{renderPlan()}catch(e){}});
  paintSkin();
