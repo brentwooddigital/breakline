@@ -39,22 +39,22 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T12:30:28-05:00",
+  "asof": "2026-12-01T12:35:27-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 2.6% and the 10-year is up 12 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 2.7% and the 10-year is up 12 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 2.6% and the 10-year is up 12 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 2.6% and the 10-year is up 12 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 2.7% and the 10-year is up 12 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 2.7% and the 10-year is up 12 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.98,
+   "price": 19.97,
    "prev": 21.93,
    "chg_pct": -8.9,
    "move": "Down 8.9% from yesterday's close of 21.9.",
@@ -67,15 +67,15 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 85.96,
+   "price": 86.02,
    "prev": 83.76,
-   "chg_pct": 2.6,
-   "move": "Up 2.6% from yesterday's close of 83.76.",
+   "chg_pct": 2.7,
+   "move": "Up 2.7% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 2.6% from yesterday's close of 83.76. Oilprice.com: Oil Markets Have Become Dangerously Comfortable With Tanker Attacks",
+   "why": "Up 2.7% from yesterday's close of 83.76. 24/7 Wall St.: Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year",
    "headline": {
-    "source": "Oilprice.com",
-    "title": "Oil Markets Have Become Dangerously Comfortable With Tanker Attacks"
+    "source": "24/7 Wall St.",
+    "title": "Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year"
    },
    "means": "Oil up and yields up is my lean toward puts. Calls and puts both stay open. The box picks the side."
   },
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "12:35 PM",
+ "next_check": "12:40 PM",
  "mode": "paper",
- "updated": "2026-12-01T12:30:27-05:00",
+ "updated": "2026-12-01T12:35:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
@@ -345,7 +345,8 @@
      "12:10",
      "12:15",
      "12:20",
-     "12:25"
+     "12:25",
+     "12:30"
     ],
     "closes": [
      735.21,
@@ -381,9 +382,10 @@
      738.45,
      737.96,
      737.7,
-     737.6,
+     737.59,
      737.67,
-     738.26
+     738.26,
+     738.11
     ],
     "box": {
      "hi": 736.62,
@@ -679,11 +681,11 @@
      },
      {
       "t": "12:15",
-      "o": 737.68,
+      "o": 737.67,
       "h": 738.16,
-      "l": 737.5,
-      "c": 737.6,
-      "v": 153383.0
+      "l": 737.49,
+      "c": 737.59,
+      "v": 269110.0
      },
      {
       "t": "12:20",
@@ -700,6 +702,14 @@
       "l": 737.66,
       "c": 738.26,
       "v": 95253.0
+     },
+     {
+      "t": "12:30",
+      "o": 738.29,
+      "h": 738.54,
+      "l": 737.97,
+      "c": 738.11,
+      "v": 67189.25938
      }
     ],
     "opens": [
@@ -736,9 +746,10 @@
      738.27,
      738.47,
      737.98,
-     737.68,
+     737.67,
      737.53,
-     737.69
+     737.69,
+     738.29
     ],
     "highs": [
      736.62,
@@ -776,7 +787,8 @@
      738.27,
      738.16,
      737.76,
-     738.49
+     738.49,
+     738.54
     ],
     "lows": [
      735.0,
@@ -812,9 +824,10 @@
      737.96,
      737.65,
      737.67,
-     737.5,
+     737.49,
      737.3,
-     737.66
+     737.66,
+     737.97
     ],
     "volumes": [
      1148324.656645,
@@ -850,9 +863,10 @@
      261460.688308,
      160402.0,
      167637.0,
-     153383.0,
+     269110.0,
      99499.0,
-     95253.0
+     95253.0,
+     67189.25938
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -907,9 +921,10 @@
      736.8904,
      736.9054,
      736.918,
-     736.9278,
-     736.9327,
-     736.9413
+     736.9349,
+     736.9397,
+     736.9482,
+     736.9544
     ]
    },
    "levels": [
@@ -1167,7 +1182,8 @@
      "12:10",
      "12:15",
      "12:20",
-     "12:25"
+     "12:25",
+     "12:30"
     ],
     "closes": [
      660.43,
@@ -1205,7 +1221,8 @@
      666.23,
      666.37,
      666.8,
-     667.25
+     667.25,
+     666.8
     ],
     "box": {
      "hi": 662.51,
@@ -1515,7 +1532,7 @@
       "h": 667.04,
       "l": 665.95,
       "c": 666.37,
-      "v": 141542.0
+      "v": 231458.0
      },
      {
       "t": "12:20",
@@ -1532,6 +1549,14 @@
       "l": 666.77,
       "c": 667.25,
       "v": 171723.0
+     },
+     {
+      "t": "12:30",
+      "o": 667.25,
+      "h": 667.58,
+      "l": 666.56,
+      "c": 666.8,
+      "v": 120244.0
      }
     ],
     "opens": [
@@ -1570,7 +1595,8 @@
      666.51,
      666.22,
      666.33,
-     666.77
+     666.77,
+     667.25
     ],
     "highs": [
      662.51,
@@ -1608,7 +1634,8 @@
      666.85,
      667.04,
      666.91,
-     667.63
+     667.63,
+     667.58
     ],
     "lows": [
      660.23,
@@ -1646,7 +1673,8 @@
      666.2,
      665.95,
      666.03,
-     666.77
+     666.77,
+     666.56
     ],
     "volumes": [
      1230843.336075,
@@ -1682,9 +1710,10 @@
      286831.597,
      354359.0,
      272525.0,
-     141542.0,
+     231458.0,
      105297.0,
-     171723.0
+     171723.0,
+     120244.0
     ],
     "option": {
      "contract": "QQQ 665 call",
@@ -1744,9 +1773,10 @@
      664.1569,
      664.2129,
      664.251,
-     664.2705,
-     664.2856,
-     664.3166
+     664.2827,
+     664.2977,
+     664.3284,
+     664.3478
     ]
    },
    "levels": [
@@ -1884,7 +1914,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-01",
     "planned_exit": "15:30",
-    "last_c": 667.25
+    "last_c": 666.8
    },
    "action": {
     "word": "SOLD +4%",
