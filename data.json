@@ -39,22 +39,22 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T13:05:28-05:00",
+  "asof": "2026-12-01T13:10:28-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 2.6% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 2.7% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 2.6% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 2.6% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 2.7% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 2.7% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.59,
+   "price": 19.58,
    "prev": 21.93,
    "chg_pct": -10.7,
    "move": "Down 10.7% from yesterday's close of 21.9.",
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 85.9,
+   "price": 86.02,
    "prev": 83.76,
-   "chg_pct": 2.6,
-   "move": "Up 2.6% from yesterday's close of 83.76.",
+   "chg_pct": 2.7,
+   "move": "Up 2.7% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 2.6% from yesterday's close of 83.76. Reuters: Oil rises over 4% as demand rebounds, Middle East supply disrupted",
+   "why": "Up 2.7% from yesterday's close of 83.76. Reuters: Oil rises over 4% as demand rebounds, Middle East supply disrupted",
    "headline": {
     "source": "Reuters",
     "title": "Oil rises over 4% as demand rebounds, Middle East supply disrupted"
@@ -81,8 +81,8 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.05,
-   "chg_bps": 12.7,
+   "price": 5.054,
+   "chg_bps": 13.1,
    "move": "10-year is 5.05%, up 13 bp."
   }
  },
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "1:10 PM",
+ "next_check": "1:15 PM",
  "mode": "paper",
- "updated": "2026-12-01T13:05:28-05:00",
+ "updated": "2026-12-01T13:10:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
@@ -352,7 +352,8 @@
      "12:45",
      "12:50",
      "12:55",
-     "13:00"
+     "13:00",
+     "13:05"
     ],
     "closes": [
      735.21,
@@ -397,7 +398,8 @@
      738.76,
      739.0,
      738.3,
-     738.57
+     738.57,
+     738.77
     ],
     "box": {
      "hi": 736.62,
@@ -753,7 +755,7 @@
       "h": 739.24,
       "l": 738.75,
       "c": 739.0,
-      "v": 122099.692428
+      "v": 262616.692428
      },
      {
       "t": "12:55",
@@ -770,6 +772,14 @@
       "l": 738.05,
       "c": 738.57,
       "v": 84132.0
+     },
+     {
+      "t": "13:05",
+      "o": 738.55,
+      "h": 738.92,
+      "l": 738.45,
+      "c": 738.77,
+      "v": 62157.0
      }
     ],
     "opens": [
@@ -815,7 +825,8 @@
      738.64,
      738.77,
      738.97,
-     738.36
+     738.36,
+     738.55
     ],
     "highs": [
      736.62,
@@ -860,7 +871,8 @@
      739.0,
      739.24,
      739.0,
-     738.89
+     738.89,
+     738.92
     ],
     "lows": [
      735.0,
@@ -905,7 +917,8 @@
      738.46,
      738.75,
      738.3,
-     738.05
+     738.05,
+     738.45
     ],
     "volumes": [
      1148324.656645,
@@ -948,9 +961,10 @@
      121943.465522,
      129405.7594,
      149542.55617,
-     122099.692428,
+     262616.692428,
      66122.0,
-     84132.0
+     84132.0,
+     62157.0
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -1012,9 +1026,10 @@
      736.9844,
      736.9994,
      737.0178,
-     737.0348,
-     737.0417,
-     737.0502
+     737.0539,
+     737.0607,
+     737.069,
+     737.076
     ]
    },
    "levels": [
@@ -1279,7 +1294,8 @@
      "12:45",
      "12:50",
      "12:55",
-     "13:00"
+     "13:00",
+     "13:05"
     ],
     "closes": [
      660.43,
@@ -1322,9 +1338,10 @@
      667.33,
      667.69,
      667.82,
-     668.21,
+     668.25,
      667.34,
-     667.42
+     667.42,
+     667.66
     ],
     "box": {
      "hi": 662.51,
@@ -1686,11 +1703,11 @@
      },
      {
       "t": "12:50",
-      "o": 667.87,
+      "o": 667.82,
       "h": 668.58,
       "l": 667.74,
-      "c": 668.21,
-      "v": 211186.0
+      "c": 668.25,
+      "v": 312559.0
      },
      {
       "t": "12:55",
@@ -1707,6 +1724,14 @@
       "l": 667.06,
       "c": 667.42,
       "v": 189398.445
+     },
+     {
+      "t": "13:05",
+      "o": 667.39,
+      "h": 667.8,
+      "l": 667.3,
+      "c": 667.66,
+      "v": 104181.0
      }
     ],
     "opens": [
@@ -1750,9 +1775,10 @@
      666.83,
      667.36,
      667.71,
-     667.87,
+     667.82,
      668.25,
-     667.44
+     667.44,
+     667.39
     ],
     "highs": [
      662.51,
@@ -1797,7 +1823,8 @@
      668.21,
      668.58,
      668.41,
-     667.87
+     667.87,
+     667.8
     ],
     "lows": [
      660.23,
@@ -1842,7 +1869,8 @@
      667.38,
      667.74,
      667.34,
-     667.06
+     667.06,
+     667.3
     ],
     "volumes": [
      1230843.336075,
@@ -1885,9 +1913,10 @@
      148909.0,
      214303.0,
      282074.073803,
-     211186.0,
+     312559.0,
      105257.324537,
-     189398.445
+     189398.445,
+     104181.0
     ],
     "option": {
      "contract": "QQQ 665 call",
@@ -1954,9 +1983,10 @@
      664.4055,
      664.4478,
      664.5024,
-     664.5467,
-     664.5655,
-     664.5962
+     664.5678,
+     664.5864,
+     664.6167,
+     664.6338
     ]
    },
    "levels": [
@@ -2099,7 +2129,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-01",
     "planned_exit": "15:30",
-    "last_c": 667.42
+    "last_c": 667.66
    },
    "action": {
     "word": "SOLD +4%",
