@@ -39,48 +39,51 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T09:20:30-05:00",
+  "asof": "2026-12-01T09:30:28-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 2.5% and the 10-year is up 8.3 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 2.1% and the 10-year is up 7.7 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 2.5% and the 10-year is up 8.3 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 2.5% and the 10-year is up 8.3 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 2.1% and the 10-year is up 7.7 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 2.1% and the 10-year is up 7.7 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.87,
+   "price": 21.11,
    "prev": 21.93,
-   "chg_pct": -4.8,
-   "move": "Down 4.8% from yesterday's close of 21.9.",
-   "why": "Down 4.8% from yesterday's close of 21.9.",
-   "headline": null,
+   "chg_pct": -3.7,
+   "move": "Down 3.7% from yesterday's close of 21.9.",
+   "why": "Down 3.7% from yesterday's close of 21.9. 24/7 Wall St.: Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street\u2019s Fear Gauge",
+   "headline": {
+    "source": "24/7 Wall St.",
+    "title": "Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street\u2019s Fear Gauge"
+   },
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 85.86,
+   "price": 85.56,
    "prev": 83.76,
-   "chg_pct": 2.5,
-   "move": "Up 2.5% from yesterday's close of 83.76.",
+   "chg_pct": 2.1,
+   "move": "Up 2.1% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 2.5% from yesterday's close of 83.76. InvestorsHub: Chord Energy Expects Fourth-Quarter Oil Production Near Lower End of Guidance Following Organic Chloride Testing",
+   "why": "Up 2.1% from yesterday's close of 83.76. Simply Wall St.: ExxonMobil Holdings (XOM) Gains On Oil And Dividend Strength, Is The Stock Still Cheap?",
    "headline": {
-    "source": "InvestorsHub",
-    "title": "Chord Energy Expects Fourth-Quarter Oil Production Near Lower End of Guidance Following Organic Chloride Testing"
+    "source": "Simply Wall St.",
+    "title": "ExxonMobil Holdings (XOM) Gains On Oil And Dividend Strength, Is The Stock Still Cheap?"
    },
    "means": "Oil up and yields up is my lean toward puts. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.006,
-   "chg_bps": 8.3,
-   "move": "10-year is 5.01%, up 8.3 bp."
+   "price": 5.0,
+   "chg_bps": 7.7,
+   "move": "10-year is 5.00%, up 7.7 bp."
   }
  },
  "curve": [
@@ -256,9 +259,9 @@
   }
  ],
  "session": true,
- "next_check": "9:25 AM",
+ "next_check": "9:35 AM",
  "mode": "paper",
- "updated": "2026-12-01T09:20:27-05:00",
+ "updated": "2026-12-01T09:30:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
