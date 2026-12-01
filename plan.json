@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-01T08:15:01-05:00",
+ "built": "2026-12-01T08:30:01-05:00",
  "for": "2026-12-01",
  "for_label": "Tuesday, Dec 1",
  "title": "Today's plan",
@@ -25,31 +25,31 @@
   ]
  ],
  "tape": {
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "label": "Tape split",
+  "strategy": "Calls and puts both stay open. Oil is up 1.0% and the 10-year is down 1.3 bp, so they disagree. The opening-range close picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 20.59,
+   "price": 20.94,
    "prev": 21.93,
-   "chg_pct": -6.1,
-   "move": "Down 6.1% from yesterday's close of 21.9.",
-   "why": "Down 6.1% from yesterday's close of 21.9.",
+   "chg_pct": -4.5,
+   "move": "Down 4.5% from yesterday's close of 21.9.",
+   "why": "Down 4.5% from yesterday's close of 21.9.",
    "headline": null,
-   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.18,
+   "price": 84.61,
    "prev": 83.76,
-   "chg_pct": 0.5,
-   "move": "Up 0.5% from yesterday's close of 83.76.",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 0.5% from yesterday's close of 83.76. The Wall Street Journal: Oil Prices Rise as Supply Concerns Persist",
+   "why": "Up 1.0% from yesterday's close of 83.76. Reuters: Oil rises nearly 3% as Mideast disruptions counter supply glut concern",
    "headline": {
-    "source": "The Wall Street Journal",
-    "title": "Oil Prices Rise as Supply Concerns Persist"
+    "source": "Reuters",
+    "title": "Oil rises nearly 3% as Mideast disruptions counter supply glut concern"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
@@ -57,7 +57,7 @@
    "chg_bps": -1.3,
    "move": "10-year is 4.92%, down 1.3 bp."
   },
-  "asof": "2026-12-01T08:15:02-05:00"
+  "asof": "2026-12-01T08:30:02-05:00"
  },
  "market_news": [
   {
@@ -73,16 +73,16 @@
    "url": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html"
   },
   {
-   "title": "US Equity Futures Edge Higher Pre-Bell as AI Stocks Continue Recovery",
-   "source": "MT Newswires",
-   "time": "Tue 8:02 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-higher-130258373.html"
+   "title": "2027 stock picks: 5 set and forget names for durable growth",
+   "source": "Investing.com",
+   "time": "Tue 8:13 AM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/2027-stock-picks-5-set-131317335.html"
   },
   {
-   "title": "HSBC\u2019s framework flashes a Strong Buy signal: What it means for stocks",
-   "source": "Investing.com",
-   "time": "Tue 7:59 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-framework-flashes-strong-buy-125907541.html"
+   "title": "Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)",
+   "source": "Investor's Business Daily",
+   "time": "Tue 8:12 AM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/?src=A00220&yptr=yahoo"
   }
  ],
  "tickers": {
@@ -93,7 +93,7 @@
     "Magnet": 734.0,
     "Busiest strike": 737.0
    },
-   "last": 735.97,
+   "last": 735.9,
    "pc": 732.12,
    "ph": 735.74,
    "pl": 728.83,
@@ -107,7 +107,7 @@
     "R2": 739.14,
     "R3": 742.54
    },
-   "gap_pct": 0.53,
+   "gap_pct": 0.52,
    "pmh": 738.21,
    "pml": 732.7,
    "typ_box_pct": 0.286,
