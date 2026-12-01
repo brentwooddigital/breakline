@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T15:50:28-05:00",
+  "asof": "2026-12-01T15:55:27-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 2.9% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.0% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 2.9% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 2.9% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 3.0% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 3.0% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.27,
+   "price": 19.21,
    "prev": 21.93,
-   "chg_pct": -12.1,
-   "move": "Down 12.1% from yesterday's close of 21.9.",
-   "why": "Down 12.1% from yesterday's close of 21.9. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -12.4,
+   "move": "Down 12.4% from yesterday's close of 21.9.",
+   "why": "Down 12.4% from yesterday's close of 21.9. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 86.23,
+   "price": 86.26,
    "prev": 83.76,
-   "chg_pct": 2.9,
-   "move": "Up 2.9% from yesterday's close of 83.76.",
+   "chg_pct": 3.0,
+   "move": "Up 3.0% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 2.9% from yesterday's close of 83.76. Reuters: Dollar rises for fourth day on data, oil prices jump",
+   "why": "Up 3.0% from yesterday's close of 83.76. Reuters: Dollar rises for fourth day on data, oil prices jump",
    "headline": {
     "source": "Reuters",
     "title": "Dollar rises for fourth day on data, oil prices jump"
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "3:55 PM",
+ "next_check": "4:00 PM",
  "mode": "paper",
- "updated": "2026-12-01T15:50:27-05:00",
+ "updated": "2026-12-01T15:55:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
@@ -385,7 +385,8 @@
      "15:30",
      "15:35",
      "15:40",
-     "15:45"
+     "15:45",
+     "15:50"
     ],
     "closes": [
      735.21,
@@ -463,7 +464,8 @@
      739.51,
      739.73,
      739.69,
-     740.07
+     740.07,
+     739.19
     ],
     "box": {
      "hi": 736.62,
@@ -1083,7 +1085,7 @@
       "h": 739.78,
       "l": 739.44,
       "c": 739.73,
-      "v": 178730.829793
+      "v": 337469.829793
      },
      {
       "t": "15:40",
@@ -1100,6 +1102,14 @@
       "l": 739.61,
       "c": 740.07,
       "v": 412285.0
+     },
+     {
+      "t": "15:50",
+      "o": 740.05,
+      "h": 740.1,
+      "l": 739.13,
+      "c": 739.19,
+      "v": 626755.216586
      }
     ],
     "opens": [
@@ -1178,7 +1188,8 @@
      739.24,
      739.5,
      739.73,
-     739.69
+     739.69,
+     740.05
     ],
     "highs": [
      736.62,
@@ -1256,7 +1267,8 @@
      739.68,
      739.78,
      740.03,
-     740.24
+     740.24,
+     740.1
     ],
     "lows": [
      735.0,
@@ -1334,7 +1346,8 @@
      739.13,
      739.44,
      739.54,
-     739.61
+     739.61,
+     739.13
     ],
     "volumes": [
      1148324.656645,
@@ -1410,9 +1423,10 @@
      642256.0,
      477558.484,
      395270.0,
-     178730.829793,
+     337469.829793,
      367051.0,
-     412285.0
+     412285.0,
+     626755.216586
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -1507,9 +1521,10 @@
      737.6511,
      737.6888,
      737.7208,
-     737.7367,
-     737.7701,
-     737.8104
+     737.7505,
+     737.7835,
+     737.8233,
+     737.8677
     ]
    },
    "levels": [
@@ -1807,7 +1822,8 @@
      "15:30",
      "15:35",
      "15:40",
-     "15:45"
+     "15:45",
+     "15:50"
     ],
     "closes": [
      660.43,
@@ -1885,7 +1901,8 @@
      670.56,
      670.64,
      670.45,
-     670.79
+     670.79,
+     670.04
     ],
     "box": {
      "hi": 662.51,
@@ -2520,7 +2537,7 @@
       "h": 670.87,
       "l": 670.43,
       "c": 670.64,
-      "v": 166160.41095
+      "v": 258089.41095
      },
      {
       "t": "15:40",
@@ -2537,6 +2554,14 @@
       "l": 670.4,
       "c": 670.79,
       "v": 309117.816971
+     },
+     {
+      "t": "15:50",
+      "o": 670.75,
+      "h": 670.85,
+      "l": 670.02,
+      "c": 670.04,
+      "v": 495065.74548
      }
     ],
     "opens": [
@@ -2615,7 +2640,8 @@
      669.97,
      670.56,
      670.64,
-     670.46
+     670.46,
+     670.75
     ],
     "highs": [
      662.51,
@@ -2693,7 +2719,8 @@
      670.8,
      670.87,
      670.88,
-     671.0
+     671.0,
+     670.85
     ],
     "lows": [
      660.23,
@@ -2771,7 +2798,8 @@
      669.76,
      670.43,
      670.24,
-     670.4
+     670.4,
+     670.02
     ],
     "volumes": [
      1230843.336075,
@@ -2847,9 +2875,10 @@
      423357.0,
      293025.0,
      374358.0,
-     166160.41095,
+     258089.41095,
      327022.818266,
-     309117.816971
+     309117.816971,
+     495065.74548
     ],
     "option": {
      "contract": "QQQ 665 call",
@@ -2949,9 +2978,10 @@
      665.7852,
      665.8353,
      665.9019,
-     665.9326,
-     665.9904,
-     666.0461
+     665.9495,
+     666.0068,
+     666.0621,
+     666.1402
     ]
    },
    "levels": [
