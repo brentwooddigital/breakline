@@ -39,22 +39,22 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T15:05:28-05:00",
+  "asof": "2026-12-01T15:10:28-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 3.0% and the 10-year is up 14 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.1% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 3.0% and the 10-year is up 14 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 3.0% and the 10-year is up 14 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 3.1% and the 10-year is up 13 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 3.1% and the 10-year is up 13 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.28,
+   "price": 19.27,
    "prev": 21.93,
    "chg_pct": -12.1,
    "move": "Down 12.1% from yesterday's close of 21.9.",
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 86.31,
+   "price": 86.33,
    "prev": 83.76,
-   "chg_pct": 3.0,
-   "move": "Up 3.0% from yesterday's close of 83.76.",
+   "chg_pct": 3.1,
+   "move": "Up 3.1% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 3.0% from yesterday's close of 83.76. BeInCrypto: Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect",
+   "why": "Up 3.1% from yesterday's close of 83.76. BeInCrypto: Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect",
    "headline": {
     "source": "BeInCrypto",
     "title": "Oil Price Surges 5% as Trump Shuts Down Another Iran Deal Prospect"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.058,
-   "chg_bps": 13.5,
-   "move": "10-year is 5.06%, up 14 bp."
+   "price": 5.056,
+   "chg_bps": 13.3,
+   "move": "10-year is 5.06%, up 13 bp."
   }
  },
  "curve": [
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "3:10 PM",
+ "next_check": "3:15 PM",
  "mode": "paper",
- "updated": "2026-12-01T15:05:27-05:00",
+ "updated": "2026-12-01T15:10:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
@@ -376,7 +376,8 @@
      "14:45",
      "14:50",
      "14:55",
-     "15:00"
+     "15:00",
+     "15:05"
     ],
     "closes": [
      735.21,
@@ -445,6 +446,7 @@
      739.23,
      739.3,
      739.08,
+     739.27,
      739.27
     ],
     "box": {
@@ -990,10 +992,10 @@
      {
       "t": "14:50",
       "o": 739.21,
-      "h": 739.46,
+      "h": 739.47,
       "l": 739.07,
       "c": 739.3,
-      "v": 108673.3105
+      "v": 194414.3105
      },
      {
       "t": "14:55",
@@ -1010,6 +1012,14 @@
       "l": 739.03,
       "c": 739.27,
       "v": 130144.0
+     },
+     {
+      "t": "15:05",
+      "o": 739.29,
+      "h": 739.4,
+      "l": 739.09,
+      "c": 739.27,
+      "v": 111737.618711
      }
     ],
     "opens": [
@@ -1079,7 +1089,8 @@
      738.95,
      739.21,
      739.3,
-     739.1
+     739.1,
+     739.29
     ],
     "highs": [
      736.62,
@@ -1146,9 +1157,10 @@
      739.12,
      739.15,
      739.28,
-     739.46,
+     739.47,
      739.38,
-     739.46
+     739.46,
+     739.4
     ],
     "lows": [
      735.0,
@@ -1217,7 +1229,8 @@
      738.83,
      739.07,
      739.0,
-     739.03
+     739.03,
+     739.09
     ],
     "volumes": [
      1148324.656645,
@@ -1284,9 +1297,10 @@
      220782.0,
      188126.0,
      273143.0,
-     108673.3105,
+     194414.3105,
      138939.0,
-     130144.0
+     130144.0,
+     111737.618711
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -1372,9 +1386,10 @@
      737.4148,
      737.4307,
      737.4555,
-     737.4661,
-     737.4786,
-     737.4908
+     737.4744,
+     737.4868,
+     737.4989,
+     737.5091
     ]
    },
    "levels": [
@@ -1663,7 +1678,8 @@
      "14:45",
      "14:50",
      "14:55",
-     "15:00"
+     "15:00",
+     "15:05"
     ],
     "closes": [
      660.43,
@@ -1732,7 +1748,8 @@
      669.81,
      670.16,
      669.64,
-     669.96
+     669.96,
+     669.66
     ],
     "box": {
      "hi": 662.51,
@@ -2290,7 +2307,7 @@
       "h": 670.36,
       "l": 669.6,
       "c": 670.16,
-      "v": 174700.790158
+      "v": 287856.790158
      },
      {
       "t": "14:55",
@@ -2307,6 +2324,14 @@
       "l": 669.57,
       "c": 669.96,
       "v": 151795.6135
+     },
+     {
+      "t": "15:05",
+      "o": 669.96,
+      "h": 670.05,
+      "l": 669.44,
+      "c": 669.66,
+      "v": 127914.832265
      }
     ],
     "opens": [
@@ -2376,7 +2401,8 @@
      669.4,
      669.8,
      670.16,
-     669.7
+     669.7,
+     669.96
     ],
     "highs": [
      662.51,
@@ -2445,7 +2471,8 @@
      669.86,
      670.36,
      670.39,
-     670.24
+     670.24,
+     670.05
     ],
     "lows": [
      660.23,
@@ -2514,7 +2541,8 @@
      669.39,
      669.6,
      669.54,
-     669.57
+     669.57,
+     669.44
     ],
     "volumes": [
      1230843.336075,
@@ -2581,9 +2609,10 @@
      217787.272262,
      228895.0,
      288889.0,
-     174700.790158,
+     287856.790158,
      142846.246829,
-     151795.6135
+     151795.6135,
+     127914.832265
     ],
     "option": {
      "contract": "QQQ 665 call",
@@ -2674,9 +2703,10 @@
      665.3637,
      665.4047,
      665.4585,
-     665.493,
-     665.5197,
-     665.5482
+     665.5151,
+     665.5415,
+     665.5697,
+     665.5921
     ]
    },
    "levels": [
@@ -2819,7 +2849,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-01",
     "planned_exit": "15:30",
-    "last_c": 669.96
+    "last_c": 669.66
    },
    "action": {
     "word": "SOLD +4%",
