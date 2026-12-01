@@ -837,7 +837,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   </div>
   <div class="steps">
    <div class="panel step"><span class="t">9:30–9:45</span><h3>Draw the box</h3><p>The first three five-minute candles make a box: the high and the low of the opening fifteen minutes. No trades before it's done.</p></div>
-   <div class="panel step"><span class="t">After 9:45</span><h3>Wait for a close outside</h3><p>A five-minute candle has to close above or below the box, with volume picking up. A poke that closes back inside doesn't count. The breakout candle also has to leave a <span data-g="FVG">fair value gap</span>: it moved so fast it doesn't overlap the candle two bars back. Breaks without one are tracked on paper but not bought. <i>Rule added Nov 27, 2026.</i> Last entry is 11:00.</p></div>
+   <div class="panel step"><span class="t">After 9:45</span><h3>Wait for a close outside</h3><p>A five-minute candle has to close above or below the box. A poke that closes back inside doesn't count. The breakout candle also has to leave a <span data-g="FVG">fair value gap</span>: it moved so fast it doesn't overlap the candle two bars back. Breaks without one are tracked on paper but not bought. <i>Rule added Nov 27, 2026.</i> Last entry is 11:00.</p></div>
    <div class="panel step"><span class="t">In the trade</span><h3>Take profit in pieces</h3><p>A third off at each of the next two pivot levels, the rest out by 3:30 (12:30 on half days). A pivot sitting right next to the entry (under a quarter of the box away) is skipped, and the next one is used. <i>Rule added Nov 27, 2026.</i> After the first sale the stop moves to the stock's entry price. It also moves there early, before any sale, once the stock gets three-quarters of the way to the first target. <i>Added Nov 27, 2026.</i> That is not break-even on the option. The option can still finish down.</p></div>
    <div class="panel step"><span class="t">If it's wrong</span><h3>Get out fast</h3><p>A five-minute close back inside the box ends the trade. A hard −50% on the option backs that up. The chart names the exit by what it did to the option.</p></div>
   </div>
@@ -847,7 +847,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
     <li>Monthly options expiration</li>
     <li>Fed decision days</li>
     <li>CPI and PPI mornings</li>
-    <li>No momentum on the break</li>
+    <li>A break with no fair value gap (tracked, not traded)</li>
     <li>Fridays: small bets only</li>
    </ul>
    <p class="wideNote">A wide box is a warning on the tile, not a day off. Width used to cancel the trade. It doesn't now. SPY at 3.0× its normal box and NVDA at 2.9× were both traded on Nov 24. Strategy B (the first five-minute bar, paper only) and skipped setups show up as faint marks when the bot records them. They are not the opening-range trade.</p>
@@ -1119,7 +1119,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
    const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
    if(parts.year+'-'+parts.month+'-'+parts.day!==dayIso)return null;
    const mins=(+parts.hour)*60+(+parts.minute);
-   if(mins<OPEN||mins>CLOSE)return null;
+   if(mins<OPEN||mins>closeMin(dayIso))return null;
    return mins;
   }catch(e){return null}
  }
@@ -1136,6 +1136,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
  }
 
  function drawChart(stock, sym, recs, dayIso, live){
+  const CLOSE=closeMin(dayIso);      // shadows the 4:00 default on early-close days
   const svg=$('chart'); svg.textContent='';
   const boxEl=$('chartbox');
   const W=Math.max(320, Math.round(boxEl.clientWidth||640));
@@ -1396,7 +1397,11 @@ html[data-skin=ledger]{--wall:#d39a6a}
     const first=inS[0].o, lo=loB.l, hi=hiB.h, up=hiB.t1>loB.t1;
     const a=up?lo:hi, z=up?hi:lo, mv=(z/a-1)*100;
     $('runHead').hidden=false;
-    $('runHead').innerHTML='<div class="rh-l"><div class="rh-k">'+esc(sym)+' · '+(up?'low to high':'high to low')+' today</div><div class="rh-v num">'+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+'</div></div><div class="rh-x num '+(up?'':'dn')+'">'+sgn1(mv)+'</div>';
+    // Lead with the change from yesterday's close (what "the day" means); the low-to-high run is the secondary line.
+    const pc=c.prev_close, last=inS[inS.length-1].c, dch=pc?(last/pc-1)*100:null;
+    $('runHead').innerHTML=dch!=null
+     ? '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · vs yesterday\u2019s close '+pxFmt(pc)+'</div><div class="rh-v num">'+(up?'low to high ':'high to low ')+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+' ('+sgn1(mv)+')</div></div><div class="rh-x num '+(dch<0?'dn':'')+'">'+sgn1(dch)+'</div>'
+     : '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · today\u2019s range, '+(up?'low to high':'high to low')+' (not the day\u2019s change)</div><div class="rh-v num">'+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+'</div></div><div class="rh-x num '+(up?'':'dn')+'" style="font-size:.7em;opacity:.75">'+sgn1(mv)+'</div>';
    }
    EVS.sort((p,q)=>p.t-q.t);
    $('evGrid').hidden=!EVS.length;
@@ -1596,7 +1601,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
    +((more.length||t.strategy)?'<details class="tapenote"><summary>Context</summary>'+(t.strategy?'<p class="strat-m">'+esc(t.strategy)+'</p>':'')+more.map(s=>'<p>'+esc(s)+'</p>').join('')+'</details>':'');
  }
 
- function renderKpis(D){
+ function renderKpis(D, saved){
   const el=$('kpis'); const days=D.days||[]; const curve=D.curve||[]; const P=D.progress||{};
   if(!days.length&&!curve.length){el.hidden=true;return}
   el.hidden=false;
@@ -1607,8 +1612,8 @@ html[data-skin=ledger]{--wall:#d39a6a}
   const cls=v=>v>0?'pos':v<0?'neg':'flat';
   const cell=(label,val,sub,extra,href)=>'<a class="kpi" href="'+href+'"><span class="kl">'+label+'</span><span class="kv">'+val+'</span>'+(extra||'')+'<span class="ks">'+sub+'</span></a>';
   const tv=today&&today.acct!=null?'<span class="'+cls(today.acct)+'">'+sgn1(today.acct)+'</span>':'—';
-  const ts=today&&today.n?today.wins+' of '+today.n+' won':'no trades yet';
-  el.innerHTML=cell('Today',tv,ts,'','#today')
+  const ts=today&&today.n?today.wins+' of '+today.n+' won':saved?'no trades':'no trades yet';
+  el.innerHTML=cell(saved?'That day':'Today',tv,ts,'','#today')
    +cell('Account','<span class="'+cls(acct)+'">'+sgn1(acct)+'</span>',(D.max_dd!=null?'worst dip '+Number(D.max_dd).toFixed(1)+'%':'since start'),'','#record')
    +cell('Real money',esc((n.value||'').replace(' of ','/'))||'—',ok+' of '+all+' checks pass','<span class="kbar"><i style="width:'+Math.round((n.progress||0)*100)+'%"></i></span>','#road');
  }
@@ -1682,6 +1687,8 @@ html[data-skin=ledger]{--wall:#d39a6a}
   const now=L.last_c&&L.entry?(L.last_c/L.entry-1)*100*(L.side>0?1:-1):null;
   return '<b class="pos">'+word+'</b> at '+esc(L.signal_time)+(now!=null?' · stock '+sgn1(now)+' so far':'')+' · holding to '+esc(L.planned_exit||'3:30')+', safety stop '+pxFmt(L.stop)+'.';
  }
+ // Session close in minutes for a day: 1:00 pm on early-close days, else 4:00 pm (audit 2026-12-01).
+ function closeMin(dayIso){return exitBy(dayIso)==='12:30'?13*60:CLOSE}
  function exitBy(dayIso){try{const k=dayIso?niceDate(dayIso):'';if(PLAN&&k&&(PLAN.flags||[]).some(f=>f.text.indexOf(k+': early close')===0))return '12:30'}catch(e){}return '3:30'}
  function inDo(b, tr){
   const plan=b.plan||[], stopRow=plan.find(p=>/^stop$/i.test(p[0])), nxt=plan.find(p=>/sell a third/i.test(p[1])&&!p[2]);
@@ -1706,7 +1713,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
    return {tone:'closed', icon:'moon', kind:'Saved day', word:'No trade', say:b.sub||b.headline||'No break that met the rules.', side};
   }
   const mins=dayIso===fileDay(LAST)?hmNow():null, open=sessionNow(dayIso)!=null;
-  const after=!open&&last&&last.t1>=CLOSE-10;
+  const after=!open&&last&&last.t1>=closeMin(dayIso)-10;
   if(st==='up'||st==='down'){
    const tr=tradeOf(b, ohlc);
    const mv=tr.entry&&last?(last.c/tr.entry-1)*100*(st==='up'?1:-1):null;
@@ -1762,23 +1769,34 @@ html[data-skin=ledger]{--wall:#d39a6a}
    ['early','Break by 10:00','checked at '+o.at],
    ['vixhi','VIX above 20','yesterday '+(o.vix==null?'waiting':o.vix)]];
   const side=(key,title)=>{
-   const s=o[key]||{}, n=Object.values(s).filter(v=>v===true).length;
-   const pct=n>=4?R['4-5']:n===3?R['3']:R['0-2'];
-   return '<div class="oc'+(n>=4?' hot':'')+'"><div class="ot"><span>'+esc(title)+'</span><b>'+n+' of 5</b></div>'+
-    '<p class="op">Past breaks like this: <em>'+pct+'%</em> moved 0.3%+ your way by 3:30 <span style="color:var(--dim)">(normal '+R.base+'%)</span></p><ul>'+
+   const s=o[key]||{}, vals=['h14','e814','relvol','early','vixhi'].map(k=>s[k]);
+   const n=vals.filter(v=>v===true).length, wait=vals.filter(v=>v!==true&&v!==false).length;
+   // Holdout buckets. 4 and 5 are shown apart when the file has them (5 of 5 was only 9 breaks, below normal).
+   const split=R['4']!=null, bk=n>=5&&split?'5':n>=4?(split?'4':'4-5'):n===3?'3':'0-2';
+   const pct=R[bk], nb=R['n_'+bk];
+   const hot=pct!=null&&R.base!=null&&pct>=R.base+10&&!wait;
+   const cnt=wait?n+' of 5 so far':n+' of 5';
+   const odds=wait
+    ? '<p class="op">Waiting on '+wait+' sign'+(wait===1?'':'s')+'. The odds show once all five are known.</p>'
+    : '<p class="op">Past breaks like this: <em>'+pct+'%</em> moved 0.3%+ your way by 3:30 <span style="color:var(--dim)">('+(nb?nb+' breaks · ':'')+'normal '+R.base+'%)</span></p>'
+      +(bk==='5'?'<p class="op" style="color:var(--dim)">Only '+(nb||'a few')+' past breaks had all five, and they did worse than normal. Treat this as a small sample.</p>':'');
+   return '<div class="oc'+(hot?' hot':'')+'"><div class="ot"><span>'+esc(title)+'</span><b>'+cnt+'</b></div>'+odds+'<ul>'+
     rows().map(r=>{const v=s[r[0]];return '<li class="'+(v===true?'y':v===false?'n':'u')+'"><i>'+(v===true?'✓':v===false?'✗':'…')+'</i><span>'+esc(r[1])+'</span><small>'+esc(r[2])+'</small></li>'}).join('')+'</ul></div>'};
   const broke=o.dir===1||o.dir===-1;
   box.innerHTML='<div class="oh"><b>Odds check</b><span>'+(broke?'at the '+esc(o.at)+' break':'as of the '+esc(o.at)+' close · updates each candle until a break')+'</span></div>'+
    '<div class="os">'+(broke?side(o.dir>0?'up':'down',o.dir>0?'It broke up · calls':'It broke down · puts'):side('up','If it breaks up · calls')+side('down','If it breaks down · puts'))+'</div>'+
-   '<p class="of">Info for your decision, not a signal to buy. Five signs that raised the odds on SPY breakouts. Picked on 2018–2022, then checked once on '+R.n+' breakouts from 2023–2025, which is where these percentages come from. The bot does not use them yet.</p>';
+   '<p class="of">Info for your decision, not a signal to buy. The percent is how often the <b>stock</b> moved 0.3% or more the break\u2019s way by 3:30. It is not how often the option made money: a same-day option can still lose on a 0.3% move. Five signs picked on 2018–2022, then checked once on '+R.n+' breakouts from 2023–2025, which is where these percentages come from. The bot does not use them yet.</p>';
   box.hidden=false;
  }
  function render(D){
   if(!D)return;
   LAST=D;
   $('sample').hidden=!D.sample;
-  renderTape(D); renderFresh(D);renderKpis(D); renderDays(D);
   const view=stocksFor(D);
+  // A saved day shows its own tape, status and numbers, not today's (audit 2026-12-01).
+  const AD=view.arch||D;
+  renderTape(AD); renderKpis(AD, !!view.arch); renderDays(D);
+  if(view.arch){const f=$('fresh');f.className='fresh closed';f.textContent='Saved day \u00b7 at the close'}else renderFresh(D);
   const recs=asRows(D);
   const dayIso=view.arch?DAY:view.live?fileDay(D):(view.day&&view.day.date);
   $('todayDate').textContent=view.arch?niceDate(DAY):view.live?(D.date||''):(view.day?niceDate(view.day.date):'');
@@ -1859,6 +1877,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('sub').textContent='';
   renderCalls(S, syms, view, dayIso);
   try{drawChart(b, SEL, view.arch?asRows(view.arch):recs, dayIso, view.live)}catch(err){console.error(err);$('legendNote').textContent='Chart failed to draw. The rest of the page is still live.'}
+  TAPE_LIVE=!view.arch&&sessionNow(dayIso)!=null;
   try{drawTape(barsFrom(b.chart))}catch(err){console.error(err);$('ptapeBox').hidden=true}
 
   const levs=b.chart||b.levels?collectLevels(b):[];
@@ -1869,7 +1888,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('plan').innerHTML=plan.map(p=>'<li class="'+(p[2]?'done':'')+'"><b>'+esc(p[0])+'</b><span>'+esc(honestPlan(p[1]))+'</span></li>').join('');
   const isCrypto=CS.includes(SEL);
   $('cryptoDesk').hidden=!isCrypto; $('stockPanel').hidden=isCrypto; $('sideWrap').hidden=isCrypto;
-  if(isCrypto){$('cryptoDesk').innerHTML=coinView(SEL);wireSpark();wireCoinEvents()}
+  if(isCrypto){try{$('cryptoDesk').innerHTML=coinView(SEL);wireSpark();wireCoinEvents()}catch(e){console.error(e);$('cryptoDesk').innerHTML='<div class="panel"><p class="cnote">This coin\u2019s data is incomplete right now. It refreshes after the 8:10 pm check.</p></div>'}}
 
   const size=(D.size_pct||4)/100;
   const mine=recs.filter(r=>r.symbol===SEL&&r.result!=null).slice().reverse();
@@ -1896,10 +1915,11 @@ html[data-skin=ledger]{--wall:#d39a6a}
   }).join('')||'<tr><td colspan="4" class="note">No trades yet.</td></tr>';
   const tr=recs.filter(r=>r.result!=null), w=tr.filter(r=>r.result>0), l=tr.filter(r=>r.result<0);
   const avg=a=>a.length?Math.round(a.reduce((s,r)=>s+r.result,0)/a.length):0;
-  const st=[[tr.length,'Trades taken',''],[tr.length?Math.round(w.length/tr.length*100)+'%':'—','Win rate',''],[w.length?sgn(avg(w)):'—','Average winner','pos'],[l.length?sgn(avg(l)):'—','Average loser','neg']];
+  const st=[[tr.length?sgn(avg(tr)):'—','Average trade · '+tr.length+' closed',tr.length?(avg(tr)>0?'pos':'neg'):''],[tr.length?Math.round(w.length/tr.length*100)+'%':'—','Win rate · '+w.length+' of '+tr.length,''],[w.length?sgn(avg(w)):'—','Average winner','pos'],[l.length?sgn(avg(l)):'—','Average loser','neg']];
   $('stats').innerHTML=st.map(s=>'<div class="stat"><div class="n '+s[2]+'">'+s[0]+'</div><div class="l">'+s[1]+'</div></div>').join('');
-  const bySym=syms.map(x=>{const r=tr.filter(q=>q.symbol===x), ww=r.filter(q=>q.result>0);const a=r.length?Math.round(r.reduce((s,q)=>s+q.result,0)/r.length):0;return [x, r.length, r.length?Math.round(ww.length/r.length*100)+'%':'—', r.length?sgn(a):'—', r.length?sgn(Math.max(...r.map(q=>q.result))):'—', r.length?sgn(Math.min(...r.map(q=>q.result))):'—', a]});
-  $('byTick').innerHTML=bySym.map(r=>'<tr><td>'+esc(r[0])+'</td><td class="r">'+r[1]+'</td><td class="r">'+r[2]+'</td><td class="r '+(r[1]?(r[6]>0?'pos':'neg'):'')+'">'+r[3]+'</td><td class="r pos">'+r[4]+'</td><td class="r neg">'+r[5]+'</td></tr>').join('');
+  const symsAll=syms.concat([...new Set(tr.map(q=>q.symbol).filter(x=>x&&!syms.includes(x)))]);
+  const bySym=symsAll.map(x=>{const r=tr.filter(q=>q.symbol===x), ww=r.filter(q=>q.result>0);const a=r.length?Math.round(r.reduce((s,q)=>s+q.result,0)/r.length):0;return [x, r.length, r.length?Math.round(ww.length/r.length*100)+'%':'—', r.length?sgn(a):'—', r.length?sgn(Math.max(...r.map(q=>q.result))):'—', r.length?sgn(Math.min(...r.map(q=>q.result))):'—', a]});
+  $('byTick').innerHTML=bySym.map(r=>'<tr><td>'+esc(r[0])+(syms.includes(r[0])?'':' <small style="color:var(--dim)">dropped</small>')+'</td><td class="r">'+r[1]+'</td><td class="r">'+r[2]+'</td><td class="r '+(r[1]?(r[6]>0?'pos':'neg'):'')+'">'+r[3]+'</td><td class="r pos">'+r[4]+'</td><td class="r neg">'+r[5]+'</td></tr>').join('');
 
   const attached=attachTrades(D.curve||[], recs, D.size_pct);
   const cpts=attached.length?[{acct:0, date:attached[0].date, start:true}].concat(attached):[];
@@ -1928,7 +1948,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
 
  let PLAN=null;
  function etParts(o){return Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(o).map(p=>[p.type,p.value]))}
- function inSession(){const n=etParts(new Date());const m=Number(n.hour)*60+Number(n.minute);const wd=new Date().toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short'});return !/Sat|Sun/.test(wd)&&m>=570&&m<960&&!(LAST&&LAST.session===false)}
+ function inSession(){const n=etParts(new Date());const m=Number(n.hour)*60+Number(n.minute);const wd=new Date().toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short'});return !/Sat|Sun/.test(wd)&&m>=570&&m<closeMin(n.year+'-'+n.month+'-'+n.day)&&!(LAST&&LAST.session===false)}
  function renderPlan(){
   const P=PLAN, sec=$('gameplan');
   const n=etParts(new Date()), todayIso=n.year+'-'+n.month+'-'+n.day;
@@ -2080,15 +2100,15 @@ html[data-skin=ledger]{--wall:#d39a6a}
  }
  function valueView(sym){
   const v=VAL&&VAL.coins&&VAL.coins[sym]; if(!v)return '';
-  const base=VAL.base_usd||100, led=(VAL.ledger||{})[sym]||{};
+  const led=(VAL.ledger||{})[sym]||{};
   const rows=[];
   if(v.mvrv!=null)rows.push(['MVRV',v.mvrv.toFixed(2),v.mvrv<1?'below the average holder\u2019s cost':v.mvrv<2?'near fair value':v.mvrv<3?'getting rich':'historically expensive']);
   rows.push(['Mayer Multiple',v.mayer.toFixed(2),v.mayer<0.8?'very cheap vs its 200-day average':v.mayer<1?'below its 200-day average':v.mayer<1.5?'normal':'stretched above its average']);
   if(v.w200!=null)rows.push(['200-week average',v.w200.toFixed(2)+'\u00d7',v.w200<1?'below its long-term floor (rare)':'above its long-term floor']);
   rows.push(['Fear & Greed',String(VAL.fng),VAL.fng_word+' (whole crypto market; context only)']);
-  const ledTxt=led.weeks?'<div class="chead"><span>Paper, '+led.weeks+' week'+(led.weeks===1?'':'s')+': smart $'+Math.round(led.smart_in).toLocaleString('en-US')+' \u2192 $'+Math.round(led.smart_value).toLocaleString('en-US')+' ('+led.smart_per_usd.toFixed(2)+'\u00d7)</span><span>plain $'+Math.round(led.plain_in).toLocaleString('en-US')+' \u2192 $'+Math.round(led.plain_value).toLocaleString('en-US')+' ('+led.plain_per_usd.toFixed(2)+'\u00d7)</span></div>':'<div class="chead"><span>Paper smart-buying starts Sunday: each week $'+base+' \u00d7 the multiplier vs a plain $'+base+'.</span></div>';
+  const ledTxt=led.weeks?'<div class="chead"><span>Paper, '+led.weeks+' week'+(led.weeks===1?'':'s')+': smart buying put in '+(led.smart_vs_plain!=null?led.smart_vs_plain.toFixed(2)+'\u00d7 as much as plain':'more when cheap')+'</span><span>smart '+(led.smart_per_usd!=null?sgn1((led.smart_per_usd-1)*100):'—')+' · plain '+(led.plain_per_usd!=null?sgn1((led.plain_per_usd-1)*100):'—')+'</span></div>':'<div class="chead"><span>Paper smart-buying starts Sunday: each week the base amount \u00d7 the multiplier vs a plain base buy.</span></div>';
   return '<div class="panel ccard vcard"><div class="top"><span class="cn">'+coinName(sym)+' value</span><span class="st pill zone '+zoneCls(v.zone)+'">'+esc(v.zone)+'</span></div>'
-   +'<div class="act vz '+zoneCls(v.zone)+'"><div class="aw">'+esc(v.zone.toUpperCase())+'</div><dl class="al"><dt>Smart buy</dt><dd>'+v.mult+'\u00d7 this week ($'+Math.round(base*v.mult)+' on a $'+base+' base). Uses <span data-g="'+esc(v.gauge)+'">'+esc(v.gauge)+'</span>, the gauge that tested best for '+esc(sym)+'.</dd></dl></div>'
+   +'<div class="act vz '+zoneCls(v.zone)+'"><div class="aw">'+esc(v.zone.toUpperCase())+'</div><dl class="al"><dt>Smart buy</dt><dd>'+v.mult+'\u00d7 this week (that many times the normal weekly buy). Uses <span data-g="'+esc(v.gauge)+'">'+esc(v.gauge)+'</span>, the gauge that tested best for '+esc(sym)+'.</dd></dl></div>'
    +'<dl class="cline">'+rows.map(r=>'<dt><span data-g="'+esc(r[0])+'">'+esc(r[0])+'</span></dt><span class="bar"></span><dd>'+esc(r[1])+' <span class="vnote">'+esc(r[2])+'</span></dd>').join('')+'</dl>'
    +mayerChart(v)
    +'<div class="legend"><span><i class="sw" style="background:var(--text);height:2px"></i><span data-g="Mayer Multiple">Mayer Multiple</span>, last 12 months</span><span><i class="sw" style="background:var(--win);opacity:.5"></i>cheap zone</span><span><i class="sw" style="background:var(--loss);opacity:.5"></i>pricey zone</span></div>'
@@ -2204,6 +2224,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   let big=null; out.forEach(c=>{if(c.kind!=='chop'&&(!big||Math.abs(c.pct)>Math.abs(big.pct)))big=c}); if(big)big.star=true;
   return out;
  }
+ let TAPE_LIVE=false;
  function drawTape(ohlc){
   TAPE_LAST=ohlc;
   const box=$('ptapeBox'), svg=$('ptape'), sc0=$('ptScroll');
@@ -2243,12 +2264,12 @@ html[data-skin=ledger]{--wall:#d39a6a}
     pt.textContent={up:'↗ Day: Uptrend',dn:'↘ Day: Downtrend',flat:'↔ Day: Choppy'}[day]+' · '+(pct>0?'+':'−')+Math.abs(pct).toFixed(2)+'% low to high';
     pt.className='ptrend '+day;
     const now=tr.k===day?'still '+(day==='up'?'climbing':day==='dn'?'falling':'chopping'):tr.k==='flat'?'pausing':(day==='up'&&tr.k==='dn')?'pulling back':(day==='dn'&&tr.k==='up')?'bouncing':tr.k==='up'?'turning up':'turning down';
-    $('ptNow').textContent='Right now: '+now+'.';
+    $('ptNow').textContent=(TAPE_LIVE?'Right now: ':'At the close: ')+now+'.';
     // story list
     const pats=findPatterns(o), bigs=bigPatterns(o,zz);
     $('ptStory').innerHTML=ch.map((c,k)=>{
-     const t0=fmtHM(o[c.i0].t0), t1=k===ch.length-1?'now':fmtHM(o[c.i1].t1);
-     const name=c.kind==='chop'?(c.last?'Pausing now':k===0?'Opening chop':'Chop / pause'):c.kind==='up'?(c.star?'The rip':k===0?'Opening pop':day==='dn'?'Bounce':'Climb'):(k===0?'Opening flush':day==='up'?'Pullback':'Drop');
+     const t0=fmtHM(o[c.i0].t0), t1=k===ch.length-1&&TAPE_LIVE?'now':fmtHM(o[c.i1].t1);
+     const name=c.kind==='chop'?(c.last?(TAPE_LIVE?'Pausing now':'Pausing into the close'):k===0?'Opening chop':'Chop / pause'):c.kind==='up'?(c.star?'The rip':k===0?'Opening pop':day==='dn'?'Bounce':'Climb'):(k===0?'Opening flush':day==='up'?'Pullback':'Drop');
      const bp=bigs.filter(q=>q.i1>=c.i0&&q.i1<=c.i1).map(q=>BIG[q.k].n), cp=pats.filter(q=>q.i>=c.i0&&q.i<=c.i1&&['hammer','star','bulleng','beareng'].includes(q.k)).slice(0,2).map(q=>PAT[q.k].n+' at '+fmtHM(o[q.i].t1));
      const why=c.kind==='chop'?'Sideways between '+pxFmt(c.lo)+' and '+pxFmt(c.hi)+' for '+c.mins+' min. Buyers and sellers traded punches; the next break out of this range tends to set the direction.'
       :c.kind==='up'?'Buyers in control: '+pxFmt(c.a)+' → '+pxFmt(c.b)+' in '+c.mins+' min.'+(c.star?' The biggest move of the day.':'')
@@ -2270,7 +2291,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
  function coinState(sym,c){
   const inn=c.status==='in', v=VAL&&VAL.coins&&VAL.coins[sym];
   const f=n=>'$'+(n>=1000?Math.round(n).toLocaleString('en-US'):fmtC(n));
-  const side=v?'Value track: <b class="'+(/cheap/i.test(v.zone)?'pos':/pricey|expensive/i.test(v.zone)?'neg':'')+'">'+esc(v.zone)+'</b> · this week’s smart buy '+v.mult+'× ('+esc(v.gauge)+' '+Number(v.reading).toFixed(2)+'). Buys every Sunday.':'';
+  const side=v?'Value track (a separate weekly buy, not this rule): <b class="'+(/cheap/i.test(v.zone)?'pos':/pricey|expensive/i.test(v.zone)?'neg':'')+'">'+esc(v.zone)+'</b> · this week’s smart buy '+v.mult+'× ('+esc(v.gauge)+' '+Number(v.reading).toFixed(2)+'). Buys every Sunday.':'';
   if(inn)return {tone:'in',icon:'up',kind:'Swing · holding',word:'Holding '+pc(c.open_pct),meta:c.entry_date?'since '+shortDate(c.entry_date):'',
    say:'Bought at '+f(c.entry)+' after a daily close above the 20-day high.',do:['HOLD','sell only on a daily close below '+f(c.sell_line)+' ('+pc(c.to_sell_pct)+' away).'],side};
   const G=CRY&&CRY.btc_gate, off=G&&G.on===false;
@@ -2297,10 +2318,10 @@ html[data-skin=ledger]{--wall:#d39a6a}
   const a=cl[0], z=c.price??cl[cl.length-1], mv=a?(z/a-1)*100:null;
   const ev=(SPKEV[sym]||[]).slice(-8);
   const detail=[['Buy line (20-day high)',f(c.buy_line)+' · '+pc(c.to_buy_pct)+' away'],['Sell line (10-day low)',f(c.sell_line)+(c.to_sell_pct!=null?' · '+pc(c.to_sell_pct)+' away':'')]]
-   .concat(bt.total_pct!=null?[['Backtest',pc(bt.total_pct)+' vs holding '+pc(bt.hold_total_pct)+', worst drop '+pc(bt.max_dd_pct)]]:[])
+   .concat(bt.total_pct!=null?[['Backtest'+(bt.n?' · '+bt.n+' trades':'')+(bt.pf!=null?' · PF '+Number(bt.pf).toFixed(2):''),pc(bt.total_pct)+' vs holding '+pc(bt.hold_total_pct)+', worst drop '+pc(bt.max_dd_pct)+' · since '+(sym==='SOL'?'2020':'2018')]]:[])
    .concat([['Crypto paper account',pc(S.account_pct||0)+' · '+(S.n||0)+' trade'+(S.n===1?'':'s')]])
    .concat(u?[['Rule checked',u.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})]]:[])
-   .concat(CLIVE_AT?[['Live price',CLIVE_AT.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})+' (Coinbase)']]:[]);
+   .concat(CLIVE_AT?[['Live price',CLIVE_AT.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})+' ET (Coinbase)']]:[]);
   return '<div class="panel chartp cview">'
    +'<div class="stockhead"><span class="sym cn">'+coinName(sym)+'</span><span class="num pxbig">'+f(c.price)+'</span><span class="asofbig '+((c.chg24h_pct||0)>0?'pos':(c.chg24h_pct||0)<0?'neg':'')+'">'+pc(c.chg24h_pct)+' today</span><span class="tagwide" style="color:var(--dim);border-color:var(--line-2)">Swing</span></div>'
    +'<div class="act t-'+ST.tone+'"><div class="st-top"><span class="st-ic">'+(ICON[ST.icon]||'')+'</span><span class="st-k">'+sym+' · '+esc(ST.kind)+'</span><span class="st-meta">'+esc(ST.meta||'')+'</span></div>'
