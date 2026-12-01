@@ -39,48 +39,48 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T07:00:15-05:00",
-  "lean": "quiet",
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "asof": "2026-12-01T09:20:30-05:00",
+  "lean": "bearish",
+  "label": "Lean down",
+  "strategy": "Calls and puts both stay open. Oil is up 2.5% and the 10-year is up 8.3 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil is up 2.5% and the 10-year is up 8.3 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 2.5% and the 10-year is up 8.3 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.36,
+   "price": 20.87,
    "prev": 21.93,
-   "chg_pct": -7.2,
-   "move": "Down 7.2% from yesterday's close of 21.9.",
-   "why": "Down 7.2% from yesterday's close of 21.9.",
+   "chg_pct": -4.8,
+   "move": "Down 4.8% from yesterday's close of 21.9.",
+   "why": "Down 4.8% from yesterday's close of 21.9.",
    "headline": null,
-   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.51,
+   "price": 85.86,
    "prev": 83.76,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 83.76.",
+   "chg_pct": 2.5,
+   "move": "Up 2.5% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Down 0.3% from yesterday's close of 83.76. MT Newswires: Commerzbank Says Treasuries Weaken After Rally as Oil Prices Rebound, US Equity Futures Flat",
+   "why": "Up 2.5% from yesterday's close of 83.76. InvestorsHub: Chord Energy Expects Fourth-Quarter Oil Production Near Lower End of Guidance Following Organic Chloride Testing",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Commerzbank Says Treasuries Weaken After Rally as Oil Prices Rebound, US Equity Futures Flat"
+    "source": "InvestorsHub",
+    "title": "Chord Energy Expects Fourth-Quarter Oil Production Near Lower End of Guidance Following Organic Chloride Testing"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "Oil up and yields up is my lean toward puts. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.923,
-   "chg_bps": -1.3,
-   "move": "10-year is 4.92%, down 1.3 bp."
+   "price": 5.006,
+   "chg_bps": 8.3,
+   "move": "10-year is 5.01%, up 8.3 bp."
   }
  },
  "curve": [
@@ -255,18 +255,17 @@
    ]
   }
  ],
- "session": false,
- "next_check": null,
+ "session": true,
+ "next_check": "9:25 AM",
  "mode": "paper",
- "updated": "2026-12-01T07:00:15-05:00",
+ "updated": "2026-12-01T09:20:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
-   "Paper",
-   "New day"
+   "Paper"
   ],
   "headline": "No trades yet. The box forms 9:30\u20139:45.",
-  "sub": "Levels and targets are on the Plan tab. Buy alerts can start at 9:45."
+  "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
   "SPY",
@@ -277,12 +276,73 @@
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Call wall",
+     745.0,
+     false
+    ],
+    [
+     "Pre-market high",
+     738.21,
+     false
+    ],
+    [
+     "Prior-day high",
+     735.74,
+     false
+    ],
+    [
+     "R1 pivot",
+     735.63,
+     true
+    ],
+    [
+     "Busiest strike",
+     735.0,
+     false
+    ],
+    [
+     "Magnet",
+     734.0,
+     false
+    ],
+    [
+     "Pre-market low",
+     732.7,
+     false
+    ],
+    [
+     "Put wall",
+     730.0,
+     false
+    ],
+    [
+     "Prior-day low",
+     728.83,
+     false
+    ],
+    [
+     "S1 pivot",
+     728.72,
+     true
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.29%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "32%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "4 trades",
@@ -294,9 +354,9 @@
      "would have averaged -29%"
     ],
     [
-     "Backtest, 59 days",
-     "mixed",
-     "54 trades \u00b7 profit factor 1.23 on the stock \u00b7 options est. -10%/trade"
+     "Backtest",
+     "failed",
+     "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
    "late": null,
@@ -307,21 +367,99 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-01",
+    "price": 734.95,
+    "at": "2026-12-01T09:20:29-05:00",
+    "call_wall": {
+     "strike": 745.0,
+     "oi": 10793
+    },
+    "put_wall": {
+     "strike": 730.0,
+     "oi": 6373
+    },
+    "magnet": {
+     "strike": 734.0,
+     "oi": 13026,
+     "share": 7
+    },
+    "busiest": {
+     "strike": 735.0,
+     "vol": 6656
+    }
    }
   },
   "QQQ": {
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Pre-market high",
+     666.24,
+     false
+    ],
+    [
+     "Call wall",
+     665.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     662.0633333333334,
+     true
+    ],
+    [
+     "Prior-day high",
+     661.76,
+     false
+    ],
+    [
+     "Busiest strike",
+     660.0,
+     false
+    ],
+    [
+     "Pre-market low",
+     657.06,
+     false
+    ],
+    [
+     "S1 pivot",
+     653.6933333333334,
+     true
+    ],
+    [
+     "Prior-day low",
+     653.39,
+     false
+    ],
+    [
+     "Put wall",
+     650.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.62%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "48%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "4 trades",
@@ -333,9 +471,9 @@
      "would have averaged -32%"
     ],
     [
-     "Backtest, 59 days",
-     "mixed",
-     "50 trades \u00b7 profit factor 1.82 on the stock \u00b7 options est. -9%/trade"
+     "Backtest",
+     "failed",
+     "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
    "late": null,
@@ -346,9 +484,31 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-01",
+    "price": 660.88,
+    "at": "2026-12-01T09:20:30-05:00",
+    "call_wall": {
+     "strike": 665.0,
+     "oi": 8947
+    },
+    "put_wall": {
+     "strike": 650.0,
+     "oi": 8143
+    },
+    "magnet": {
+     "strike": 665.0,
+     "oi": 9515,
+     "share": 7
+    },
+    "busiest": {
+     "strike": 660.0,
+     "vol": 2878
+    }
    }
   }
  },
