@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-01T10:50:28-05:00",
+  "asof": "2026-12-01T10:55:27-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 3.2% and the 10-year is up 12 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.1% and the 10-year is up 12 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 3.2% and the 10-year is up 12 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 3.2% and the 10-year is up 12 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 3.1% and the 10-year is up 12 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 3.1% and the 10-year is up 12 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.21,
+   "price": 19.93,
    "prev": 21.93,
-   "chg_pct": -7.8,
-   "move": "Down 7.8% from yesterday's close of 21.9.",
-   "why": "Down 7.8% from yesterday's close of 21.9. 24/7 Wall St.: Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street\u2019s Fear Gauge",
+   "chg_pct": -9.1,
+   "move": "Down 9.1% from yesterday's close of 21.9.",
+   "why": "Down 9.1% from yesterday's close of 21.9. 24/7 Wall St.: Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street\u2019s Fear Gauge",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "Cboe Volatility Index (VIX) Drops 34% in a Week, but 4 Major Catalysts Could Reignite Wall Street\u2019s Fear Gauge"
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 86.47,
+   "price": 86.39,
    "prev": 83.76,
-   "chg_pct": 3.2,
-   "move": "Up 3.2% from yesterday's close of 83.76.",
+   "chg_pct": 3.1,
+   "move": "Up 3.1% from yesterday's close of 83.76.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 3.2% from yesterday's close of 83.76. Associated Press: BC-Crude Oil Futures",
+   "why": "Up 3.1% from yesterday's close of 83.76. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "10:55 AM",
+ "next_check": "11:00 AM",
  "mode": "paper",
- "updated": "2026-12-01T10:50:27-05:00",
+ "updated": "2026-12-01T10:55:27-05:00",
  "date": "Tue \u00b7 Dec 1",
  "day": {
   "pills": [
@@ -325,7 +325,8 @@
      "10:30",
      "10:35",
      "10:40",
-     "10:45"
+     "10:45",
+     "10:50"
     ],
     "closes": [
      735.21,
@@ -343,7 +344,8 @@
      736.48,
      737.34,
      738.05,
-     738.07
+     738.07,
+     738.04
     ],
     "box": {
      "hi": 736.62,
@@ -479,11 +481,11 @@
      },
      {
       "t": "10:35",
-      "o": 736.48,
+      "o": 736.47,
       "h": 737.7,
       "l": 736.24,
       "c": 737.34,
-      "v": 176944.0
+      "v": 334706.0
      },
      {
       "t": "10:40",
@@ -500,6 +502,14 @@
       "l": 737.44,
       "c": 738.07,
       "v": 187656.950965
+     },
+     {
+      "t": "10:50",
+      "o": 738.07,
+      "h": 738.17,
+      "l": 737.44,
+      "c": 738.04,
+      "v": 104215.584
      }
     ],
     "opens": [
@@ -516,9 +526,10 @@
      734.74,
      734.77,
      735.34,
-     736.48,
+     736.47,
      737.38,
-     738.06
+     738.06,
+     738.07
     ],
     "highs": [
      736.62,
@@ -536,7 +547,8 @@
      737.19,
      737.7,
      738.2,
-     738.5
+     738.5,
+     738.17
     ],
     "lows": [
      735.0,
@@ -554,6 +566,7 @@
      735.16,
      736.24,
      736.95,
+     737.44,
      737.44
     ],
     "volumes": [
@@ -570,9 +583,10 @@
      499002.27031,
      364903.605973,
      475442.0353,
-     176944.0,
+     334706.0,
      161852.001359,
-     187656.950965
+     187656.950965,
+     104215.584
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -607,9 +621,10 @@
      735.9727,
      735.9357,
      735.9575,
-     735.9839,
-     736.0203,
-     736.067
+     736.0064,
+     736.0416,
+     736.0869,
+     736.1096
     ]
    },
    "levels": [
@@ -847,7 +862,8 @@
      "10:30",
      "10:35",
      "10:40",
-     "10:45"
+     "10:45",
+     "10:50"
     ],
     "closes": [
      660.43,
@@ -865,7 +881,8 @@
      663.47,
      664.49,
      665.55,
-     665.72
+     665.72,
+     665.69
     ],
     "box": {
      "hi": 662.51,
@@ -1010,7 +1027,7 @@
       "h": 664.93,
       "l": 663.24,
       "c": 664.49,
-      "v": 226715.103898
+      "v": 347649.103898
      },
      {
       "t": "10:40",
@@ -1027,6 +1044,14 @@
       "l": 664.91,
       "c": 665.72,
       "v": 300896.0
+     },
+     {
+      "t": "10:50",
+      "o": 665.69,
+      "h": 665.89,
+      "l": 665.0,
+      "c": 665.69,
+      "v": 147323.496911
      }
     ],
     "opens": [
@@ -1045,7 +1070,8 @@
      661.93,
      663.48,
      664.62,
-     665.58
+     665.58,
+     665.69
     ],
     "highs": [
      662.51,
@@ -1063,7 +1089,8 @@
      664.46,
      664.93,
      665.68,
-     665.9
+     665.9,
+     665.89
     ],
     "lows": [
      660.23,
@@ -1081,7 +1108,8 @@
      661.66,
      663.24,
      664.04,
-     664.91
+     664.91,
+     665.0
     ],
     "volumes": [
      1230843.336075,
@@ -1097,9 +1125,10 @@
      484844.0,
      451732.0,
      558592.921802,
-     226715.103898,
+     347649.103898,
      294841.0,
-     300896.0
+     300896.0,
+     147323.496911
     ],
     "option": {
      "contract": "QQQ 665 call",
@@ -1139,9 +1168,10 @@
      662.5293,
      662.4954,
      662.5386,
-     662.5796,
-     662.6567,
-     662.7435
+     662.6007,
+     662.6762,
+     662.7614,
+     662.8014
     ]
    },
    "levels": [
