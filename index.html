@@ -1020,11 +1020,11 @@ html[data-skin=ledger]{--wall:#d39a6a}
   if(n.includes('prior'))return n.includes('low')?'pdl':'pdh';
   if(n.includes('pre-market')||n.includes('premarket')||/^pm\b/.test(n))return n.includes('low')?'pml':'pmh';
   if(n.includes('range'))return 'box';
-  if(n.includes('wall')||n.includes('magnet')||n.includes('busiest'))return 'wall';
+  if(n.includes('wall')||n.includes('magnet')||n.includes('busiest')||/^most (calls|puts|open)/.test(n))return 'wall';
   return 'pivot';
  }
  function displayLevel(name){const n=String(name).trim();if(/^p$/i.test(n))return 'P pivot';if(/^[rs]\d$/i.test(n))return n.toUpperCase();return n}
- function shortName(name){return String(name).replace(/Busiest strike/i,'Busiest').replace(/Call wall/i,'C wall').replace(/Put wall/i,'P wall').replace(/Pre-market high/ig,'PMH').replace(/Pre-market low/ig,'PML').replace(/Prior-day high/ig,'PDH').replace(/Prior-day low/ig,'PDL').replace(/\s*pivot/ig,'')}
+ function shortName(name){return String(name).replace(/Busiest strike/i,'Busiest').replace(/Call wall/i,'C wall').replace(/Put wall/i,'P wall').replace(/Most calls/i,'Max C').replace(/Most puts/i,'Max P').replace(/Most open/i,'Max OI').replace(/Pre-market high/ig,'PMH').replace(/Pre-market low/ig,'PML').replace(/Prior-day high/ig,'PDH').replace(/Prior-day low/ig,'PDL').replace(/\s*pivot/ig,'')}
  function collectLevels(stock){
   const c=stock.chart||{}, out=[], seen=new Set();
   function add(name, price){
@@ -1503,7 +1503,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
    '<span><i class="sw stop"></i>Stop</span>',
    levs.some(l=>l.kind==='pdh'||l.kind==='pdl')?'<span><i class="sw pd"></i>Prior day</span>':'',
    levs.some(l=>l.kind==='pmh'||l.kind==='pml')?'<span><i class="sw pm"></i>Pre-market</span>':'',
-   levs.some(l=>l.kind==='wall')?'<span><i class="sw wall"></i>Options walls</span>':'',
+   levs.some(l=>l.kind==='wall')?'<span><i class="sw wall"></i>Most open interest</span>':'',
    '<span class="pos">▲ Buy</span><span class="neg">▼ Sell</span>',
    extras.some(e=>e._k==='skip')?'<span>◯ skipped</span>':'',
    extras.some(e=>e._k==='b')?'<span>△ strategy B</span>':''
@@ -1785,6 +1785,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   const broke=o.dir===1||o.dir===-1;
   box.innerHTML='<div class="oh"><b>Odds check</b><span>'+(broke?'at the '+esc(o.at)+' break':'as of the '+esc(o.at)+' close · updates each candle until a break')+'</span></div>'+
    '<div class="os">'+(broke?side(o.dir>0?'up':'down',o.dir>0?'It broke up · calls':'It broke down · puts'):side('up','If it breaks up · calls')+side('down','If it breaks down · puts'))+'</div>'+
+   (o.gex_sign?'<p class="of" style="margin-bottom:6px"><b>SPX gamma ('+esc(o.gex_date?shortDate(o.gex_date):'last close')+'): '+esc(o.gex_sign)+'.</b> '+(o.gex_sign==='negative'?'Dealers\u2019 hedging tends to push moves further. Past breaks after a negative day ran further more often, in both directions. Mostly a high-VIX effect, and only 23 recent cases.':'The usual state: dealers\u2019 hedging tends to calm moves.')+' Context only, not one of the five signs.</p>':'')+
    '<p class="of">Info for your decision, not a signal to buy. The percent is how often the <b>stock</b> moved 0.3% or more the break\u2019s way by 3:30. It is not how often the option made money: a same-day option can still lose on a 0.3% move. Five signs picked on 2018–2022, then checked once on '+R.n+' breakouts from 2023–2025, which is where these percentages come from. The bot does not use them yet.</p>';
   box.hidden=false;
  }
@@ -2399,9 +2400,10 @@ html[data-skin=ledger]{--wall:#d39a6a}
    ['Gap','How far the price opens above or below yesterday’s close. Big gaps make wide, fast boxes.',['gap','pre-mkt']],
    ['VWAP','Volume-weighted average price: the average price paid today, weighted by volume. Price far above or below it tends to snap back.',['vwap']]]],
   ['Options walls',[
-   ['Call wall (C wall)','The strike above the price with the most call options open. Dealers hedging those calls often make it act like a ceiling.',['call wall','c wall']],
-   ['Put wall (P wall)','The strike below the price with the most put options open. It often acts like a floor.',['put wall','p wall']],
-   ['Magnet','The strike with the most options open overall. Price often drifts toward it or stalls there, especially late in the day.',['magnet']],
+   ['Most calls (Max C)','The strike above the price with the most call options open, as of yesterday\u2019s close. Older days call it the call wall. It is open interest, not measured dealer gamma, and in tests these strikes held no better than any other level the same distance away. Context only.',['most calls','max c','call wall','c wall']],
+   ['Most puts (Max P)','The strike below the price with the most put options open, as of yesterday\u2019s close. Older days call it the put wall. Same caveat: context, not a floor you can count on.',['most puts','max p','put wall','p wall']],
+   ['SPX gamma','How dealers who sold S&P options are positioned, from SqueezeMetrics\u2019 free daily number. Positive (most days): their hedging tends to calm moves. Negative: their hedging can push moves further. Shown on the Plan and in the Odds check as context only. In our test it mattered mostly because negative days are high-VIX days.',['spx gamma','gamma','gex']],
+   ['Most open (Max OI)','The strike with the most options open overall (older days call it the magnet). The idea that price gets pulled there is popular, but it did not hold up in tests.',['most open','max oi','magnet']],
    ['Busiest strike','The strike with the most contracts traded so far today: where the action is right now.',['busiest','busiest strike']],
    ['Open interest (OI)','How many option contracts are still open at a strike. More open interest means more hedging around that price.',['open interest','oi']]]],
   ['Market mood',[
