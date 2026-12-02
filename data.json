@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-02T15:35:31-05:00",
+  "asof": "2026-12-02T15:40:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.32,
+   "price": 18.35,
    "prev": 19.25,
-   "chg_pct": -4.8,
-   "move": "Down 4.8% from yesterday's close of 19.2.",
-   "why": "Down 4.8% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -4.7,
+   "move": "Down 4.7% from yesterday's close of 19.2.",
+   "why": "Down 4.7% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,15 +67,15 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 87.05,
+   "price": 86.96,
    "prev": 86.68,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 86.68.",
+   "chg_pct": 0.3,
+   "move": "Up 0.3% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 0.4% from yesterday's close of 86.68. Associated Press: BC-OILS",
+   "why": "Up 0.3% from yesterday's close of 86.68. Reuters: Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
    "headline": {
-    "source": "Associated Press",
-    "title": "BC-OILS"
+    "source": "Reuters",
+    "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -302,9 +302,9 @@
   }
  ],
  "session": true,
- "next_check": "3:40 PM",
+ "next_check": "3:45 PM",
  "mode": "paper",
- "updated": "2026-12-02T15:35:28-05:00",
+ "updated": "2026-12-02T15:40:29-05:00",
  "date": "Wed \u00b7 Dec 2",
  "day": {
   "pills": [
@@ -399,7 +399,8 @@
      "15:15",
      "15:20",
      "15:25",
-     "15:30"
+     "15:30",
+     "15:35"
     ],
     "closes": [
      738.21,
@@ -474,7 +475,8 @@
      740.63,
      740.65,
      740.41,
-     740.14
+     740.14,
+     740.05
     ],
     "box": {
      "hi": 739.26,
@@ -1070,7 +1072,7 @@
       "h": 740.74,
       "l": 740.4,
       "c": 740.65,
-      "v": 141452.0
+      "v": 236408.0
      },
      {
       "t": "15:25",
@@ -1087,6 +1089,14 @@
       "l": 740.05,
       "c": 740.14,
       "v": 133970.859154
+     },
+     {
+      "t": "15:35",
+      "o": 740.13,
+      "h": 740.32,
+      "l": 739.9,
+      "c": 740.05,
+      "v": 133601.0
      }
     ],
     "opens": [
@@ -1162,7 +1172,8 @@
      740.63,
      740.64,
      740.65,
-     740.42
+     740.42,
+     740.13
     ],
     "highs": [
      739.26,
@@ -1237,7 +1248,8 @@
      740.8,
      740.74,
      740.7,
-     740.53
+     740.53,
+     740.32
     ],
     "lows": [
      737.91,
@@ -1312,7 +1324,8 @@
      740.49,
      740.4,
      740.36,
-     740.05
+     740.05,
+     739.9
     ],
     "volumes": [
      696821.151473,
@@ -1385,9 +1398,10 @@
      178495.105049,
      253757.506,
      269091.0,
-     141452.0,
+     236408.0,
      108115.0,
-     133970.859154
+     133970.859154,
+     133601.0
     ],
     "option": {
      "contract": "SPY 740 call",
@@ -1479,9 +1493,10 @@
      739.2715,
      739.2934,
      739.3152,
-     739.326,
-     739.3335,
-     739.3407
+     739.3332,
+     739.3406,
+     739.3476,
+     739.3534
     ]
    },
    "levels": [
@@ -1773,7 +1788,8 @@
      "15:15",
      "15:20",
      "15:25",
-     "15:30"
+     "15:30",
+     "15:35"
     ],
     "closes": [
      665.71,
@@ -1848,7 +1864,8 @@
      668.71,
      668.84,
      668.74,
-     668.23
+     668.23,
+     668.16
     ],
     "box": {
      "hi": 667.3,
@@ -2435,11 +2452,11 @@
      },
      {
       "t": "15:20",
-      "o": 668.73,
+      "o": 668.72,
       "h": 668.92,
-      "l": 668.52,
+      "l": 668.51,
       "c": 668.84,
-      "v": 106342.0
+      "v": 185494.0
      },
      {
       "t": "15:25",
@@ -2456,6 +2473,14 @@
       "l": 668.11,
       "c": 668.23,
       "v": 155166.0
+     },
+     {
+      "t": "15:35",
+      "o": 668.22,
+      "h": 668.44,
+      "l": 667.87,
+      "c": 668.16,
+      "v": 179524.456141
      }
     ],
     "opens": [
@@ -2529,9 +2554,10 @@
      668.95,
      669.12,
      668.94,
-     668.73,
+     668.72,
      668.84,
-     668.74
+     668.74,
+     668.22
     ],
     "highs": [
      667.3,
@@ -2606,7 +2632,8 @@
      668.98,
      668.92,
      669.08,
-     668.98
+     668.98,
+     668.44
     ],
     "lows": [
      665.4,
@@ -2679,9 +2706,10 @@
      668.73,
      668.89,
      668.63,
-     668.52,
+     668.51,
      668.61,
-     668.11
+     668.11,
+     667.87
     ],
     "volumes": [
      944581.83679,
@@ -2754,9 +2782,10 @@
      166844.0,
      213343.461192,
      159496.0,
-     106342.0,
+     185494.0,
      75241.0,
-     155166.0
+     155166.0,
+     179524.456141
     ],
     "shadows": [
      {
@@ -2845,9 +2874,10 @@
      666.2438,
      666.2733,
      666.2929,
-     666.3057,
-     666.3149,
-     666.3308
+     666.3151,
+     666.3242,
+     666.34,
+     666.3556
     ]
    },
    "levels": [
