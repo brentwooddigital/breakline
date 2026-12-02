@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-02T11:10:28-05:00",
+  "asof": "2026-12-02T11:15:28-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.03,
+   "price": 18.87,
    "prev": 19.25,
-   "chg_pct": -1.1,
-   "move": "Down 1.1% from yesterday's close of 19.2.",
-   "why": "Down 1.1% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -2.0,
+   "move": "Down 2.0% from yesterday's close of 19.2.",
+   "why": "Down 2.0% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 87.13,
+   "price": 87.36,
    "prev": 86.68,
-   "chg_pct": 0.5,
-   "move": "Up 0.5% from yesterday's close of 86.68.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 0.5% from yesterday's close of 86.68. Simply Wall St.: Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?",
+   "why": "Up 0.8% from yesterday's close of 86.68. Simply Wall St.: Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?",
    "headline": {
     "source": "Simply Wall St.",
     "title": "Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.064,
-   "chg_bps": 1.0,
-   "move": "10-year is 5.06%, up 1.0 bp."
+   "price": 5.068,
+   "chg_bps": 1.4,
+   "move": "10-year is 5.07%, up 1.4 bp."
   }
  },
  "curve": [
@@ -302,9 +302,9 @@
   }
  ],
  "session": true,
- "next_check": "11:15 AM",
+ "next_check": "11:20 AM",
  "mode": "paper",
- "updated": "2026-12-02T11:10:27-05:00",
+ "updated": "2026-12-02T11:15:28-05:00",
  "date": "Wed \u00b7 Dec 2",
  "day": {
   "pills": [
@@ -346,7 +346,8 @@
      "10:50",
      "10:55",
      "11:00",
-     "11:05"
+     "11:05",
+     "11:10"
     ],
     "closes": [
      738.21,
@@ -366,9 +367,10 @@
      737.94,
      738.35,
      737.98,
-     738.76,
+     738.78,
      739.09,
-     739.46
+     739.46,
+     739.79
     ],
     "box": {
      "hi": 739.26,
@@ -539,8 +541,8 @@
       "o": 737.99,
       "h": 739.0,
       "l": 737.91,
-      "c": 738.76,
-      "v": 106446.0
+      "c": 738.78,
+      "v": 207659.0
      },
      {
       "t": "11:00",
@@ -557,6 +559,14 @@
       "l": 738.74,
       "c": 739.46,
       "v": 102816.072977
+     },
+     {
+      "t": "11:10",
+      "o": 739.46,
+      "h": 740.2,
+      "l": 739.4,
+      "c": 739.79,
+      "v": 515596.052406
      }
     ],
     "opens": [
@@ -579,7 +589,8 @@
      738.36,
      737.99,
      738.71,
-     739.12
+     739.12,
+     739.46
     ],
     "highs": [
      739.26,
@@ -601,7 +612,8 @@
      738.58,
      739.0,
      739.64,
-     739.48
+     739.48,
+     740.2
     ],
     "lows": [
      737.91,
@@ -623,7 +635,8 @@
      737.96,
      737.91,
      738.35,
-     738.74
+     738.74,
+     739.4
     ],
     "volumes": [
      696821.151473,
@@ -643,9 +656,10 @@
      244819.0,
      239389.0,
      183216.0,
-     106446.0,
+     207659.0,
      250132.628864,
-     102816.072977
+     102816.072977,
+     515596.052406
     ],
     "option": {
      "contract": "SPY 740 call",
@@ -684,9 +698,10 @@
      738.6847,
      738.6682,
      738.6546,
-     738.6531,
-     738.6664,
-     738.6745
+     738.6518,
+     738.665,
+     738.673,
+     738.748
     ]
    },
    "levels": [
@@ -925,7 +940,8 @@
      "10:50",
      "10:55",
      "11:00",
-     "11:05"
+     "11:05",
+     "11:10"
     ],
     "closes": [
      665.71,
@@ -947,7 +963,8 @@
      664.25,
      665.49,
      665.44,
-     665.84
+     665.84,
+     666.5
     ],
     "box": {
      "hi": 667.3,
@@ -1111,10 +1128,10 @@
      {
       "t": "10:55",
       "o": 664.26,
-      "h": 665.9,
+      "h": 665.92,
       "l": 664.26,
       "c": 665.49,
-      "v": 246893.214032
+      "v": 399321.214032
      },
      {
       "t": "11:00",
@@ -1131,6 +1148,14 @@
       "l": 665.03,
       "c": 665.84,
       "v": 105562.0
+     },
+     {
+      "t": "11:10",
+      "o": 665.79,
+      "h": 667.07,
+      "l": 665.79,
+      "c": 666.5,
+      "v": 217562.007329
      }
     ],
     "opens": [
@@ -1153,7 +1178,8 @@
      664.6,
      664.26,
      665.44,
-     665.49
+     665.49,
+     665.79
     ],
     "highs": [
      667.3,
@@ -1173,9 +1199,10 @@
      664.39,
      664.67,
      664.91,
-     665.9,
+     665.92,
      666.11,
-     666.04
+     666.04,
+     667.07
     ],
     "lows": [
      665.4,
@@ -1197,7 +1224,8 @@
      663.93,
      664.26,
      664.97,
-     665.03
+     665.03,
+     665.79
     ],
     "volumes": [
      944581.83679,
@@ -1217,9 +1245,10 @@
      337073.0,
      512317.470254,
      255463.0,
-     246893.214032,
+     399321.214032,
      188255.145029,
-     105562.0
+     105562.0,
+     217562.007329
     ],
     "shadows": [
      {
@@ -1255,9 +1284,10 @@
      665.4767,
      665.4113,
      665.3838,
-     665.3797,
-     665.382,
-     665.3846
+     665.3775,
+     665.3799,
+     665.3824,
+     665.4043
     ]
    },
    "levels": [
