@@ -39,10 +39,10 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-02T10:05:28-05:00",
+  "asof": "2026-12-02T10:10:28-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.3% and the 10-year is up 2.2 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 1.2% and the 10-year is up 2.6 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -54,11 +54,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.0,
+   "price": 18.98,
    "prev": 19.25,
-   "chg_pct": -1.3,
-   "move": "Down 1.3% from yesterday's close of 19.2.",
-   "why": "Down 1.3% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -1.4,
+   "move": "Down 1.4% from yesterday's close of 19.2.",
+   "why": "Down 1.4% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,23 +67,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 87.81,
+   "price": 87.7,
    "prev": 86.68,
-   "chg_pct": 1.3,
-   "move": "Up 1.3% from yesterday's close of 86.68.",
+   "chg_pct": 1.2,
+   "move": "Up 1.2% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 1.3% from yesterday's close of 86.68. MT Newswires: Canada Commodities: Crude Oi Extends Gains as Tankers Struck in Strait of Hormuz",
+   "why": "Up 1.2% from yesterday's close of 86.68. Associated Press: BC-Crude Oil Futures",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Canada Commodities: Crude Oi Extends Gains as Tankers Struck in Strait of Hormuz"
+    "source": "Associated Press",
+    "title": "BC-Crude Oil Futures"
    },
    "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.076,
-   "chg_bps": 2.2,
-   "move": "10-year is 5.08%, up 2.2 bp."
+   "price": 5.08,
+   "chg_bps": 2.6,
+   "move": "10-year is 5.08%, up 2.6 bp."
   }
  },
  "curve": [
@@ -302,9 +302,9 @@
   }
  ],
  "session": true,
- "next_check": "10:10 AM",
+ "next_check": "10:15 AM",
  "mode": "paper",
- "updated": "2026-12-02T10:05:27-05:00",
+ "updated": "2026-12-02T10:10:28-05:00",
  "date": "Wed \u00b7 Dec 2",
  "day": {
   "pills": [
@@ -333,7 +333,8 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      738.21,
@@ -342,7 +343,8 @@
      740.31,
      740.58,
      739.91,
-     740.12
+     740.12,
+     739.48
     ],
     "box": {
      "hi": 739.26,
@@ -410,7 +412,7 @@
       "h": 740.87,
       "l": 740.07,
       "c": 740.58,
-      "v": 284865.425035
+      "v": 479157.425035
      },
      {
       "t": "9:55",
@@ -427,6 +429,14 @@
       "l": 739.49,
       "c": 740.12,
       "v": 215207.625959
+     },
+     {
+      "t": "10:05",
+      "o": 740.14,
+      "h": 740.49,
+      "l": 739.37,
+      "c": 739.48,
+      "v": 112030.979144
      }
     ],
     "opens": [
@@ -436,7 +446,8 @@
      738.37,
      740.31,
      740.6,
-     739.91
+     739.91,
+     740.14
     ],
     "highs": [
      739.26,
@@ -445,7 +456,8 @@
      740.46,
      740.87,
      741.32,
-     740.44
+     740.44,
+     740.49
     ],
     "lows": [
      737.91,
@@ -454,16 +466,18 @@
      738.24,
      740.07,
      739.8,
-     739.49
+     739.49,
+     739.37
     ],
     "volumes": [
      696821.151473,
      538993.754426,
      441161.380748,
      538342.262319,
-     284865.425035,
+     479157.425035,
      245781.0,
-     215207.625959
+     215207.625959,
+     112030.979144
     ],
     "option": {
      "contract": "SPY 740 call",
@@ -489,9 +503,10 @@
      737.9933,
      737.9653,
      738.3795,
-     738.6219,
-     738.776,
-     738.8661
+     738.7578,
+     738.8903,
+     738.9672,
+     738.995
     ]
    },
    "levels": [
@@ -717,7 +732,8 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      665.71,
@@ -726,7 +742,8 @@
      668.28,
      668.53,
      666.74,
-     667.06
+     667.06,
+     666.2
     ],
     "box": {
      "hi": 667.3,
@@ -785,11 +802,11 @@
      },
      {
       "t": "9:50",
-      "o": 668.25,
+      "o": 668.26,
       "h": 669.39,
       "l": 668.1,
       "c": 668.53,
-      "v": 481718.438528
+      "v": 779885.438528
      },
      {
       "t": "9:55",
@@ -806,6 +823,14 @@
       "l": 665.8,
       "c": 667.06,
       "v": 311320.018754
+     },
+     {
+      "t": "10:05",
+      "o": 667.08,
+      "h": 667.42,
+      "l": 665.9,
+      "c": 666.2,
+      "v": 241204.475
      }
     ],
     "opens": [
@@ -813,9 +838,10 @@
      665.71,
      663.74,
      665.03,
-     668.25,
+     668.26,
      668.48,
-     666.74
+     666.74,
+     667.08
     ],
     "highs": [
      667.3,
@@ -824,6 +850,7 @@
      668.43,
      669.39,
      669.61,
+     667.42,
      667.42
     ],
     "lows": [
@@ -833,16 +860,18 @@
      664.59,
      668.1,
      666.66,
-     665.8
+     665.8,
+     665.9
     ],
     "volumes": [
      944581.83679,
      718172.281691,
      805925.681884,
      763968.195627,
-     481718.438528,
+     779885.438528,
      398700.948773,
-     311320.018754
+     311320.018754,
+     241204.475
     ],
     "shadows": [
      {
@@ -865,9 +894,10 @@
      665.3779,
      665.0902,
      665.5652,
-     665.9683,
-     666.1333,
-     666.1774
+     666.1693,
+     666.3049,
+     666.3349,
+     666.3433
     ]
    },
    "levels": [
