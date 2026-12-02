@@ -39,10 +39,10 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-02T10:00:29-05:00",
+  "asof": "2026-12-02T10:05:28-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.3% and the 10-year is up 2.4 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 1.3% and the 10-year is up 2.2 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -54,11 +54,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.38,
+   "price": 19.0,
    "prev": 19.25,
-   "chg_pct": 0.7,
-   "move": "Up 0.7% from yesterday's close of 19.2.",
-   "why": "Up 0.7% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -1.3,
+   "move": "Down 1.3% from yesterday's close of 19.2.",
+   "why": "Down 1.3% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,23 +67,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 87.77,
+   "price": 87.81,
    "prev": 86.68,
    "chg_pct": 1.3,
    "move": "Up 1.3% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 1.3% from yesterday's close of 86.68. Reuters: Oil extends rally as attacks on Gulf shipping mount",
+   "why": "Up 1.3% from yesterday's close of 86.68. MT Newswires: Canada Commodities: Crude Oi Extends Gains as Tankers Struck in Strait of Hormuz",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil extends rally as attacks on Gulf shipping mount"
+    "source": "MT Newswires",
+    "title": "Canada Commodities: Crude Oi Extends Gains as Tankers Struck in Strait of Hormuz"
    },
    "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.078,
-   "chg_bps": 2.4,
-   "move": "10-year is 5.08%, up 2.4 bp."
+   "price": 5.076,
+   "chg_bps": 2.2,
+   "move": "10-year is 5.08%, up 2.2 bp."
   }
  },
  "curve": [
@@ -302,9 +302,9 @@
   }
  ],
  "session": true,
- "next_check": "10:05 AM",
+ "next_check": "10:10 AM",
  "mode": "paper",
- "updated": "2026-12-02T10:00:28-05:00",
+ "updated": "2026-12-02T10:05:27-05:00",
  "date": "Wed \u00b7 Dec 2",
  "day": {
   "pills": [
@@ -332,7 +332,8 @@
      "9:40",
      "9:45",
      "9:50",
-     "9:55"
+     "9:55",
+     "10:00"
     ],
     "closes": [
      738.21,
@@ -340,7 +341,8 @@
      738.41,
      740.31,
      740.58,
-     739.91
+     739.91,
+     740.12
     ],
     "box": {
      "hi": 739.26,
@@ -396,11 +398,11 @@
      },
      {
       "t": "9:45",
-      "o": 738.38,
+      "o": 738.37,
       "h": 740.46,
-      "l": 738.25,
+      "l": 738.24,
       "c": 740.31,
-      "v": 298007.262319
+      "v": 538342.262319
      },
      {
       "t": "9:50",
@@ -417,15 +419,24 @@
       "l": 739.8,
       "c": 739.91,
       "v": 245781.0
+     },
+     {
+      "t": "10:00",
+      "o": 739.91,
+      "h": 740.44,
+      "l": 739.49,
+      "c": 740.12,
+      "v": 215207.625959
      }
     ],
     "opens": [
      737.95,
      738.17,
      737.08,
-     738.38,
+     738.37,
      740.31,
-     740.6
+     740.6,
+     739.91
     ],
     "highs": [
      739.26,
@@ -433,23 +444,26 @@
      738.5,
      740.46,
      740.87,
-     741.32
+     741.32,
+     740.44
     ],
     "lows": [
      737.91,
      736.9,
      736.75,
-     738.25,
+     738.24,
      740.07,
-     739.8
+     739.8,
+     739.49
     ],
     "volumes": [
      696821.151473,
      538993.754426,
      441161.380748,
-     298007.262319,
+     538342.262319,
      284865.425035,
-     245781.0
+     245781.0,
+     215207.625959
     ],
     "option": {
      "contract": "SPY 740 call",
@@ -474,9 +488,10 @@
      738.46,
      737.9933,
      737.9653,
-     738.223,
-     738.5109,
-     738.6906
+     738.3795,
+     738.6219,
+     738.776,
+     738.8661
     ]
    },
    "levels": [
@@ -701,7 +716,8 @@
      "9:40",
      "9:45",
      "9:50",
-     "9:55"
+     "9:55",
+     "10:00"
     ],
     "closes": [
      665.71,
@@ -709,7 +725,8 @@
      665.03,
      668.28,
      668.53,
-     666.74
+     666.74,
+     667.06
     ],
     "box": {
      "hi": 667.3,
@@ -761,10 +778,10 @@
      {
       "t": "9:45",
       "o": 665.03,
-      "h": 668.42,
+      "h": 668.43,
       "l": 664.59,
       "c": 668.28,
-      "v": 480835.195627
+      "v": 763968.195627
      },
      {
       "t": "9:50",
@@ -781,6 +798,14 @@
       "l": 666.66,
       "c": 666.74,
       "v": 398700.948773
+     },
+     {
+      "t": "10:00",
+      "o": 666.74,
+      "h": 667.42,
+      "l": 665.8,
+      "c": 667.06,
+      "v": 311320.018754
      }
     ],
     "opens": [
@@ -789,15 +814,17 @@
      663.74,
      665.03,
      668.25,
-     668.48
+     668.48,
+     666.74
     ],
     "highs": [
      667.3,
      665.74,
      665.19,
-     668.42,
+     668.43,
      669.39,
-     669.61
+     669.61,
+     667.42
     ],
     "lows": [
      665.4,
@@ -805,15 +832,17 @@
      663.27,
      664.59,
      668.1,
-     666.66
+     666.66,
+     665.8
     ],
     "volumes": [
      944581.83679,
      718172.281691,
      805925.681884,
-     480835.195627,
+     763968.195627,
      481718.438528,
-     398700.948773
+     398700.948773,
+     311320.018754
     ],
     "shadows": [
      {
@@ -835,9 +864,10 @@
      666.1367,
      665.3779,
      665.0902,
-     665.4173,
-     665.8744,
-     666.0614
+     665.5652,
+     665.9683,
+     666.1333,
+     666.1774
     ]
    },
    "levels": [
