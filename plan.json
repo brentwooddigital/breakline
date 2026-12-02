@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-02T09:15:01-05:00",
- "for": "2026-12-02",
- "for_label": "Wednesday, Dec 2",
- "title": "Today's plan",
- "phase": "premarket",
+ "built": "2026-12-02T16:20:01-05:00",
+ "for": "2026-12-03",
+ "for_label": "Thursday, Dec 3",
+ "title": "Tomorrow's plan",
+ "phase": "evening",
  "flags": [
   {
    "tone": "info",
@@ -31,14 +31,14 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 19.1,
+   "price": 18.33,
    "prev": 19.25,
-   "chg_pct": -0.8,
-   "move": "Down 0.8% from yesterday's close of 19.2.",
-   "why": "Down 0.8% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -4.8,
+   "move": "Down 4.8% from yesterday's close of 19.2.",
+   "why": "Down 4.8% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -47,120 +47,120 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 87.17,
+   "price": 87.39,
    "prev": 86.68,
-   "chg_pct": 0.6,
-   "move": "Up 0.6% from yesterday's close of 86.68.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 0.6% from yesterday's close of 86.68. Investing.com: Gulf oil exports inch down in November amid tanker attacks - Reuters",
+   "why": "Up 0.8% from yesterday's close of 86.68. Reuters: Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
    "headline": {
-    "source": "Investing.com",
-    "title": "Gulf oil exports inch down in November amid tanker attacks - Reuters"
+    "source": "Reuters",
+    "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.07,
-   "chg_bps": 1.6,
-   "move": "10-year is 5.07%, up 1.6 bp."
+   "price": 5.076,
+   "chg_bps": 2.2,
+   "move": "10-year is 5.08%, up 2.2 bp."
   },
-  "asof": "2026-12-02T09:15:02-05:00"
+  "asof": "2026-12-02T16:20:13-05:00"
  },
  "market_news": [
   {
-   "title": "Warren Buffett turned $10,000 into $700 million \u2014 here's how he stacked up with other Wall Street legends",
+   "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+   "source": "Yahoo Finance Video",
+   "time": "Wed 2:29 PM",
+   "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html"
+  },
+  {
+   "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
    "source": "Yahoo Finance",
-   "time": "Wed 8:12 AM",
-   "url": "https://finance.yahoo.com/markets/article/warren-buffett-turned-10000-into-700-million--heres-how-he-stacked-up-with-other-wall-street-legends-131205194.html"
+   "time": "Wed 10:52 AM",
+   "url": "https://finance.yahoo.com/markets/stocks/article/rocket-companies-stock-jumps-on-mortgage-giants-looming-addition-to-the-sp-500-155258911.html"
   },
   {
-   "title": "Wall Street just got a December start that's 11 for 11: Chart of the Day",
-   "source": "Yahoo Finance",
-   "time": "Wed 6:00 AM",
-   "url": "https://finance.yahoo.com/markets/article/wall-street-just-got-a-december-start-thats-11-for-11-chart-of-the-day-110000228.html"
+   "title": "Salesforce Stock Tumbles On Disappointing Guidance and AI Fears",
+   "source": "Barrons.com",
+   "time": "Wed 4:11 PM",
+   "url": "https://www.barrons.com/articles/salesforce-earnings-stock-price-71e52a28?siteid=yhoof2&yptr=yahoo"
   },
   {
-   "title": "Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
-   "source": "Investor's Business Daily",
-   "time": "Wed 9:04 AM",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-ceo-huang-okta-credo-marvell-earnings/?src=A00220&yptr=yahoo"
-  },
-  {
-   "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
-   "source": "MT Newswires",
-   "time": "Wed 9:03 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html"
+   "title": "Healthcare Shines, Helping Dow Extend Best Run Since 2022",
+   "source": "Barrons.com",
+   "time": "Wed 4:03 PM",
+   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120226/card/healthcare-shines-helping-dow-extend-best-run-since-2022-26Cjzx2ujZpTEbKS1NcV?siteid=yhoof2&yptr=yahoo"
   }
  ],
  "tickers": {
   "SPY": {
    "walls": {
-    "Most calls": 750.0,
+    "Most calls": 752.0,
     "Most puts": 730.0,
-    "Busiest strike": 739.0
+    "Busiest strike": 740.0
    },
-   "last": 739.53,
-   "pc": 739.13,
-   "ph": 740.24,
-   "pl": 733.44,
-   "prior_day": "2026-12-01",
+   "last": 738.82,
+   "pc": 738.82,
+   "ph": 741.32,
+   "pl": 736.75,
+   "prior_day": "2026-12-02",
    "piv": {
-    "S3": 728.17,
-    "S2": 730.8,
-    "S1": 734.97,
-    "P": 737.6,
-    "R1": 741.77,
-    "R2": 744.4,
-    "R3": 748.57
+    "S3": 732.04,
+    "S2": 734.39,
+    "S1": 736.61,
+    "P": 738.96,
+    "R1": 741.18,
+    "R2": 743.53,
+    "R3": 745.75
    },
-   "gap_pct": 0.05,
-   "pmh": 741.23,
-   "pml": 735.58,
-   "typ_box_pct": 0.297,
-   "typ_box_usd": 2.2,
-   "trend5": 3.6,
-   "trend_days": 7,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
+   "typ_box_pct": 0.301,
+   "typ_box_usd": 2.22,
+   "trend5": 5.1,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "dir": "calls",
-    "r": -23.1
+    "r": -16.4
    },
    "watch": [
-    "Break up: take 1/3 at R1 741.77, then R2 744.40. Prior-day high 740.24 is in the way.",
-    "Break down: take 1/3 at P 737.60, then S1 734.97.",
-    "Open interest (yesterday's close): most calls at 750, most puts at 730. Most open overall at 750. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at P 738.96, then R1 741.18.",
+    "Break down: take 1/3 at S1 736.61, then S2 734.39. Prior-day low 736.75 is in the way.",
+    "Open interest (yesterday's close): most calls at 752, most puts at 730. Most open overall at 752. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Thu Dec 3.)"
    ],
    "news": []
   },
   "QQQ": {
    "walls": {
     "Most calls": 675.0,
-    "Most puts": 650.0,
-    "Busiest strike": 667.0
+    "Most puts": 661.0,
+    "Most open": 665.0
    },
-   "last": 666.64,
-   "pc": 670.0,
-   "ph": 671.01,
-   "pl": 659.5,
-   "prior_day": "2026-12-01",
+   "last": 666.24,
+   "pc": 666.24,
+   "ph": 669.61,
+   "pl": 662.01,
+   "prior_day": "2026-12-02",
    "piv": {
-    "S3": 651.15,
-    "S2": 655.33,
-    "S1": 662.66,
-    "P": 666.84,
-    "R1": 674.17,
-    "R2": 678.35,
-    "R3": 685.68
+    "S3": 654.7,
+    "S2": 658.35,
+    "S1": 662.3,
+    "P": 665.95,
+    "R1": 669.9,
+    "R2": 673.55,
+    "R3": 677.5
    },
-   "gap_pct": -0.5,
-   "pmh": 669.51,
-   "pml": 661.9,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
    "typ_box_pct": 0.625,
-   "typ_box_usd": 4.19,
-   "trend5": 4.9,
-   "trend_days": 7,
+   "typ_box_usd": 4.16,
+   "trend5": 8.0,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
     "date": "2026-12-01",
@@ -168,10 +168,9 @@
     "r": 4.4
    },
    "watch": [
-    "Break up: take 1/3 at P 666.84, then R1 674.17. Prior-day high 671.01 is in the way.",
-    "Break down: take 1/3 at S1 662.66, then S2 655.33. Prior-day low 659.50 is in the way.",
-    "Gapping down 0.5%. Expect a wide box; over 2\u00d7 normal means size down.",
-    "Open interest (yesterday's close): most calls at 675, most puts at 650. Most open overall at 650. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at R1 669.90, then R2 673.55. Prior-day high 669.61 is in the way.",
+    "Break down: take 1/3 at P 665.95, then S1 662.30.",
+    "Open interest (yesterday's close): most calls at 675, most puts at 661. Most open overall at 665. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Thu Dec 3.)"
    ],
    "news": []
   }
