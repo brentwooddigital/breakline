@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-02T14:15:28-05:00",
+  "asof": "2026-12-02T14:20:28-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.64,
+   "price": 18.58,
    "prev": 19.25,
-   "chg_pct": -3.2,
-   "move": "Down 3.2% from yesterday's close of 19.2.",
-   "why": "Down 3.2% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -3.5,
+   "move": "Down 3.5% from yesterday's close of 19.2.",
+   "why": "Down 3.5% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 86.95,
+   "price": 87.0,
    "prev": 86.68,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 86.68.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 0.3% from yesterday's close of 86.68. MT Newswires: Update: US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil",
+   "why": "Up 0.4% from yesterday's close of 86.68. MT Newswires: Update: US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil",
    "headline": {
     "source": "MT Newswires",
     "title": "Update: US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.076,
-   "chg_bps": 2.2,
-   "move": "10-year is 5.08%, up 2.2 bp."
+   "price": 5.078,
+   "chg_bps": 2.4,
+   "move": "10-year is 5.08%, up 2.4 bp."
   }
  },
  "curve": [
@@ -302,9 +302,9 @@
   }
  ],
  "session": true,
- "next_check": "2:20 PM",
+ "next_check": "2:25 PM",
  "mode": "paper",
- "updated": "2026-12-02T14:15:28-05:00",
+ "updated": "2026-12-02T14:20:28-05:00",
  "date": "Wed \u00b7 Dec 2",
  "day": {
   "pills": [
@@ -383,7 +383,8 @@
      "13:55",
      "14:00",
      "14:05",
-     "14:10"
+     "14:10",
+     "14:15"
     ],
     "closes": [
      738.21,
@@ -442,7 +443,8 @@
      739.47,
      739.78,
      740.28,
-     740.52
+     740.52,
+     740.27
     ],
     "box": {
      "hi": 739.26,
@@ -907,10 +909,10 @@
      {
       "t": "14:00",
       "o": 739.47,
-      "h": 739.97,
+      "h": 739.98,
       "l": 739.41,
       "c": 739.78,
-      "v": 143627.0
+      "v": 237907.0
      },
      {
       "t": "14:05",
@@ -927,6 +929,14 @@
       "l": 740.1,
       "c": 740.52,
       "v": 84636.0
+     },
+     {
+      "t": "14:15",
+      "o": 740.51,
+      "h": 740.59,
+      "l": 740.27,
+      "c": 740.27,
+      "v": 94602.0
      }
     ],
     "opens": [
@@ -986,7 +996,8 @@
      739.79,
      739.47,
      739.81,
-     740.27
+     740.27,
+     740.51
     ],
     "highs": [
      739.26,
@@ -1043,9 +1054,10 @@
      740.19,
      740.2,
      739.9,
-     739.97,
+     739.98,
      740.58,
-     740.57
+     740.57,
+     740.59
     ],
     "lows": [
      737.91,
@@ -1104,7 +1116,8 @@
      739.46,
      739.41,
      739.62,
-     740.1
+     740.1,
+     740.27
     ],
     "volumes": [
      696821.151473,
@@ -1161,9 +1174,10 @@
      196262.0,
      107850.0,
      114206.863687,
-     143627.0,
+     237907.0,
      88439.04603,
-     84636.0
+     84636.0,
+     94602.0
     ],
     "option": {
      "contract": "SPY 740 call",
@@ -1239,9 +1253,10 @@
      739.0886,
      739.0952,
      739.0995,
-     739.1061,
-     739.1128,
-     739.1207
+     739.1103,
+     739.117,
+     739.1248,
+     739.1333
     ]
    },
    "levels": [
@@ -1517,7 +1532,8 @@
      "13:55",
      "14:00",
      "14:05",
-     "14:10"
+     "14:10",
+     "14:15"
     ],
     "closes": [
      665.71,
@@ -1576,7 +1592,8 @@
      667.23,
      667.78,
      668.39,
-     668.4
+     668.4,
+     668.19
     ],
     "box": {
      "hi": 667.3,
@@ -2037,9 +2054,9 @@
       "t": "14:00",
       "o": 667.24,
       "h": 668.04,
-      "l": 667.17,
+      "l": 667.16,
       "c": 667.78,
-      "v": 74934.0
+      "v": 138297.0
      },
      {
       "t": "14:05",
@@ -2056,6 +2073,14 @@
       "l": 668.13,
       "c": 668.4,
       "v": 53887.0
+     },
+     {
+      "t": "14:15",
+      "o": 668.38,
+      "h": 668.53,
+      "l": 668.1,
+      "c": 668.19,
+      "v": 64116.0
      }
     ],
     "opens": [
@@ -2115,6 +2140,7 @@
      667.9,
      667.24,
      667.83,
+     668.38,
      668.38
     ],
     "highs": [
@@ -2174,6 +2200,7 @@
      668.08,
      668.04,
      668.84,
+     668.53,
      668.53
     ],
     "lows": [
@@ -2231,9 +2258,10 @@
      667.17,
      667.65,
      667.22,
-     667.17,
+     667.16,
      667.46,
-     668.13
+     668.13,
+     668.1
     ],
     "volumes": [
      944581.83679,
@@ -2290,9 +2318,10 @@
      230997.0,
      146317.4,
      127538.0,
-     74934.0,
+     138297.0,
      112365.0,
-     53887.0
+     53887.0,
+     64116.0
     ],
     "shadows": [
      {
@@ -2365,9 +2394,10 @@
      665.9849,
      666.0008,
      666.0116,
-     666.0185,
-     666.0322,
-     666.0391
+     666.0242,
+     666.0378,
+     666.0447,
+     666.0525
     ]
    },
    "levels": [
