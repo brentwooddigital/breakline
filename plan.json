@@ -1,18 +1,14 @@
 {
  "v": 1,
- "built": "2026-12-01T16:20:01-05:00",
+ "built": "2026-12-02T07:00:01-05:00",
  "for": "2026-12-02",
  "for_label": "Wednesday, Dec 2",
- "title": "Tomorrow's plan",
- "phase": "evening",
+ "title": "Today's plan",
+ "phase": "premarket",
  "flags": [
   {
    "tone": "info",
-   "text": "SPX gamma (Nov 30): positive, the usual state. Moves tend to be calmer. Context only."
-  },
-  {
-   "tone": "info",
-   "text": "VIX down 12% to 19.2. Calmer tape, cheaper options."
+   "text": "SPX gamma (Dec 1): positive, the usual state. Moves tend to be calmer. Context only."
   }
  ],
  "timeline": [
@@ -35,31 +31,31 @@
  ],
  "tape": {
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 3.0% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 1.1% and the 10-year is up 13 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 19.19,
-   "prev": 21.93,
-   "chg_pct": -12.5,
-   "move": "Down 12.5% from yesterday's close of 21.9.",
-   "why": "Down 12.5% from yesterday's close of 21.9. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "price": 19.56,
+   "prev": 19.25,
+   "chg_pct": 1.6,
+   "move": "Up 1.6% from yesterday's close of 19.2.",
+   "why": "Up 1.6% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
    },
-   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 86.24,
-   "prev": 83.76,
-   "chg_pct": 3.0,
-   "move": "Up 3.0% from yesterday's close of 83.76.",
+   "price": 87.6,
+   "prev": 86.68,
+   "chg_pct": 1.1,
+   "move": "Up 1.1% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 3.0% from yesterday's close of 83.76. The Wall Street Journal: Oil Futures Rise as Middle East Tensions Persist",
+   "why": "Up 1.1% from yesterday's close of 86.68. Reuters: Oil extends rally as attacks on Gulf shipping mount",
    "headline": {
-    "source": "The Wall Street Journal",
-    "title": "Oil Futures Rise as Middle East Tensions Persist"
+    "source": "Reuters",
+    "title": "Oil extends rally as attacks on Gulf shipping mount"
    },
    "means": "Oil up and yields up is my lean toward puts. Calls and puts both stay open. The box picks the side."
   },
@@ -69,41 +65,42 @@
    "chg_bps": 13.1,
    "move": "10-year is 5.05%, up 13 bp."
   },
-  "asof": "2026-12-01T16:20:11-05:00"
+  "asof": "2026-12-02T07:00:02-05:00"
  },
  "market_news": [
   {
-   "title": "Why the market hasn\u2019t plunged despite AI worries",
-   "source": "Yahoo Finance Video",
-   "time": "Tue 10:45 AM",
-   "url": "https://finance.yahoo.com/video/why-the-market-hasnt-plunged-despite-ai-worries-154509217.html"
-  },
-  {
-   "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
+   "title": "Wall Street just got a December start that's 11 for 11: Chart of the Day",
    "source": "Yahoo Finance",
-   "time": "Tue 3:23 PM",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
+   "time": "Wed 6:00 AM",
+   "url": "https://finance.yahoo.com/markets/article/wall-street-just-got-a-december-start-thats-11-for-11-chart-of-the-day-110000228.html"
   },
   {
-   "title": "Will Tesla Stock Hit $500 in December? Here Are the Odds.",
-   "source": "Barrons.com",
-   "time": "Tue 4:09 PM",
-   "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-merger-f9bf24c1?siteid=yhoof2&yptr=yahoo"
+   "title": "Is Jensen Huang Nvidia's biggest risk?",
+   "source": "Yahoo Finance Video",
+   "time": "Tue 4:44 PM",
+   "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html"
   },
   {
-   "title": "3 Challenges Standing Between This Market Rebound and a Bull Run",
-   "source": "Barrons.com",
-   "time": "Tue 4:02 PM",
-   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120126/card/3-challenges-standing-between-this-market-rebound-and-a-bull-run-7uXW906Y7dFCBr8ELdIk?siteid=yhoof2&yptr=yahoo"
+   "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+   "source": "Investor's Business Daily",
+   "time": "Wed 6:52 AM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo"
+  },
+  {
+   "title": "The S&P 500 Has Risen in December More Than 70% of the Time. What 2026 Could Have in Store.",
+   "source": "International Business Times",
+   "time": "Wed 6:26 AM",
+   "url": "https://www.ibtimes.com/wall-street-december-seasonal-rally-2026-3810372"
   }
  ],
  "tickers": {
   "SPY": {
    "walls": {
-    "Most calls": 740.0,
-    "Most puts": 730.0
+    "Most calls": 750.0,
+    "Most puts": 730.0,
+    "Busiest strike": 740.0
    },
-   "last": 739.13,
+   "last": 738.79,
    "pc": 739.13,
    "ph": 740.24,
    "pl": 733.44,
@@ -117,13 +114,13 @@
     "R2": 744.4,
     "R3": 748.57
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": -0.05,
+   "pmh": 738.88,
+   "pml": 735.58,
    "typ_box_pct": 0.297,
    "typ_box_usd": 2.2,
-   "trend5": 3.4,
-   "trend_days": 5,
+   "trend5": 3.6,
+   "trend_days": 7,
    "earnings": null,
    "last_result": {
     "date": "2026-12-01",
@@ -133,18 +130,17 @@
    "watch": [
     "Break up: take 1/3 at R1 741.77, then R2 744.40. Prior-day high 740.24 is in the way.",
     "Break down: take 1/3 at P 737.60, then S1 734.97.",
-    "Open interest (yesterday's close): most calls at 740, most puts at 730. Most open overall at 740. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 2.)"
+    "Open interest (yesterday's close): most calls at 750, most puts at 730. Most open overall at 750. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
   "QQQ": {
    "walls": {
     "Most calls": 675.0,
-    "Most puts": 659.0,
-    "Most open": 660.0,
+    "Most puts": 650.0,
     "Busiest strike": 670.0
    },
-   "last": 670.0,
+   "last": 665.3,
    "pc": 670.0,
    "ph": 671.01,
    "pl": 659.5,
@@ -158,13 +154,13 @@
     "R2": 678.35,
     "R3": 685.68
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": -0.7,
+   "pmh": 665.44,
+   "pml": 661.9,
    "typ_box_pct": 0.625,
    "typ_box_usd": 4.19,
-   "trend5": 4.7,
-   "trend_days": 5,
+   "trend5": 4.9,
+   "trend_days": 7,
    "earnings": null,
    "last_result": {
     "date": "2026-12-01",
@@ -172,9 +168,10 @@
     "r": 4.4
    },
    "watch": [
-    "Break up: take 1/3 at R1 674.17, then R2 678.35. Prior-day high 671.01 is in the way.",
-    "Break down: take 1/3 at P 666.84, then S1 662.66.",
-    "Open interest (yesterday's close): most calls at 675, most puts at 659. Most open overall at 660. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 2.)"
+    "Break up: take 1/3 at P 666.84, then R1 674.17. Prior-day high 671.01 is in the way.",
+    "Break down: take 1/3 at S1 662.66, then S2 655.33. Prior-day low 659.50 is in the way.",
+    "Gapping down 0.7%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 675, most puts at 650. Most open overall at 650. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
