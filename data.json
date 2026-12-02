@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-02T15:55:29-05:00",
+  "asof": "2026-12-02T16:20:07-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.29,
+   "price": 18.33,
    "prev": 19.25,
-   "chg_pct": -5.0,
-   "move": "Down 5.0% from yesterday's close of 19.2.",
-   "why": "Down 5.0% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -4.8,
+   "move": "Down 4.8% from yesterday's close of 19.2.",
+   "why": "Down 4.8% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 87.07,
+   "price": 87.39,
    "prev": 86.68,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 86.68.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 0.4% from yesterday's close of 86.68. Reuters: Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+   "why": "Up 0.8% from yesterday's close of 86.68. Reuters: Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
    "headline": {
     "source": "Reuters",
     "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns"
@@ -301,10 +301,10 @@
    ]
   }
  ],
- "session": true,
- "next_check": "4:00 PM",
+ "session": false,
+ "next_check": null,
  "mode": "paper",
- "updated": "2026-12-02T15:55:28-05:00",
+ "updated": "2026-12-02T16:20:01-05:00",
  "date": "Wed \u00b7 Dec 2",
  "day": {
   "pills": [
@@ -403,7 +403,8 @@
      "15:35",
      "15:40",
      "15:45",
-     "15:50"
+     "15:50",
+     "15:55"
     ],
     "closes": [
      738.21,
@@ -482,7 +483,8 @@
      740.05,
      740.12,
      740.05,
-     739.48
+     739.48,
+     738.82
     ],
     "box": {
      "hi": 739.26,
@@ -1106,27 +1108,35 @@
      },
      {
       "t": "15:40",
-      "o": 740.1,
-      "h": 740.27,
-      "l": 740.09,
+      "o": 740.07,
+      "h": 740.28,
+      "l": 740.07,
       "c": 740.12,
-      "v": 140526.0
+      "v": 301932.0
      },
      {
       "t": "15:45",
-      "o": 740.16,
+      "o": 740.15,
       "h": 740.31,
       "l": 739.9,
       "c": 740.05,
-      "v": 316288.0
+      "v": 625316.0
      },
      {
       "t": "15:50",
       "o": 740.07,
-      "h": 740.4,
+      "h": 740.42,
       "l": 739.46,
       "c": 739.48,
-      "v": 258543.0
+      "v": 590146.0
+     },
+     {
+      "t": "15:55",
+      "o": 739.47,
+      "h": 739.49,
+      "l": 738.61,
+      "c": 738.82,
+      "v": 2956044.0
      }
     ],
     "opens": [
@@ -1204,9 +1214,10 @@
      740.65,
      740.41,
      740.14,
-     740.1,
-     740.16,
-     740.07
+     740.07,
+     740.15,
+     740.07,
+     739.47
     ],
     "highs": [
      739.26,
@@ -1283,9 +1294,10 @@
      740.7,
      740.53,
      740.33,
-     740.27,
+     740.28,
      740.31,
-     740.4
+     740.42,
+     739.49
     ],
     "lows": [
      737.91,
@@ -1362,9 +1374,10 @@
      740.36,
      740.05,
      739.9,
-     740.09,
+     740.07,
      739.9,
-     739.46
+     739.46,
+     738.61
     ],
     "volumes": [
      696821.151473,
@@ -1441,9 +1454,10 @@
      208761.0,
      262403.859154,
      283376.0,
-     140526.0,
-     316288.0,
-     258543.0
+     301932.0,
+     625316.0,
+     590146.0,
+     2956044.0
     ],
     "option": {
      "contract": "SPY 740 call",
@@ -1539,9 +1553,10 @@
      739.3474,
      739.3609,
      739.3727,
-     739.379,
-     739.3914,
-     739.3969
+     739.386,
+     739.4096,
+     739.4213,
+     739.3612
     ]
    },
    "levels": [
@@ -1691,8 +1706,8 @@
    },
    "walls": {
     "expiration": "2026-12-02",
-    "price": 740.14,
-    "at": "2026-12-02T15:35:29-05:00",
+    "price": 738.82,
+    "at": "2026-12-02T16:20:04-05:00",
     "call_wall": {
      "strike": 750.0,
      "oi": 13233
@@ -1708,7 +1723,7 @@
     },
     "busiest": {
      "strike": 740.0,
-     "vol": 1639022
+     "vol": 1765141
     }
    },
    "odds": {
@@ -1837,7 +1852,8 @@
      "15:35",
      "15:40",
      "15:45",
-     "15:50"
+     "15:50",
+     "15:55"
     ],
     "closes": [
      665.71,
@@ -1914,9 +1930,10 @@
      668.74,
      668.25,
      668.16,
-     668.11,
      668.12,
-     667.48
+     668.12,
+     667.48,
+     666.24
     ],
     "box": {
      "hi": 667.3,
@@ -2538,8 +2555,8 @@
       "o": 668.16,
       "h": 668.44,
       "l": 668.11,
-      "c": 668.11,
-      "v": 152421.33701
+      "c": 668.12,
+      "v": 315453.33701
      },
      {
       "t": "15:45",
@@ -2547,7 +2564,7 @@
       "h": 668.42,
       "l": 667.87,
       "c": 668.12,
-      "v": 162631.73997
+      "v": 358742.73997
      },
      {
       "t": "15:50",
@@ -2555,7 +2572,15 @@
       "h": 668.61,
       "l": 667.46,
       "c": 667.48,
-      "v": 288446.0
+      "v": 622264.0
+     },
+     {
+      "t": "15:55",
+      "o": 667.48,
+      "h": 667.48,
+      "l": 666.02,
+      "c": 666.24,
+      "v": 1312481.0
      }
     ],
     "opens": [
@@ -2635,7 +2660,8 @@
      668.22,
      668.16,
      668.11,
-     668.18
+     668.18,
+     667.48
     ],
     "highs": [
      667.3,
@@ -2714,7 +2740,8 @@
      668.44,
      668.44,
      668.42,
-     668.61
+     668.61,
+     667.48
     ],
     "lows": [
      665.4,
@@ -2793,7 +2820,8 @@
      667.87,
      668.11,
      667.87,
-     667.46
+     667.46,
+     666.02
     ],
     "volumes": [
      944581.83679,
@@ -2870,9 +2898,10 @@
      143030.0,
      306662.0,
      312262.456141,
-     152421.33701,
-     162631.73997,
-     288446.0
+     315453.33701,
+     358742.73997,
+     622264.0,
+     1312481.0
     ],
     "shadows": [
      {
@@ -2971,9 +3000,10 @@
      666.3324,
      666.3632,
      666.3895,
-     666.4025,
-     666.4155,
-     666.4344
+     666.4163,
+     666.4443,
+     666.483,
+     666.4883
     ]
    },
    "levels": [
@@ -3023,13 +3053,13 @@
      false
     ],
     [
-     "Most puts",
-     660.0,
+     "Prior-day low",
+     659.5,
      false
     ],
     [
-     "Prior-day low",
-     659.5,
+     "Most puts",
+     650.0,
      false
     ]
    ],
@@ -3094,24 +3124,24 @@
    },
    "walls": {
     "expiration": "2026-12-02",
-    "price": 668.23,
-    "at": "2026-12-02T15:35:31-05:00",
+    "price": 666.24,
+    "at": "2026-12-02T16:20:06-05:00",
     "call_wall": {
      "strike": 675.0,
      "oi": 6368
     },
     "put_wall": {
-     "strike": 660.0,
-     "oi": 6854
+     "strike": 650.0,
+     "oi": 9522
     },
     "magnet": {
-     "strike": 660.0,
-     "oi": 9569,
-     "share": 8
+     "strike": 650.0,
+     "oi": 13931,
+     "share": 11
     },
     "busiest": {
      "strike": 668.0,
-     "vol": 871174
+     "vol": 929084
     }
    }
   }
