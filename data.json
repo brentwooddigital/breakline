@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-02T12:25:30-05:00",
+  "asof": "2026-12-02T12:30:29-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.71,
+   "price": 18.77,
    "prev": 19.25,
-   "chg_pct": -2.8,
-   "move": "Down 2.8% from yesterday's close of 19.2.",
-   "why": "Down 2.8% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": -2.5,
+   "move": "Down 2.5% from yesterday's close of 19.2.",
+   "why": "Down 2.5% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 86.49,
+   "price": 86.38,
    "prev": 86.68,
-   "chg_pct": -0.2,
-   "move": "Down 0.2% from yesterday's close of 86.68.",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Down 0.2% from yesterday's close of 86.68. Reuters: Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+   "why": "Down 0.3% from yesterday's close of 86.68. Reuters: Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
    "headline": {
     "source": "Reuters",
     "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.068,
-   "chg_bps": 1.4,
-   "move": "10-year is 5.07%, up 1.4 bp."
+   "price": 5.064,
+   "chg_bps": 1.0,
+   "move": "10-year is 5.06%, up 1.0 bp."
   }
  },
  "curve": [
@@ -302,9 +302,9 @@
   }
  ],
  "session": true,
- "next_check": "12:30 PM",
+ "next_check": "12:35 PM",
  "mode": "paper",
- "updated": "2026-12-02T12:25:29-05:00",
+ "updated": "2026-12-02T12:30:28-05:00",
  "date": "Wed \u00b7 Dec 2",
  "day": {
   "pills": [
@@ -361,7 +361,8 @@
      "12:05",
      "12:10",
      "12:15",
-     "12:20"
+     "12:20",
+     "12:25"
     ],
     "closes": [
      738.21,
@@ -396,9 +397,10 @@
      739.12,
      738.67,
      739.1,
-     738.71,
+     738.72,
      738.83,
-     739.18
+     739.18,
+     739.66
     ],
     "box": {
      "hi": 739.26,
@@ -686,11 +688,11 @@
      },
      {
       "t": "12:10",
-      "o": 739.12,
+      "o": 739.11,
       "h": 739.24,
       "l": 738.65,
-      "c": 738.71,
-      "v": 48135.0
+      "c": 738.72,
+      "v": 118438.0
      },
      {
       "t": "12:15",
@@ -707,6 +709,14 @@
       "l": 738.59,
       "c": 739.18,
       "v": 62590.0
+     },
+     {
+      "t": "12:25",
+      "o": 739.18,
+      "h": 739.7,
+      "l": 739.13,
+      "c": 739.66,
+      "v": 118125.0
      }
     ],
     "opens": [
@@ -742,9 +752,10 @@
      739.36,
      739.1,
      738.7,
-     739.12,
+     739.11,
      738.67,
-     738.84
+     738.84,
+     739.18
     ],
     "highs": [
      739.26,
@@ -781,7 +792,8 @@
      739.34,
      739.24,
      739.07,
-     739.2
+     739.2,
+     739.7
     ],
     "lows": [
      737.91,
@@ -818,7 +830,8 @@
      738.67,
      738.65,
      738.65,
-     738.59
+     738.59,
+     739.13
     ],
     "volumes": [
      696821.151473,
@@ -853,9 +866,10 @@
      182758.0,
      152278.0,
      181327.29295,
-     48135.0,
+     118438.0,
      50438.0,
-     62590.0
+     62590.0,
+     118125.0
     ],
     "option": {
      "contract": "SPY 740 call",
@@ -909,9 +923,10 @@
      738.7889,
      738.7893,
      738.7937,
-     738.794,
-     738.7943,
-     738.7955
+     738.7946,
+     738.7948,
+     738.796,
+     738.8038
     ]
    },
    "levels": [
@@ -1165,7 +1180,8 @@
      "12:05",
      "12:10",
      "12:15",
-     "12:20"
+     "12:20",
+     "12:25"
     ],
     "closes": [
      665.71,
@@ -1200,9 +1216,10 @@
      665.95,
      665.44,
      666.22,
-     665.78,
+     665.77,
      665.97,
-     666.58
+     666.58,
+     667.15
     ],
     "box": {
      "hi": 667.3,
@@ -1488,8 +1505,8 @@
       "o": 666.2,
       "h": 666.43,
       "l": 665.56,
-      "c": 665.78,
-      "v": 102797.0
+      "c": 665.77,
+      "v": 201383.0
      },
      {
       "t": "12:15",
@@ -1506,6 +1523,14 @@
       "l": 665.73,
       "c": 666.58,
       "v": 87144.857
+     },
+     {
+      "t": "12:25",
+      "o": 666.57,
+      "h": 667.3,
+      "l": 666.55,
+      "c": 667.15,
+      "v": 220126.0
      }
     ],
     "opens": [
@@ -1543,7 +1568,8 @@
      665.49,
      666.2,
      665.75,
-     665.99
+     665.99,
+     666.57
     ],
     "highs": [
      667.3,
@@ -1580,7 +1606,8 @@
      666.41,
      666.43,
      666.26,
-     666.62
+     666.62,
+     667.3
     ],
     "lows": [
      665.4,
@@ -1617,7 +1644,8 @@
      665.45,
      665.56,
      665.72,
-     665.73
+     665.73,
+     666.55
     ],
     "volumes": [
      944581.83679,
@@ -1652,9 +1680,10 @@
      156857.208,
      206336.25348,
      201885.352285,
-     102797.0,
+     201383.0,
      68383.0,
-     87144.857
+     87144.857,
+     220126.0
     ],
     "shadows": [
      {
@@ -1705,9 +1734,10 @@
      665.4117,
      665.4153,
      665.4245,
-     665.4283,
-     665.4311,
-     665.4368
+     665.4319,
+     665.4346,
+     665.4402,
+     665.4648
     ]
    },
    "levels": [
