@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-02T09:35:29-05:00",
+  "asof": "2026-12-02T09:40:28-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.41,
+   "price": 19.47,
    "prev": 19.25,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 19.2.",
-   "why": "Up 0.8% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
+   "chg_pct": 1.1,
+   "move": "Up 1.1% from yesterday's close of 19.2.",
+   "why": "Up 1.1% from yesterday's close of 19.2. Yahoo Personal Finance: What is the VIX? The fear index explained.",
    "headline": {
     "source": "Yahoo Personal Finance",
     "title": "What is the VIX? The fear index explained."
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 87.48,
+   "price": 87.37,
    "prev": 86.68,
-   "chg_pct": 0.9,
-   "move": "Up 0.9% from yesterday's close of 86.68.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 86.68.",
    "range": "Inside the last month, 79.07 to 102.75.",
-   "why": "Up 0.9% from yesterday's close of 86.68. Reuters: Oil extends rally as attacks on Gulf shipping mount",
+   "why": "Up 0.8% from yesterday's close of 86.68. Reuters: Oil extends rally as attacks on Gulf shipping mount",
    "headline": {
     "source": "Reuters",
     "title": "Oil extends rally as attacks on Gulf shipping mount"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.076,
-   "chg_bps": 2.2,
-   "move": "10-year is 5.08%, up 2.2 bp."
+   "price": 5.082,
+   "chg_bps": 2.8,
+   "move": "10-year is 5.08%, up 2.8 bp."
   }
  },
  "curve": [
@@ -285,9 +285,9 @@
   }
  ],
  "session": true,
- "next_check": "9:40 AM",
+ "next_check": "9:45 AM",
  "mode": "paper",
- "updated": "2026-12-02T09:35:28-05:00",
+ "updated": "2026-12-02T09:40:27-05:00",
  "date": "Wed \u00b7 Dec 2",
  "day": {
   "pills": [
