@@ -1,18 +1,22 @@
 {
  "v": 1,
- "built": "2026-12-03T09:15:02-05:00",
- "for": "2026-12-03",
- "for_label": "Thursday, Dec 3",
- "title": "Today's plan",
- "phase": "premarket",
+ "built": "2026-12-03T16:20:28-05:00",
+ "for": "2026-12-04",
+ "for_label": "Friday, Dec 4",
+ "title": "Tomorrow's plan",
+ "phase": "evening",
  "flags": [
   {
-   "tone": "info",
-   "text": "SPX gamma (Dec 2): positive, the usual state. Moves tend to be calmer. Context only."
+   "tone": "warn",
+   "text": "Friday: small lotto size only."
   },
   {
    "tone": "warn",
-   "text": "VIX up 10% to 20.2. Bigger swings and pricier options today."
+   "text": "3 paper losses in a row. With real money this is a sit-out day."
+  },
+  {
+   "tone": "info",
+   "text": "SPX gamma (Dec 2): positive, the usual state. Moves tend to be calmer. Context only."
   }
  ],
  "timeline": [
@@ -35,41 +39,41 @@
  ],
  "tape": {
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.1% and the 10-year is down 3.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.0% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 20.23,
+   "price": 18.43,
    "prev": 18.39,
-   "chg_pct": 10.0,
-   "move": "Up 10.0% from yesterday's close of 18.4.",
-   "why": "Up 10.0% from yesterday's close of 18.4. International Business Times: Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 18.4.",
+   "why": "Up 0.2% from yesterday's close of 18.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
-    "source": "International Business Times",
-    "title": "Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks"
+    "source": "24/7 Wall St.",
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
    },
-   "means": "Fear picked up and VIX is still under 35, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 85.07,
+   "price": 84.25,
    "prev": 86.9,
-   "chg_pct": -2.1,
-   "move": "Down 2.1% from yesterday's close of 86.90.",
+   "chg_pct": -3.0,
+   "move": "Down 3.0% from yesterday's close of 86.90.",
    "range": "Inside the last month, 79.07 to 98.82.",
-   "why": "Down 2.1% from yesterday's close of 86.90. The Wall Street Journal: Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
+   "why": "Down 3.0% from yesterday's close of 86.90. Reuters: Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
    "headline": {
-    "source": "The Wall Street Journal",
-    "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears"
+    "source": "Reuters",
+    "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.044,
-   "chg_bps": -3.2,
-   "move": "10-year is 5.04%, down 3.2 bp."
+   "price": 5.076,
+   "chg_bps": 0.0,
+   "move": "10-year is 5.08%, flat."
   },
-  "asof": "2026-12-03T09:15:02-05:00"
+  "asof": "2026-12-03T16:20:36-05:00"
  },
  "market_news": [
   {
@@ -79,103 +83,102 @@
    "url": "https://finance.yahoo.com/video/does-value-investing-future-without-133000573.html"
   },
   {
-   "title": "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
-   "source": "Yahoo Finance",
-   "time": "Thu 6:00 AM",
-   "url": "https://finance.yahoo.com/markets/article/wall-streets-fear-gauge-is-plummeting-signaling-a-calmer-stock-market-ahead-110000291.html"
+   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+   "source": "Reuters",
+   "time": "Thu 4:14 PM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
   },
   {
-   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
+   "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
+   "source": "International Business Times",
+   "time": "Thu 4:04 PM",
+   "url": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499"
+  },
+  {
+   "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
    "source": "MT Newswires",
-   "time": "Thu 9:04 AM",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html"
-  },
-  {
-   "title": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
-   "source": "Investor's Business Daily",
-   "time": "Thu 9:02 AM",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo"
+   "time": "Thu 3:52 PM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html"
   }
  ],
  "tickers": {
   "SPY": {
    "walls": {
-    "Most calls": 745.0,
-    "Most puts": 720.0,
-    "Most open": 740.0,
-    "Busiest strike": 730.0
+    "Most calls": 750.0,
+    "Most puts": 730.0,
+    "Busiest strike": 740.0
    },
-   "last": 733.95,
-   "pc": 738.82,
-   "ph": 741.32,
-   "pl": 736.75,
-   "prior_day": "2026-12-02",
+   "last": 739.06,
+   "pc": 739.06,
+   "ph": 740.74,
+   "pl": 732.98,
+   "prior_day": "2026-12-03",
    "piv": {
-    "S3": 732.04,
-    "S2": 734.39,
-    "S1": 736.61,
-    "P": 738.96,
-    "R1": 741.18,
-    "R2": 743.53,
-    "R3": 745.75
+    "S3": 726.69,
+    "S2": 729.83,
+    "S1": 734.45,
+    "P": 737.59,
+    "R1": 742.21,
+    "R2": 745.35,
+    "R3": 749.97
    },
-   "gap_pct": -0.66,
-   "pmh": 739.82,
-   "pml": 729.2,
-   "typ_box_pct": 0.301,
-   "typ_box_usd": 2.22,
-   "trend5": 2.0,
-   "trend_days": 7,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
+   "typ_box_pct": 0.303,
+   "typ_box_usd": 2.24,
+   "trend5": 1.8,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "dir": "calls",
-    "r": -16.4
+    "r": -34.5
    },
    "watch": [
-    "Break up: take 1/3 at S2 734.39, then S1 736.61.",
-    "Break down: take 1/3 at S3 732.04.",
-    "Gapping down 0.7%. Expect a wide box; over 2\u00d7 normal means size down.",
-    "Open interest (yesterday's close): most calls at 745, most puts at 720. Most open overall at 740. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at R1 742.21, then R2 745.35. Prior-day high 740.74 is in the way.",
+    "Break down: take 1/3 at P 737.59, then S1 734.45.",
+    "Open interest (yesterday's close): most calls at 750, most puts at 730. Most open overall at 750. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Fri Dec 4.)"
    ],
    "news": []
   },
   "QQQ": {
    "walls": {
-    "Most calls": 670.0,
-    "Most puts": 650.0
+    "Most calls": 680.0,
+    "Most puts": 660.0,
+    "Most open": 670.0
    },
-   "last": 663.81,
-   "pc": 666.24,
-   "ph": 669.61,
-   "pl": 662.01,
-   "prior_day": "2026-12-02",
+   "last": 672.01,
+   "pc": 672.01,
+   "ph": 675.47,
+   "pl": 663.42,
+   "prior_day": "2026-12-03",
    "piv": {
-    "S3": 654.7,
-    "S2": 658.35,
-    "S1": 662.3,
-    "P": 665.95,
-    "R1": 669.9,
-    "R2": 673.55,
-    "R3": 677.5
+    "S3": 653.08,
+    "S2": 658.25,
+    "S1": 665.13,
+    "P": 670.3,
+    "R1": 677.18,
+    "R2": 682.35,
+    "R3": 689.23
    },
-   "gap_pct": -0.36,
-   "pmh": 670.71,
-   "pml": 656.56,
-   "typ_box_pct": 0.625,
-   "typ_box_usd": 4.16,
-   "trend5": 1.6,
-   "trend_days": 7,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
+   "typ_box_pct": 0.631,
+   "typ_box_usd": 4.24,
+   "trend5": 4.1,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "dir": "calls",
-    "r": 4.4
+    "r": -24.9
    },
    "watch": [
-    "Break up: take 1/3 at P 665.95, then R1 669.90. Prior-day high 669.61 is in the way.",
-    "Break down: take 1/3 at S1 662.30, then S2 658.35. Prior-day low 662.01 is in the way.",
-    "Open interest (yesterday's close): most calls at 670, most puts at 650. Most open overall at 650. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at R1 677.18, then R2 682.35. Prior-day high 675.47 is in the way.",
+    "Break down: take 1/3 at P 670.30, then S1 665.13.",
+    "Open interest (yesterday's close): most calls at 680, most puts at 660. Most open overall at 670. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Fri Dec 4.)"
    ],
    "news": []
   }
