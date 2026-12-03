@@ -195,6 +195,37 @@ ol.plan b{font:500 11px/1.4 var(--mono);color:var(--text)}
 .meta{font:400 12px/1.3 var(--mono);color:var(--faint)}
 .road,.curvep,.bars{padding:12px 14px}
 .lrn{padding:12px 14px}
+.cal{padding:14px}
+.calhead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
+.calmo{font:500 12px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text)}
+.calright{display:flex;align-items:center;gap:6px}
+.caltot{font:400 20px/1 var(--mono);letter-spacing:-.02em;margin-right:6px}
+.calnav{width:32px;height:32px;border-radius:9px;border:1px solid var(--line-2);background:transparent;color:var(--text);font-size:17px;line-height:1;cursor:pointer}
+.calnav:disabled{opacity:.3;cursor:default}
+.calgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) minmax(0,.9fr);gap:6px}
+.calwd{font:500 10.5px/1 var(--mono);letter-spacing:.08em;color:var(--faint);text-align:center;padding-bottom:4px;text-transform:uppercase}
+.cd{min-height:58px;border-radius:11px;border:1px solid transparent;background:transparent;color:var(--faint);padding:7px 7px 6px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;font:400 12px/1 var(--mono);text-align:left}
+.cd .dn{font-size:11.5px}
+.cd .dv{font-size:12.5px;letter-spacing:-.02em;white-space:nowrap}
+.cd .dt{font-size:9.5px;color:var(--faint)}
+.cd .db{display:flex;flex-direction:column;gap:3px}
+.cd.has{background:var(--panel-2);border-color:var(--line);color:var(--dim);cursor:pointer}
+.cd.has:hover{border-color:var(--line-2)}
+.cd.up{background:color-mix(in srgb,var(--win) 10%,var(--panel-2));border-color:color-mix(in srgb,var(--win) 28%,transparent)}
+.cd.dn-day{background:color-mix(in srgb,var(--loss) 9%,var(--panel-2));border-color:color-mix(in srgb,var(--loss) 26%,transparent)}
+.cd.today{outline:1.5px solid var(--teal);outline-offset:-1.5px}
+.cd.wk{background:transparent;border:1px dashed var(--line);cursor:default}
+.calnote{margin:10px 0 0;font-size:12.5px;color:var(--faint)}
+.wholestrat{padding:14px 16px}
+.stratnow{margin:0 0 12px;font:400 15px/1.45 var(--display)}
+.wholestrat dl{margin:0;display:grid;grid-template-columns:170px 1fr;gap:0}
+.wholestrat dt,.wholestrat dd{padding:11px 0;border-top:1px solid var(--line);margin:0}
+.wholestrat dt{font:500 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);padding-right:14px}
+.wholestrat dd{font-size:14px;line-height:1.55;color:var(--text)}
+.wholestrat dd i{color:var(--faint);font-style:normal;font-size:12.5px}
+.wholestrat ol{margin:0;padding-left:18px;display:grid;gap:3px}
+.stratlink{color:var(--teal)}
+@media (max-width:640px){.wholestrat dl{grid-template-columns:1fr}.wholestrat dt{padding-bottom:2px}.wholestrat dd{border-top:0;padding-top:2px}.cd{min-height:56px;padding:6px 5px 5px}.cd .dt{font-size:9px}.cd .dv{font-size:11.5px}.caltot{font-size:17px}}
 .lrnhead{margin:0 0 10px;font-size:14.5px;font-family:var(--display)}
 .lrnlist{margin:0;padding:0;list-style:none;display:grid;gap:12px}
 .lrnlist li{display:grid;gap:4px;padding-top:10px;border-top:1px solid var(--line)}
@@ -828,6 +859,15 @@ html[data-skin=ledger]{--wall:#d39a6a}
  <section id="record" data-tab="record" aria-labelledby="record-h">
   <div class="sh"><h2 id="record-h">Track record</h2><span class="meta">Percent per trade · no dollar amounts</span></div>
   <div class="stats" id="stats"></div>
+  <div class="panel cal" id="calBox">
+   <div class="calhead">
+    <div><div class="calmo" id="calMonth"></div><div class="meta" id="calSub"></div></div>
+    <div class="calright"><span class="caltot" id="calTot"></span>
+     <button type="button" class="calnav" id="calPrev" aria-label="Previous month">&lsaquo;</button><button type="button" class="calnav" id="calNext" aria-label="Next month">&rsaquo;</button></div>
+   </div>
+   <div class="calgrid" id="calGrid" role="grid" aria-label="Paper account change by day"></div>
+   <p class="calnote">Each day is the change in the paper account (every trade sized at 4%). Tap a day to replay it.</p>
+  </div>
   <div class="panel bars curvep">
    <div class="curvehead"><span id="acctNow"></span><span class="meta" id="acctNote"></span></div>
    <svg id="curve" viewBox="0 0 640 180" role="img" aria-label="Paper account over time"></svg>
@@ -839,6 +879,36 @@ html[data-skin=ledger]{--wall:#d39a6a}
     <thead><tr><th>Day</th><th>Call</th><th>What happened</th><th class="r">Result</th></tr></thead>
     <tbody id="rows"></tbody>
    </table>
+  </div>
+ </section>
+
+ <section id="strategy" data-tab="record" aria-labelledby="strategy-h">
+  <div class="sh"><h2 id="strategy-h">The whole strategy</h2><span class="meta">Every rule, start to finish · paper only</span></div>
+  <div class="panel wholestrat">
+   <p class="stratnow" id="stratNow"></p>
+   <dl>
+    <dt>What it trades</dt><dd>Same-day (0DTE) options on <b>SPY</b> and <b>QQQ</b>. Calls when price breaks up, puts when it breaks down. One trade per ticker per day, no re-entry after a stop-out, no averaging down.</dd>
+    <dt>The box · 9:30–9:45</dt><dd>The first three 5-minute candles set the opening range: its high and its low. Nothing is bought before the box is done.</dd>
+    <dt>The entry · by 11:00</dt><dd>A 5-minute candle has to <b>close</b> outside the box. A wick that closes back inside doesn&rsquo;t count. The breakout candle must also leave a <b>fair value gap</b> (it moved too fast to overlap the candle two bars back). Breaks without a gap are tracked on paper, not bought. Last entry is the candle closing at 11:00.</dd>
+    <dt>Checks at the break</dt><dd>The option&rsquo;s bid/ask spread must be under 15% of its price. If the first pivot target is under a quarter of a box away, it&rsquo;s skipped and the next pivot becomes the first target. Rich option prices (IV well above recent movement) are flagged, not blocked.</dd>
+    <dt>Which option</dt><dd>The strike nearest the price, expiring the same day.</dd>
+    <dt>Size</dt><dd>4% of the account per trade, sized as if it can go to zero. Three losses in a row means sitting out the next session. Fridays: small bets only. VIX at 35 or higher: trade smaller.</dd>
+    <dt>Taking profit</dt><dd>A third comes off at each of the next two pivot levels (P, R1&ndash;R3, S1&ndash;S3 from yesterday&rsquo;s high, low and close). After the first sale the stop moves to the entry price. It also moves there early, once price is three-quarters of the way to the first target.</dd>
+    <dt>Exits · first one wins</dt><dd><ol>
+     <li>A 5-minute close back inside the box.</li>
+     <li><b>Trailing stop:</b> the option falls 20% below its best price since entry. <i>Added Dec 1, 2026.</i></li>
+     <li><b>Profit lock:</b> once the option has been up 30%, it can give back at most about a third of its best gain.</li>
+     <li>Back to the entry price after a trim (break-even on the stock, not always on the option).</li>
+     <li>A hard &minus;50% on the option.</li>
+     <li>Whatever is left sells at 3:30 (12:30 on half days).</li>
+    </ol></dd>
+    <dt>Days off</dt><dd>Monthly options expiration, Fed decision days, CPI and PPI mornings. A very wide box is a warning, not a day off.</dd>
+    <dt>Context, not rules</dt><dd>The Odds check (five signs that past breaks held), yesterday&rsquo;s SPX gamma, the strikes with the most open interest, and oil, the 10-year and VIX. These are shown on Today and Plan. None of them can stop or start a trade.</dd>
+    <dt>The honest part</dt><dd>Over 7.5 years of SPY (2018&ndash;2025), the basic opening-range rule <b>lost money</b> on same-day options. The gap and room filters were added after that test, and paper trading is running to see whether they change the answer. That&rsquo;s why the Backtest box on the Road to real money is not checked.</dd>
+    <dt>How rules change</dt><dd>At most one change a week. The idea is tested on 2018&ndash;2022 first, then checked once on locked 2023&ndash;2025 data, then approved by a person. <a href="#record" class="stratlink" data-jump="learning">What it&rsquo;s learning</a> tracks the candidates every night. Nothing changes by itself.</dd>
+    <dt>Side test</dt><dd><b>Strategy B</b> (paper only): trades the direction of the first 5-minute candle on days with above-normal opening volume. It&rsquo;s tracked to compare against the main rule, and it is never a buy alert.</dd>
+    <dt>Going live</dt><dd>Only after 20+ paper trades, a profit factor of 1.2 or better, an average trade above zero, a worst drawdown of 12% or less, and a passing backtest. Then it starts small, and size grows only after 20 more good trades.</dd>
+   </dl>
   </div>
  </section>
 
@@ -864,7 +934,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
    <div class="panel step"><span class="t">9:30–9:45</span><h3>Draw the box</h3><p>The first three five-minute candles make a box: the high and the low of the opening fifteen minutes. No trades before it's done.</p></div>
    <div class="panel step"><span class="t">After 9:45</span><h3>Wait for a close outside</h3><p>A five-minute candle has to close above or below the box. A poke that closes back inside doesn't count. The breakout candle also has to leave a <span data-g="FVG">fair value gap</span>: it moved so fast it doesn't overlap the candle two bars back. Breaks without one are tracked on paper but not bought. <i>Rule added Nov 27, 2026.</i> Last entry is 11:00.</p></div>
    <div class="panel step"><span class="t">In the trade</span><h3>Take profit in pieces</h3><p>A third off at each of the next two pivot levels, the rest out by 3:30 (12:30 on half days). A pivot sitting right next to the entry (under a quarter of the box away) is skipped, and the next one is used. <i>Rule added Nov 27, 2026.</i> After the first sale the stop moves to the stock's entry price. It also moves there early, before any sale, once the stock gets three-quarters of the way to the first target. <i>Added Nov 27, 2026.</i> That is not break-even on the option. The option can still finish down.</p></div>
-   <div class="panel step"><span class="t">If it's wrong</span><h3>Get out fast</h3><p>A five-minute close back inside the box ends the trade. A hard −50% on the option backs that up. The chart names the exit by what it did to the option.</p></div>
+   <div class="panel step"><span class="t">If it's wrong</span><h3>Get out fast</h3><p>A five-minute close back inside the box ends the trade. A 20% trailing stop on the option and a profit lock (once it&rsquo;s been up 30%) protect gains. A hard −50% on the option backs it all up. <i>Trailing stop added Dec 1, 2026.</i> The chart names the exit by what it did to the option.</p></div>
   </div>
   <div class="panel sitout">
    <h3>Days I sit out</h3>
@@ -1953,6 +2023,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('acctNow').innerHTML='Paper account <b class="'+(end>=0?'pos':'neg')+'">'+sgn1(end)+'</b>';
   $('acctNote').textContent=attached.length?('each trade sized at '+(D.size_pct||4)+'% · worst dip '+(D.max_dd||0).toFixed(1)+'%'):'';
   drawAccount($('curve'), cpts, {selected:dayIso, empty:'The account line starts with the first closed trade'});
+  try{renderCal(D, recs)}catch(err){console.error(err);const cb=$('calBox');if(cb)cb.hidden=true}
 
   const bs=$('bars'); bs.textContent='';
   const seq=tr.slice().reverse();
@@ -2106,6 +2177,63 @@ html[data-skin=ledger]{--wall:#d39a6a}
  };
  const coinName=sym=>(COINICON[sym]||'')+sym;
 
+ /* ---------- P&L calendar + strategy numbers (from data.json, percent only) ---------- */
+ let CALM=null;
+ document.querySelectorAll('[data-jump]').forEach(a=>a.onclick=e=>{e.preventDefault();const t=$(a.dataset.jump);if(t&&!t.hidden)t.scrollIntoView({behavior:'smooth'})});
+ function renderCal(D, recs){
+  const grid=$('calGrid'); if(!grid)return;
+  const map=new Map(); ARCHIDX.forEach(x=>map.set(x,{date:x,n:0})); (D.days||[]).forEach(d=>map.set(d.date,d));
+  const live=fileDay(D), keys=[...map.keys(), live].filter(Boolean).sort();
+  const months=[...new Set(keys.map(x=>x.slice(0,7)))];
+  if(!months.length){$('calBox').hidden=true;return}
+  $('calBox').hidden=false;
+  if(!CALM||!months.includes(CALM))CALM=months[months.length-1];
+  const mi=months.indexOf(CALM), [y,m]=CALM.split('-').map(Number), dim=new Date(Date.UTC(y,m,0)).getUTCDate();
+  const MOL=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  $('calMonth').textContent=MOL[m-1]+' '+y;
+  const pv=$('calPrev'), nx=$('calNext');
+  pv.disabled=mi<=0; nx.disabled=mi>=months.length-1;
+  pv.onclick=()=>{if(mi>0){CALM=months[mi-1];renderCal(D, recs)}};
+  nx.onclick=()=>{if(mi<months.length-1){CALM=months[mi+1];renderCal(D, recs)}};
+  const v1=x=>x==null?'':sgn1(x), cls=x=>x>0?'pos':x<0?'neg':'flat';
+  let h=['Mon','Tue','Wed','Thu','Fri','Week'].map(w=>'<div class="calwd">'+w+'</div>').join('');
+  let row=[], wsum=null, tot=0, green=0, red=0, tdays=0;
+  const flush=()=>{
+   if(!row.length)return;
+   while(row.length<5)row.push('<div></div>');
+   h+=row.join('')+(wsum==null?'<div></div>':'<div class="cd wk"><span class="dn">week</span><span class="dv '+cls(wsum)+'">'+v1(wsum)+'</span></div>');
+   row=[]; wsum=null;
+  };
+  for(let d=1; d<=dim; d++){
+   const dow=new Date(Date.UTC(y,m-1,d)).getUTCDay(); if(dow===0||dow===6)continue;
+   if(!row.length&&d<=7)for(let k=1;k<dow;k++)row.push('<div></div>');
+   const iso=CALM+'-'+String(d).padStart(2,'0'), e=map.get(iso), isLiveDay=iso===live;
+   if(e||isLiveDay){
+    const a=e&&e.acct!=null?e.acct:null, n=e&&e.n||0;
+    if(a!=null){tot+=a; wsum=(wsum||0)+a; tdays++; if(a>0)green++; else if(a<0)red++}
+    const k='cd has'+(a>0?' up':a<0?' dn-day':'')+(isLiveDay&&!mktClosed(D)?' today':'');
+    const lab=a!=null?'<span class="dv '+cls(a)+'">'+v1(a)+'</span>':'<span class="dv">'+(isLiveDay&&!mktClosed(D)?'live':'—')+'</span>';
+    const sub=n?'<span class="dt">'+n+' trade'+(n>1?'s':'')+'</span>':(a==null&&!isLiveDay?'<span class="dt">sat out</span>':'');
+    row.push('<button type="button" class="'+k+'" data-d="'+iso+'" aria-label="'+esc(niceDate(iso))+(a!=null?' '+v1(a):'')+'"><span class="dn">'+d+'</span><span class="db">'+lab+sub+'</span></button>');
+   }else row.push('<div class="cd"><span class="dn">'+d+'</span></div>');
+   if(dow===5)flush();
+  }
+  flush();
+  grid.innerHTML=h;
+  const T=$('calTot'); T.className='caltot '+(tdays?cls(tot):''); T.textContent=tdays?v1(tot):'';
+  $('calSub').textContent=tdays?green+' green · '+red+' red · '+tdays+' trading day'+(tdays>1?'s':''):'No closed trades this month';
+  grid.querySelectorAll('button.cd').forEach(b=>b.onclick=()=>{
+   const d=b.dataset.d; DAY=d===fileDay(D)?null:d;
+   if(DAY)fetchDay(DAY).then(()=>{if(location.hash==='#today')render(LAST)});
+   location.hash='today';
+  });
+  // the strategy section's live line
+  const tr=(recs||[]).filter(r=>r.result!=null), w=tr.filter(r=>r.result>0);
+  const end=(D.curve||[]).length?D.curve[D.curve.length-1].acct:null;
+  const gw=tr.filter(r=>r.result>0).reduce((s,r)=>s+r.result,0), gl=-tr.filter(r=>r.result<0).reduce((s,r)=>s+r.result,0);
+  $('stratNow').innerHTML=tr.length?'So far on paper: <b>'+tr.length+' trades</b>, '+Math.round(w.length/tr.length*100)+'% winners, average trade <b class="'+cls(tr.reduce((s,r)=>s+r.result,0)/tr.length)+'">'+sgn(tr.reduce((s,r)=>s+r.result,0)/tr.length)+'</b>'+(gl>0?', profit factor '+(gw/gl).toFixed(2):'')+(end!=null?'. Paper account <b class="'+cls(end)+'">'+sgn1(end)+'</b>.':'.')
+   :'No closed paper trades yet.';
+ }
  /* ---------- What it's learning (learn.json, nightly, no AI) ---------- */
  let LRN=null;
  const LRN_ST={'ready to test':['Ready to test','ready'],'leaning yes':['Leaning yes','yes'],'leaning no':['Leaning no','no'],'no clear difference':['No clear answer yet',''],'too early':['Too early','']};
