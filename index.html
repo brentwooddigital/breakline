@@ -1703,7 +1703,8 @@ html[data-skin=ledger]{--wall:#d39a6a}
 
  function renderKpis(D, saved){
   const el=$('kpis'); const days=D.days||[]; const curve=D.curve||[]; const P=D.progress||{};
-  if(!days.length&&!curve.length){el.hidden=true;return}
+  // Hidden on Today (Aaron 12/2): today's % is on the date chip, the account and the go-live checks live on Record.
+  if(true||!days.length&&!curve.length){el.hidden=true;return}
   el.hidden=false;
   const fd=fileDay(D); const today=days.find(d=>d.date===fd)||null;
   const acct=curve.length?curve[curve.length-1].acct:0;
@@ -1853,7 +1854,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
    }
   });
   rows.sort((a,b)=>a.k-b.k);
-  $('callsBox').hidden=!rows.length;
+  $('callsBox').hidden=true;   // Aaron 12/2: repeated the ticker's own card right below. Kept for reuse.
   $('calls').innerHTML=rows.map(r=>'<li><span class="cd '+r.cls+'"></span><span class="ct">'+esc(r.t)+'</span><span class="cnm">'+esc(r.name)+'<small>'+esc(r.sub)+'</small></span><span class="cp '+r.cls+'">'+esc(r.pill)+'</span></li>').join('');
   $('callsF').textContent='Paper';   // date and count were repeats of the day chip and the list (Aaron 12/2)
  }
