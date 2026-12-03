@@ -1853,7 +1853,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   rows.sort((a,b)=>a.k-b.k);
   $('callsBox').hidden=!rows.length;
   $('calls').innerHTML=rows.map(r=>'<li><span class="cd '+r.cls+'"></span><span class="ct">'+esc(r.t)+'</span><span class="cnm">'+esc(r.name)+'<small>'+esc(r.sub)+'</small></span><span class="cp '+r.cls+'">'+esc(r.pill)+'</span></li>').join('');
-  $('callsF').textContent='Paper · '+(dayIso?niceDate(dayIso):'')+' · '+rows.length+' call'+(rows.length===1?'':'s');
+  $('callsF').textContent='Paper';   // date and count were repeats of the day chip and the list (Aaron 12/2)
  }
 
  function renderOdds(b, archived){
@@ -1963,13 +1963,19 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('stKind').textContent=SEL+' · '+ST.kind;
   $('stMeta').textContent=ST.meta||'';
   $('actWord').textContent=ST.word;
-  $('stSay').textContent=ST.say||'';
+  $('stSay').textContent=String(ST.say||'').replace(/\+-(\d)/g,'−$1');
   $('stDo').hidden=!ST.do; $('stDo').innerHTML=ST.do?'<span class="tri">▶</span> <b>'+esc(ST.do[0])+'</b>'+(ST.do[1]?' — '+esc(ST.do[1]):''):'';
   $('stSide').hidden=!ST.side; $('stSide').innerHTML=ST.side||'';
+  /* Details skip what the card already says in big type (Aaron 12/2): the "why" when it matches the
+     line under the headline, and the result when the headline already shows that percent. */
+  const norm=x=>String(x||'').toLowerCase().replace(/[^a-z0-9%]+/g,' ').trim();
+  const head=norm(ST.word)+' '+norm(ST.say);
   const lines=(A.lines||[]).map(l=>{
    let v=l[1]; if(/why/i.test(l[0]))v=honestExit(v, b.result); v=String(v).replace(/(^|[^\d])-(\d+(?:\.\d+)?%)/g,'$1−$2');
+   if(/why/i.test(l[0])&&norm(v)&&norm(ST.say).includes(norm(v)))return '';
+   if(/^result/i.test(l[0])){const m=String(v).match(/[−+-]?\d+(?:\.\d+)?%/);if(m&&String(ST.word||'').replace('-','−').includes(m[0].replace('-','−')))return ''}
    return '<dt>'+esc(l[0])+'</dt><dd>'+esc(v)+'</dd>';
-  });
+  }).filter(Boolean);
   $('stMore').hidden=!lines.length;
   $('actLines').innerHTML=lines.join('');
   try{renderOdds(b, !!view.arch)}catch(err){console.error(err);$('oddsBox').hidden=true}
