@@ -264,7 +264,9 @@ table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
 th{font:500 10.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
 td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
-tr.on td{background:rgba(255,255,255,.03)}
+tr.on{background:rgba(255,255,255,.03)}
+.recmore{display:block;width:100%;margin:0;padding:12px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--dim);font:500 13px/1.2 var(--mono);cursor:pointer;text-align:center}
+.recmore:hover{color:var(--text)}
 td.d{font:400 12.5px/1.4 var(--mono);color:var(--dim);white-space:nowrap}
 td.r{font:500 13px/1.4 var(--mono);text-align:right;white-space:nowrap}
 th.r{text-align:right}
@@ -879,6 +881,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
     <thead><tr><th>Day</th><th>Call</th><th>What happened</th><th class="r">Result</th></tr></thead>
     <tbody id="rows"></tbody>
    </table>
+   <button type="button" class="recmore" id="recMore" hidden></button>
   </div>
  </section>
 
@@ -2003,11 +2006,18 @@ html[data-skin=ledger]{--wall:#d39a6a}
   }
 
   const activeDay=dayIso;
-  $('rows').innerHTML=recs.map(r=>{
+  /* Only the newest trades by default (Aaron 12/2: the full list gets long and repeats the calendar).
+     Rows of the day being viewed always show. "Show all" opens the rest. */
+  const REC_N=5, showAll=!!window.__recAll;
+  const shown=showAll?recs:recs.filter((r,i)=>i<REC_N||r.date===activeDay);
+  const more=$('recMore'); more.hidden=recs.length<=REC_N;
+  more.textContent=showAll?'Show fewer':'Show all '+recs.length+' · or tap a day on the calendar';
+  more.onclick=()=>{window.__recAll=!showAll;render(LAST);if(showAll)$('rows').closest('.panel').scrollIntoView({block:'nearest'})};
+  $('rows').innerHTML=shown.map(r=>{
    const sit=r.result==null, cls=sit?'flat':r.result>0?'pos':'neg';
    const call=r.call==='skip'?'Sat out':r.call==='none'?'No trade':(r.call||'');
    const on=r.date===activeDay?' class="on"':'';
-   return '<tr'+on+'><td class="d">'+esc(r.date?niceDate(r.date):'')+'</td><td>'+esc(call)+(r.tag?'<span class="tagwide">'+esc(r.tag)+'</span>':'')+'</td><td class="note">'+esc(honestExit(r.note, r.result))+runLine(r)+'</td><td class="r '+cls+'">'+(sit?'—':sgn(r.result))+'</td></tr>';
+   return '<tr'+on+'><td class="d">'+esc(r.date?niceDate(r.date):'')+'</td><td>'+esc(call)+(r.tag?'<span class="tagwide">'+esc(r.tag)+'</span>':'')+'</td><td class="note">'+esc(String(honestExit(r.note, r.result)).replace(/\+-(\d)/g,'−$1'))+runLine(r)+'</td><td class="r '+cls+'">'+(sit?'—':sgn(r.result))+'</td></tr>';
   }).join('')||'<tr><td colspan="4" class="note">No trades yet.</td></tr>';
   const tr=recs.filter(r=>r.result!=null), w=tr.filter(r=>r.result>0), l=tr.filter(r=>r.result<0);
   const avg=a=>a.length?Math.round(a.reduce((s,r)=>s+r.result,0)/a.length):0;
