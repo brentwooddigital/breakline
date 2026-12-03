@@ -7,25 +7,25 @@
   "checks": [
    {
     "name": "Paper trades",
-    "value": "19 of 20",
-    "ok": false,
-    "progress": 0.95
+    "value": "20 of 20",
+    "ok": true,
+    "progress": 1
    },
    {
     "name": "Profit factor",
-    "value": "0.32",
+    "value": "0.30",
     "need": "\u2265 1.2",
     "ok": false
    },
    {
     "name": "Average trade",
-    "value": "-13%",
+    "value": "-14%",
     "need": "> 0%",
     "ok": false
    },
    {
     "name": "Worst drawdown",
-    "value": "9.6%",
+    "value": "10.9%",
     "need": "\u2264 12%",
     "ok": true
    },
@@ -39,22 +39,22 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-03T10:10:28-05:00",
+  "asof": "2026-12-03T10:15:28-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.5% and the 10-year is down 1.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.4% and the 10-year is down 1.4 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.5%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.5%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.4%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.4%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.43,
+   "price": 19.44,
    "prev": 18.39,
    "chg_pct": 5.7,
    "move": "Up 5.7% from yesterday's close of 18.4.",
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 84.7,
+   "price": 84.8,
    "prev": 86.9,
-   "chg_pct": -2.5,
-   "move": "Down 2.5% from yesterday's close of 86.90.",
+   "chg_pct": -2.4,
+   "move": "Down 2.4% from yesterday's close of 86.90.",
    "range": "Inside the last month, 79.07 to 98.82.",
-   "why": "Down 2.5% from yesterday's close of 86.90. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 2.4% from yesterday's close of 86.90. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.064,
-   "chg_bps": -1.2,
-   "move": "10-year is 5.06%, down 1.2 bp."
+   "price": 5.062,
+   "chg_bps": -1.4,
+   "move": "10-year is 5.06%, down 1.4 bp."
   }
  },
  "curve": [
@@ -162,20 +162,29 @@
   {
    "date": "2026-12-03",
    "acct": -9.64
+  },
+  {
+   "date": "2026-12-03",
+   "acct": -10.89
   }
  ],
- "max_dd": 9.64,
+ "max_dd": 10.89,
  "days": [
   {
    "date": "2026-12-03",
-   "n": 1,
+   "n": 2,
    "wins": 0,
-   "acct": -1.0,
+   "acct": -2.36,
    "items": [
     {
      "symbol": "QQQ",
      "dir": "calls",
      "result": -25
+    },
+    {
+     "symbol": "SPY",
+     "dir": "calls",
+     "result": -34
     }
    ]
   },
@@ -319,15 +328,15 @@
   }
  ],
  "session": true,
- "next_check": "10:15 AM",
+ "next_check": "10:20 AM",
  "mode": "paper",
- "updated": "2026-12-03T10:10:27-05:00",
+ "updated": "2026-12-03T10:15:28-05:00",
  "date": "Thu \u00b7 Dec 3",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "2 trades: 1 open, 1 lost.",
+  "headline": "2 trades: 2 lost.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -336,11 +345,11 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "up",
-   "label": "Holding calls",
-   "result": null,
-   "headline": "SPY broke up at 10:00. Calls.",
-   "sub": "5-minute close 735.73 above the box (735.54). Paper trade is open.",
+   "status": "loss",
+   "label": "Sold -34%",
+   "result": -34,
+   "headline": "SPY broke up at 10:00. Closed -34%.",
+   "sub": "Calls from the 10:00 close at 735.73. Paper result on the option, whole trade.",
    "chart": {
     "symbol": "SPY",
     "times": [
@@ -351,7 +360,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      733.68,
@@ -361,7 +371,8 @@
      735.31,
      735.73,
      735.78,
-     735.83
+     735.83,
+     734.74
     ],
     "box": {
      "hi": 735.54,
@@ -382,6 +393,11 @@
       "i": 5,
       "kind": "buy",
       "label": "BUY"
+     },
+     {
+      "i": 8,
+      "kind": "sell",
+      "label": "SELL"
      }
     ],
     "prev_close": 738.82,
@@ -432,7 +448,7 @@
       "h": 736.41,
       "l": 735.27,
       "c": 735.73,
-      "v": 178612.0
+      "v": 327231.0
      },
      {
       "t": "10:00",
@@ -449,6 +465,14 @@
       "l": 735.36,
       "c": 735.83,
       "v": 140588.0
+     },
+     {
+      "t": "10:10",
+      "o": 735.8,
+      "h": 735.81,
+      "l": 734.7,
+      "c": 734.74,
+      "v": 131037.466318
      }
     ],
     "opens": [
@@ -459,7 +483,8 @@
      734.28,
      735.3,
      735.85,
-     735.75
+     735.75,
+     735.8
     ],
     "highs": [
      734.37,
@@ -469,7 +494,8 @@
      735.47,
      736.41,
      736.38,
-     736.34
+     736.34,
+     735.81
     ],
     "lows": [
      732.98,
@@ -479,7 +505,8 @@
      734.18,
      735.27,
      734.7,
-     735.36
+     735.36,
+     734.7
     ],
     "volumes": [
      966317.064977,
@@ -487,9 +514,10 @@
      595259.0,
      346950.0,
      298451.665349,
-     178612.0,
+     327231.0,
      358738.0,
-     140588.0
+     140588.0,
+     131037.466318
     ],
     "option": {
      "contract": "SPY 736 call",
@@ -498,9 +526,15 @@
        "t": "10:00",
        "px": 1.94,
        "label": "Buy"
+      },
+      {
+       "t": "10:15",
+       "px": 1.27,
+       "label": "Exit"
       }
      ],
-     "best_pct": 0.0
+     "best_pct": 0.0,
+     "trade_pct": -34.5
     },
     "shadows": [],
     "strategy_b": [],
@@ -510,9 +544,10 @@
      734.1842,
      734.2218,
      734.3048,
-     734.3961,
-     734.5296,
-     734.5835
+     734.464,
+     734.5847,
+     734.6341,
+     734.65
     ]
    },
    "levels": [
@@ -586,7 +621,7 @@
     [
      "Stop",
      "A 5-min close back under 735.54, or -50%, or a 20% drop from the option's best (trailing)",
-     false
+     true
     ],
     [
      "S1",
@@ -627,8 +662,8 @@
     ],
     [
      "Paper record",
-     "6 trades",
-     "0% win \u00b7 avg -28% \u00b7 best -16%"
+     "7 trades",
+     "0% win \u00b7 avg -29% \u00b7 best -16%"
     ],
     [
      "Skipped breaks",
@@ -643,21 +678,25 @@
    ],
    "late": null,
    "action": {
-    "word": "HOLD CALLS",
-    "tone": "hold",
-    "tile": "Holding calls",
+    "word": "SOLD -34%",
+    "tone": "loss",
+    "tile": "Sold -34%",
     "lines": [
      [
       "Bought",
       "SPY 736 call at $1.94 (10:00)"
      ],
      [
-      "Take profit",
-      "1/3 at 736.61, 1/3 at 738.96"
+      "Sold",
+      "the rest at $1.27 (10:15)"
      ],
      [
-      "Sell all if",
-      "a 5-minute candle closes back under 735.54, or the option drops to $0.97"
+      "Why it ended",
+      "the trailing stop hit: the option fell 20% from its best price"
+     ],
+     [
+      "Result",
+      "-34% on the whole trade (paper)"
      ]
     ]
    },
@@ -740,7 +779,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      665.26,
@@ -748,9 +788,10 @@
      666.97,
      665.51,
      667.06,
-     668.14,
+     668.12,
      667.39,
-     667.7
+     667.7,
+     666.78
     ],
     "box": {
      "hi": 667.91,
@@ -822,11 +863,11 @@
      },
      {
       "t": "9:55",
-      "o": 667.05,
+      "o": 667.06,
       "h": 669.0,
-      "l": 667.03,
-      "c": 668.14,
-      "v": 320553.533544
+      "l": 666.99,
+      "c": 668.12,
+      "v": 490258.533544
      },
      {
       "t": "10:00",
@@ -843,6 +884,14 @@
       "l": 666.94,
       "c": 667.7,
       "v": 139889.837426
+     },
+     {
+      "t": "10:10",
+      "o": 667.45,
+      "h": 667.9,
+      "l": 666.55,
+      "c": 666.78,
+      "v": 154847.413474
      }
     ],
     "opens": [
@@ -851,9 +900,10 @@
      666.71,
      666.92,
      665.5,
-     667.05,
+     667.06,
      668.16,
-     667.51
+     667.51,
+     667.45
     ],
     "highs": [
      665.5,
@@ -863,7 +913,8 @@
      667.35,
      669.0,
      668.78,
-     668.04
+     668.04,
+     667.9
     ],
     "lows": [
      663.42,
@@ -871,9 +922,10 @@
      666.61,
      665.34,
      665.36,
-     667.03,
+     666.99,
      666.08,
-     666.94
+     666.94,
+     666.55
     ],
     "volumes": [
      893946.92145,
@@ -881,9 +933,10 @@
      634674.77215,
      542546.08253,
      424457.407,
-     320553.533544,
+     490258.533544,
      328675.133408,
-     139889.837426
+     139889.837426,
+     154847.413474
     ],
     "option": {
      "contract": "QQQ 668 call",
@@ -910,9 +963,10 @@
      665.9297,
      665.9323,
      666.0168,
-     666.1974,
-     666.2988,
-     666.3419
+     666.278,
+     666.3688,
+     666.4079,
+     666.4314
     ]
    },
    "levels": [
@@ -1093,6 +1147,16 @@
    "note": "Trailing stop: the option fell to $2.14, 20% under its best $2.94 (-25% on the trade).",
    "best": 3,
    "worst": -25,
+   "tag": ""
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "SPY",
+   "call": "SPY calls",
+   "result": -34,
+   "note": "Trailing stop: the option fell to $1.27, 20% under its best $1.93 (-35% on the trade).",
+   "best": 0,
+   "worst": -34,
    "tag": ""
   },
   {
