@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-03T09:50:29-05:00",
+  "asof": "2026-12-03T09:55:28-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.2% and the 10-year is down 1.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.3% and the 10-year is down 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.2%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.2%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.3%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.3%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.85,
+   "price": 19.68,
    "prev": 18.39,
-   "chg_pct": 7.9,
-   "move": "Up 7.9% from yesterday's close of 18.4.",
-   "why": "Up 7.9% from yesterday's close of 18.4. International Business Times: Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks",
+   "chg_pct": 7.0,
+   "move": "Up 7.0% from yesterday's close of 18.4.",
+   "why": "Up 7.0% from yesterday's close of 18.4. International Business Times: Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks",
    "headline": {
     "source": "International Business Times",
     "title": "Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks"
@@ -67,23 +67,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 85.03,
+   "price": 84.91,
    "prev": 86.9,
-   "chg_pct": -2.2,
-   "move": "Down 2.2% from yesterday's close of 86.90.",
+   "chg_pct": -2.3,
+   "move": "Down 2.3% from yesterday's close of 86.90.",
    "range": "Inside the last month, 79.07 to 98.82.",
-   "why": "Down 2.2% from yesterday's close of 86.90. The Wall Street Journal: Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
+   "why": "Down 2.3% from yesterday's close of 86.90. MT Newswires: Canada Commodities: Oil Prices Lower Mid-Morning Despite Continuing Unrest in the Middle East",
    "headline": {
-    "source": "The Wall Street Journal",
-    "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears"
+    "source": "MT Newswires",
+    "title": "Canada Commodities: Oil Prices Lower Mid-Morning Despite Continuing Unrest in the Middle East"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.064,
-   "chg_bps": -1.2,
-   "move": "10-year is 5.06%, down 1.2 bp."
+   "price": 5.068,
+   "chg_bps": -0.8,
+   "move": "10-year is 5.07%, down 0.8 bp."
   }
  },
  "curve": [
@@ -302,9 +302,9 @@
   }
  ],
  "session": true,
- "next_check": "9:55 AM",
+ "next_check": "10:00 AM",
  "mode": "paper",
- "updated": "2026-12-03T09:50:28-05:00",
+ "updated": "2026-12-03T09:55:27-05:00",
  "date": "Thu \u00b7 Dec 3",
  "day": {
   "pills": [
@@ -330,13 +330,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      733.68,
      734.71,
      734.39,
-     734.36
+     734.36,
+     735.33
     ],
     "box": {
      "hi": 735.54,
@@ -357,10 +359,10 @@
      {
       "t": "9:35",
       "o": 733.66,
-      "h": 735.13,
-      "l": 733.55,
+      "h": 735.16,
+      "l": 733.54,
       "c": 734.71,
-      "v": 256532.0
+      "v": 544776.0
      },
      {
       "t": "9:40",
@@ -377,45 +379,58 @@
       "l": 734.0,
       "c": 734.36,
       "v": 159098.0
+     },
+     {
+      "t": "9:50",
+      "o": 734.29,
+      "h": 735.46,
+      "l": 734.22,
+      "c": 735.33,
+      "v": 163537.665349
      }
     ],
     "opens": [
      733.1,
      733.66,
      734.69,
-     734.39
+     734.39,
+     734.29
     ],
     "highs": [
      734.37,
-     735.13,
+     735.16,
      735.54,
-     735.04
+     735.04,
+     735.46
     ],
     "lows": [
      732.98,
-     733.55,
+     733.54,
      734.29,
-     734.0
+     734.0,
+     734.22
     ],
     "volumes": [
      966317.064977,
-     256532.0,
+     544776.0,
      357187.0,
-     159098.0
+     159098.0,
+     163537.665349
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      733.6767,
-     733.8417,
-     734.0448,
-     734.0834
+     733.9627,
+     734.1113,
+     734.1392,
+     734.2037
     ]
    },
    "levels": [
     [
      "Most calls",
-     745.0,
+     750.0,
      false
     ],
     [
@@ -454,23 +469,23 @@
      true
     ],
     [
+     "Busiest strike",
+     735.0,
+     false
+    ],
+    [
      "Range low",
      732.98,
      true
     ],
     [
-     "Busiest strike",
+     "Most puts",
      730.0,
      false
     ],
     [
      "Pre-market low",
      729.2,
-     false
-    ],
-    [
-     "Most puts",
-     720.0,
      false
     ]
    ],
@@ -529,15 +544,15 @@
    },
    "walls": {
     "expiration": "2026-12-03",
-    "price": 733.7,
-    "at": "2026-12-03T09:20:29-05:00",
+    "price": 735.33,
+    "at": "2026-12-03T09:55:28-05:00",
     "call_wall": {
-     "strike": 745.0,
-     "oi": 9610
+     "strike": 750.0,
+     "oi": 10897
     },
     "put_wall": {
-     "strike": 720.0,
-     "oi": 7516
+     "strike": 730.0,
+     "oi": 7317
     },
     "magnet": {
      "strike": 740.0,
@@ -545,16 +560,16 @@
      "share": 8
     },
     "busiest": {
-     "strike": 730.0,
-     "vol": 8904
+     "strike": 735.0,
+     "vol": 101634
     }
    },
    "odds": {
-    "at": "09:50",
-    "px": 734.36,
+    "at": "09:55",
+    "px": 735.33,
     "h14": 737.91,
-    "e8": 736.33,
-    "e14": 737.51,
+    "e8": 736.11,
+    "e14": 737.22,
     "relvol": 0.72,
     "vix": 18.38,
     "gex_sign": "positive",
@@ -602,13 +617,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      665.26,
-     666.73,
+     666.72,
      666.97,
-     665.51
+     665.51,
+     667.06
     ],
     "box": {
      "hi": 667.91,
@@ -631,8 +648,8 @@
       "o": 665.19,
       "h": 667.15,
       "l": 665.0,
-      "c": 666.73,
-      "v": 470632.0
+      "c": 666.72,
+      "v": 805972.0
      },
      {
       "t": "9:40",
@@ -649,39 +666,52 @@
       "l": 665.34,
       "c": 665.51,
       "v": 314099.08253
+     },
+     {
+      "t": "9:50",
+      "o": 665.36,
+      "h": 667.35,
+      "l": 665.36,
+      "c": 667.06,
+      "v": 237863.407
      }
     ],
     "opens": [
      663.53,
      665.19,
      666.71,
-     666.92
+     666.92,
+     665.36
     ],
     "highs": [
      665.5,
      667.15,
      667.91,
-     666.96
+     666.96,
+     667.35
     ],
     "lows": [
      663.42,
      665.0,
      666.61,
-     665.34
+     665.34,
+     665.36
     ],
     "volumes": [
      893946.92145,
-     470632.0,
+     805972.0,
      325746.77215,
-     314099.08253
+     314099.08253,
+     237863.407
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      664.7267,
-     665.267,
-     665.6324,
-     665.6801
+     665.4679,
+     665.7405,
+     665.7669,
+     665.8428
     ]
    },
    "levels": [
