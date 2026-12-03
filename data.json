@@ -7,13 +7,13 @@
   "checks": [
    {
     "name": "Paper trades",
-    "value": "18 of 20",
+    "value": "19 of 20",
     "ok": false,
-    "progress": 0.9
+    "progress": 0.95
    },
    {
     "name": "Profit factor",
-    "value": "0.35",
+    "value": "0.32",
     "need": "\u2265 1.2",
     "ok": false
    },
@@ -25,7 +25,7 @@
    },
    {
     "name": "Worst drawdown",
-    "value": "8.7%",
+    "value": "9.6%",
     "need": "\u2264 12%",
     "ok": true
    },
@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-03T10:00:32-05:00",
+  "asof": "2026-12-03T10:05:29-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.4% and the 10-year is down 1.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.7% and the 10-year is down 1.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.4%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.4%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.7%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.7%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.76,
+   "price": 19.79,
    "prev": 18.39,
-   "chg_pct": 7.4,
-   "move": "Up 7.4% from yesterday's close of 18.4.",
-   "why": "Up 7.4% from yesterday's close of 18.4. International Business Times: Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks",
+   "chg_pct": 7.6,
+   "move": "Up 7.6% from yesterday's close of 18.4.",
+   "why": "Up 7.6% from yesterday's close of 18.4. International Business Times: Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks",
    "headline": {
     "source": "International Business Times",
     "title": "Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks"
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 84.82,
+   "price": 84.56,
    "prev": 86.9,
-   "chg_pct": -2.4,
-   "move": "Down 2.4% from yesterday's close of 86.90.",
+   "chg_pct": -2.7,
+   "move": "Down 2.7% from yesterday's close of 86.90.",
    "range": "Inside the last month, 79.07 to 98.82.",
-   "why": "Down 2.4% from yesterday's close of 86.90. MT Newswires: Canada Commodities: Oil Prices Lower Mid-Morning Despite Continuing Unrest in the Middle East",
+   "why": "Down 2.7% from yesterday's close of 86.90. MT Newswires: Canada Commodities: Oil Prices Lower Mid-Morning Despite Continuing Unrest in the Middle East",
    "headline": {
     "source": "MT Newswires",
     "title": "Canada Commodities: Oil Prices Lower Mid-Morning Despite Continuing Unrest in the Middle East"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.066,
-   "chg_bps": -1.0,
-   "move": "10-year is 5.07%, down 1.0 bp."
+   "price": 5.058,
+   "chg_bps": -1.8,
+   "move": "10-year is 5.06%, down 1.8 bp."
   }
  },
  "curve": [
@@ -158,10 +158,27 @@
   {
    "date": "2026-12-02",
    "acct": -8.73
+  },
+  {
+   "date": "2026-12-03",
+   "acct": -9.64
   }
  ],
- "max_dd": 8.73,
+ "max_dd": 9.64,
  "days": [
+  {
+   "date": "2026-12-03",
+   "n": 1,
+   "wins": 0,
+   "acct": -1.0,
+   "items": [
+    {
+     "symbol": "QQQ",
+     "dir": "calls",
+     "result": -25
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "n": 1,
@@ -302,15 +319,15 @@
   }
  ],
  "session": true,
- "next_check": "10:05 AM",
+ "next_check": "10:10 AM",
  "mode": "paper",
- "updated": "2026-12-03T10:00:31-05:00",
+ "updated": "2026-12-03T10:05:28-05:00",
  "date": "Thu \u00b7 Dec 3",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "2 trades: 2 open.",
+  "headline": "2 trades: 1 open, 1 lost.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -332,15 +349,17 @@
      "9:40",
      "9:45",
      "9:50",
-     "9:55"
+     "9:55",
+     "10:00"
     ],
     "closes": [
      733.68,
      734.71,
      734.39,
-     734.36,
+     734.31,
      735.33,
-     735.73
+     735.73,
+     735.78
     ],
     "box": {
      "hi": 735.54,
@@ -391,11 +410,11 @@
      },
      {
       "t": "9:45",
-      "o": 734.39,
+      "o": 734.38,
       "h": 735.04,
       "l": 734.0,
-      "c": 734.36,
-      "v": 159098.0
+      "c": 734.31,
+      "v": 346950.0
      },
      {
       "t": "9:50",
@@ -412,15 +431,24 @@
       "l": 735.27,
       "c": 735.73,
       "v": 178612.0
+     },
+     {
+      "t": "10:00",
+      "o": 735.85,
+      "h": 736.38,
+      "l": 734.7,
+      "c": 735.78,
+      "v": 358738.0
      }
     ],
     "opens": [
      733.1,
      733.66,
      734.69,
-     734.39,
+     734.38,
      734.29,
-     735.3
+     735.3,
+     735.85
     ],
     "highs": [
      734.37,
@@ -428,7 +456,8 @@
      735.56,
      735.04,
      735.46,
-     736.41
+     736.41,
+     736.38
     ],
     "lows": [
      732.98,
@@ -436,15 +465,17 @@
      734.29,
      734.0,
      734.22,
-     735.27
+     735.27,
+     734.7
     ],
     "volumes": [
      966317.064977,
      544776.0,
      595259.0,
-     159098.0,
+     346950.0,
      163537.665349,
-     178612.0
+     178612.0,
+     358738.0
     ],
     "option": {
      "contract": "SPY 736 call",
@@ -463,9 +494,10 @@
      733.6767,
      733.9627,
      734.1842,
-     734.2041,
-     734.2579,
-     734.3637
+     734.2218,
+     734.2707,
+     734.3686,
+     734.5109
     ]
    },
    "levels": [
@@ -678,11 +710,11 @@
    }
   },
   "QQQ": {
-   "status": "up",
-   "label": "Holding calls",
-   "result": null,
-   "headline": "QQQ broke up at 10:00. Calls.",
-   "sub": "5-minute close 668.14 above the box (667.91). Paper trade is open.",
+   "status": "loss",
+   "label": "Sold -25%",
+   "result": -25,
+   "headline": "QQQ broke up at 10:00. Closed -25%.",
+   "sub": "Calls from the 10:00 close at 668.14. Paper result on the option, whole trade.",
    "chart": {
     "symbol": "QQQ",
     "times": [
@@ -691,7 +723,8 @@
      "9:40",
      "9:45",
      "9:50",
-     "9:55"
+     "9:55",
+     "10:00"
     ],
     "closes": [
      665.26,
@@ -699,7 +732,8 @@
      666.97,
      665.51,
      667.06,
-     668.14
+     668.14,
+     667.39
     ],
     "box": {
      "hi": 667.91,
@@ -720,6 +754,11 @@
       "i": 5,
       "kind": "buy",
       "label": "BUY"
+     },
+     {
+      "i": 6,
+      "kind": "sell",
+      "label": "SELL"
      }
     ],
     "prev_close": 666.24,
@@ -751,10 +790,10 @@
      {
       "t": "9:45",
       "o": 666.92,
-      "h": 666.96,
+      "h": 666.98,
       "l": 665.34,
       "c": 665.51,
-      "v": 314099.08253
+      "v": 542546.08253
      },
      {
       "t": "9:50",
@@ -771,6 +810,14 @@
       "l": 667.03,
       "c": 668.14,
       "v": 320553.533544
+     },
+     {
+      "t": "10:00",
+      "o": 668.16,
+      "h": 668.78,
+      "l": 666.08,
+      "c": 667.39,
+      "v": 328675.133408
      }
     ],
     "opens": [
@@ -779,15 +826,17 @@
      666.71,
      666.92,
      665.36,
-     667.05
+     667.05,
+     668.16
     ],
     "highs": [
      665.5,
      667.15,
      667.92,
-     666.96,
+     666.98,
      667.35,
-     669.0
+     669.0,
+     668.78
     ],
     "lows": [
      663.42,
@@ -795,15 +844,17 @@
      666.61,
      665.34,
      665.36,
-     667.03
+     667.03,
+     666.08
     ],
     "volumes": [
      893946.92145,
      805972.0,
      634674.77215,
-     314099.08253,
+     542546.08253,
      237863.407,
-     320553.533544
+     320553.533544,
+     328675.133408
     ],
     "option": {
      "contract": "QQQ 668 call",
@@ -812,9 +863,15 @@
        "t": "10:00",
        "px": 2.85,
        "label": "Buy"
+      },
+      {
+       "t": "10:05",
+       "px": 2.14,
+       "label": "Exit"
       }
      ],
-     "best_pct": 3.2
+     "best_pct": 3.2,
+     "trade_pct": -24.9
     },
     "shadows": [],
     "strategy_b": [],
@@ -822,9 +879,10 @@
      664.7267,
      665.4679,
      665.9297,
-     665.9305,
-     665.9849,
-     666.192
+     665.9323,
+     665.9825,
+     666.176,
+     666.2844
     ]
    },
    "levels": [
@@ -893,7 +951,7 @@
     [
      "Stop",
      "A 5-min close back under 667.91, or -50%, or a 20% drop from the option's best (trailing)",
-     false
+     true
     ],
     [
      "R1",
@@ -934,8 +992,8 @@
     ],
     [
      "Paper record",
-     "5 trades",
-     "40% win \u00b7 avg -11% \u00b7 best +9%"
+     "6 trades",
+     "33% win \u00b7 avg -13% \u00b7 best +9%"
     ],
     [
      "Skipped breaks",
@@ -950,21 +1008,25 @@
    ],
    "late": null,
    "action": {
-    "word": "HOLD CALLS",
-    "tone": "hold",
-    "tile": "Holding calls",
+    "word": "SOLD -25%",
+    "tone": "loss",
+    "tile": "Sold -25%",
     "lines": [
      [
       "Bought",
       "QQQ 668 call at $2.85 (10:00)"
      ],
      [
-      "Take profit",
-      "1/3 at 669.90, 1/3 at 673.55"
+      "Sold",
+      "the rest at $2.14 (10:05)"
      ],
      [
-      "Sell all if",
-      "a 5-minute candle closes back under 667.91, or the option drops to $1.43"
+      "Why it ended",
+      "the trailing stop hit: the option fell 20% from its best price"
+     ],
+     [
+      "Result",
+      "-25% on the whole trade (paper)"
      ]
     ]
    },
@@ -993,6 +1055,16 @@
   }
  },
  "record": [
+  {
+   "date": "2026-12-03",
+   "symbol": "QQQ",
+   "call": "QQQ calls",
+   "result": -25,
+   "note": "Trailing stop: the option fell to $2.14, 20% under its best $2.94 (-25% on the trade).",
+   "best": 3,
+   "worst": -25,
+   "tag": ""
+  },
   {
    "date": "2026-12-02",
    "symbol": "SPY",
