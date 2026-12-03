@@ -91,26 +91,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-03T15:55:35-05:00",
+  "asof": "2026-12-03T16:20:31-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.1% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.0% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.1%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.1%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.0%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.0%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.68,
+   "price": 18.43,
    "prev": 18.39,
-   "chg_pct": 1.6,
-   "move": "Up 1.6% from yesterday's close of 18.4.",
-   "why": "Up 1.6% from yesterday's close of 18.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 18.4.",
+   "why": "Up 0.2% from yesterday's close of 18.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -119,12 +119,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 84.23,
+   "price": 84.25,
    "prev": 86.9,
-   "chg_pct": -3.1,
-   "move": "Down 3.1% from yesterday's close of 86.90.",
+   "chg_pct": -3.0,
+   "move": "Down 3.0% from yesterday's close of 86.90.",
    "range": "Inside the last month, 79.07 to 98.82.",
-   "why": "Down 3.1% from yesterday's close of 86.90. Reuters: Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
+   "why": "Down 3.0% from yesterday's close of 86.90. Reuters: Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
    "headline": {
     "source": "Reuters",
     "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks"
@@ -379,10 +379,10 @@
    ]
   }
  ],
- "session": true,
- "next_check": "4:00 PM",
+ "session": false,
+ "next_check": null,
  "mode": "paper",
- "updated": "2026-12-03T15:55:34-05:00",
+ "updated": "2026-12-03T16:20:28-05:00",
  "date": "Thu \u00b7 Dec 3",
  "day": {
   "pills": [
@@ -481,7 +481,8 @@
      "15:35",
      "15:40",
      "15:45",
-     "15:50"
+     "15:50",
+     "15:55"
     ],
     "closes": [
      733.68,
@@ -560,7 +561,8 @@
      738.72,
      738.5,
      738.05,
-     738.27
+     738.27,
+     739.06
     ],
     "box": {
      "hi": 735.54,
@@ -1198,23 +1200,31 @@
       "h": 739.02,
       "l": 738.38,
       "c": 738.5,
-      "v": 212291.0
+      "v": 416067.0
      },
      {
       "t": "15:45",
       "o": 738.5,
-      "h": 738.62,
-      "l": 738.05,
+      "h": 738.63,
+      "l": 738.03,
       "c": 738.05,
-      "v": 411933.0
+      "v": 806772.0
      },
      {
       "t": "15:50",
       "o": 738.05,
-      "h": 738.48,
-      "l": 737.98,
+      "h": 738.49,
+      "l": 737.97,
       "c": 738.27,
-      "v": 228947.0
+      "v": 567662.0
+     },
+     {
+      "t": "15:55",
+      "o": 738.26,
+      "h": 739.38,
+      "l": 738.26,
+      "c": 739.06,
+      "v": 1738047.07355
      }
     ],
     "opens": [
@@ -1294,7 +1304,8 @@
      738.55,
      738.72,
      738.5,
-     738.05
+     738.05,
+     738.26
     ],
     "highs": [
      734.37,
@@ -1372,8 +1383,9 @@
      738.86,
      738.92,
      739.02,
-     738.62,
-     738.48
+     738.63,
+     738.49,
+     739.38
     ],
     "lows": [
      732.98,
@@ -1451,8 +1463,9 @@
      738.34,
      738.52,
      738.38,
-     738.05,
-     737.98
+     738.03,
+     737.97,
+     738.26
     ],
     "volumes": [
      966317.064977,
@@ -1529,9 +1542,10 @@
      183746.0,
      437233.0,
      346588.0,
-     212291.0,
-     411933.0,
-     228947.0
+     416067.0,
+     806772.0,
+     567662.0,
+     1738047.07355
     ],
     "option": {
      "contract": "SPY 736 call",
@@ -1627,9 +1641,10 @@
      737.4232,
      737.4498,
      737.4724,
-     737.4849,
-     737.5004,
-     737.5087
+     737.4966,
+     737.5254,
+     737.5446,
+     737.6468
     ]
    },
    "levels": [
@@ -1799,8 +1814,8 @@
    },
    "walls": {
     "expiration": "2026-12-03",
-    "price": 738.43,
-    "at": "2026-12-03T15:30:34-05:00",
+    "price": 739.06,
+    "at": "2026-12-03T16:20:30-05:00",
     "call_wall": {
      "strike": 750.0,
      "oi": 10897
@@ -1816,7 +1831,7 @@
     },
     "busiest": {
      "strike": 739.0,
-     "vol": 1162332
+     "vol": 1285104
     }
    },
    "odds": {
@@ -1945,7 +1960,8 @@
      "15:35",
      "15:40",
      "15:45",
-     "15:50"
+     "15:50",
+     "15:55"
     ],
     "closes": [
      665.26,
@@ -2023,8 +2039,9 @@
      671.9,
      671.91,
      671.32,
-     670.26,
-     670.53
+     670.34,
+     670.53,
+     672.01
     ],
     "box": {
      "hi": 667.91,
@@ -2662,23 +2679,31 @@
       "h": 672.16,
       "l": 671.21,
       "c": 671.32,
-      "v": 114552.0
+      "v": 193087.0
      },
      {
       "t": "15:45",
       "o": 671.34,
       "h": 671.52,
       "l": 670.26,
-      "c": 670.26,
-      "v": 174990.0
+      "c": 670.34,
+      "v": 339472.0
      },
      {
       "t": "15:50",
       "o": 670.26,
       "h": 671.12,
-      "l": 670.2,
+      "l": 670.19,
       "c": 670.53,
-      "v": 249279.75767
+      "v": 390294.75767
+     },
+     {
+      "t": "15:55",
+      "o": 670.53,
+      "h": 672.38,
+      "l": 670.52,
+      "c": 672.01,
+      "v": 1264477.0
      }
     ],
     "opens": [
@@ -2758,7 +2783,8 @@
      671.87,
      671.94,
      671.34,
-     670.26
+     670.26,
+     670.53
     ],
     "highs": [
      665.5,
@@ -2837,7 +2863,8 @@
      672.2,
      672.16,
      671.52,
-     671.12
+     671.12,
+     672.38
     ],
     "lows": [
      663.42,
@@ -2916,7 +2943,8 @@
      671.81,
      671.21,
      670.26,
-     670.2
+     670.19,
+     670.52
     ],
     "volumes": [
      893946.92145,
@@ -2993,9 +3021,10 @@
      101321.0,
      233170.0,
      166105.0,
-     114552.0,
-     174990.0,
-     249279.75767
+     193087.0,
+     339472.0,
+     390294.75767,
+     1264477.0
     ],
     "option": {
      "contract": "QQQ 668 call",
@@ -3091,9 +3120,10 @@
      670.4973,
      670.5144,
      670.5261,
-     670.5318,
-     670.533,
-     670.534
+     670.5357,
+     670.5384,
+     670.5397,
+     670.6002
     ]
    },
    "levels": [
