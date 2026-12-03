@@ -39,26 +39,26 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-03T15:10:34-05:00",
+  "asof": "2026-12-03T15:15:34-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.9% and the 10-year is down 1.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.0% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.9%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.9%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.0%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.0%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.98,
+   "price": 19.02,
    "prev": 18.39,
-   "chg_pct": 3.2,
-   "move": "Up 3.2% from yesterday's close of 18.4.",
-   "why": "Up 3.2% from yesterday's close of 18.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 3.4,
+   "move": "Up 3.4% from yesterday's close of 18.4.",
+   "why": "Up 3.4% from yesterday's close of 18.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -67,12 +67,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 84.35,
+   "price": 84.33,
    "prev": 86.9,
-   "chg_pct": -2.9,
-   "move": "Down 2.9% from yesterday's close of 86.90.",
+   "chg_pct": -3.0,
+   "move": "Down 3.0% from yesterday's close of 86.90.",
    "range": "Inside the last month, 79.07 to 98.82.",
-   "why": "Down 2.9% from yesterday's close of 86.90. Associated Press: BC-OILS",
+   "why": "Down 3.0% from yesterday's close of 86.90. Associated Press: BC-OILS",
    "headline": {
     "source": "Associated Press",
     "title": "BC-OILS"
@@ -81,9 +81,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.064,
-   "chg_bps": -1.2,
-   "move": "10-year is 5.06%, down 1.2 bp."
+   "price": 5.076,
+   "chg_bps": 0.0,
+   "move": "10-year is 5.08%, flat."
   }
  },
  "curve": [
@@ -328,9 +328,9 @@
   }
  ],
  "session": true,
- "next_check": "3:15 PM",
+ "next_check": "3:20 PM",
  "mode": "paper",
- "updated": "2026-12-03T15:10:34-05:00",
+ "updated": "2026-12-03T15:15:33-05:00",
  "date": "Thu \u00b7 Dec 3",
  "day": {
   "pills": [
@@ -420,7 +420,8 @@
      "14:50",
      "14:55",
      "15:00",
-     "15:05"
+     "15:05",
+     "15:10"
     ],
     "closes": [
      733.68,
@@ -490,7 +491,8 @@
      737.83,
      737.51,
      738.04,
-     738.4
+     738.4,
+     738.74
     ],
     "box": {
      "hi": 735.54,
@@ -1047,11 +1049,11 @@
      },
      {
       "t": "14:55",
-      "o": 737.84,
+      "o": 737.81,
       "h": 738.09,
       "l": 737.41,
       "c": 737.51,
-      "v": 135994.0
+      "v": 216160.0
      },
      {
       "t": "15:00",
@@ -1068,6 +1070,14 @@
       "l": 737.77,
       "c": 738.4,
       "v": 102768.561909
+     },
+     {
+      "t": "15:10",
+      "o": 738.42,
+      "h": 739.09,
+      "l": 738.3,
+      "c": 738.74,
+      "v": 169947.0
      }
     ],
     "opens": [
@@ -1136,9 +1146,10 @@
      738.14,
      738.19,
      737.33,
-     737.84,
+     737.81,
      737.52,
-     738.02
+     738.02,
+     738.42
     ],
     "highs": [
      734.37,
@@ -1208,7 +1219,8 @@
      737.98,
      738.09,
      738.16,
-     738.4
+     738.4,
+     739.09
     ],
     "lows": [
      732.98,
@@ -1278,7 +1290,8 @@
      737.27,
      737.41,
      737.51,
-     737.77
+     737.77,
+     738.3
     ],
     "volumes": [
      966317.064977,
@@ -1346,9 +1359,10 @@
      172192.0,
      314132.0,
      188272.0,
-     135994.0,
+     216160.0,
      121904.0,
-     102768.561909
+     102768.561909,
+     169947.0
     ],
     "option": {
      "contract": "SPY 736 call",
@@ -1435,9 +1449,10 @@
      737.3313,
      737.3348,
      737.3387,
-     737.3413,
-     737.3452,
-     737.3502
+     737.3428,
+     737.3467,
+     737.3517,
+     737.3647
     ]
    },
    "levels": [
@@ -1580,7 +1595,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-03",
     "planned_exit": "15:30",
-    "last_c": 738.4
+    "last_c": 738.74
    },
    "action": {
     "word": "SOLD -34%",
@@ -1744,7 +1759,8 @@
      "14:50",
      "14:55",
      "15:00",
-     "15:05"
+     "15:05",
+     "15:10"
     ],
     "closes": [
      665.26,
@@ -1814,7 +1830,8 @@
      670.59,
      670.14,
      671.07,
-     671.74
+     671.74,
+     672.37
     ],
     "box": {
      "hi": 667.91,
@@ -2375,7 +2392,7 @@
       "h": 671.13,
       "l": 670.03,
       "c": 670.14,
-      "v": 129860.0
+      "v": 197861.0
      },
      {
       "t": "15:00",
@@ -2392,6 +2409,14 @@
       "l": 670.7,
       "c": 671.74,
       "v": 99406.037959
+     },
+     {
+      "t": "15:10",
+      "o": 671.71,
+      "h": 672.8,
+      "l": 671.62,
+      "c": 672.37,
+      "v": 198452.71218
      }
     ],
     "opens": [
@@ -2462,7 +2487,8 @@
      669.85,
      670.61,
      670.18,
-     671.08
+     671.08,
+     671.71
     ],
     "highs": [
      665.5,
@@ -2532,7 +2558,8 @@
      670.84,
      671.13,
      671.19,
-     671.74
+     671.74,
+     672.8
     ],
     "lows": [
      663.42,
@@ -2602,7 +2629,8 @@
      669.8,
      670.03,
      670.15,
-     670.7
+     670.7,
+     671.62
     ],
     "volumes": [
      893946.92145,
@@ -2670,9 +2698,10 @@
      119926.0,
      202211.572588,
      213993.0,
-     129860.0,
+     197861.0,
      120055.292423,
-     99406.037959
+     99406.037959,
+     198452.71218
     ],
     "option": {
      "contract": "QQQ 668 call",
@@ -2759,9 +2788,10 @@
      670.4188,
      670.4151,
      670.4151,
-     670.4152,
-     670.4176,
-     670.4226
+     670.4153,
+     670.4177,
+     670.4227,
+     670.4413
     ]
    },
    "levels": [
@@ -2899,7 +2929,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-03",
     "planned_exit": "15:30",
-    "last_c": 671.74
+    "last_c": 672.37
    },
    "action": {
     "word": "SOLD -25%",
