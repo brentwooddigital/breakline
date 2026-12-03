@@ -195,6 +195,8 @@ ol.plan b{font:500 11px/1.4 var(--mono);color:var(--text)}
 .meta{font:400 12px/1.3 var(--mono);color:var(--faint)}
 .road,.curvep,.bars{padding:12px 14px}
 .lrn{padding:12px 14px}
+.vers .vnote{font-size:12px;color:var(--dim);line-height:1.3;margin-top:2px;font-weight:400}
+.vers td{vertical-align:top}
 .cal{padding:14px}
 .calhead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
 .calmo{font:500 12px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text)}
@@ -877,6 +879,8 @@ html[data-skin=ledger]{--wall:#d39a6a}
    <svg id="curve" viewBox="0 0 640 180" role="img" aria-label="Paper account over time"></svg>
   </div>
   <div class="panel tablewrap bytick"><table><thead><tr><th>Ticker</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th><th class="r">Best</th><th class="r">Worst</th></tr></thead><tbody id="byTick"></tbody></table></div>
+  <div class="panel tablewrap bytick vers" id="versBox" hidden><table><thead><tr><th>Rules version</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th></tr></thead><tbody id="versRows"></tbody></table>
+   <p class="calnote">The rules changed during paper trading, so here is each version on its own. SPY and QQQ going the same way the same morning count as one bet.</p></div>
   <div class="panel bars"><svg id="bars" viewBox="0 0 640 170" role="img" aria-label="Result of each trade"></svg></div>
   <div class="panel tablewrap">
    <table>
@@ -901,7 +905,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
     <dt>Taking profit</dt><dd>A third comes off at each of the next two pivot levels (P, R1&ndash;R3, S1&ndash;S3 from yesterday&rsquo;s high, low and close). After the first sale the stop moves to the entry price. It also moves there early, once price is three-quarters of the way to the first target.</dd>
     <dt>Exits · first one wins</dt><dd><ol>
      <li>A 5-minute close back inside the box.</li>
-     <li><b>Trailing stop:</b> the option falls 20% below its best price since entry. <i>Added Dec 1, 2026.</i></li>
+     <li><b>Trailing stop:</b> the option falls 20% below its best price since entry. <i>Added Dec 1, 2026.</i> From Dec 4 the option&rsquo;s price is checked every minute, not every five, so this and the profit lock sell closer to where they trigger.</li>
      <li><b>Profit lock:</b> once the option has been up 30%, it can give back at most about a third of its best gain.</li>
      <li>Back to the entry price after a trim (break-even on the stock, not always on the option).</li>
      <li>A hard &minus;50% on the option.</li>
@@ -910,6 +914,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
     <dt>Days off</dt><dd>Monthly options expiration, Fed decision days, CPI and PPI mornings. A very wide box is a warning, not a day off.</dd>
     <dt>Context, not rules</dt><dd>The Odds check (five signs that past breaks held), yesterday&rsquo;s SPX gamma, the strikes with the most open interest, and oil, the 10-year and VIX. These are shown on Today and Plan. None of them can stop or start a trade.</dd>
     <dt>The honest part</dt><dd>Over 7.5 years of SPY (2018&ndash;2025), the basic opening-range rule <b>lost money</b> on same-day options. The gap and room filters were added after that test, and paper trading is running to see whether they change the answer. That&rsquo;s why the Backtest box on the Road to real money is not checked.</dd>
+    <dt>Random-entry test</dt><dd>Does the box break pick better moments than chance? On the same 496 days from 2018&ndash;2025, with the same exits, we swapped the real entry for random ones, 500 times over. The real rule averaged <b>&minus;8.5%</b> a trade on the option estimate. Random times and sides averaged &minus;10.6%, so the break beat 84% of the random runs: a hint, not proof. Keeping the real entry time but flipping a coin for calls or puts did about as well as the rule (&minus;8.0%), so the break isn&rsquo;t picking the side. On the stock move alone, the break was no better than chance. Real or random, every version loses, so the entry alone won&rsquo;t fix this. (Run Dec 3, <code>random_entry_bt.py</code>.)</dd>
     <dt>How rules change</dt><dd>At most one change a week. The idea is tested on 2018&ndash;2022 first, then checked once on locked 2023&ndash;2025 data, then approved by a person. <a href="#record" class="stratlink" data-jump="learning">What it&rsquo;s learning</a> tracks the candidates every night. Nothing changes by itself.</dd>
     <dt>Side test</dt><dd><b>Strategy B</b> (paper only): trades the direction of the first 5-minute candle on days with above-normal opening volume. It&rsquo;s tracked to compare against the main rule, and it is never a buy alert.</dd>
     <dt>Going live</dt><dd>Only after 20+ paper trades, a profit factor of 1.2 or better, an average trade above zero, a worst drawdown of 12% or less, and a passing backtest. Then it starts small, and size grows only after 20 more good trades.</dd>
@@ -2053,6 +2058,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('acctNote').textContent=attached.length?('each trade sized at '+(D.size_pct||4)+'% · worst dip '+(D.max_dd||0).toFixed(1)+'%'):'';
   drawAccount($('curve'), cpts, {selected:dayIso, empty:'The account line starts with the first closed trade'});
   try{renderCal(D, recs)}catch(err){console.error(err);const cb=$('calBox');if(cb)cb.hidden=true}
+  try{renderVers(D)}catch(err){console.error(err);$('versBox').hidden=true}
 
   const bs=$('bars'); bs.textContent='';
   const seq=tr.slice().reverse();
@@ -2209,6 +2215,20 @@ html[data-skin=ledger]{--wall:#d39a6a}
  /* ---------- P&L calendar + strategy numbers (from data.json, percent only) ---------- */
  let CALM=null;
  document.querySelectorAll('[data-jump]').forEach(a=>a.onclick=e=>{e.preventDefault();const t=$(a.dataset.jump);if(t&&!t.hidden)t.scrollIntoView({behavior:'smooth'})});
+ // Results per rules.yaml version (Aaron 12/3, from Cheo's review). Newest first; the current one is marked.
+ function renderVers(D){
+  const V=(D.versions||[]).slice().reverse(), box=$('versBox');
+  if(!V.length){box.hidden=true;return}
+  box.hidden=false;
+  $('versRows').innerHTML=V.map((v,i)=>{
+   const d=new Date(v.since+'T12:00:00'), when=d.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+   const avg=v.avg==null?'—':sgn(Math.round(v.avg)), cls=v.avg==null?'':v.avg>0?'pos':'neg';
+   return '<tr><td><b>'+esc(v.ver)+'</b> <span class="meta">'+esc(when)+(i===0?' · now':'')+'</span><div class="vnote">'+esc(v.note)+'</div></td>'
+    +'<td class="r">'+v.n+(v.n?'<div class="vnote">'+v.bets+' bet'+(v.bets===1?'':'s')+'</div>':'')+'</td>'
+    +'<td class="r">'+(v.n?Math.round(v.wins/v.n*100)+'%':'—')+'</td><td class="r '+cls+'">'+avg+'</td></tr>';
+  }).join('');
+ }
+
  function renderCal(D, recs){
   const grid=$('calGrid'); if(!grid)return;
   const map=new Map(); ARCHIDX.forEach(x=>map.set(x,{date:x,n:0})); (D.days||[]).forEach(d=>map.set(d.date,d));
