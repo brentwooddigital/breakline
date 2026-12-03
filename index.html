@@ -720,7 +720,9 @@ html[data-skin=ledger]{--wall:#d39a6a}
 
 /* odds check (SPY): five tested signs, display only */
 .odds{margin:0 0 12px;padding:12px 14px;border:1px solid var(--line-2);border-radius:14px;background:rgba(255,255,255,.02)}
-.odds .oh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 8px}
+.odds .oh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 8px;width:100%;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.odds .oh .ochev{margin-left:auto;font-style:normal;color:var(--dim);font:500 16px/1 var(--mono)}
+.odds.shut .oh{margin:0}
 .odds .oh b{font-weight:650}.odds .oh span{color:var(--dim);font-size:12px}
 .odds .os{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
 .odds .oc{padding:10px 12px;border:1px solid var(--line-2);border-radius:12px}
@@ -1856,6 +1858,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('callsF').textContent='Paper';   // date and count were repeats of the day chip and the list (Aaron 12/2)
  }
 
+ const ODDS_OPEN={};   // taps remembered per day+ticker, so the minute refresh doesn't undo them
  function renderOdds(b, archived){
   const o=b&&b.odds, box=$('oddsBox');
   if(!o||!o.rates){box.hidden=true;box.innerHTML='';return}
@@ -1874,6 +1877,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
    const pct=R[bk], nb=R['n_'+bk];
    const hot=pct!=null&&R.base!=null&&pct>=R.base+10&&!wait;
    const cnt=wait?n+' of 5 so far':n+' of 5';
+   if(!sum||key===(o.dir>0?'up':'down'))sum=cnt+(wait||pct==null?'':' · '+pct+'% (normal '+R.base+'%)');
    const odds=wait
     ? '<p class="op">Waiting on '+wait+' sign'+(wait===1?'':'s')+'. The odds show once all five are known.</p>'
     : '<p class="op">Past breaks like this: <em>'+pct+'%</em> moved 0.3%+ your way by 3:30 <span style="color:var(--dim)">('+(nb?nb+' breaks · ':'')+'normal '+R.base+'%)</span></p>'
@@ -1881,10 +1885,18 @@ html[data-skin=ledger]{--wall:#d39a6a}
    return '<div class="oc'+(hot?' hot':'')+'"><div class="ot"><span>'+esc(title)+'</span><b>'+cnt+'</b></div>'+odds+'<ul>'+
     rows().map(r=>{const v=s[r[0]];return '<li class="'+(v===true?'y':v===false?'n':'u')+'"><i>'+(v===true?'✓':v===false?'✗':'…')+'</i><span>'+esc(r[1])+'</span><small>'+esc(r[2])+'</small></li>'}).join('')+'</ul></div>'};
   const broke=o.dir===1||o.dir===-1;
-  box.innerHTML='<div class="oh"><b>Odds check</b><span>'+(broke?'at the '+esc(o.at)+' break':'as of the '+esc(o.at)+' close · updates each candle until a break')+'</span></div>'+
-   '<div class="os">'+(broke?side(o.dir>0?'up':'down',o.dir>0?'It broke up · calls':'It broke down · puts'):side('up','If it breaks up · calls')+side('down','If it breaks down · puts'))+'</div>'+
+  /* Collapsible (Aaron 12/2: it stayed open all day). Open while it matters: before the break and while the
+     trade is on. Folded once the ticker's trade is over or on a saved day. A tap overrides either way. */
+  const st=String(b.status||''), done=archived||/^(win|loss|skip|none|sitout)$/.test(st);
+  const okey=(DAY||'live')+'|'+SEL, open=okey in ODDS_OPEN?ODDS_OPEN[okey]:!done;
+  let sum='';
+  const sides=broke?side(o.dir>0?'up':'down',o.dir>0?'It broke up · calls':'It broke down · puts'):side('up','If it breaks up · calls')+side('down','If it breaks down · puts');
+  box.classList.toggle('shut',!open);
+  box.innerHTML='<button type="button" class="oh" aria-expanded="'+open+'"><b>Odds check</b><span>'+(open?(broke?'at the '+esc(o.at)+' break':'as of the '+esc(o.at)+' close · updates each candle until a break'):(broke?esc(sum):'before the break'))+'</span><i class="ochev" aria-hidden="true">'+(open?'−':'+')+'</i></button>'+
+   '<div class="obody"'+(open?'':' hidden')+'><div class="os">'+sides+'</div>'+
    (o.gex_sign?'<p class="of" style="margin-bottom:6px"><b>SPX gamma ('+esc(o.gex_date?shortDate(o.gex_date):'last close')+'): '+esc(o.gex_sign)+'.</b> '+(o.gex_sign==='negative'?'Dealers\u2019 hedging tends to push moves further. Past breaks after a negative day ran further more often, in both directions. Mostly a high-VIX effect, and only 23 recent cases.':'The usual state: dealers\u2019 hedging tends to calm moves.')+' Context only, not one of the five signs.</p>':'')+
-   '<p class="of">Info for your decision, not a signal to buy. The percent is how often the <b>stock</b> moved 0.3% or more the break\u2019s way by 3:30. It is not how often the option made money: a same-day option can still lose on a 0.3% move. Five signs picked on 2018–2022, then checked once on '+R.n+' breakouts from 2023–2025, which is where these percentages come from. The bot does not use them yet.</p>';
+   '<p class="of">Info for your decision, not a signal to buy. The percent is how often the <b>stock</b> moved 0.3% or more the break\u2019s way by 3:30. It is not how often the option made money: a same-day option can still lose on a 0.3% move. Five signs picked on 2018–2022, then checked once on '+R.n+' breakouts from 2023–2025, which is where these percentages come from. The bot does not use them yet.</p></div>';
+  box.querySelector('.oh').onclick=()=>{ODDS_OPEN[okey]=!open;renderOdds(b, archived)};
   box.hidden=false;
  }
  function render(D){
