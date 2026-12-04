@@ -91,26 +91,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-04T12:25:42-05:00",
+  "asof": "2026-12-04T12:30:42-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 1.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 1.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.06,
+   "price": 20.03,
    "prev": 18.45,
-   "chg_pct": 8.7,
-   "move": "Up 8.7% from yesterday's close of 18.5.",
-   "why": "Up 8.7% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 8.6,
+   "move": "Up 8.6% from yesterday's close of 18.5.",
+   "why": "Up 8.6% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -119,20 +119,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.74,
+   "price": 82.9,
    "prev": 83.57,
-   "chg_pct": -1.0,
-   "move": "Down 1.0% from yesterday's close of 83.57.",
+   "chg_pct": -0.8,
+   "move": "Down 0.8% from yesterday's close of 83.57.",
    "range": "Inside the last month, 79.07 to 97.15.",
-   "why": "Down 1.0% from yesterday's close of 83.57.",
-   "headline": null,
+   "why": "Down 0.8% from yesterday's close of 83.57. Simply Wall St.: Chevron Stock And Oil Majors Facing A New Test From Shipping Risks",
+   "headline": {
+    "source": "Simply Wall St.",
+    "title": "Chevron Stock And Oil Majors Facing A New Test From Shipping Risks"
+   },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.004,
-   "chg_bps": -7.2,
-   "move": "10-year is 5.00%, down 7.2 bp."
+   "price": 5.006,
+   "chg_bps": -7.0,
+   "move": "10-year is 5.01%, down 7.0 bp."
   }
  },
  "curve": [
@@ -377,9 +380,9 @@
   }
  ],
  "session": true,
- "next_check": "12:30 PM",
+ "next_check": "12:35 PM",
  "mode": "paper",
- "updated": "2026-12-04T12:25:42-05:00",
+ "updated": "2026-12-04T12:30:42-05:00",
  "date": "Fri \u00b7 Dec 4",
  "day": {
   "pills": [
@@ -436,7 +439,8 @@
      "12:05",
      "12:10",
      "12:15",
-     "12:20"
+     "12:20",
+     "12:25"
     ],
     "closes": [
      735.74,
@@ -473,7 +477,8 @@
      731.36,
      731.61,
      731.1,
-     731.36
+     731.36,
+     730.97
     ],
     "box": {
      "hi": 736.2,
@@ -756,11 +761,11 @@
      },
      {
       "t": "12:10",
-      "o": 731.47,
+      "o": 731.37,
       "h": 732.0,
       "l": 731.26,
       "c": 731.61,
-      "v": 59240.2034
+      "v": 113775.2034
      },
      {
       "t": "12:15",
@@ -777,6 +782,14 @@
       "l": 730.69,
       "c": 731.36,
       "v": 90152.011929
+     },
+     {
+      "t": "12:25",
+      "o": 731.33,
+      "h": 731.4,
+      "l": 730.92,
+      "c": 730.97,
+      "v": 92700.0
      }
     ],
     "opens": [
@@ -812,9 +825,10 @@
      731.67,
      732.22,
      731.92,
-     731.47,
+     731.37,
      731.62,
-     731.09
+     731.09,
+     731.33
     ],
     "highs": [
      736.2,
@@ -851,7 +865,8 @@
      732.31,
      732.0,
      731.72,
-     731.79
+     731.79,
+     731.4
     ],
     "lows": [
      733.15,
@@ -888,7 +903,8 @@
      731.03,
      731.26,
      730.81,
-     730.69
+     730.69,
+     730.92
     ],
     "volumes": [
      1197545.05049,
@@ -923,9 +939,10 @@
      333554.0,
      188841.673802,
      163745.234497,
-     59240.2034,
+     113775.2034,
      85050.0,
-     90152.011929
+     90152.011929,
+     92700.0
     ],
     "shadows": [
      {
@@ -969,9 +986,10 @@
      731.7177,
      731.722,
      731.7202,
-     731.7198,
-     731.7168,
-     731.714
+     731.7194,
+     731.7164,
+     731.7137,
+     731.7098
     ]
    },
    "levels": [
@@ -1181,7 +1199,8 @@
      "12:05",
      "12:10",
      "12:15",
-     "12:20"
+     "12:20",
+     "12:25"
     ],
     "closes": [
      663.37,
@@ -1218,7 +1237,8 @@
      658.24,
      658.45,
      657.99,
-     658.26
+     658.26,
+     657.88
     ],
     "box": {
      "hi": 663.9,
@@ -1499,9 +1519,9 @@
       "t": "12:10",
       "o": 658.25,
       "h": 658.99,
-      "l": 658.05,
+      "l": 658.03,
       "c": 658.45,
-      "v": 114312.388093
+      "v": 180664.388093
      },
      {
       "t": "12:15",
@@ -1518,6 +1538,14 @@
       "l": 657.39,
       "c": 658.26,
       "v": 106568.204394
+     },
+     {
+      "t": "12:25",
+      "o": 658.21,
+      "h": 658.53,
+      "l": 657.75,
+      "c": 657.88,
+      "v": 73833.0
      }
     ],
     "opens": [
@@ -1555,7 +1583,8 @@
      659.12,
      658.25,
      658.5,
-     657.91
+     657.91,
+     658.21
     ],
     "highs": [
      663.93,
@@ -1592,7 +1621,8 @@
      659.67,
      658.99,
      658.72,
-     658.81
+     658.81,
+     658.53
     ],
     "lows": [
      660.08,
@@ -1627,9 +1657,10 @@
      659.13,
      659.08,
      657.9,
-     658.05,
+     658.03,
      657.48,
-     657.39
+     657.39,
+     657.75
     ],
     "volumes": [
      1478307.078539,
@@ -1664,9 +1695,10 @@
      420421.638102,
      202588.0,
      295395.48482,
-     114312.388093,
+     180664.388093,
      123578.0,
-     106568.204394
+     106568.204394,
+     73833.0
     ],
     "shadows": [
      {
@@ -1710,9 +1742,10 @@
      657.8286,
      657.847,
      657.8599,
-     657.8641,
-     657.8655,
-     657.8672
+     657.8664,
+     657.8678,
+     657.8695,
+     657.8702
     ]
    },
    "levels": [
