@@ -20,12 +20,24 @@
 <link rel="manifest" href="manifest.webmanifest">
 <title>Breakline</title>
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap">
-<script>try{var q=new URLSearchParams(location.search).get('theme');var k=q||localStorage.getItem('bl.skin');if(k==='ledger'||k==='ember')document.documentElement.dataset.skin=k}catch(e){}</script>
+<!-- Fonts (2026-12-03 polish): Geist and Geist Mono are served from this site (fonts/, OFL 1.1, latin, variable
+     weights), so nothing waits on Google before the first paint. The Ledger and Ember skins load their extra
+     fonts from Google only when one of them is picked (blSkinFonts). -->
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+document.documentElement.classList.add('boot');setTimeout(function(){document.documentElement.classList.remove('boot')},4000);
+/* start the two data files now, while the rest of the page downloads (the page script picks these up) */
+try{var t0=Date.now();window.__pre={d:fetch('data.json?t='+t0,{cache:'no-store'}).then(function(r){return r.json()}),p:fetch('plan.json?t='+t0,{cache:'no-store'}).then(function(r){return r.ok?r.json():null})};window.__pre.d.catch(function(){});window.__pre.p.catch(function(){})}catch(e){}
+window.blSkinFonts=function(){if(document.getElementById('skinFonts'))return;var l=document.createElement('link');l.id='skinFonts';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400..600&family=Literata:opsz,wght@7..72,500..600&display=swap';document.head.appendChild(l)};
+try{var q=new URLSearchParams(location.search).get('theme');var k=q||localStorage.getItem('bl.skin');if(k==='ledger'||k==='ember'){document.documentElement.dataset.skin=k;blSkinFonts()}}catch(e){}
+</script>
 <!-- Page source. publish.py should commit data.json only. Chart reads closes, and OHLCV when chart_payload.py adds it. -->
 <style>
+@font-face{font-family:"Geist";src:url(fonts/geist.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+/* Until the first data render, keep everything under the header invisible, so the page doesn't jump as it fills in. */
+.boot .page>:not(.top){visibility:hidden}
 :root{
  --ink:#060708;
  --panel:rgba(16,18,21,.62);      /* frosted glass over the haze */
@@ -34,7 +46,7 @@
  --line-2:rgba(214,222,230,.22);
  --text:#eef1f4;
  --dim:#a3abb5;
- --faint:#6f7883;
+ --faint:#808994;   /* was #6f7883; lifted 2026-12-03 for readable contrast (4.5:1+) on panels */
  --silver-hi:#f6f8fa;
  --silver-lo:#8e98a4;
  --teal:#3aa9b8;
@@ -101,7 +113,7 @@ nav.links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .tapestrip{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:4px 0 8px;min-width:0}
 .tapestrip[hidden]{display:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.chip{display:inline-flex;align-items:baseline;gap:8px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.chip{display:inline-flex;align-items:baseline;gap:8px;padding:6px 10px;flex:none;white-space:nowrap;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
 .chip .k,.lean{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
 .lean{margin-left:4px}
 .chg{font:500 12.5px/1 var(--mono)}
@@ -123,6 +135,7 @@ h2{margin:0;font:400 24px/1.2 var(--display);letter-spacing:-.035em}
 .pill.paper{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 45%,transparent);background:rgba(58,169,184,.1)}
 .pill.go{color:var(--win);border-color:color-mix(in srgb,var(--win) 40%,transparent)}
 .daypick{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.daypick>.day{flex:none}
 .daypick::-webkit-scrollbar{display:none}
 .day{display:inline-flex;align-items:baseline;gap:6px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:6px 10px;font:500 12px/1 var(--mono);cursor:pointer;white-space:nowrap}
 .day.on{border-color:color-mix(in srgb,var(--text) 45%,transparent);background:var(--panel-2)}
@@ -133,7 +146,7 @@ h2{margin:0;font:400 24px/1.2 var(--display);letter-spacing:-.035em}
 .tk[aria-selected=true]{border-color:color-mix(in srgb,var(--text) 55%,transparent);background:var(--panel-2)}
 .t1{display:flex;align-items:center;gap:6px}
 .tk .s{font:600 14px/1 var(--mono);letter-spacing:.03em}
-.runl{display:block;margin-top:3px;font:500 11.5px/1.3 var(--mono);color:var(--dim)}.runl b{font-weight:600}
+.runl{display:block;margin-top:3px;font:500 12.5px/1.35 var(--display);font-variant-numeric:tabular-nums;color:var(--dim)}.runl b{font-weight:600}
 .tk .pxline{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .tk .px{font:500 18px/1.1 var(--mono);letter-spacing:-.03em}
 .tk .asof,.dist,.tk .l{font-size:12px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -197,6 +210,8 @@ ol.plan b{font:500 11px/1.4 var(--mono);color:var(--text)}
 .lrn{padding:12px 14px}
 .vers .vnote{font-size:12px;color:var(--dim);line-height:1.3;margin-top:2px;font-weight:400}
 .vers td{vertical-align:top}
+.vers .calnote{margin:0;padding:10px 14px 12px}
+#record>.panel:not(:last-child){margin-bottom:10px}
 .cal{padding:14px}
 .calhead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
 .calmo{font:500 12px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text)}
@@ -237,7 +252,7 @@ ol.plan b{font:500 11px/1.4 var(--mono);color:var(--text)}
 .lrnst.ready{border-color:var(--win);color:var(--win)}
 .lrnst.yes{border-color:var(--teal);color:var(--teal)}
 .lrnst.no{color:var(--dim)}
-.lrnd{font:400 12.5px/1.4 var(--mono);color:var(--dim)}
+.lrnd{font:400 13px/1.45 var(--display);font-variant-numeric:tabular-nums;color:var(--dim)}
 .lrnbar{position:relative;height:6px;border-radius:3px;background:var(--line);overflow:hidden;max-width:420px}
 .lrnbar i{position:absolute;left:0;top:0;bottom:0;background:var(--teal);opacity:.75;border-radius:3px}
 .lrnbar b{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--faint)}
@@ -267,7 +282,7 @@ th{font:500 10.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;c
 td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
 tr.on{background:rgba(255,255,255,.03)}
-.recmore{display:block;width:100%;margin:0;padding:12px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--dim);font:500 13px/1.2 var(--mono);cursor:pointer;text-align:center}
+.recmore{display:block;width:100%;margin:0;padding:12px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--dim);font:500 13.5px/1.2 var(--display);cursor:pointer;text-align:center}
 .recmore:hover{color:var(--text)}
 td.d{font:400 12.5px/1.4 var(--mono);color:var(--dim);white-space:nowrap}
 td.r{font:500 13px/1.4 var(--mono);text-align:right;white-space:nowrap}
@@ -319,8 +334,9 @@ footer p{margin:0;max-width:70ch}
  .hint{display:none}
  .news{display:none}
  .strat{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
- .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+ .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-right:28px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
  .chips::-webkit-scrollbar{display:none}
+ .daypick{padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
  .daybar{margin-top:2px}
  h2{font-size:20px}
  .aw{font-size:20px}
@@ -546,7 +562,7 @@ html[data-skin=ledger]{--accent:#b8a965}
 html[data-skin=ember]{
  --ink:#0e0e0e; --panel:#151515; --panel-2:#1c1c1c;
  --line:rgba(255,255,255,.07); --line-2:rgba(255,255,255,.14);
- --text:#f5f5f5; --dim:#a3a3a3; --faint:#6e6e6e;
+ --text:#f5f5f5; --dim:#a3a3a3; --faint:#8a8a8a;
  --silver-hi:#ffffff; --silver-lo:#a3a3a3;
  --teal:#ff8a3d; --paper:#ff8a3d; --teal-soft:rgba(255,138,61,.13); --accent:#ff8a3d;
  --win:#34d399; --loss:#f8717f; --warn:#fbbf24; --info:#93c5fd; --pm:#c4b5fd; --vwap:#fcd34d; --wall:#fdba74;
@@ -756,7 +772,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   <nav class="links" aria-label="Sections">
    <a href="#today" data-go="today">Today</a><a href="#plan" data-go="plan">Plan</a><a href="#record" data-go="record">Record</a><a href="#how" data-go="how">Learn</a>
   </nav>
-  <button type="button" class="skinbtn" id="skinBtn" aria-label="Switch look" title="Switch look (Haze / Ledger / Ember)">
+  <button type="button" class="skinbtn" id="skinBtn" title="Switch look (Haze / Ledger / Ember)">
    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" class="half"/></svg>
    <span id="skinName">Haze</span>
   </button>
@@ -788,7 +804,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
     <div class="callrow" id="pills"></div>
     <h2 id="dayHead">Loading…</h2>
    </div>
-   <div class="daypick" id="days" role="tablist" aria-label="Days"></div>
+   <div class="daypick" id="days" role="group" aria-label="Days"></div>
   </div>
   <p class="hint" id="daySub"></p>
   <div class="calls" id="callsBox" hidden><ol id="calls"></ol><p class="calls-f" id="callsF"></p></div>
@@ -853,14 +869,6 @@ html[data-skin=ledger]{--wall:#d39a6a}
   </div>
  </section>
 
- <section id="learning" data-tab="record" aria-labelledby="learning-h" hidden>
-  <div class="sh"><h2 id="learning-h">What it&rsquo;s learning</h2><span class="meta" id="lrnMeta"></span></div>
-  <div class="panel lrn">
-   <p class="lrnhead" id="lrnHead"></p>
-   <ul class="lrnlist" id="lrnList"></ul>
-   <p class="roadnote">Re-scored every trading day after the close. It never changes a rule by itself: a finding marked &ldquo;Ready to test&rdquo; goes to a backtest on 2018&ndash;2022, one look at the locked 2023&ndash;2025 data, then a yes or no. The bar shows how sure it is the alternative is better (50% = a coin flip).</p>
-  </div>
- </section>
 
  <section id="record" data-tab="record" aria-labelledby="record-h">
   <div class="sh"><h2 id="record-h">Track record</h2><span class="meta">Percent per trade · no dollar amounts</span></div>
@@ -881,13 +889,22 @@ html[data-skin=ledger]{--wall:#d39a6a}
   <div class="panel tablewrap bytick"><table><thead><tr><th>Ticker</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th><th class="r">Best</th><th class="r">Worst</th></tr></thead><tbody id="byTick"></tbody></table></div>
   <div class="panel tablewrap bytick vers" id="versBox" hidden><table><thead><tr><th>Rules version</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th></tr></thead><tbody id="versRows"></tbody></table>
    <p class="calnote">The rules changed during paper trading, so here is each version on its own. SPY and QQQ going the same way the same morning count as one bet.</p></div>
-  <div class="panel bars"><svg id="bars" viewBox="0 0 640 170" role="img" aria-label="Result of each trade"></svg></div>
+  <div class="panel bars"><div class="curvehead"><span>Each trade, oldest to newest</span><span class="meta" id="barsNote"></span></div><svg id="bars" viewBox="0 0 640 170" role="img" aria-label="Result of each trade"></svg></div>
   <div class="panel tablewrap">
    <table>
     <thead><tr><th>Day</th><th>Call</th><th>What happened</th><th class="r">Result</th></tr></thead>
     <tbody id="rows"></tbody>
    </table>
    <button type="button" class="recmore" id="recMore" hidden></button>
+  </div>
+ </section>
+
+ <section id="learning" data-tab="record" aria-labelledby="learning-h" hidden>
+  <div class="sh"><h2 id="learning-h">What it&rsquo;s learning</h2><span class="meta" id="lrnMeta"></span></div>
+  <div class="panel lrn">
+   <p class="lrnhead" id="lrnHead"></p>
+   <ul class="lrnlist" id="lrnList"></ul>
+   <p class="roadnote">Re-scored every trading day after the close. It never changes a rule by itself: a finding marked &ldquo;Ready to test&rdquo; goes to a backtest on 2018&ndash;2022, one look at the locked 2023&ndash;2025 data, then a yes or no. The bar shows how sure it is the alternative is better (50% = a coin flip).</p>
   </div>
  </section>
 
@@ -985,8 +1002,13 @@ html[data-skin=ledger]{--wall:#d39a6a}
  let SEL=null, DAY=null, LAST=null;
  const tip=$('tip');
 
+ /* typeset minus: scripts write "-25%"; the page shows "−25%" everywhere (only a hyphen right before a digit,
+    after a space or bracket, so dates and 9:30-9:45 style ranges are untouched) */
+ const fixMinus=s=>String(s).replace(/(^|[\s(\[,:\/])-(?=\d)/g,'$1\u2212');
+ function fixDeep(o){if(typeof o==='string')return fixMinus(o);if(Array.isArray(o))return o.map(fixDeep);if(o&&typeof o==='object'){for(const k in o)o[k]=fixDeep(o[k]);return o}return o}
  function parseHM(s){const m=String(s??'').trim().match(/(\d{1,2}):(\d{2})/);return m? (+m[1])*60+(+m[2]) : null}
- function fmtHM(mins){if(mins==null||!isFinite(mins))return '';let h=Math.floor(mins/60),m=Math.round(mins%60);if(m===60){h++;m=0}return h+':'+String(m).padStart(2,'0')}
+ /* market clock, 12-hour without am/pm (9:30 … 4:00), the same style everywhere on the page (2026-12-03) */
+ function fmtHM(mins){if(mins==null||!isFinite(mins))return '';let h=Math.floor(mins/60),m=Math.round(mins%60);if(m===60){h++;m=0}return ((h+11)%12+1)+':'+String(m).padStart(2,'0')}
  function pxFmt(n){return Number(n).toFixed(2)}
  function sgn(v){const n=Math.round(Number(v));if(!isFinite(n)||n===0)return '0%';return (n>0?'+':'−')+Math.abs(n)+'%'}
  function sgn1(v){const n=Number(v);if(!isFinite(n))return '';const body=Math.abs(n).toFixed(1);if(Math.abs(n)<0.05)return '0.0%';return (n>0?'+':'−')+body+'%'}
@@ -1079,7 +1101,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
  const ARCH={}, ARCHMISS={}; let ARCHIDX=[];
  function fetchDay(d){
   if(ARCH[d]||ARCHMISS[d])return Promise.resolve();
-  return fetch('days/'+d+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{ARCH[d]=j}).catch(()=>{ARCHMISS[d]=1});
+  return fetch('days/'+d+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{ARCH[d]=fixDeep(j)}).catch(()=>{ARCHMISS[d]=1});
  }
  function stocksFor(D){
   const base=normalize(D);
@@ -1505,7 +1527,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
     // Lead with the change from yesterday's close (what "the day" means); the low-to-high run is the secondary line.
     const pc=c.prev_close, last=inS[inS.length-1].c, dch=pc?(last/pc-1)*100:null;
     $('runHead').innerHTML=dch!=null
-     ? '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · vs yesterday\u2019s close '+pxFmt(pc)+'</div><div class="rh-v num">'+(up?'low to high ':'high to low ')+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+' ('+sgn1(mv)+')</div></div><div class="rh-x num '+(dch<0?'dn':'')+'">'+sgn1(dch)+'</div>'
+     ? '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · vs yesterday\u2019s close '+pxFmt(pc)+'</div><div class="rh-v num">'+(up?'low to high ':'high to low ')+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+' ('+sgn1(mv)+')</div></div><div class="rh-x num '+(dch<0?'dn':'')+'">'+(Math.abs(dch)<0.095?(dch<0?'\u2212':'+')+Math.abs(dch).toFixed(2)+'%':sgn1(dch))+'</div>'
      : '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · today\u2019s range, '+(up?'low to high':'high to low')+' (not the day\u2019s change)</div><div class="rh-v num">'+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+'</div></div><div class="rh-x num '+(up?'':'dn')+'" style="font-size:.7em;opacity:.75">'+sgn1(mv)+'</div>';
    }
    EVS.sort((p,q)=>p.t-q.t);
@@ -1617,9 +1639,9 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('legend').innerHTML=simple?'<span class="pos">▲ Buy</span><span class="neg">▼ Sell</span><span><i class="sw box"></i>Opening range</span>'+(fvgN?'<span><i class="sw" style="background:var(--win);opacity:.35"></i><span data-g="FVG">Open gap (FVG)</span></span>':'')+'<span>Full shows levels, VWAP and volume</span>':legend.join('');
   document.querySelectorAll('#chartMode button').forEach(bt=>{bt.setAttribute('aria-pressed',String(bt.dataset.m===(simple?'simple':'full')));bt.onclick=()=>{store.set('bl.chart',bt.dataset.m);render(LAST)}});
   $('legendNote').textContent=real
-   ?'Session stays 9:30–16:00 ET. Marks sit on the bar close, so a 9:50 buy is on 9:50. Far levels are pinned at the edge.'
+   ?'Session stays 9:30–4:00 ET. Marks sit on the bar close, so a 9:50 buy is on 9:50. Far levels are pinned at the edge.'
    :'Built from 5-minute closes until the publisher sends open, high, low, and volume. Marks sit on the bar close, so a 9:50 buy is on 9:50.';
-  svg.setAttribute('aria-label', sym+' from 9:30 to 16:00. Last '+pxFmt(last.c)+' at '+fmtHM(last.t1)+'.');
+  svg.setAttribute('aria-label', sym+' from 9:30 to 4:00. Last '+pxFmt(last.c)+' at '+fmtHM(last.t1)+'.');
 
   const slotHalf=(xAt(OPEN+5)-xAt(OPEN))/2+2;
   bindTip(svg, q=>{
@@ -1680,11 +1702,18 @@ html[data-skin=ledger]{--wall:#d39a6a}
    if(!opts.mini&&(W-L)/n>=56&&p.symbol)mk('text',{x:x(i),y:H-16,fill:T('--dim'),'text-anchor':'middle'},svg,p.symbol);
    hits.push({x:x(i), y:y(p.acct), r:12, html:tipHTML(p.symbol||'Trade', [['Day', p.date?niceDate(p.date):''], ['Option', p.result==null?'':sgn(p.result)], ['Account', sgn1(p.acct)]])});
   });
-  if(!opts.mini)groups.forEach(g=>{
-   if(!g.date)return;
-   const xc=(x(g.i0)+x(g.i1))/2;
-   mk('text',{x:xc,y:H-4,fill:T('--faint'),'text-anchor':'middle'},svg,shortDate(g.date));
-  });
+  if(!opts.mini){
+   /* day labels: skip any that would touch the one before (the newest day always shows) */
+   const labs=groups.filter(g=>g.date).map(g=>({g,xc:(x(g.i0)+x(g.i1))/2})), GAP=50;
+   let prev=null;
+   labs.forEach((l,k)=>{
+    const newest=k===labs.length-1;
+    if(prev&&l.xc-prev.xc<GAP){if(!newest)return;prev.el.remove()}
+    const anchor=l.xc>W-R-22?'end':'middle';
+    l.el=mk('text',{x:anchor==='end'?W-R:l.xc,y:H-4,fill:T('--faint'),'text-anchor':anchor},svg,shortDate(l.g.date));
+    prev=l;
+   });
+  }
   bindTip(svg, q=>{let best=null,bd=1e9;hits.forEach(h=>{const d=Math.hypot(q.x-h.x,q.y-h.y);if(d<h.r&&d<bd){bd=d;best=h}});return best});
  }
 
@@ -1767,7 +1796,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('days').innerHTML=(prev?nav('‹ Earlier',prev.date):'')+choices.map(d=>{
    const on=d.date===active;
    const acct=d.acct==null?'':'<span class="'+(d.acct>0?'pos':d.acct<0?'neg':'')+'">'+sgn1(d.acct)+'</span>';
-   return '<button type="button" class="day'+(on?' on':'')+'" role="tab" data-d="'+esc(d.date)+'" aria-selected="'+(on?'true':'false')+'"><span>'+esc(shortDate(d.date))+'</span>'+(d.date===live&&!mktClosed(D)?'<span class="live">Live</span>':'')+acct+'</button>';
+   return '<button type="button" class="day'+(on?' on':'')+'" data-d="'+esc(d.date)+'" aria-pressed="'+(on?'true':'false')+'"><span>'+esc(shortDate(d.date))+'</span>'+(d.date===live&&!mktClosed(D)?'<span class="live">Live</span>':'')+acct+'</button>';
   }).join('')+(liveWk?nav('This week ›',live):'');
   $('days').querySelectorAll('.day').forEach(b=>b.onclick=()=>{DAY=b.dataset.d===fileDay(D)?null:b.dataset.d;render(LAST);if(DAY)fetchDay(DAY).then(()=>render(LAST))});
  }
@@ -2035,7 +2064,8 @@ html[data-skin=ledger]{--wall:#d39a6a}
   const REC_N=5, showAll=!!window.__recAll;
   const shown=showAll?recs:recs.filter((r,i)=>i<REC_N||r.date===activeDay);
   const more=$('recMore'); more.hidden=recs.length<=REC_N;
-  more.textContent=showAll?'Show fewer':'Show all '+recs.length+' · or tap a day on the calendar';
+  const nTr=recs.filter(r=>r.result!=null).length, nOff=recs.length-nTr;
+  more.textContent=showAll?'Show fewer':'Show all '+nTr+' trades'+(nOff?' (+'+nOff+' day'+(nOff>1?'s':'')+' off)':'');
   more.onclick=()=>{window.__recAll=!showAll;render(LAST);if(showAll)$('rows').closest('.panel').scrollIntoView({block:'nearest'})};
   $('rows').innerHTML=shown.map(r=>{
    const sit=r.result==null, cls=sit?'flat':r.result>0?'pos':'neg';
@@ -2048,8 +2078,8 @@ html[data-skin=ledger]{--wall:#d39a6a}
   const st=[[tr.length?sgn(avg(tr)):'—','Average trade · '+tr.length+' closed',tr.length?(avg(tr)>0?'pos':'neg'):''],[tr.length?Math.round(w.length/tr.length*100)+'%':'—','Win rate · '+w.length+' of '+tr.length,''],[w.length?sgn(avg(w)):'—','Average winner','pos'],[l.length?sgn(avg(l)):'—','Average loser','neg']];
   $('stats').innerHTML=st.map(s=>'<div class="stat"><div class="n '+s[2]+'">'+s[0]+'</div><div class="l">'+s[1]+'</div></div>').join('');
   const symsAll=syms.concat([...new Set(tr.map(q=>q.symbol).filter(x=>x&&!syms.includes(x)))]);
-  const bySym=symsAll.map(x=>{const r=tr.filter(q=>q.symbol===x), ww=r.filter(q=>q.result>0);const a=r.length?Math.round(r.reduce((s,q)=>s+q.result,0)/r.length):0;return [x, r.length, r.length?Math.round(ww.length/r.length*100)+'%':'—', r.length?sgn(a):'—', r.length?sgn(Math.max(...r.map(q=>q.result))):'—', r.length?sgn(Math.min(...r.map(q=>q.result))):'—', a]});
-  $('byTick').innerHTML=bySym.map(r=>'<tr><td>'+esc(r[0])+(syms.includes(r[0])?'':' <small style="color:var(--dim)">dropped</small>')+'</td><td class="r">'+r[1]+'</td><td class="r">'+r[2]+'</td><td class="r '+(r[1]?(r[6]>0?'pos':'neg'):'')+'">'+r[3]+'</td><td class="r pos">'+r[4]+'</td><td class="r neg">'+r[5]+'</td></tr>').join('');
+  const bySym=symsAll.map(x=>{const r=tr.filter(q=>q.symbol===x), ww=r.filter(q=>q.result>0);const a=r.length?Math.round(r.reduce((s,q)=>s+q.result,0)/r.length):0;return [x, r.length, r.length?Math.round(ww.length/r.length*100)+'%':'—', r.length?sgn(a):'—', r.length?sgn(Math.max(...r.map(q=>q.result))):'—', r.length?sgn(Math.min(...r.map(q=>q.result))):'—', a, r.length?Math.max(...r.map(q=>q.result)):0, r.length?Math.min(...r.map(q=>q.result)):0]});
+  $('byTick').innerHTML=bySym.map(r=>'<tr><td>'+esc(r[0])+(syms.includes(r[0])?'':' <small style="color:var(--dim)">dropped</small>')+'</td><td class="r">'+r[1]+'</td><td class="r">'+r[2]+'</td><td class="r '+(r[1]?(r[6]>0?'pos':'neg'):'')+'">'+r[3]+'</td><td class="r '+(r[7]>0?'pos':r[7]<0?'neg':'')+'">'+r[4]+'</td><td class="r '+(r[8]>0?'pos':r[8]<0?'neg':'')+'">'+r[5]+'</td></tr>').join('');
 
   const attached=attachTrades(D.curve||[], recs, D.size_pct);
   const cpts=attached.length?[{acct:0, date:attached[0].date, start:true}].concat(attached):[];
@@ -2062,19 +2092,27 @@ html[data-skin=ledger]{--wall:#d39a6a}
 
   const bs=$('bars'); bs.textContent='';
   const seq=tr.slice().reverse();
-  const BW=Math.max(300, Math.round((bs.parentNode.clientWidth||640)-16)), BH=176;
+  $('barsNote').textContent=seq.length?(seq.length+' closed · tap a bar'):'';
+  const BW=Math.max(300, Math.round((bs.parentNode.clientWidth||640)-16)), pad=36;
+  const stp=seq.length?(BW-8-pad)/seq.length:BW, labels=stp>=46, BH=labels?176:140, mid=labels?78:70, room=labels?62:58;
   bs.setAttribute('viewBox','0 0 '+BW+' '+BH);
-  if(!seq.length){mk('text',{x:BW/2,y:80,fill:T('--faint'),'text-anchor':'middle'},bs,'Results fill in as trades close');return}
-  const mx=Math.max(10, ...seq.map(r=>Math.abs(r.result))), sc=62/mx, mid=78, pad=36;
+  if(!seq.length){mk('text',{x:BW/2,y:70,fill:T('--faint'),'text-anchor':'middle'},bs,'Results fill in as trades close');return}
+  const mx=Math.max(10, ...seq.map(r=>Math.abs(r.result))), sc=room/mx;
+  [[mx,mid-room],[0,mid],[-mx,mid+room]].forEach(([v,yy])=>{
+   if(v)mk('line',{x1:pad,x2:BW-8,y1:yy,y2:yy,stroke:T('--line'),'stroke-dasharray':'2 4'},bs);
+   mk('text',{x:pad-6,y:yy+3,fill:T('--faint'),'text-anchor':'end'},bs,v?sgn(v):'0');
+  });
   mk('line',{x1:pad,x2:BW-8,y1:mid,y2:mid,stroke:T('--line-2')},bs);
-  const stp=(BW-8-pad)/seq.length, bw=Math.min(28, stp*0.62);
+  const bw=Math.min(28, stp*0.62), bhits=[];
   seq.forEach((r,i)=>{
    const v=r.result, cx=pad+stp*(i+.5), h=Math.abs(v)*sc, c=v>0?T('--win'):T('--loss');
    mk('rect',{x:cx-bw/2,y:v>0?mid-h:mid,width:bw,height:Math.max(h,1),rx:2,fill:c,'fill-opacity':.9},bs);
    if(stp>=32)mk('text',{x:cx,y:v>0?mid-h-4:mid+h+11,fill:c,'text-anchor':'middle'},bs,sgn(v));
-   if(stp>=46)mk('text',{x:cx,y:BH-14,fill:T('--dim'),'text-anchor':'middle'},bs,r.symbol||'');
-   if(stp>=46)mk('text',{x:cx,y:BH-3,fill:T('--faint'),'text-anchor':'middle'},bs,r.date?r.date.slice(5):'');
+   if(labels)mk('text',{x:cx,y:BH-14,fill:T('--dim'),'text-anchor':'middle'},bs,r.symbol||'');
+   if(labels)mk('text',{x:cx,y:BH-3,fill:T('--faint'),'text-anchor':'middle'},bs,r.date?r.date.slice(5):'');
+   bhits.push({x0:cx-stp/2, x1:cx+stp/2, html:tipHTML((r.symbol||'Trade')+(/call|put/i.test(r.call||'')?' '+r.call:''), [['Day', r.date?niceDate(r.date):''], ['Result', sgn(v)]])});
   });
+  bindTip(bs, q=>bhits.find(h=>q.x>=h.x0&&q.x<h.x1)||null);
  }
 
 
@@ -2114,15 +2152,19 @@ html[data-skin=ledger]{--wall:#d39a6a}
     +'<div class="pnote">'+notes.map(x=>'<span>'+x+'</span>').join('')+'</div>'
     +(nw?'<ul class="nlist">'+nw+'</ul>':'')+'</details>';
   }).join('');
-  const mn=P.market_news||[];
+  /* newest headline first (times are like "Thu 4:14 PM" in ET) */
+  const nowWd=WD.indexOf(new Date().toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short'}));
+  const nKey=x=>{const m=String(x.time||'').match(/^(\w{3})\s+(\d{1,2}):(\d{2})\s*([AP]M)/i);if(!m)return 1e9;const d=WD.indexOf(m[1]);const ago=d<0||nowWd<0?0:(nowWd-d+7)%7;const mins=(+m[2]%12+(/p/i.test(m[4])?12:0))*60+(+m[3]);return ago*1440-mins};
+  const mn=(P.market_news||[]).slice().sort((p,q)=>nKey(p)-nKey(q));
   $('pNewsBox').hidden=!mn.length;
   $('pNews').innerHTML=mn.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a><span class="src">'+esc(x.source)+' \u00b7 '+esc(x.time)+'</span></li>').join('');
  }
- const loadPlan=()=>fetch('plan.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(p=>{PLAN=p;renderPlan();if(LAST)try{render(LAST)}catch(e){}}).catch(()=>{});
- const load=()=>fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{LAST=d;render(d)}).catch(()=>{if(!LAST){$('dayHead').textContent='Couldn’t load today’s data.';$('daySub').textContent='Refresh in a minute.'}});
- load();
+ const loadPlan=pre=>(pre||fetch('plan.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null)).then(p=>{PLAN=p;renderPlan();if(LAST)try{render(LAST)}catch(e){}}).catch(()=>{});
+ const load=pre=>(pre||fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json())).then(d=>{d=fixDeep(d);LAST=d;render(d)}).catch(()=>{if(!LAST){$('dayHead').textContent='Couldn’t load today’s data.';$('daySub').textContent='Refresh in a minute.'}});
+ /* first paint waits for both files (fetched together), then the page shows in one go */
+ const PRE=window.__pre||{}; window.__pre=null;
+ Promise.allSettled([load(PRE.d),loadPlan(PRE.p)]).then(()=>requestAnimationFrame(()=>document.documentElement.classList.remove('boot')));
  setInterval(()=>{if(!document.hidden){load();loadPlan()}},60000);
- loadPlan();
 
  /* ---------- crypto swing tab (data: crypto.json, written by crypto.py each evening) ---------- */
  let CRY=null;
@@ -2291,7 +2333,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   try{
    if(!LRN||!(LRN.findings||[]).length){box.hidden=true;return}
    box.hidden=false;
-   const sg=x=>x==null?'—':(x>0?'+':'')+Math.round(x)+'%';
+   const sg=x=>x==null?'—':sgn(x);
    $('lrnMeta').textContent=LRN.trades+' paper trades · '+LRN.days+' days · updated '+String(LRN.updated||'').slice(5,10).replace('-','/');
    const F=LRN.findings, ready=F.filter(f=>f.status==='ready to test'), lean=F.filter(f=>/leaning/.test(f.status));
    const g=LRN.giveback;
@@ -2299,6 +2341,8 @@ html[data-skin=ledger]{--wall:#d39a6a}
      :lean.length?'Nothing is proven yet. '+lean.length+' finding'+(lean.length>1?'s are':' is')+' leaning one way.'
      :'Nothing is proven yet. It needs more trades.';
    if(g&&g.n)head+=' Trades so far went up '+sg(g.avg_best)+' on average at their best and ended '+sg(g.avg_result)+'.';
+   const nT=Math.max(0,...F.map(f=>f.n||0));
+   if(nT&&LRN.trades&&nT<LRN.trades)head+=' The tests below use the '+nT+' trades with a full record of option prices, so “ours” there is not the same average as the Track record.';
    $('lrnHead').textContent=head;
    const row=f=>{
     const st=LRN_ST[f.status]||[f.status,''], p=f.p==null?null:Math.round(f.p*100);
@@ -2516,7 +2560,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
     // story list
     const pats=findPatterns(o), bigs=bigPatterns(o,zz);
     $('ptStory').innerHTML=ch.map((c,k)=>{
-     const t0=fmtHM(o[c.i0].t0), t1=k===ch.length-1&&TAPE_LIVE?'now':fmtHM(o[c.i1].t1);
+     const t0=fmtHM(k?o[c.i0].t1:o[c.i0].t0), t1=k===ch.length-1&&TAPE_LIVE?'now':fmtHM(o[c.i1].t1);
      const name=c.kind==='chop'?(c.last?(TAPE_LIVE?'Pausing now':'Pausing into the close'):k===0?'Opening chop':'Chop / pause'):c.kind==='up'?(c.star&&c.pct>=0.5?'The rip':k===0?'Opening pop':day==='dn'?'Bounce':'Climb'):(c.star&&c.pct<=-0.5?'The flush':k===0?'Opening flush':day==='up'?'Pullback':'Drop');
      const bp=bigs.filter(q=>q.i1>=c.i0&&q.i1<=c.i1).map(q=>BIG[q.k].n), cp=pats.filter(q=>q.i>=c.i0&&q.i<=c.i1&&['hammer','star','bulleng','beareng'].includes(q.k)).slice(0,2).map(q=>PAT[q.k].n+' at '+fmtHM(o[q.i].t1));
      const why=c.kind==='chop'?'Sideways between '+pxFmt(c.lo)+' and '+pxFmt(c.hi)+' for '+c.mins+' min. Buyers and sellers traded punches; the next break out of this range tends to set the direction.'
@@ -2617,13 +2661,15 @@ html[data-skin=ledger]{--wall:#d39a6a}
    ['Calls / Puts','A call gains when the stock goes up; a put gains when it goes down. Breakline buys same-day options (0DTE).',['calls','puts','call','put']],
    ['0DTE','Zero days to expiration: options that expire at the close today. Cheap and fast, and they can go to zero.',['0dte']],
    ['Entry','The price where the paper trade was bought.',['entry']],
-   ['Stop','Where the trade gets out to limit the loss: a 5-minute close back inside the box, or the option losing half its value.',['stop','stop-loss']],
+   ['Stop','Where the trade gets out to limit the loss: a 5-minute close back inside the box, a 20% drop from the option\u2019s best price (the trailing stop), or the option losing half its value.',['stop','stop-loss']],
    ['Exit','Where the rest of the trade was sold.',['exit']],
    ['Trim (sell 1/3)','Selling a third of the position at a target to lock in some profit, while the rest keeps running.',['sell 1/3','trim','1/3']],
    ['Break-even stop','After the first trim, the stop moves to the entry price, so the rest of the trade should not turn into a loss on the stock move.',['break-even','breakeven','be']],
+   ['Trailing stop','The option is sold once it falls 20% below its best price since the buy. From Dec 4 the price is checked every minute, not every five.',['trailing stop','trailing']],
+   ['Profit lock','Once the option has been up 30%, it can give back at most about a third of its best gain before it is sold.',['profit lock']],
    ['Potential BUY / SELL','An outlined arrow: price made a new high (potential buy) or low (potential sell) of the day after 11:00. The rules still apply, so it is a heads-up about an opportunity, not a rule trade. Tracked on paper to learn if late moves are worth trading.',['potential buy','potential sell','buy signal','sell signal','move','after-11']],
    ['Paper','Pretend trades with no real money, used to prove the rules work before risking anything.',['paper']],
-   ['FVG','Fair value gap: three 5-minute candles where the first and third don\u2019t overlap, so the middle candle moved so fast it left a gap. Shaded green (up) or red (down) on the Full chart, faded once price trades back through it. In testing, breakouts that left a gap in their own direction did much better than ones that didn\u2019t.',['fvg','fair value gap','gap']],
+   ['FVG','Fair value gap: three 5-minute candles where the first and third don\u2019t overlap, so the middle candle moved so fast it left a gap. Shaded green (up) or red (down) on the Full chart, faded once price trades back through it. Early tests favored breakouts that left a gap; the wider random-entry test (Dec 3, SPY 2018\u20132025) found the gap rule didn\u2019t improve results, so it is still being watched.',['fvg','fair value gap','gap']],
    ['Wide box','The box is more than 2x its normal size. Historically these days were not worse, but moves are bigger.',['wide','wide box']]]],
   ['Candle patterns',[
    ['Wick','The thin line above or below a candle body: a price that was reached and then rejected. A long wick is a failed push.',['wick']],
@@ -2681,6 +2727,8 @@ html[data-skin=ledger]{--wall:#d39a6a}
    ['Profit factor','Total gains divided by total losses. Above 1 makes money; 1.2+ is the bar for real money.',['profit factor','pf']],
    ['Account (paper account)','The pretend account if each trade used 4% of it. Shown in percent only.',['account','paper account']],
    ['Worst dip (drawdown)','The biggest drop from a high point in the paper account. Must stay under 12% to go live.',['worst dip','worst drawdown','drawdown','max drawdown']],
+   ['Rules version','Each change to the trading rules gets a number (v1, v2, \u2026). The Record tab shows each version\u2019s results on its own, so old and new rules aren\u2019t mixed. Rules change at most once or twice a week.',['rules version','rules versions']],
+   ['Random-entry test','A check of whether the break picks better entries than chance: the real entries are swapped for random ones, 500 times, with the same exits. Dec 3 result: slightly better timing than random, but no better than a coin flip on direction.',['random-entry test']],
    ['Road to real money','The checks that must all pass before real money: 20+ trades, profit factor 1.2+, average trade above 0, drawdown 12% or less, and a passing backtest.',['real money','road to real money']],
    ['Backtest','Running the rules on past price data to see how they would have done.',['backtest','backtest, 59 days']],
    ['Normal box / today’s box','How wide the opening range usually is for this stock (median of 40 days) versus today.',['normal box','today’s box','today\'s box']]]]
@@ -2724,7 +2772,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
  const skinBtn=document.getElementById('skinBtn');
  function paintSkin(){const k=document.documentElement.dataset.skin||'haze';document.getElementById('skinName').textContent={haze:'Haze',ledger:'Ledger',ember:'Ember'}[k]||'Haze';
   const m=document.querySelector('meta[name=theme-color]');if(m)m.content={ledger:'#14120b',ember:'#0e0e0e'}[k]||'#060708'}
- skinBtn.addEventListener('click',()=>{const r=document.documentElement, nx={haze:'ledger',ledger:'ember',ember:'haze'}[r.dataset.skin||'haze'];if(nx==='haze')delete r.dataset.skin;else r.dataset.skin=nx;
+ skinBtn.addEventListener('click',()=>{const r=document.documentElement, nx={haze:'ledger',ledger:'ember',ember:'haze'}[r.dataset.skin||'haze'];if(nx==='haze')delete r.dataset.skin;else{r.dataset.skin=nx;window.blSkinFonts&&blSkinFonts()}
   try{localStorage.setItem('bl.skin',r.dataset.skin||'haze')}catch(e){}paintSkin();if(LAST)render(LAST);try{renderPlan()}catch(e){}});
  paintSkin();
 
