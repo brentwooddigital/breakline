@@ -91,26 +91,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-04T11:55:42-05:00",
+  "asof": "2026-12-04T12:00:42-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.32,
+   "price": 20.44,
    "prev": 18.45,
-   "chg_pct": 10.1,
-   "move": "Up 10.1% from yesterday's close of 18.5.",
-   "why": "Up 10.1% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 10.8,
+   "move": "Up 10.8% from yesterday's close of 18.5.",
+   "why": "Up 10.8% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -119,12 +119,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 83.15,
+   "price": 83.21,
    "prev": 83.57,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 83.57.",
+   "chg_pct": -0.4,
+   "move": "Down 0.4% from yesterday's close of 83.57.",
    "range": "Inside the last month, 79.07 to 97.15.",
-   "why": "Down 0.5% from yesterday's close of 83.57. Zacks: Magnolia Oil & Gas Corp (MGY) Down 3.4% Since Last Earnings Report: Can It Rebound?",
+   "why": "Down 0.4% from yesterday's close of 83.57. Zacks: Magnolia Oil & Gas Corp (MGY) Down 3.4% Since Last Earnings Report: Can It Rebound?",
    "headline": {
     "source": "Zacks",
     "title": "Magnolia Oil & Gas Corp (MGY) Down 3.4% Since Last Earnings Report: Can It Rebound?"
@@ -380,9 +380,9 @@
   }
  ],
  "session": true,
- "next_check": "12:00 PM",
+ "next_check": "12:05 PM",
  "mode": "paper",
- "updated": "2026-12-04T11:55:41-05:00",
+ "updated": "2026-12-04T12:00:42-05:00",
  "date": "Fri \u00b7 Dec 4",
  "day": {
   "pills": [
@@ -433,7 +433,8 @@
      "11:35",
      "11:40",
      "11:45",
-     "11:50"
+     "11:50",
+     "11:55"
     ],
     "closes": [
      735.74,
@@ -462,9 +463,10 @@
      731.4,
      730.84,
      731.8,
-     730.76,
+     730.75,
      731.54,
-     731.71
+     731.71,
+     732.23
     ],
     "box": {
      "hi": 736.2,
@@ -699,11 +701,11 @@
      },
      {
       "t": "11:40",
-      "o": 731.75,
+      "o": 731.77,
       "h": 731.98,
-      "l": 730.76,
-      "c": 730.76,
-      "v": 135337.661253
+      "l": 730.75,
+      "c": 730.75,
+      "v": 234669.661253
      },
      {
       "t": "11:45",
@@ -720,6 +722,14 @@
       "l": 731.27,
       "c": 731.71,
       "v": 78311.0
+     },
+     {
+      "t": "11:55",
+      "o": 731.61,
+      "h": 732.79,
+      "l": 731.61,
+      "c": 732.23,
+      "v": 170550.0
      }
     ],
     "opens": [
@@ -749,9 +759,10 @@
      730.96,
      731.41,
      730.86,
-     731.75,
+     731.77,
      730.73,
-     731.49
+     731.49,
+     731.61
     ],
     "highs": [
      736.2,
@@ -782,7 +793,8 @@
      732.09,
      731.98,
      731.66,
-     731.89
+     731.89,
+     732.79
     ],
     "lows": [
      733.15,
@@ -811,9 +823,10 @@
      730.62,
      730.32,
      730.86,
-     730.76,
+     730.75,
      730.67,
-     731.27
+     731.27,
+     731.61
     ],
     "volumes": [
      1197545.05049,
@@ -842,9 +855,10 @@
      271706.0,
      318230.368136,
      252483.0,
-     135337.661253,
+     234669.661253,
      99929.0,
-     78311.0
+     78311.0,
+     170550.0
     ],
     "shadows": [
      {
@@ -882,9 +896,10 @@
      731.7448,
      731.7254,
      731.7226,
-     731.7168,
-     731.7136,
-     731.7131
+     731.7126,
+     731.7094,
+     731.7089,
+     731.7152
     ]
    },
    "levels": [
@@ -1088,7 +1103,8 @@
      "11:35",
      "11:40",
      "11:45",
-     "11:50"
+     "11:50",
+     "11:55"
     ],
     "closes": [
      663.37,
@@ -1119,7 +1135,8 @@
      658.92,
      657.58,
      658.62,
-     659.24
+     659.24,
+     659.55
     ],
     "box": {
      "hi": 663.9,
@@ -1350,11 +1367,11 @@
      },
      {
       "t": "11:40",
-      "o": 658.81,
+      "o": 658.83,
       "h": 659.29,
       "l": 657.34,
       "c": 657.58,
-      "v": 141005.467807
+      "v": 216862.467807
      },
      {
       "t": "11:45",
@@ -1371,6 +1388,14 @@
       "l": 658.22,
       "c": 659.24,
       "v": 133142.0
+     },
+     {
+      "t": "11:55",
+      "o": 659.18,
+      "h": 660.66,
+      "l": 659.14,
+      "c": 659.55,
+      "v": 278568.638102
      }
     ],
     "opens": [
@@ -1400,9 +1425,10 @@
      657.82,
      658.44,
      657.56,
-     658.81,
+     658.83,
      657.48,
-     658.59
+     658.59,
+     659.18
     ],
     "highs": [
      663.93,
@@ -1433,7 +1459,8 @@
      659.44,
      659.29,
      658.75,
-     659.34
+     659.34,
+     660.66
     ],
     "lows": [
      660.08,
@@ -1464,7 +1491,8 @@
      657.52,
      657.34,
      657.48,
-     658.22
+     658.22,
+     659.14
     ],
     "volumes": [
      1478307.078539,
@@ -1493,9 +1521,10 @@
      378461.597209,
      407194.0,
      383792.054787,
-     141005.467807,
+     216862.467807,
      178076.987172,
-     133142.0
+     133142.0,
+     278568.638102
     ],
     "shadows": [
      {
@@ -1533,9 +1562,10 @@
      657.7287,
      657.7267,
      657.7487,
-     657.7516,
-     657.7575,
-     657.7672
+     657.7531,
+     657.7589,
+     657.7686,
+     657.8026
     ]
    },
    "levels": [
