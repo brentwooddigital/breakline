@@ -91,26 +91,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-04T13:10:42-05:00",
-  "lean": "bullish",
-  "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.1% and the 10-year is down 6.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "asof": "2026-12-04T13:15:42-05:00",
+  "lean": "quiet",
+  "label": "Oil quiet",
+  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.1%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.1%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.68,
+   "price": 20.83,
    "prev": 18.45,
-   "chg_pct": 12.1,
-   "move": "Up 12.1% from yesterday's close of 18.5.",
-   "why": "Up 12.1% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 12.9,
+   "move": "Up 12.9% from yesterday's close of 18.5.",
+   "why": "Up 12.9% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -119,23 +119,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.66,
+   "price": 82.8,
    "prev": 83.57,
-   "chg_pct": -1.1,
-   "move": "Down 1.1% from yesterday's close of 83.57.",
+   "chg_pct": -0.9,
+   "move": "Down 0.9% from yesterday's close of 83.57.",
    "range": "Inside the last month, 79.07 to 97.15.",
-   "why": "Down 1.1% from yesterday's close of 83.57. Simply Wall St.: Chevron Stock And Oil Majors Facing A New Test From Shipping Risks",
+   "why": "Down 0.9% from yesterday's close of 83.57. Simply Wall St.: Chevron Stock And Oil Majors Facing A New Test From Shipping Risks",
    "headline": {
     "source": "Simply Wall St.",
     "title": "Chevron Stock And Oil Majors Facing A New Test From Shipping Risks"
    },
-   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
+   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.014,
-   "chg_bps": -6.2,
-   "move": "10-year is 5.01%, down 6.2 bp."
+   "price": 5.012,
+   "chg_bps": -6.4,
+   "move": "10-year is 5.01%, down 6.4 bp."
   }
  },
  "curve": [
@@ -380,9 +380,9 @@
   }
  ],
  "session": true,
- "next_check": "1:15 PM",
+ "next_check": "1:20 PM",
  "mode": "paper",
- "updated": "2026-12-04T13:10:41-05:00",
+ "updated": "2026-12-04T13:15:42-05:00",
  "date": "Fri \u00b7 Dec 4",
  "day": {
   "pills": [
@@ -448,7 +448,8 @@
      "12:50",
      "12:55",
      "13:00",
-     "13:05"
+     "13:05",
+     "13:10"
     ],
     "closes": [
      735.74,
@@ -494,7 +495,8 @@
      729.64,
      728.83,
      728.44,
-     728.14
+     728.14,
+     728.49
     ],
     "box": {
      "hi": 736.2,
@@ -858,7 +860,7 @@
       "h": 729.75,
       "l": 728.83,
       "c": 728.83,
-      "v": 115443.0
+      "v": 227072.0
      },
      {
       "t": "13:00",
@@ -875,6 +877,14 @@
       "l": 727.45,
       "c": 728.14,
       "v": 186407.0
+     },
+     {
+      "t": "13:10",
+      "o": 728.15,
+      "h": 728.64,
+      "l": 728.03,
+      "c": 728.49,
+      "v": 98099.0
      }
     ],
     "opens": [
@@ -921,7 +931,8 @@
      729.69,
      729.57,
      728.81,
-     728.45
+     728.45,
+     728.15
     ],
     "highs": [
      736.2,
@@ -967,7 +978,8 @@
      730.31,
      729.75,
      729.33,
-     728.59
+     728.59,
+     728.64
     ],
     "lows": [
      733.15,
@@ -1013,7 +1025,8 @@
      729.57,
      728.83,
      728.11,
-     727.45
+     727.45,
+     728.03
     ],
     "volumes": [
      1197545.05049,
@@ -1057,9 +1070,10 @@
      429569.0,
      274872.0,
      196099.0,
-     115443.0,
+     227072.0,
      219797.0,
-     186407.0
+     186407.0,
+     98099.0
     ],
     "shadows": [
      {
@@ -1112,9 +1126,10 @@
      731.5877,
      731.5563,
      731.5355,
-     731.5186,
-     731.4801,
-     731.442
+     731.5024,
+     731.4644,
+     731.4267,
+     731.4091
     ]
    },
    "levels": [
@@ -1221,7 +1236,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-04",
     "planned_exit": "15:30",
-    "last_c": 728.14
+    "last_c": 728.49
    },
    "action": {
     "word": "NO BUY",
@@ -1353,7 +1368,8 @@
      "12:50",
      "12:55",
      "13:00",
-     "13:05"
+     "13:05",
+     "13:10"
     ],
     "closes": [
      663.37,
@@ -1399,7 +1415,8 @@
      656.12,
      655.28,
      654.89,
-     654.28
+     654.28,
+     654.89
     ],
     "box": {
      "hi": 663.9,
@@ -1750,11 +1767,11 @@
      },
      {
       "t": "12:55",
-      "o": 656.05,
+      "o": 656.06,
       "h": 656.29,
-      "l": 655.28,
+      "l": 655.27,
       "c": 655.28,
-      "v": 103771.0
+      "v": 163922.0
      },
      {
       "t": "13:00",
@@ -1771,6 +1788,14 @@
       "l": 653.57,
       "c": 654.28,
       "v": 268347.31865
+     },
+     {
+      "t": "13:10",
+      "o": 654.33,
+      "h": 654.95,
+      "l": 654.13,
+      "c": 654.89,
+      "v": 133781.0
      }
     ],
     "opens": [
@@ -1815,9 +1840,10 @@
      655.45,
      656.06,
      656.0,
-     656.05,
+     656.06,
      655.25,
-     654.92
+     654.92,
+     654.33
     ],
     "highs": [
      663.93,
@@ -1863,7 +1889,8 @@
      656.82,
      656.29,
      655.85,
-     655.17
+     655.17,
+     654.95
     ],
     "lows": [
      660.08,
@@ -1907,9 +1934,10 @@
      654.9,
      655.62,
      655.94,
-     655.28,
+     655.27,
      654.35,
-     653.57
+     653.57,
+     654.13
     ],
     "volumes": [
      1478307.078539,
@@ -1953,9 +1981,10 @@
      334476.0,
      181729.0,
      206296.634,
-     103771.0,
+     163922.0,
      207021.207951,
-     268347.31865
+     268347.31865,
+     133781.0
     ],
     "shadows": [
      {
@@ -2008,9 +2037,10 @@
      657.8012,
      657.7843,
      657.7683,
-     657.7568,
-     657.728,
-     657.6821
+     657.7501,
+     657.7215,
+     657.6759,
+     657.6557
     ]
    },
    "levels": [
