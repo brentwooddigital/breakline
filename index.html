@@ -1254,7 +1254,7 @@ section.foldsec{padding-block:4px 10px}
 (function(){
  const css=getComputedStyle(document.documentElement), T=n=>css.getPropertyValue(n).trim();
  const NS='http://www.w3.org/2000/svg', $=id=>document.getElementById(id);
- const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'&#39;'}[c]));
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'\x26amp;','<':'\x26lt;','>':'\x26gt;','"':'\x26quot;',"'":'&#39;'}[c]));
  const mk=(tag,a,p,text)=>{const e=document.createElementNS(NS,tag);for(const k in a)if(a[k]!=null)e.setAttribute(k,a[k]);if(text!=null)e.textContent=text;p&&p.appendChild(e);return e};
  const OPEN=9*60+30, CLOSE=16*60;
  const WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
