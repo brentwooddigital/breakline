@@ -89,7 +89,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .page{position:relative;z-index:1;max-width:1180px;margin:0 auto}
 header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;display:flex;align-items:center;gap:14px;min-height:52px;
  border-bottom:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-header.top::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:rgba(6,7,8,.55);z-index:-1}
+header.top::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:rgba(6,7,8,.92);z-index:-1}
 .brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--text)}
 .brand svg{width:26px;height:26px;flex:none}
 .word{font:500 18px/1 var(--display);letter-spacing:-.03em;background:linear-gradient(100deg,var(--silver-hi) 10%,var(--silver-lo) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -713,12 +713,15 @@ html[data-skin=ledger]{--wall:#d39a6a}
 /* Full chart: app-style candles (Lightweight Charts), 2026-12-03 */
 #chartbox.pro>#chart,#chartbox.pro>.pins{display:none}
 #chartbox.pro~#legend{display:none}
-.ptb{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;margin:2px 0 6px}
+.ptb{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;margin:2px 0 8px}
 .ptb .seg{margin-left:0}
 .ptb .seg button{padding:6px 10px}
-.pcv{position:relative;height:380px;touch-action:pan-y}
+.pcv{position:relative;height:356px;touch-action:pan-y;border-top:1px solid var(--line-2);overflow:hidden}
+/* Plot edge (labels fix 12/4): the pills, then the OHLC legend, sit above the plot in their own strip, and the plot has a drawn top edge.
+   Price tags dragged past the top are cut off on that edge, not under the Levels/Gaps/VWAP pills or on top of the legend text.
+   The 24px trimmed off the phone plot pays for the legend strip. */
 @media (min-width:561px){.pcv{height:440px}}
-.plg{position:absolute;z-index:5;left:4px;top:2px;right:60px;pointer-events:none;font:400 var(--fs-cap)/1.5 var(--mono);color:var(--faint);font-variant-numeric:tabular-nums;text-shadow:0 0 3px var(--ink),0 0 6px var(--ink)}
+.plg{position:relative;z-index:5;height:55px;overflow:visible;padding:0 4px;pointer-events:none;font:400 var(--fs-cap)/1.5 var(--mono);color:var(--faint);font-variant-numeric:tabular-nums;text-shadow:0 0 3px var(--ink),0 0 6px var(--ink)}
 .plg>div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .plg .pl1{display:flex;gap:8px;align-items:baseline}
 .plg b{font:600 var(--fs-sm)/1.4 var(--mono);color:var(--text);letter-spacing:.03em}
@@ -726,7 +729,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
 .plg .up i{color:var(--win)}.plg .dn i{color:var(--loss)}
 .plg .vw{margin-left:10px;color:var(--vwap)}
 @media (max-width:560px){.plg{font-size:var(--fs-cap)}}.plg .vw i{color:var(--vwap)}
-.plg .pl4{font-weight:500}
+.plg .pl4{font-weight:500;position:absolute;left:4px;right:62px;top:100%}
 .preset{all:unset;position:absolute;z-index:5;right:62px;bottom:34px;cursor:pointer;font:500 var(--fs-cap)/1 var(--mono);color:var(--text);background:var(--panel-2);border:1px solid var(--line-2);border-radius:999px;padding:6px 10px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .preset[hidden]{display:none}
 .preset:focus-visible{outline:2px solid var(--teal)}
@@ -1078,7 +1081,7 @@ section.foldsec{padding-block:4px 10px}
      <div class="pins" id="loPins"></div>
      <div class="pro" id="proChart" hidden>
       <div class="ptb"><div class="seg" id="proTf" role="group" aria-label="Candle size"></div><div class="seg" id="proTog" role="group" aria-label="Chart layers"></div></div>
-      <div class="pcv" id="proCv" role="group" aria-label="Candle chart"><div class="plg" id="proLg" aria-hidden="true"></div><button type="button" class="preset" id="proReset" hidden>Reset view</button><div class="pwait" id="proWait">Loading chart…</div></div>
+      <div class="plg" id="proLg" aria-hidden="true"></div><div class="pcv" id="proCv" role="group" aria-label="Candle chart"><button type="button" class="preset" id="proReset" hidden>Reset view</button><div class="pwait" id="proWait">Loading chart…</div></div>
      </div>
     </div>
     <ol class="evgrid" id="evGrid" hidden></ol>
