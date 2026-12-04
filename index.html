@@ -181,6 +181,7 @@ dl.al dd{margin:0}
 .chartbox{min-width:0}
 .chart{width:100%;height:auto;display:block;touch-action:pan-y}
 .chart text{font-family:var(--mono);font-size:11px;font-variant-numeric:tabular-nums}
+.chart text.halo{paint-order:stroke;stroke:var(--ink);stroke-width:3px;stroke-linejoin:round}
 .legend{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--faint);font:400 11.5px/1.4 var(--mono);padding-top:6px}
 .legend span{display:inline-flex;align-items:center;gap:5px}
 .legend i{display:inline-block;width:12px;height:8px;border-radius:1px}
@@ -1438,9 +1439,21 @@ html[data-skin=ledger]{--wall:#d39a6a}
   labels.sort((a,b)=>b.rank-a.rank||a.y-b.y);
   const kept=[];
   labels.forEach(lb=>{if(!kept.some(k=>Math.abs(k.trueY-lb.trueY)<8&&k.rank>=lb.rank))kept.push(lb)});
+  const last=ohlc[ohlc.length-1], prev=ohlc.length>1?ohlc[ohlc.length-2].c:last.o, tagCol=last.c>=prev?T('--win'):T('--loss');
+  /* Full chart: the last price is a tag in the right-hand column with the levels (2026-12-03, it used to sit on
+     top of the last candles), and every label is shrunk to fit the column so none is cut off at the edge. */
+  if(!simple&&inScale(last.c))kept.push({y:yP(last.c), trueY:yP(last.c), text:pxFmt(last.c), color:tagCol, tag:true});
+  const room=W-(plotRight+8)-2;
+  const fitText=t=>{try{const len=t.getComputedTextLength(), fs=parseFloat(getComputedStyle(t).fontSize)||11;if(len>room)t.style.fontSize=Math.max(8,fs*room/len).toFixed(2)+'px'}catch(e){}};
   if(!simple)unpack(kept, plotTop+8, plotBottom-4).forEach(lb=>{
    if(Math.abs(lb.y-lb.trueY)>8)mk('line',{x1:plotRight,x2:plotRight+5,y1:lb.trueY,y2:lb.y,stroke:lb.color,'stroke-width':1,opacity:.55},svg);
-   mk('text',{x:plotRight+8,y:lb.y+3,fill:lb.color},svg,lb.text);
+   if(lb.tag){
+    const r=mk('rect',{x:plotRight+5,y:lb.y-8,width:10,height:15,rx:3,fill:lb.color},svg);
+    const t=mk('text',{x:plotRight+9,y:lb.y+3,fill:'#08110c','font-weight':'600'},svg,lb.text);
+    fitText(t);try{r.setAttribute('width',Math.min(room+6,t.getComputedTextLength()+8))}catch(e){r.setAttribute('width',58)}
+    return;
+   }
+   fitText(mk('text',{x:plotRight+8,y:lb.y+3,fill:lb.color},svg,lb.text));
   });
 
   const markLabs=[]; const EVS=[];
@@ -1495,16 +1508,21 @@ html[data-skin=ledger]{--wall:#d39a6a}
     opts.push({x:m.x+dx, y:m.wickTop-5, anchor:'start'});
     opts.push({x:m.x+dx, y:m.y+4, anchor:'start'});
     opts.push({x:m.x+dx, y:m.wickBot+15, anchor:'start'});
+    opts.push({x:m.x-dx, y:m.wickTop-5, anchor:'end'});
+    opts.push({x:m.x-dx, y:m.wickBot+15, anchor:'end'});
    }
    let spot=null;
    for(const o of opts){const box=boxOf(o.x,o.y,w,o.anchor);if(openSpot(box)){spot=Object.assign({box},o);break}}
-   if(!spot){const y=Math.max(plotTop+12, m.wickTop-5);spot={x:m.x+20, y, anchor:'start', box:boxOf(m.x+20,y,w,'start')}}
+   if(!spot){   // nothing clear: keep it inside the plot, on whichever side has room
+    const y=Math.max(plotTop+12, m.wickTop-5), right=m.x+20+w<=plotRight, x=right?m.x+20:Math.max(L+w, m.x-14);
+    spot={x, y, anchor:right?'start':'end', box:boxOf(x,y,w,right?'start':'end')};
+   }
    taken.push(spot.box);
    m.lx=spot.x; m.ly=spot.y; m.anchor=spot.anchor;
   });
   markLabs.forEach(m=>{
    if(Math.hypot(m.lx-m.x, m.ly-m.y)>16)mk('line',{x1:m.x,y1:m.y,x2:m.lx,y2:m.ly-3,stroke:m.fill,'stroke-width':1,opacity:.7},m.g);
-   mk('text',{x:m.lx,y:m.ly,fill:m.fill,'text-anchor':m.anchor,'font-weight':'600'},m.g,m.text);
+   mk('text',{x:m.lx,y:m.ly,fill:m.fill,'text-anchor':m.anchor,'font-weight':'600',class:'halo'},m.g,m.text);
   });
 
   {
@@ -1552,7 +1570,10 @@ html[data-skin=ledger]{--wall:#d39a6a}
    mk('circle',{cx:x,cy:y,r:5,fill:'none',stroke:col,'stroke-opacity':.7,'stroke-dasharray':it._k==='skip'?'2 2':null,'data-extra':it._k},svg);
    // A skipped break is already drawn and labelled as a chart mark; don't write "passed" twice.
    const dupSkip=it._k==='skip'&&(trade.marks||[]).some(m=>m.kind==='skip');
-   if(!dupSkip)mk('text',{x:x+8,y:y-8,fill:col,opacity:.8},svg,it.label||(it._k==='b'?'B':'skip'));
+   if(!dupSkip){   // small side label: flip to the left of the mark if it would run into the level column
+    const t=mk('text',{x:x+8,y:y-8,fill:col,opacity:.8,class:'halo'},svg,it.label||(it._k==='b'?'B':'skip'));
+    try{if(x+8+t.getComputedTextLength()>plotRight-2){t.setAttribute('x',x-8);t.setAttribute('text-anchor','end')}}catch(e){}
+   }
    hits.marks.push({x, y, r:12, html:tipHTML(it._k==='b'?'Strategy B':'Skipped', [['Note', it.note||it.label||''], ['Price', pxFmt(px)], ['Time', fmtHM(t)]])});
   });
 
@@ -1562,11 +1583,12 @@ html[data-skin=ledger]{--wall:#d39a6a}
    mk('line',{x1:x,x2:x,y1:plotTop,y2:priceH-2,stroke:'rgba(232,234,237,.7)','stroke-width':1,'stroke-dasharray':'2 3'},svg);
    mk('text',{x:Math.min(Math.max(x+4, L), plotRight-28),y:plotTop-1,fill:T('--text'),'font-weight':'600'},svg,'now');
   }
-  const last=ohlc[ohlc.length-1], prev=ohlc.length>1?ohlc[ohlc.length-2].c:last.o;
-  const tagW=58, tagH=16, ty=Math.min(plotBottom-tagH, Math.max(plotTop, yP(last.c)-tagH/2));
-  const tagX=plotRight-tagW-3, tagCol=last.c>=prev?T('--win'):T('--loss');
-  mk('rect',{x:tagX,y:ty,width:tagW,height:tagH,rx:3,fill:tagCol},svg);
-  mk('text',{x:tagX+tagW/2,y:ty+12,fill:'#08110c','text-anchor':'middle','font-weight':'600'},svg,pxFmt(last.c));
+  if(simple){
+   const tagW=58, tagH=16, ty=Math.min(plotBottom-tagH, Math.max(plotTop, yP(last.c)-tagH/2));
+   const tagX=plotRight-tagW-3;
+   mk('rect',{x:tagX,y:ty,width:tagW,height:tagH,rx:3,fill:tagCol},svg);
+   mk('text',{x:tagX+tagW/2,y:ty+12,fill:'#08110c','text-anchor':'middle','font-weight':'600'},svg,pxFmt(last.c));
+  }
 
   if(showOpt){
    const oTop=priceH+8, oBot=oTop+optH-8;
