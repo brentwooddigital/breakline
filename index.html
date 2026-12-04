@@ -30,6 +30,8 @@ document.documentElement.classList.add('boot');setTimeout(function(){document.do
 /* start the two data files now, while the rest of the page downloads (the page script picks these up) */
 try{var t0=Date.now();window.__pre={d:fetch('data.json?t='+t0,{cache:'no-store'}).then(function(r){return r.json()}),p:fetch('plan.json?t='+t0,{cache:'no-store'}).then(function(r){return r.ok?r.json():null})};window.__pre.d.catch(function(){});window.__pre.p.catch(function(){})}catch(e){}
 window.blSkinFonts=function(){if(document.getElementById('skinFonts'))return;var l=document.createElement('link');l.id='skinFonts';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400..600&family=Literata:opsz,wght@7..72,500..600&display=swap';document.head.appendChild(l)};
+/* Full chart library: start it early only when Full is the saved (or desktop default) chart mode */
+try{var cm=localStorage.getItem('bl.chart');if(cm==='full'||(cm!=='simple'&&innerWidth>=600)){var ls=document.createElement('script');ls.id='lwcjs';ls.async=true;ls.src='vendor/lightweight-charts-4.2.3.js';ls.onerror=function(){ls.dataset.err=1};document.head.appendChild(ls)}}catch(e){}
 try{var q=new URLSearchParams(location.search).get('theme');var k=q||localStorage.getItem('bl.skin');if(k==='ledger'||k==='ember'){document.documentElement.dataset.skin=k;blSkinFonts()}}catch(e){}
 </script>
 <!-- Page source. publish.py should commit data.json only. Chart reads closes, and OHLCV when chart_payload.py adds it. -->
@@ -707,6 +709,29 @@ html[data-skin=ledger]{--wall:#d39a6a}
 .seg button{all:unset;cursor:pointer;font:500 11px/1 var(--mono);letter-spacing:.04em;color:var(--faint);padding:6px 10px;border-radius:999px}
 .seg button[aria-pressed=true]{background:var(--text);color:var(--ink)}
 .seg button:focus-visible{outline:2px solid var(--teal)}
+/* Full chart: app-style candles (Lightweight Charts), 2026-12-03 */
+#chartbox.pro>#chart,#chartbox.pro>.pins{display:none}
+#chartbox.pro~#legend{display:none}
+.ptb{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;margin:2px 0 6px}
+.ptb .seg{margin-left:0}
+.ptb .seg button{padding:6px 10px}
+.pcv{position:relative;height:380px;touch-action:pan-y}
+@media (min-width:561px){.pcv{height:440px}}
+.plg{position:absolute;z-index:5;left:4px;top:2px;right:60px;pointer-events:none;font:400 11px/1.5 var(--mono);color:var(--faint);font-variant-numeric:tabular-nums;text-shadow:0 0 3px var(--ink),0 0 6px var(--ink)}
+.plg>div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.plg .pl1{display:flex;gap:8px;align-items:baseline}
+.plg b{font:600 12.5px/1.4 var(--mono);color:var(--text);letter-spacing:.03em}
+.plg i{font-style:normal;color:var(--text)}
+.plg .up i{color:var(--win)}.plg .dn i{color:var(--loss)}
+.plg .vw{margin-left:10px;color:var(--vwap)}
+@media (max-width:560px){.plg{font-size:10.5px}}.plg .vw i{color:var(--vwap)}
+.plg .pl4{font-weight:500}
+.preset{all:unset;position:absolute;z-index:5;right:62px;bottom:34px;cursor:pointer;font:500 11px/1 var(--mono);color:var(--text);background:var(--panel-2);border:1px solid var(--line-2);border-radius:999px;padding:6px 10px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.preset[hidden]{display:none}
+.preset:focus-visible{outline:2px solid var(--teal)}
+.pwait{position:absolute;inset:0;display:grid;place-items:center;color:var(--faint);font:400 13px/1.4 var(--display);pointer-events:none}
+.pwait[hidden]{display:none}
+.pcv .tv-lightweight-charts{border-radius:6px}
 /* Simple chart: run header + event grid */
 .runhead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:4px 2px 8px}
 .rh-k{font:400 13px/1.3 var(--display);color:var(--dim)}
@@ -835,6 +860,10 @@ html[data-skin=ledger]{--wall:#d39a6a}
      <div class="pins" id="hiPins"></div>
      <svg class="chart" id="chart" role="img" aria-label="Session chart"></svg>
      <div class="pins" id="loPins"></div>
+     <div class="pro" id="proChart" hidden>
+      <div class="ptb"><div class="seg" id="proTf" role="group" aria-label="Candle size"></div><div class="seg" id="proTog" role="group" aria-label="Chart layers"></div></div>
+      <div class="pcv" id="proCv" role="group" aria-label="Candle chart"><div class="plg" id="proLg" aria-hidden="true"></div><button type="button" class="preset" id="proReset" hidden>Reset view</button><div class="pwait" id="proWait">Loading chart…</div></div>
+     </div>
     </div>
     <ol class="evgrid" id="evGrid" hidden></ol>
     <div class="legend" id="legend"></div>
@@ -1548,7 +1577,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
      ? '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · vs yesterday\u2019s close '+pxFmt(pc)+'</div><div class="rh-v num">'+(up?'low to high ':'high to low ')+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+' ('+sgn1(mv)+')</div></div><div class="rh-x num '+(dch<0?'dn':'')+'">'+(Math.abs(dch)<0.095?(dch<0?'\u2212':'+')+Math.abs(dch).toFixed(2)+'%':sgn1(dch))+'</div>'
      : '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · today\u2019s range, '+(up?'low to high':'high to low')+' (not the day\u2019s change)</div><div class="rh-v num">'+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+'</div></div><div class="rh-x num '+(up?'':'dn')+'" style="font-size:.7em;opacity:.75">'+sgn1(mv)+'</div>';
    }
-   EVS.sort((p,q)=>p.t-q.t);
+   EVS.sort((p,q)=>p.t-q.t); svg.__evs=EVS;
    $('evGrid').hidden=!EVS.length;
    $('evGrid').innerHTML=EVS.map((e,i)=>'<li data-i="'+i+'"><span class="evd '+(e.kind==='ring'?'ring':e.kind==='buy'||e.kind==='move'?'acc':'wht')+'"></span><span class="evt num">'+h12(fmtHM(e.t))+' · '+pxFmt(e.px)+'</span><span class="evl">'+esc(e.label)+'</span></li>').join('');
    document.querySelectorAll('#evGrid li').forEach(li=>li.onclick=()=>{
@@ -1678,6 +1707,323 @@ html[data-skin=ledger]{--wall:#d39a6a}
    return null;
   });
   return {real, vol:hasVol, vwap:!!vwap, pd:levs.some(l=>l.kind==='pdh'), pm:levs.some(l=>l.kind==='pmh'), shadow:extras.some(e=>e._k==='skip'), b:extras.some(e=>e._k==='b')};
+ }
+
+ /* Full mode is an app-style chart (2026-12-03, Aaron: "operate like a normal chart… think like this Liquid app").
+    TradingView Lightweight Charts 4.2.3 (Apache-2.0, self-hosted in vendor/), loaded only when Full is on.
+    Candles, volume and VWAP; drag back through the saved days; pinch, Ctrl/⌘-scroll or drag the axes to zoom;
+    5m / 15m / 30m / 1H candles. The opening range, trades and gaps are drawn per day. Simple mode is unchanged. */
+ const LWC_SRC='vendor/lightweight-charts-4.2.3.js';
+ let LWCP=null;
+ function loadLWC(){
+  if(window.LightweightCharts)return Promise.resolve(window.LightweightCharts);
+  if(LWCP)return LWCP;
+  LWCP=new Promise((res,rej)=>{
+   let s=document.getElementById('lwcjs');
+   if(s&&s.dataset.err){s.remove();s=null}
+   if(!s){s=document.createElement('script');s.id='lwcjs';s.async=true;s.src=LWC_SRC;document.head.appendChild(s)}
+   s.addEventListener('load',()=>window.LightweightCharts?res(window.LightweightCharts):rej(new Error('chart library')));
+   s.addEventListener('error',()=>{s.dataset.err=1;rej(new Error('chart library'))});
+  }).catch(e=>{LWCP=null;throw e});
+  return LWCP;
+ }
+ const TFS=[[5,'5m'],[15,'15m'],[30,'30m'],[60,'1H']];
+ const PTOG=[['lv','Levels',false,'Prior day, pre-market, pivots and the busiest strikes'],['gap','Gaps',false,'Fair value gaps, faded once filled'],['vw','VWAP',true,'Volume-weighted average price']];
+ const PMON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], PDOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+ const PRO={chart:null, key:'', args:null, bars:[], idx:new Map(), pos:new Map(), ev:new Map(), home:null, lines:[], vw:[], norm:{}};
+ function proTf(){const v=+store.get('bl.tf');return TFS.some(t=>t[0]===v)?v:5}
+ function proOn(k,def){const v=store.get('bl.'+k);return v==null?def:v==='1'}
+ function rgbOf(col){
+  col=String(col||'').trim();
+  let m=col.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
+  if(m){let h=m[1];if(h.length===3)h=h.split('').map(x=>x+x).join('');const n=parseInt(h,16);return [n>>16&255,n>>8&255,n&255]}
+  m=col.match(/^rgba?\(([^)]+)\)/i);
+  if(m){const p=m[1].split(/[\s,\/]+/).filter(Boolean).slice(0,3).map(Number);if(p.length===3&&p.every(isFinite))return p}
+  return null;
+ }
+ function rgbaOf(col,a){const p=rgbOf(col);return p?'rgba('+p.join(',')+','+a+')':col}
+ function mixOf(c1,c2,w){const a=rgbOf(c1),b=rgbOf(c2);if(!a||!b)return '#2b3138';return 'rgb('+a.map((v,i)=>Math.round(v*(1-w)+b[i]*w)).join(',')+')'}
+ function utcOf(dayIso, mins){const p=String(dayIso).split('-').map(Number);return Date.UTC(p[0],p[1]-1,p[2])/1000+mins*60}
+ function proDayList(sel){return ARCHIDX.filter(d=>d<sel).slice(-9).concat([sel])}
+ function proStock(d,sym){
+  const A=ARCH[d]; if(!A)return null;
+  if(!PRO.norm[d])PRO.norm[d]=normalize(A);
+  const s=PRO.norm[d].stocks; return s&&s[sym]||null;
+ }
+ function proSync(stock, sym, dayIso, live){
+  const box=$('chartbox'), phone=(box.clientWidth||640)<560;
+  const on=!!(stock&&stock.chart&&dayIso)&&chartMode(phone)==='full';
+  box.classList.toggle('pro', on); $('proChart').hidden=!on;
+  if(!on){PRO.args=null;return}
+  PRO.args={stock, sym, dayIso, live};
+  $('legendNote').textContent=phone
+   ?'Drag sideways to go back through past days. Pinch to zoom. Press and hold for prices.'
+   :'Drag to go back through past days. Pinch, or hold Ctrl/⌘ and scroll, to zoom. Drag the price axis to stretch it; double-click it to reset.';
+  proEvWire();
+  loadLWC().then(()=>{drawPro();proHistory()}).catch(err=>{
+   console.error(err);
+   box.classList.remove('pro'); $('proChart').hidden=true;   // fall back to the drawn chart
+  });
+ }
+ function proHistory(){
+  const a=PRO.args; if(!a)return;
+  const need=proDayList(a.dayIso).filter(d=>d!==a.dayIso&&!ARCH[d]&&!ARCHMISS[d]);
+  if(need.length)Promise.all(need.map(fetchDay)).then(()=>{if(PRO.args)drawPro()});
+ }
+ function proPrim(){
+  const P={days:[], gaps:false, C:{}, chart:null, series:null, req:null};
+  const line=(ctx,x1,y1,x2,y2)=>{ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()};
+  const run=(target, top)=>target.useMediaCoordinateSpace(({context:ctx, mediaSize:sz})=>{
+   if(!P.chart||!P.series)return;
+   const ts=P.chart.timeScale(), vr=ts.getVisibleLogicalRange(); if(!vr)return;
+   // logicalToCoordinate only takes whole bar numbers, so candle edges are the centre ± half the bar spacing.
+   const X=i=>ts.logicalToCoordinate(i), hb=(ts.options().barSpacing||6)/2, XL=i=>{const x=X(i);return x==null?null:x-hb}, XR=i=>{const x=X(i);return x==null?null:x+hb};
+   const Y=p=>P.series.priceToCoordinate(p), C=P.C, ok=(...v)=>v.every(x=>x!=null&&isFinite(x));
+   ctx.lineWidth=1;
+   P.days.forEach(dy=>{
+    if(dy.i1<vr.from-2||dy.i0>vr.to+2)return;
+    if(!top){
+     if(dy.i0>0){const x=XL(dy.i0);if(ok(x)){ctx.strokeStyle=C.sep;ctx.setLineDash([3,4]);line(ctx,Math.round(x)+.5,0,Math.round(x)+.5,sz.height);ctx.setLineDash([])}}
+     if(P.gaps)dy.gaps.forEach(g=>{
+      const xa=XL(g.iA), xb=XR(g.iB), ya=Y(g.hi), yb=Y(g.lo); if(!ok(xa,xb,ya,yb))return;
+      ctx.fillStyle=rgbaOf(g.dir>0?C.win:C.loss, g.filled?.07:.15); ctx.fillRect(xa,ya,xb-xa,yb-ya);
+     });
+     if(dy.box){
+      const xa=XL(dy.i0), xb=XR(dy.box.ie), xe=XR(dy.i1), ya=Y(dy.box.hi), yb=Y(dy.box.lo);
+      if(ok(xa,xb,xe,ya,yb)){
+       ctx.fillStyle=C.boxFill; ctx.fillRect(xa,ya,xb-xa,yb-ya);
+       ctx.strokeStyle=C.boxLine; ctx.strokeRect(Math.round(xa)+.5,Math.round(ya)+.5,Math.round(xb-xa),Math.round(yb-ya));
+       ctx.strokeStyle=C.boxDash; ctx.setLineDash([2,4]);
+       line(ctx,xb,Math.round(ya)+.5,xe,Math.round(ya)+.5); line(ctx,xb,Math.round(yb)+.5,xe,Math.round(yb)+.5);
+       ctx.setLineDash([]);
+      }
+     }
+    }else if(dy.trade){
+     const t=dy.trade, xa=X(t.iA), xb=X(t.iB), y=Y(t.entry); if(!ok(xa,xb,y))return;
+     ctx.strokeStyle=rgbaOf(C.text,.75); ctx.lineWidth=1.25; ctx.setLineDash(t.trimmed?[3,3]:[]);
+     line(ctx,xa,Math.round(y)+.5,xb,Math.round(y)+.5); ctx.setLineDash([]);
+     if(t.exitPx!=null&&Math.abs(t.exitPx-t.entry)>=.05){const ye=Y(t.exitPx);if(ok(ye)){ctx.strokeStyle=t.col;ctx.lineWidth=2;line(ctx,xb-6,ye,xb+6,ye)}}
+     ctx.lineWidth=1;
+    }
+   });
+  });
+  const view=top=>({zOrder:()=>top?'top':'bottom', renderer:()=>({draw:t=>run(t,top)})});
+  const views=[view(false), view(true)];
+  P.attached=p=>{P.chart=p.chart;P.series=p.series;P.req=p.requestUpdate};
+  P.detached=()=>{P.chart=P.series=P.req=null};
+  P.updateAllViews=()=>{};
+  P.paneViews=()=>views;
+  return P;
+ }
+ function proMake(LW){
+  const cv=$('proCv'), hm=t=>{const d=new Date(t*1000);return fmtHM(d.getUTCHours()*60+d.getUTCMinutes())};
+  const chart=LW.createChart(cv,{
+   autoSize:true,
+   layout:{background:{type:'solid',color:'transparent'},attributionLogo:true},
+   grid:{vertLines:{visible:false}},
+   rightPriceScale:{borderVisible:false,entireTextOnly:true,scaleMargins:{top:.17,bottom:.2}},
+   timeScale:{borderVisible:false,timeVisible:true,secondsVisible:false,rightOffset:3,minBarSpacing:1.5,lockVisibleTimeRangeOnResize:true,
+    tickMarkFormatter:(t,type)=>{const d=new Date(t*1000);return type<3?PMON[d.getUTCMonth()]+' '+d.getUTCDate():hm(t)}},
+   localization:{timeFormatter:t=>{const d=new Date(t*1000);return PDOW[d.getUTCDay()]+' '+PMON[d.getUTCMonth()]+' '+d.getUTCDate()+'  '+hm(t)}},
+   crosshair:{mode:0},
+   handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:false},
+   handleScale:{mouseWheel:true,pinch:true,axisPressedMouseMove:{time:true,price:true},axisDoubleClickReset:{time:true,price:true}}
+  });
+  PRO.chart=chart;
+  PRO.c=chart.addCandlestickSeries({borderVisible:false,priceLineVisible:false,lastValueVisible:false,priceFormat:{type:'price',precision:2,minMove:.01}});
+  PRO.v=chart.addHistogramSeries({priceScaleId:'vol',priceFormat:{type:'volume'},lastValueVisible:false,priceLineVisible:false});
+  chart.priceScale('vol').applyOptions({scaleMargins:{top:.84,bottom:0},visible:false});
+  PRO.prim=proPrim(); PRO.c.attachPrimitive(PRO.prim);
+  chart.subscribeCrosshairMove(p=>{const i=p&&p.time!=null?PRO.idx.get(p.time):undefined;proLegend(i!=null?i:null)});
+  chart.timeScale().subscribeVisibleLogicalRangeChange(r=>{proResetVis(r);proMarks(r)});
+  // A plain mouse wheel scrolls the page, not the chart; pinch (ctrlKey) and Ctrl/⌘-scroll zoom, sideways swipes pan.
+  cv.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey&&Math.abs(e.deltaY)>=Math.abs(e.deltaX))e.stopPropagation()},{capture:true});
+  $('proReset').onclick=()=>{proEvOff();proHome()};
+ }
+ function proHome(){
+  if(!PRO.chart||!PRO.home)return;
+  PRO.chart.priceScale('right').applyOptions({autoScale:true});
+  PRO.chart.timeScale().setVisibleLogicalRange(PRO.home);
+ }
+ function proMarks(r){
+  // Zoomed out, marker words pile up on the candles: show the arrows only, and the words once you zoom in (candles 12px+ wide).
+  // The legend names any trade on the candle under the crosshair, and the list below the chart has them all.
+  if(!PRO.c||!PRO.marks)return;
+  r=r||PRO.home; const w=PRO.chart.timeScale().width(), sp=r&&w?w/Math.max(1,r.to-r.from):0, txt=sp>=12;
+  if(PRO.mtext===txt)return; PRO.mtext=txt;
+  PRO.c.setMarkers(txt?PRO.marks:PRO.marks.map(m=>Object.assign({},m,{text:''})));
+ }
+ function proResetVis(r){
+  const h=PRO.home;
+  $('proReset').hidden=!r||!h||(Math.abs(r.from-h.from)<1.5&&Math.abs(r.to-h.to)<1.5);
+ }
+ function drawPro(){
+  const a=PRO.args, LW=window.LightweightCharts; if(!a||!LW)return;
+  if(!PRO.chart)proMake(LW);
+  const chart=PRO.chart, phone=($('chartbox').clientWidth||640)<560, tf=proTf();
+  const vwOn=proOn('vw',true), lvOn=proOn('lv',false), gapOn=proOn('gap',false);
+  const C={text:T('--text'),faint:T('--faint'),line:T('--line'),win:T('--win'),loss:T('--loss'),warn:T('--warn'),vwap:T('--vwap'),teal:T('--teal'),paper:T('--paper'),dim:T('--dim'),ink:T('--ink')};
+  const lab=mixOf(C.ink, C.text, .2);
+  chart.applyOptions({
+   layout:{textColor:C.faint,fontFamily:T('--mono')||'ui-monospace, monospace',fontSize:phone?10:11},
+   grid:{horzLines:{color:C.line}},
+   crosshair:{vertLine:{color:rgbaOf(C.text,.4),width:1,style:2,labelBackgroundColor:lab},horzLine:{color:rgbaOf(C.text,.4),width:1,style:2,labelBackgroundColor:lab}},
+   rightPriceScale:{minimumWidth:phone?50:58}
+  });
+  PRO.c.applyOptions({upColor:C.win,downColor:C.loss,wickUpColor:C.win,wickDownColor:C.loss});
+
+  const bk=t=>tf===5?t:OPEN+Math.floor((t-OPEN)/tf)*tf;
+  const days=proDayList(a.dayIso).map(d=>({d, stock:d===a.dayIso?a.stock:proStock(d,a.sym)})).filter(x=>x.stock&&x.stock.chart);
+  const bars=[], info=[], marks=[], pos=new Map(), ev=new Map();
+  const addEv=(i,text,col)=>{if(!ev.has(i))ev.set(i,[]);ev.get(i).push({text,col})};
+  days.forEach(({d,stock})=>{
+   const c=stock.chart, ohlc=barsFrom(c); if(!ohlc.length)return;
+   const vw=vwapOf(c, ohlc), CL=closeMin(d), i0=bars.length;
+   ohlc.forEach((b,i)=>{
+    if(b.t0<OPEN||b.t0>=CL)return;
+    const k=bk(b.t0); let cur=bars[bars.length-1];
+    if(cur&&cur.day===d&&k<cur.t0)return;   // out-of-order bar: skip rather than break the time axis
+    if(!cur||cur.day!==d||cur.t0!==k){cur={time:utcOf(d,k),t0:k,day:d,o:b.o,h:b.h,l:b.l,c:b.c,v:b.v>0?b.v:0,vw:null};bars.push(cur);pos.set(d+'|'+k,bars.length-1)}
+    else{cur.h=Math.max(cur.h,b.h);cur.l=Math.min(cur.l,b.l);cur.c=b.c;cur.v+=b.v>0?b.v:0}
+    if(vw&&vw[i]!=null&&isFinite(vw[i]))cur.vw=vw[i];
+   });
+   const i1=bars.length-1; if(i1<i0)return;
+   const at=t=>{if(t==null||!isFinite(t))return null;const k=d+'|'+bk(t);return pos.has(k)?pos.get(k):null};
+   const dy={d, i0, i1, box:null, trade:null, gaps:[]};
+   if(c.box&&isFinite(+c.box.hi)&&isFinite(+c.box.lo)){let ie=i0;while(ie<i1&&bars[ie+1].t0<OPEN+15)ie++;dy.box={hi:+c.box.hi, lo:+c.box.lo, ie}}
+   const tr=tradeOf(stock, ohlc), res=stock.result!=null?+stock.result:null, put=tr.dir<0;
+   if(tr.entry!=null){
+    const iA=tr.buy&&ohlc[tr.buy.i]?at(ohlc[tr.buy.i].t0):at(tr.entryT!=null?tr.entryT-5:null);
+    const closed=!!(tr.exitM||tr.exitT!=null);
+    const iB=tr.exitM&&ohlc[tr.exitM.i]?at(ohlc[tr.exitM.i].t0):tr.exitT!=null?at(tr.exitT-5):i1;
+    if(iA!=null&&iB!=null)dy.trade={iA, iB, entry:tr.entry, exitPx:tr.exitPx, trimmed:tr.trimmed, closed, stop:tr.stop, col:res>0?C.win:res<0?C.loss:C.dim};
+   }
+   for(let k=i0+2;k<=i1;k++){
+    const A=bars[k-2], Z=bars[k];
+    [[1,A.h,Z.l],[-1,Z.h,A.l]].forEach(([dir,lo,hi])=>{
+     if(!(hi-lo>0))return;
+     let end=i1, filled=false;
+     for(let j=k+1;j<=i1;j++){if(dir>0?bars[j].l<=lo:bars[j].h>=hi){end=j;filled=true;break}}
+     dy.gaps.push({iA:k-1, iB:end, lo, hi, dir, filled});
+    });
+   }
+   (tr.marks||[]).forEach(m=>{
+    const b=ohlc[m.i]; if(!b)return; const i=at(b.t0); if(i==null)return;
+    const lbl=m.label||'', partial=/1\/3|third/i.test(lbl), dn=/↓|down|low/i.test(lbl);
+    let o;
+    if(m.kind==='buy'){o={position:put?'aboveBar':'belowBar',shape:put?'arrowDown':'arrowUp',color:put?C.loss:C.win,text:put?'Puts':'Calls'};addEv(i,(put?'▼ Bought puts ':'▲ Bought calls ')+pxFmt(b.c),o.color)}
+    else if(m.kind==='sell'&&partial){o={position:put?'belowBar':'aboveBar',shape:'circle',color:C.warn,text:'1/3'};addEv(i,'Sold a third '+pxFmt(b.c),C.warn)}
+    else if(m.kind==='sell'){const col=res>0?C.win:res<0?C.loss:C.dim;o={position:put?'belowBar':'aboveBar',shape:put?'arrowUp':'arrowDown',color:col,text:'Exit'+(res==null?'':' '+sgn(res))};addEv(i,'Out '+pxFmt(b.c)+(res==null?'':' · trade '+sgn(res)),col)}
+    else if(m.kind==='move'){o={position:dn?'aboveBar':'belowBar',shape:'circle',color:C.teal,text:dn?'Potential ↓':'Potential ↑'};addEv(i,'Potential '+(dn?'sell':'buy')+' (heads-up, not a rule trade)',C.teal)}
+    else if(m.kind==='moveexit'){o={position:'aboveBar',shape:'circle',color:C.teal,text:lbl};addEv(i,'Heads-up closed '+lbl,C.teal)}
+    else {o={position:'aboveBar',shape:'circle',color:C.faint,text:lbl||'passed'};addEv(i,'Broke out, passed',C.faint)}
+    marks.push(Object.assign({time:bars[i].time,size:1},o));
+   });
+   const hasSkip=(tr.marks||[]).some(m=>m.kind==='skip');
+   [].concat(c.shadows||[],c.skipped||[],stock.shadows||[]).map(it=>Object.assign({_k:'skip'},it))
+    .concat([].concat(c.strategy_b||[],c.b||[],stock.strategy_b||[]).map(it=>Object.assign({_k:'b'},it)))
+    .forEach(it=>{
+     if(it._k==='skip'&&hasSkip)return;
+     const t=it.i!=null&&ohlc[it.i]?ohlc[it.i].t0:(it.t||it.time)?parseHM(it.t||it.time):null;
+     const i=it.i!=null?at(t):(at(t!=null?t-5:null)??at(t)); if(i==null)return;
+     const b=it._k==='b', col=b?C.paper:C.faint;
+     marks.push({time:bars[i].time,size:1,position:b?'belowBar':'aboveBar',shape:b?'square':'circle',color:col,text:b?(it.label||'B'):(it.label||'passed')});
+     addEv(i,(b?'Strategy B · ':'Passed · ')+(it.note||it.label||''),col);
+    });
+   info.push(dy);
+  });
+
+  PRO.bars=bars; PRO.pos=pos; PRO.ev=ev; PRO.bk=bk;
+  PRO.idx=new Map(bars.map((b,i)=>[b.time,i]));
+  $('proWait').hidden=!!bars.length;
+  if(!bars.length)$('proWait').textContent=a.live?'The chart starts at 9:30.':'No intraday bars saved for this day.';
+  PRO.c.setData(bars.map(b=>({time:b.time,open:b.o,high:b.h,low:b.l,close:b.c})));
+  PRO.v.setData(bars.map(b=>({time:b.time,value:b.v,color:rgbaOf(b.c>=b.o?C.win:C.loss,.38)})));
+  // VWAP restarts every morning, so each day is its own line (no line joining yesterday's close to today's open).
+  while(PRO.vw.length<info.length)PRO.vw.push(chart.addLineSeries({lineWidth:1,priceLineVisible:false,lastValueVisible:false,crosshairMarkerVisible:false}));
+  while(PRO.vw.length>info.length)chart.removeSeries(PRO.vw.pop());
+  info.forEach((dy,k)=>{
+   PRO.vw[k].applyOptions({color:C.vwap,visible:vwOn});
+   PRO.vw[k].setData(bars.slice(dy.i0,dy.i1+1).filter(b=>b.vw!=null).map(b=>({time:b.time,value:b.vw})));
+  });
+  marks.sort((p,q)=>p.time-q.time);
+  PRO.marks=marks; PRO.mtext=null;
+
+  // Axis tags for the day on screen: its opening range, an open trade's entry and stop, and (Levels) the key levels.
+  PRO.lines.forEach(l=>{try{PRO.c.removePriceLine(l)}catch(e){}}); PRO.lines=[];
+  const addL=o=>PRO.lines.push(PRO.c.createPriceLine(Object.assign({lineWidth:1,lineStyle:0,lineVisible:true,axisLabelVisible:true,title:''},o)));
+  const sel=info.find(x=>x.d===a.dayIso)||null;
+  // The last-price tag is our own line: the built-in one follows the last candle on screen when you scroll back.
+  if(bars.length){const L1=bars[bars.length-1], L0=bars.length>1?bars[bars.length-2].c:L1.o;addL({price:L1.c,color:L1.c>=L0?C.win:C.loss,lineStyle:1})}
+  if(sel&&sel.box){addL({price:sel.box.hi,color:C.warn,lineVisible:false});addL({price:sel.box.lo,color:C.warn,lineVisible:false})}
+  if(sel&&sel.trade&&!sel.trade.closed&&sessionNow(a.dayIso)!=null){
+   addL({price:sel.trade.entry,color:C.text,lineStyle:2,title:'Entry'});
+   if(sel.trade.stop!=null&&isFinite(sel.trade.stop))addL({price:sel.trade.stop,color:C.warn,title:'Stop'});
+  }
+  if(lvOn)collectLevels(a.stock).forEach(l=>{
+   if(l.kind==='box')return;
+   addL({price:l.price,color:levelColor(l.kind),lineStyle:l.kind==='wall'?2:(l.kind==='pdh'||l.kind==='pdl')?0:1,title:shortName(l.name)});
+  });
+
+  Object.assign(PRO.prim,{days:info, gaps:gapOn, C:{text:C.text,win:C.win,loss:C.loss,dim:C.dim,sep:rgbaOf(C.text,.16),boxFill:rgbaOf(C.warn,.13),boxLine:rgbaOf(C.warn,.7),boxDash:rgbaOf(C.warn,.45)}});
+  if(PRO.prim.req)PRO.prim.req();
+
+  // Home view: the chosen day, or for bigger candles the last few days. Kept while you scroll; reset on a new symbol, day or size.
+  const last=sel||info[info.length-1], per={5:80,15:52,30:52,60:49}[tf]||80;
+  PRO.home=last?{from:Math.max(-1,Math.min(last.i0-(tf===5?4:1.5),last.i1+3-per)),to:last.i1+3}:null;
+  const key=a.sym+'|'+tf+'|'+a.dayIso+'|'+info.length;
+  if(PRO.key!==key){PRO.key=key;proEvOff();proHome()}
+  proMarks(chart.timeScale().getVisibleLogicalRange());
+  proResetVis(chart.timeScale().getVisibleLogicalRange());
+  proBar(); proLegend(null);
+  $('proCv').setAttribute('aria-label', a.sym+' '+((TFS.find(t=>t[0]===tf)||[])[1]||'')+' candles'+(bars.length?', last '+pxFmt(bars[bars.length-1].c):''));
+ }
+ function proBar(){
+  const tf=proTf();
+  if(!$('proTf').children.length){
+   $('proTf').innerHTML=TFS.map(t=>'<button type="button" data-tf="'+t[0]+'">'+t[1]+'</button>').join('');
+   $('proTog').innerHTML=PTOG.map(t=>'<button type="button" data-k="'+t[0]+'" title="'+esc(t[3])+'">'+t[1]+'</button>').join('');
+   $('proTf').querySelectorAll('button').forEach(bt=>bt.onclick=()=>{store.set('bl.tf',bt.dataset.tf);drawPro()});
+   $('proTog').querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const t=PTOG.find(x=>x[0]===bt.dataset.k);store.set('bl.'+t[0],proOn(t[0],t[2])?'0':'1');drawPro()});
+  }
+  $('proTf').querySelectorAll('button').forEach(bt=>bt.setAttribute('aria-pressed',String(+bt.dataset.tf===tf)));
+  $('proTog').querySelectorAll('button').forEach(bt=>{const t=PTOG.find(x=>x[0]===bt.dataset.k);bt.setAttribute('aria-pressed',String(proOn(t[0],t[2])))});
+ }
+ function proLegend(i){
+  const lg=$('proLg'), B=PRO.bars||[], a=PRO.args; if(!a)return;
+  if(i==null)i=B.length-1;
+  const b=B[i], tfL=(TFS.find(t=>t[0]===proTf())||[0,'5m'])[1];
+  if(!b){lg.innerHTML='<div class="pl1"><b>'+esc(a.sym)+'</b><span>'+tfL+'</span></div>';return}
+  const pv=i>0?B[i-1].c:b.o, ch=pv?(b.c/pv-1)*100:0, d=new Date(b.time*1000);
+  const pct=(ch>0?'+':ch<0?'−':'')+Math.abs(ch).toFixed(2)+'%';
+  lg.innerHTML='<div class="pl1"><b>'+esc(a.sym)+'</b><span>'+tfL+'</span><span>'+PMON[d.getUTCMonth()]+' '+d.getUTCDate()+' · '+fmtHM(b.t0)+'</span></div>'
+   +'<div class="pl2 '+(b.c>=b.o?'up':'dn')+'">O<i>'+pxFmt(b.o)+'</i> H<i>'+pxFmt(b.h)+'</i> L<i>'+pxFmt(b.l)+'</i> C<i>'+pxFmt(b.c)+'</i> <span class="'+(ch>0?'pos':ch<0?'neg':'flat')+'">'+pct+'</span></div>'
+   +'<div class="pl3">Vol <i>'+(b.v>0?fmtVol(b.v):'—')+'</i>'+(proOn('vw',true)&&b.vw!=null?'<span class="vw">VWAP <i>'+pxFmt(b.vw)+'</i></span>':'')+'</div>'
+   +(PRO.ev.get(i)||[]).map(e=>'<div class="pl4" style="color:'+e.col+'">'+esc(e.text)+'</div>').join('');
+ }
+ function proEvWire(){
+  const lis=document.querySelectorAll('#evGrid li');
+  lis.forEach(li=>li.onclick=()=>{
+   const on=!li.classList.contains('on');
+   lis.forEach(x=>x.classList.toggle('on',x===li&&on));
+   const e=($('chart').__evs||[])[+li.dataset.i];
+   if(on&&e)proFocus(e);else{proEvOff();proHome()}
+  });
+ }
+ function proFocus(e){
+  if(!PRO.chart||!PRO.args||!PRO.bk)return;
+  const t0=e.t-5, i=PRO.pos.get(PRO.args.dayIso+'|'+PRO.bk(t0)); if(i==null)return;
+  const ts=PRO.chart.timeScale(), r=ts.getVisibleLogicalRange(), w=r?Math.min(Math.max(24,r.to-r.from),120):60;
+  ts.setVisibleLogicalRange({from:i-w/2,to:i+w/2});
+  // The new range is applied on the next frame; placing the crosshair before that puts it on the wrong candle.
+  const tm=PRO.bars[i].time;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{try{PRO.chart.setCrosshairPosition(e.px, tm, PRO.c)}catch(x){}const j=PRO.idx.get(tm);proLegend(j!=null?j:null)}));
+  proLegend(i);
+ }
+ function proEvOff(){
+  document.querySelectorAll('#evGrid li.on').forEach(x=>x.classList.remove('on'));
+  try{PRO.chart&&PRO.chart.clearCrosshairPosition()}catch(e){}
+  proLegend(null);
  }
 
  function attachTrades(curve, recs, sizePct){
@@ -2051,6 +2397,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   $('sub').textContent='';
   renderCalls(S, syms, view, dayIso);
   try{drawChart(b, SEL, view.arch?asRows(view.arch):recs, dayIso, view.live)}catch(err){console.error(err);$('legendNote').textContent='Chart failed to draw. The rest of the page is still live.'}
+  try{proSync(b, SEL, dayIso, view.live)}catch(err){console.error(err);$('chartbox').classList.remove('pro');$('proChart').hidden=true}
   TAPE_LIVE=!view.arch&&sessionNow(dayIso)!=null;
   try{drawTape(barsFrom(b.chart))}catch(err){console.error(err);$('ptapeBox').hidden=true}
 
