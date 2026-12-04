@@ -91,26 +91,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-04T10:10:43-05:00",
+  "asof": "2026-12-04T10:15:43-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.3% and the 10-year is down 5.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.7% and the 10-year is down 6.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.3%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.3%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.7%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.7%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.27,
+   "price": 20.67,
    "prev": 18.45,
-   "chg_pct": 9.9,
-   "move": "Up 9.9% from yesterday's close of 18.5.",
-   "why": "Up 9.9% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 12.0,
+   "move": "Up 12.0% from yesterday's close of 18.5.",
+   "why": "Up 12.0% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -119,12 +119,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.46,
+   "price": 82.19,
    "prev": 83.57,
-   "chg_pct": -1.3,
-   "move": "Down 1.3% from yesterday's close of 83.57.",
+   "chg_pct": -1.7,
+   "move": "Down 1.7% from yesterday's close of 83.57.",
    "range": "Inside the last month, 79.07 to 97.15.",
-   "why": "Down 1.3% from yesterday's close of 83.57. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 1.7% from yesterday's close of 83.57. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -133,9 +133,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.018,
-   "chg_bps": -5.8,
-   "move": "10-year is 5.02%, down 5.8 bp."
+   "price": 5.014,
+   "chg_bps": -6.2,
+   "move": "10-year is 5.01%, down 6.2 bp."
   }
  },
  "curve": [
@@ -380,9 +380,9 @@
   }
  ],
  "session": true,
- "next_check": "10:15 AM",
+ "next_check": "10:20 AM",
  "mode": "paper",
- "updated": "2026-12-04T10:10:43-05:00",
+ "updated": "2026-12-04T10:15:42-05:00",
  "date": "Fri \u00b7 Dec 4",
  "day": {
   "pills": [
@@ -412,7 +412,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      735.74,
@@ -422,7 +423,8 @@
      732.91,
      732.37,
      731.44,
-     729.58
+     729.58,
+     730.7
     ],
     "box": {
      "hi": 736.2,
@@ -489,11 +491,11 @@
      },
      {
       "t": "9:55",
-      "o": 732.9,
-      "h": 734.1,
+      "o": 732.89,
+      "h": 734.11,
       "l": 732.14,
       "c": 732.37,
-      "v": 256468.535466
+      "v": 460554.535466
      },
      {
       "t": "10:00",
@@ -510,6 +512,14 @@
       "l": 728.92,
       "c": 729.58,
       "v": 547972.84356
+     },
+     {
+      "t": "10:10",
+      "o": 729.58,
+      "h": 731.48,
+      "l": 729.55,
+      "c": 730.7,
+      "v": 323795.0
      }
     ],
     "opens": [
@@ -518,9 +528,10 @@
      733.85,
      733.98,
      730.74,
-     732.9,
+     732.89,
      732.39,
-     731.41
+     731.41,
+     729.58
     ],
     "highs": [
      736.2,
@@ -528,9 +539,10 @@
      734.85,
      734.19,
      733.16,
-     734.1,
+     734.11,
      732.49,
-     731.41
+     731.41,
+     731.48
     ],
     "lows": [
      733.15,
@@ -540,7 +552,8 @@
      730.47,
      732.14,
      731.26,
-     728.92
+     728.92,
+     729.55
     ],
     "volumes": [
      1197545.05049,
@@ -548,9 +561,10 @@
      698471.0,
      982851.523505,
      912214.167769,
-     256468.535466,
+     460554.535466,
      358185.111187,
-     547972.84356
+     547972.84356,
+     323795.0
     ],
     "shadows": [
      {
@@ -567,9 +581,10 @@
      734.6131,
      733.8625,
      733.5191,
-     733.4839,
-     733.3603,
-     733.0304
+     733.4588,
+     733.3417,
+     733.0251,
+     732.8964
     ]
    },
    "levels": [
@@ -653,8 +668,8 @@
     ],
     [
      "Skipped breaks",
-     "1",
-     "would have averaged -29%"
+     "2",
+     "would have averaged -15%"
     ],
     [
      "Backtest",
@@ -757,7 +772,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      663.37,
@@ -767,7 +783,8 @@
      659.18,
      658.38,
      656.69,
-     654.3
+     654.3,
+     655.39
     ],
     "box": {
      "hi": 663.9,
@@ -834,7 +851,7 @@
       "h": 661.31,
       "l": 658.32,
       "c": 658.38,
-      "v": 417932.263046
+      "v": 729116.263046
      },
      {
       "t": "10:00",
@@ -851,6 +868,14 @@
       "l": 653.66,
       "c": 654.3,
       "v": 766160.680003
+     },
+     {
+      "t": "10:10",
+      "o": 654.37,
+      "h": 656.43,
+      "l": 654.35,
+      "c": 655.39,
+      "v": 408236.0
      }
     ],
     "opens": [
@@ -861,7 +886,8 @@
      656.56,
      659.16,
      658.49,
-     656.72
+     656.72,
+     654.37
     ],
     "highs": [
      663.93,
@@ -871,7 +897,8 @@
      660.13,
      661.31,
      658.79,
-     657.05
+     657.05,
+     656.43
     ],
     "lows": [
      660.08,
@@ -881,7 +908,8 @@
      656.2,
      658.32,
      656.54,
-     653.66
+     653.66,
+     654.35
     ],
     "volumes": [
      1478307.078539,
@@ -889,9 +917,10 @@
      796453.148732,
      1156084.73441,
      1095737.884275,
-     417932.263046,
+     729116.263046,
      355923.553652,
-     766160.680003
+     766160.680003,
+     408236.0
     ],
     "shadows": [
      {
@@ -908,9 +937,10 @@
      661.8263,
      660.8248,
      660.3568,
-     660.284,
-     660.1152,
-     659.5538
+     660.2361,
+     660.0781,
+     659.5445,
+     659.3241
     ]
    },
    "levels": [
