@@ -899,8 +899,11 @@ dl.ms dd,dl.lv dd,dl.al dd{min-width:0;overflow-wrap:anywhere}
 @media (max-width:980px),(pointer:coarse){
  .tk,.day,.calnav,.skinbtn,.recmore,nav.links a,.sidewrap>summary,details.fold>summary,.gsearch{min-height:44px}
  .day{align-items:center}
- .seg{padding:0}
- .seg button{display:inline-flex;align-items:center;min-height:44px;padding:0 14px}
+ /* Pills stay compact (Aaron 12/4: "kind of long"); an invisible strip above and below keeps the tap area 44px tall */
+ .seg{padding:2px}
+ .seg button,.ptb .seg button{position:relative;display:inline-flex;align-items:center;min-height:30px;padding:0 8px}
+ .ptb{gap:6px}
+ .seg button::after{content:"";position:absolute;left:0;right:0;top:-7px;bottom:-7px}
  .tapenote summary,.st-more summary,.rmore summary{display:flex;align-items:center;min-height:44px}
  .tabbar a{min-height:48px;align-content:center}
  .calnav{min-width:44px}
