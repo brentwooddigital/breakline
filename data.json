@@ -91,26 +91,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-04T12:00:42-05:00",
+  "asof": "2026-12-04T12:05:42-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.44,
+   "price": 20.26,
    "prev": 18.45,
-   "chg_pct": 10.8,
-   "move": "Up 10.8% from yesterday's close of 18.5.",
-   "why": "Up 10.8% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 9.8,
+   "move": "Up 9.8% from yesterday's close of 18.5.",
+   "why": "Up 9.8% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -119,12 +119,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 83.21,
+   "price": 82.91,
    "prev": 83.57,
-   "chg_pct": -0.4,
-   "move": "Down 0.4% from yesterday's close of 83.57.",
+   "chg_pct": -0.8,
+   "move": "Down 0.8% from yesterday's close of 83.57.",
    "range": "Inside the last month, 79.07 to 97.15.",
-   "why": "Down 0.4% from yesterday's close of 83.57. Zacks: Magnolia Oil & Gas Corp (MGY) Down 3.4% Since Last Earnings Report: Can It Rebound?",
+   "why": "Down 0.8% from yesterday's close of 83.57. Zacks: Magnolia Oil & Gas Corp (MGY) Down 3.4% Since Last Earnings Report: Can It Rebound?",
    "headline": {
     "source": "Zacks",
     "title": "Magnolia Oil & Gas Corp (MGY) Down 3.4% Since Last Earnings Report: Can It Rebound?"
@@ -133,9 +133,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.0,
-   "chg_bps": -7.6,
-   "move": "10-year is 5.00%, down 7.6 bp."
+   "price": 5.008,
+   "chg_bps": -6.8,
+   "move": "10-year is 5.01%, down 6.8 bp."
   }
  },
  "curve": [
@@ -380,9 +380,9 @@
   }
  ],
  "session": true,
- "next_check": "12:05 PM",
+ "next_check": "12:10 PM",
  "mode": "paper",
- "updated": "2026-12-04T12:00:42-05:00",
+ "updated": "2026-12-04T12:05:42-05:00",
  "date": "Fri \u00b7 Dec 4",
  "day": {
   "pills": [
@@ -434,7 +434,8 @@
      "11:40",
      "11:45",
      "11:50",
-     "11:55"
+     "11:55",
+     "12:00"
     ],
     "closes": [
      735.74,
@@ -466,7 +467,8 @@
      730.75,
      731.54,
      731.71,
-     732.23
+     732.23,
+     731.89
     ],
     "box": {
      "hi": 736.2,
@@ -709,11 +711,11 @@
      },
      {
       "t": "11:45",
-      "o": 730.73,
-      "h": 731.66,
-      "l": 730.67,
+      "o": 730.75,
+      "h": 731.67,
+      "l": 730.66,
       "c": 731.54,
-      "v": 99929.0
+      "v": 190707.0
      },
      {
       "t": "11:50",
@@ -730,6 +732,14 @@
       "l": 731.61,
       "c": 732.23,
       "v": 170550.0
+     },
+     {
+      "t": "12:00",
+      "o": 732.22,
+      "h": 732.39,
+      "l": 731.82,
+      "c": 731.89,
+      "v": 96914.673802
      }
     ],
     "opens": [
@@ -760,9 +770,10 @@
      731.41,
      730.86,
      731.77,
-     730.73,
+     730.75,
      731.49,
-     731.61
+     731.61,
+     732.22
     ],
     "highs": [
      736.2,
@@ -792,9 +803,10 @@
      731.76,
      732.09,
      731.98,
-     731.66,
+     731.67,
      731.89,
-     732.79
+     732.79,
+     732.39
     ],
     "lows": [
      733.15,
@@ -824,9 +836,10 @@
      730.32,
      730.86,
      730.75,
-     730.67,
+     730.66,
      731.27,
-     731.61
+     731.61,
+     731.82
     ],
     "volumes": [
      1197545.05049,
@@ -856,9 +869,10 @@
      318230.368136,
      252483.0,
      234669.661253,
-     99929.0,
+     190707.0,
      78311.0,
-     170550.0
+     170550.0,
+     96914.673802
     ],
     "shadows": [
      {
@@ -897,9 +911,10 @@
      731.7254,
      731.7226,
      731.7126,
-     731.7094,
-     731.7089,
-     731.7152
+     731.7065,
+     731.706,
+     731.7124,
+     731.7146
     ]
    },
    "levels": [
@@ -1104,7 +1119,8 @@
      "11:40",
      "11:45",
      "11:50",
-     "11:55"
+     "11:55",
+     "12:00"
     ],
     "closes": [
      663.37,
@@ -1134,9 +1150,10 @@
      657.55,
      658.92,
      657.58,
-     658.62,
+     658.59,
      659.24,
-     659.55
+     659.55,
+     659.13
     ],
     "box": {
      "hi": 663.9,
@@ -1375,11 +1392,11 @@
      },
      {
       "t": "11:45",
-      "o": 657.48,
-      "h": 658.75,
-      "l": 657.48,
-      "c": 658.62,
-      "v": 178076.987172
+      "o": 657.57,
+      "h": 658.76,
+      "l": 657.47,
+      "c": 658.59,
+      "v": 288993.987172
      },
      {
       "t": "11:50",
@@ -1396,6 +1413,14 @@
       "l": 659.14,
       "c": 659.55,
       "v": 278568.638102
+     },
+     {
+      "t": "12:00",
+      "o": 659.53,
+      "h": 659.94,
+      "l": 659.08,
+      "c": 659.13,
+      "v": 128366.0
      }
     ],
     "opens": [
@@ -1426,9 +1451,10 @@
      658.44,
      657.56,
      658.83,
-     657.48,
+     657.57,
      658.59,
-     659.18
+     659.18,
+     659.53
     ],
     "highs": [
      663.93,
@@ -1458,9 +1484,10 @@
      658.69,
      659.44,
      659.29,
-     658.75,
+     658.76,
      659.34,
-     660.66
+     660.66,
+     659.94
     ],
     "lows": [
      660.08,
@@ -1490,9 +1517,10 @@
      656.72,
      657.52,
      657.34,
-     657.48,
+     657.47,
      658.22,
-     659.14
+     659.14,
+     659.08
     ],
     "volumes": [
      1478307.078539,
@@ -1522,9 +1550,10 @@
      407194.0,
      383792.054787,
      216862.467807,
-     178076.987172,
+     288993.987172,
      133142.0,
-     278568.638102
+     278568.638102,
+     128366.0
     ],
     "shadows": [
      {
@@ -1563,9 +1592,10 @@
      657.7267,
      657.7487,
      657.7531,
-     657.7589,
-     657.7686,
-     657.8026
+     657.7623,
+     657.7719,
+     657.8056,
+     657.8177
     ]
    },
    "levels": [
