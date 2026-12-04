@@ -1851,9 +1851,12 @@ html[data-skin=ledger]{--wall:#d39a6a}
   // Zoomed out, marker words pile up on the candles: show the arrows only, and the words once you zoom in (candles 12px+ wide).
   // The legend names any trade on the candle under the crosshair, and the list below the chart has them all.
   if(!PRO.c||!PRO.marks)return;
-  r=r||PRO.home; const w=PRO.chart.timeScale().width(), sp=r&&w?w/Math.max(1,r.to-r.from):0, txt=sp>=12;
-  if(PRO.mtext===txt)return; PRO.mtext=txt;
-  PRO.c.setMarkers(txt?PRO.marks:PRO.marks.map(m=>Object.assign({},m,{text:''})));
+  // Markers grow with the candles, so wide 30m/1H candles get smaller ones; words stay off on 30m/1H, where one candle
+  // holds 6–12 five-minute bars and the words would sit on top of the candles.
+  r=r||PRO.home; const w=PRO.chart.timeScale().width(), sp=r&&w?w/Math.max(1,r.to-r.from):0;
+  const txt=sp>=12&&(PRO.tf||5)<=15, size=sp>=24?.5:sp>=14?.7:1, st=txt+'|'+size;
+  if(PRO.mtext===st)return; PRO.mtext=st;
+  PRO.c.setMarkers(PRO.marks.map(m=>Object.assign({},m,{size},txt?{}:{text:''})));
  }
  function proResetVis(r){
   const h=PRO.home;
@@ -1935,10 +1938,11 @@ html[data-skin=ledger]{--wall:#d39a6a}
    info.push(dy);
   });
 
-  PRO.bars=bars; PRO.pos=pos; PRO.ev=ev; PRO.bk=bk;
+  PRO.bars=bars; PRO.pos=pos; PRO.ev=ev; PRO.bk=bk; PRO.tf=tf;
   PRO.idx=new Map(bars.map((b,i)=>[b.time,i]));
   $('proWait').hidden=!!bars.length;
   if(!bars.length)$('proWait').textContent=a.live?'The chart starts at 9:30.':'No intraday bars saved for this day.';
+  const vr0=chart.timeScale().getVisibleLogicalRange(), wasHome=!!(PRO.home&&vr0&&Math.abs(vr0.from-PRO.home.from)<1.5&&Math.abs(vr0.to-PRO.home.to)<1.5);
   PRO.c.setData(bars.map(b=>({time:b.time,open:b.o,high:b.h,low:b.l,close:b.c})));
   PRO.v.setData(bars.map(b=>({time:b.time,value:b.v,color:rgbaOf(b.c>=b.o?C.win:C.loss,.38)})));
   // VWAP restarts every morning, so each day is its own line (no line joining yesterday's close to today's open).
@@ -1970,11 +1974,14 @@ html[data-skin=ledger]{--wall:#d39a6a}
   Object.assign(PRO.prim,{days:info, gaps:gapOn, C:{text:C.text,win:C.win,loss:C.loss,dim:C.dim,sep:rgbaOf(C.text,.16),boxFill:rgbaOf(C.warn,.13),boxLine:rgbaOf(C.warn,.7),boxDash:rgbaOf(C.warn,.45)}});
   if(PRO.prim.req)PRO.prim.req();
 
-  // Home view: the chosen day, or for bigger candles the last few days. Kept while you scroll; reset on a new symbol, day or size.
-  const last=sel||info[info.length-1], per={5:80,15:52,30:52,60:49}[tf]||80;
-  PRO.home=last?{from:Math.max(-1,Math.min(last.i0-(tf===5?4:1.5),last.i1+3-per)),to:last.i1+3}:null;
+  /* Home view: the chosen day only, 9:30 to the close, at every candle size (Aaron 12/3: 15m–1H were opening on
+     several days). A live day keeps room for the rest of the session; a sliver of the day before shows its date.
+     Kept while you scroll; reset on a new symbol, day or size. Drag left for earlier days. */
+  const last=sel||info[info.length-1], perDay=Math.ceil((closeMin(last?last.d:a.dayIso)-OPEN)/tf), peek={5:4,15:2}[tf]||1;
+  PRO.home=last?{from:Math.max(-1,last.i0-peek),to:Math.max(last.i1,last.i0+perDay-1)+(tf===5?3:1)}:null;
   const key=a.sym+'|'+tf+'|'+a.dayIso+'|'+info.length;
   if(PRO.key!==key){PRO.key=key;proEvOff();proHome()}
+  else if(wasHome)proHome();   // a new live candle shouldn't nudge the day off its 9:30 start
   proMarks(chart.timeScale().getVisibleLogicalRange());
   proResetVis(chart.timeScale().getVisibleLogicalRange());
   proBar(); proLegend(null);
