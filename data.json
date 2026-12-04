@@ -91,26 +91,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-04T15:15:42-05:00",
+  "asof": "2026-12-04T15:20:43-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.73,
+   "price": 21.65,
    "prev": 18.45,
-   "chg_pct": 12.4,
-   "move": "Up 12.4% from yesterday's close of 18.5.",
-   "why": "Up 12.4% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 17.3,
+   "move": "Up 17.3% from yesterday's close of 18.5.",
+   "why": "Up 17.3% from yesterday's close of 18.5. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -119,15 +119,15 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 83.13,
+   "price": 83.08,
    "prev": 83.57,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 83.57.",
+   "chg_pct": -0.6,
+   "move": "Down 0.6% from yesterday's close of 83.57.",
    "range": "Inside the last month, 79.07 to 97.15.",
-   "why": "Down 0.5% from yesterday's close of 83.57. Associated Press: BC-OILS",
+   "why": "Down 0.6% from yesterday's close of 83.57. Reuters: Oil falls after US employment declines, crude inventories build",
    "headline": {
-    "source": "Associated Press",
-    "title": "BC-OILS"
+    "source": "Reuters",
+    "title": "Oil falls after US employment declines, crude inventories build"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -380,9 +380,9 @@
   }
  ],
  "session": true,
- "next_check": "3:20 PM",
+ "next_check": "3:25 PM",
  "mode": "paper",
- "updated": "2026-12-04T15:15:42-05:00",
+ "updated": "2026-12-04T15:20:42-05:00",
  "date": "Fri \u00b7 Dec 4",
  "day": {
   "pills": [
@@ -473,7 +473,8 @@
      "14:55",
      "15:00",
      "15:05",
-     "15:10"
+     "15:10",
+     "15:15"
     ],
     "closes": [
      735.74,
@@ -544,7 +545,8 @@
      728.46,
      727.46,
      727.67,
-     727.44
+     727.44,
+     727.63
     ],
     "box": {
      "hi": 736.2,
@@ -1108,7 +1110,7 @@
       "h": 728.64,
       "l": 726.9,
       "c": 727.46,
-      "v": 383660.65824
+      "v": 707380.65824
      },
      {
       "t": "15:05",
@@ -1125,6 +1127,14 @@
       "l": 727.21,
       "c": 727.44,
       "v": 182936.0
+     },
+     {
+      "t": "15:15",
+      "o": 727.45,
+      "h": 727.97,
+      "l": 727.05,
+      "c": 727.63,
+      "v": 156902.0
      }
     ],
     "opens": [
@@ -1196,7 +1206,8 @@
      729.18,
      728.48,
      727.47,
-     727.66
+     727.66,
+     727.45
     ],
     "highs": [
      736.2,
@@ -1267,7 +1278,8 @@
      729.37,
      728.64,
      727.82,
-     728.1
+     728.1,
+     727.97
     ],
     "lows": [
      733.15,
@@ -1338,7 +1350,8 @@
      728.3,
      726.9,
      726.48,
-     727.21
+     727.21,
+     727.05
     ],
     "volumes": [
      1197545.05049,
@@ -1407,9 +1420,10 @@
      286346.099925,
      368826.0,
      535284.0,
-     383660.65824,
+     707380.65824,
      280872.0,
-     182936.0
+     182936.0,
+     156902.0
     ],
     "shadows": [
      {
@@ -1487,9 +1501,10 @@
      730.8863,
      730.8576,
      730.8066,
-     730.7541,
-     730.7126,
-     730.6881
+     730.7111,
+     730.6707,
+     730.6469,
+     730.6266
     ]
    },
    "levels": [
@@ -1596,7 +1611,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-04",
     "planned_exit": "15:30",
-    "last_c": 727.44
+    "last_c": 727.63
    },
    "action": {
     "word": "NO BUY",
@@ -1753,7 +1768,8 @@
      "14:55",
      "15:00",
      "15:05",
-     "15:10"
+     "15:10",
+     "15:15"
     ],
     "closes": [
      663.37,
@@ -1824,7 +1840,8 @@
      655.54,
      654.28,
      654.67,
-     654.6
+     654.6,
+     654.87
     ],
     "box": {
      "hi": 663.9,
@@ -2375,11 +2392,11 @@
      },
      {
       "t": "15:00",
-      "o": 655.53,
+      "o": 655.56,
       "h": 655.82,
       "l": 653.7,
       "c": 654.28,
-      "v": 339716.514755
+      "v": 547304.514755
      },
      {
       "t": "15:05",
@@ -2396,6 +2413,14 @@
       "l": 654.12,
       "c": 654.6,
       "v": 212714.0
+     },
+     {
+      "t": "15:15",
+      "o": 654.75,
+      "h": 655.14,
+      "l": 654.07,
+      "c": 654.87,
+      "v": 235290.0
      }
     ],
     "opens": [
@@ -2465,9 +2490,10 @@
      657.17,
      656.62,
      656.56,
-     655.53,
+     655.56,
      654.28,
-     654.68
+     654.68,
+     654.75
     ],
     "highs": [
      663.93,
@@ -2538,7 +2564,8 @@
      656.91,
      655.82,
      654.87,
-     655.38
+     655.38,
+     655.14
     ],
     "lows": [
      660.08,
@@ -2609,7 +2636,8 @@
      655.45,
      653.7,
      653.04,
-     654.12
+     654.12,
+     654.07
     ],
     "volumes": [
      1478307.078539,
@@ -2678,9 +2706,10 @@
      157952.0,
      314179.04246,
      362558.0,
-     339716.514755,
+     547304.514755,
      361669.37408,
-     212714.0
+     212714.0,
+     235290.0
     ],
     "shadows": [
      {
@@ -2758,9 +2787,10 @@
      657.3983,
      657.3883,
      657.3679,
-     657.3312,
-     657.2875,
-     657.2665
+     657.3093,
+     657.2662,
+     657.2455,
+     657.223
     ]
    },
    "levels": [
