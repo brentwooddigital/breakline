@@ -314,6 +314,7 @@ td.note{color:var(--dim)}
 .k.none{color:var(--faint);border-color:var(--line-2)}
 footer{padding:18px 0 40px;border-top:1px solid var(--line);display:grid;gap:8px;color:var(--dim);font-size:13.5px}
 footer .nfa{font:500 12px/1 var(--mono);letter-spacing:.1em;color:var(--text)}
+footer .credit{margin:0;font-size:12px;color:var(--faint)}footer .credit a{color:inherit}
 footer p{margin:0;max-width:70ch}
 .tip{position:fixed;z-index:30;background:rgba(16,18,21,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line-2);border-radius:10px;padding:8px 10px;max-width:280px;
  box-shadow:0 12px 32px rgba(0,0,0,.45);font:12px/1.45 var(--mono);color:var(--text);pointer-events:none}
@@ -1015,6 +1016,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
 <footer data-tab="how">
   <span class="nfa">NFA · DYOR</span>
   <p>Not financial advice. I'm showing what I do, not telling you what to do. Same-day options can go to zero in minutes, and I size every trade like it might.</p>
+  <p class="credit">Full chart made with <a href="https://www.tradingview.com/" rel="noopener" target="_blank">TradingView</a> Lightweight Charts™.</p>
  </footer>
 </div>
 <div id="tip" class="tip" hidden></div>
@@ -1819,7 +1821,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
   const cv=$('proCv'), hm=t=>{const d=new Date(t*1000);return fmtHM(d.getUTCHours()*60+d.getUTCMinutes())};
   const chart=LW.createChart(cv,{
    autoSize:true,
-   layout:{background:{type:'solid',color:'transparent'},attributionLogo:true},
+   layout:{background:{type:'solid',color:'transparent'},attributionLogo:false},   // logo off (Aaron 12/3); the credit is in the Learn footer
    grid:{vertLines:{visible:false}},
    rightPriceScale:{borderVisible:false,entireTextOnly:true,scaleMargins:{top:.17,bottom:.2}},
    timeScale:{borderVisible:false,timeVisible:true,secondsVisible:false,rightOffset:3,minBarSpacing:1.5,lockVisibleTimeRangeOnResize:true,
