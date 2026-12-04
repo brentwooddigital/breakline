@@ -91,7 +91,7 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-04T09:40:42-05:00",
+  "asof": "2026-12-04T09:45:42-05:00",
   "lean": "bullish",
   "label": "Lean up",
   "strategy": "Calls and puts both stay open. Oil is down 1.2% and the 10-year is down 3.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
@@ -119,7 +119,7 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.56,
+   "price": 82.53,
    "prev": 83.57,
    "chg_pct": -1.2,
    "move": "Down 1.2% from yesterday's close of 83.57.",
@@ -380,15 +380,15 @@
   }
  ],
  "session": true,
- "next_check": "9:45 AM",
+ "next_check": "9:50 AM",
  "mode": "paper",
- "updated": "2026-12-04T09:40:42-05:00",
+ "updated": "2026-12-04T09:45:41-05:00",
  "date": "Fri \u00b7 Dec 4",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "No trades yet. The box forms 9:30\u20139:45.",
+  "headline": "No trades yet.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -397,12 +397,84 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "waiting",
+   "label": "Wait for a break",
    "result": null,
-   "headline": "The box forms 9:30 to 9:45.",
-   "sub": "A trade needs a 5-minute close outside it.",
-   "chart": null,
+   "headline": "Waiting for a 5-minute close outside the SPY box.",
+   "sub": "Box $733.16 to $736.20. Entries allowed until 11:00.",
+   "chart": {
+    "symbol": "SPY",
+    "times": [
+     "9:30",
+     "9:35",
+     "9:40"
+    ],
+    "closes": [
+     735.77,
+     733.88,
+     733.99
+    ],
+    "box": {
+     "hi": 736.2,
+     "lo": 733.16
+    },
+    "lines": [],
+    "marks": [],
+    "prev_close": 739.06,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 734.19,
+      "h": 736.2,
+      "l": 733.16,
+      "c": 735.77,
+      "v": 464252.05049
+     },
+     {
+      "t": "9:35",
+      "o": 735.73,
+      "h": 735.73,
+      "l": 733.75,
+      "c": 733.88,
+      "v": 312182.0
+     },
+     {
+      "t": "9:40",
+      "o": 733.87,
+      "h": 734.84,
+      "l": 733.34,
+      "c": 733.99,
+      "v": 405732.0
+     }
+    ],
+    "opens": [
+     734.19,
+     735.73,
+     733.87
+    ],
+    "highs": [
+     736.2,
+     735.73,
+     734.84
+    ],
+    "lows": [
+     733.16,
+     733.75,
+     733.34
+    ],
+    "volumes": [
+     464252.05049,
+     312182.0,
+     405732.0
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     735.0433,
+     734.8061,
+     734.5489
+    ]
+   },
    "levels": [
     [
      "Most calls",
@@ -425,6 +497,11 @@
      false
     ],
     [
+     "Range high",
+     736.2,
+     true
+    ],
+    [
      "Busiest strike",
      735.0,
      false
@@ -432,6 +509,11 @@
     [
      "S1 pivot",
      734.4466666666665,
+     true
+    ],
+    [
+     "Range low",
+     733.16,
      true
     ],
     [
@@ -452,6 +534,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.41%",
+     "1.4x its normal \u00b7 wider than usual"
+    ],
     [
      "Normal box",
      "0.30%",
@@ -482,11 +569,19 @@
    "action": {
     "word": "WAIT",
     "tone": "wait",
-    "tile": "Wait",
+    "tile": "Wait for a break",
     "lines": [
      [
-      "When",
-      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
+      "Buy calls if",
+      "a 5-minute candle closes above 736.20"
+     ],
+     [
+      "Buy puts if",
+      "a 5-minute candle closes below 733.16"
+     ],
+     [
+      "Until",
+      "11:00. No break by then means no trade today."
      ]
     ]
    },
@@ -514,12 +609,84 @@
    }
   },
   "QQQ": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "waiting",
+   "label": "Wait for a break",
    "result": null,
-   "headline": "The box forms 9:30 to 9:45.",
-   "sub": "A trade needs a 5-minute close outside it.",
-   "chart": null,
+   "headline": "Waiting for a 5-minute close outside the QQQ box.",
+   "sub": "Box $659.93 to $663.90. Entries allowed until 11:00.",
+   "chart": {
+    "symbol": "QQQ",
+    "times": [
+     "9:30",
+     "9:35",
+     "9:40"
+    ],
+    "closes": [
+     663.37,
+     660.45,
+     660.75
+    ],
+    "box": {
+     "hi": 663.9,
+     "lo": 659.93
+    },
+    "lines": [],
+    "marks": [],
+    "prev_close": 672.01,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 660.75,
+      "h": 663.9,
+      "l": 660.08,
+      "c": 663.37,
+      "v": 877549.078539
+     },
+     {
+      "t": "9:35",
+      "o": 663.35,
+      "h": 663.53,
+      "l": 660.36,
+      "c": 660.45,
+      "v": 484850.96083
+     },
+     {
+      "t": "9:40",
+      "o": 660.42,
+      "h": 662.59,
+      "l": 659.93,
+      "c": 660.75,
+      "v": 465574.148732
+     }
+    ],
+    "opens": [
+     660.75,
+     663.35,
+     660.42
+    ],
+    "highs": [
+     663.9,
+     663.53,
+     662.59
+    ],
+    "lows": [
+     660.08,
+     660.36,
+     659.93
+    ],
+    "volumes": [
+     877549.078539,
+     484850.96083,
+     465574.148732
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     662.45,
+     662.0929,
+     661.8375
+    ]
+   },
    "levels": [
     [
      "R1 pivot",
@@ -547,9 +714,19 @@
      true
     ],
     [
+     "Range high",
+     663.9,
+     true
+    ],
+    [
      "Prior-day low",
      663.42,
      false
+    ],
+    [
+     "Range low",
+     659.93,
+     true
     ],
     [
      "Pre-market low",
@@ -564,6 +741,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.60%",
+     "1.0x its normal \u00b7 normal"
+    ],
     [
      "Normal box",
      "0.63%",
@@ -594,11 +776,19 @@
    "action": {
     "word": "WAIT",
     "tone": "wait",
-    "tile": "Wait",
+    "tile": "Wait for a break",
     "lines": [
      [
-      "When",
-      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
+      "Buy calls if",
+      "a 5-minute candle closes above 663.90"
+     ],
+     [
+      "Buy puts if",
+      "a 5-minute candle closes below 659.93"
+     ],
+     [
+      "Until",
+      "11:00. No break by then means no trade today."
      ]
     ]
    },
