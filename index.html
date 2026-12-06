@@ -995,6 +995,33 @@ section.foldsec{padding-block:4px 10px}
 .axisnote{margin:6px 0 0;font:400 var(--fs-cap)/1.4 var(--display);color:var(--dim)}
 #rows td.r.pos::before,#byTick td.r.pos::before,.stat .n.pos::before,#acctNow b.pos::before,.caltot.pos::before{content:"\25B2\00a0";content:"\25B2\00a0" / "";font-size:.62em;vertical-align:.14em}
 #rows td.r.neg::before,#byTick td.r.neg::before,.stat .n.neg::before,#acctNow b.neg::before,.caltot.neg::before{content:"\25BC\00a0";content:"\25BC\00a0" / "";font-size:.62em;vertical-align:.14em}
+
+/* 8. motion (Dec 6, 2026). Ideas borrowed from designbookmark.com/motion; our own code, no library.
+   Rolling numbers: a changed digit rolls in from below (went up) or above (went down) and flashes for a moment.
+   Sliding highlight: one pill slides to the picked option instead of jumping. Reduce Motion turns both off. */
+.rd{display:inline-block;position:relative;clip-path:inset(0 -.15em);font-variant-numeric:tabular-nums}
+.rd>span{display:inline-block;animation:rdIn .42s cubic-bezier(.2,.9,.25,1) both,rdTint 1s ease-out both;animation-delay:calc(var(--i,0) * 30ms)}
+.rd::before{content:attr(data-o);position:absolute;left:0;top:0;animation:rdOut .42s cubic-bezier(.2,.9,.25,1) both;animation-delay:calc(var(--i,0) * 30ms)}
+.rd.up>span{--from:100%}.rd.dn>span{--from:-100%}
+.rd.up::before{--to:-100%}.rd.dn::before{--to:100%}
+@keyframes rdIn{from{transform:translateY(var(--from))}}
+@keyframes rdOut{to{transform:translateY(var(--to))}}
+@keyframes rdTint{from{color:var(--tint)}}
+.rd,.rl{--tint:var(--teal)}
+.rd.c-up,.rl.c-up{--tint:var(--win)}.rd.c-dn,.rl.c-dn{--tint:var(--loss)}
+.rl{animation:rdTint 1s ease-out}
+.slideind{position:absolute;left:0;top:0;z-index:-1;pointer-events:none;opacity:0;
+ transition:transform .34s cubic-bezier(.3,1.2,.5,1),width .34s cubic-bezier(.3,1.2,.5,1),height .34s cubic-bezier(.3,1.2,.5,1),opacity .15s}
+.seg.slide,nav.links.slide{position:relative;isolation:isolate}
+.seg.slide>.slideind{border-radius:999px;background:var(--text)}
+:root .seg.slide button[aria-pressed=true]{background:transparent}
+.seg.slide button,nav.links.slide a,.tabbar.slide a{transition:color .2s}
+nav.links.slide>.slideind{border-radius:999px;background:linear-gradient(180deg,#f6f8fa,#c9d0d7);box-shadow:0 1px 0 rgba(255,255,255,.4) inset}
+:root nav.links.slide a.on{background:transparent;box-shadow:none}
+.tabbar.slide>.slideind{border-radius:10px;background:rgba(255,255,255,.08)}
+html[data-skin=ledger] nav.links.slide>.slideind{background:#f5f3ef;box-shadow:none}
+html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide>.slideind{background:#fff;box-shadow:none}
+@media (prefers-reduced-motion:reduce){.slideind{transition:opacity .15s}.rd>span,.rd::before,.rl{animation:none}}
 </style>
 </head>
 <body>
@@ -2227,7 +2254,7 @@ section.foldsec{padding-block:4px 10px}
  }
  function proBar(){
   const tf=proTf();
-  if(!$('proTf').children.length){
+  if(!$('proTf').querySelector('button')){
    $('proTf').innerHTML=TFS.map(t=>'<button type="button" data-tf="'+t[0]+'">'+t[1]+'</button>').join('');
    $('proTog').innerHTML=PTOG.map(t=>'<button type="button" data-k="'+t[0]+'" title="'+esc(t[3])+'">'+t[1]+'</button>').join('');
    $('proTf').querySelectorAll('button').forEach(bt=>bt.onclick=()=>{store.set('bl.tf',bt.dataset.tf);drawPro()});
@@ -2550,8 +2577,76 @@ section.foldsec{padding-block:4px 10px}
   box.querySelector('.oh').onclick=()=>{ODDS_OPEN[okey]=!open;renderOdds(b, archived)};
   box.hidden=false;
  }
+
+ /* ---------- motion (Dec 6, 2026; ideas from designbookmark.com/motion, our own code) ----------
+    Rolling numbers: after each render, a live number whose digits changed since the last render rolls to the
+    new value. Prices and P&L flash green when they rise and red when they fall; distances flash teal.
+    The first paint, a different day or ticker, a hidden tab, and Reduce Motion never roll. */
+ const RMO=matchMedia('(prefers-reduced-motion: reduce)'), ROLLMEM=new Map();
+ const ROLLS=[['#tickers .tk .px','px'],['#tickers .tk .l','l'],['#tickers .tk .ls','ls'],['#pxNow','big'],['#stMeta','meta'],
+  ['#miniNow b','mini'],['#acctNow b','acct'],['#cryptoDesk .pxbig','cbig'],['#cryptoDesk .asofbig','c24'],['#cryptoDesk .aw','cword']];
+ const isDig=c=>c>='0'&&c<='9';
+ const numOf=s=>{const m=String(s).replace(/−/g,'-').replace(/,/g,'').match(/[-+]?\d*\.?\d+/);return m?parseFloat(m[0]):NaN};
+ function rollNums(){
+  try{
+   const dk=DAY||'live';
+   for(const [sel,tag] of ROLLS)document.querySelectorAll(sel).forEach(el=>{
+    const tk=el.closest('.tk'), k=tag+'|'+(tk?tk.dataset.s:SEL)+'|'+dk, nt=el.textContent, ot=ROLLMEM.get(k);
+    ROLLMEM.set(k,nt);
+    if(ot==null||ot===nt||el.children.length||RMO.matches||document.hidden)return;
+    rollTo(el,ot,nt);
+   });
+  }catch(e){}
+ }
+ function rollTo(el,ot,nt){
+  const a=numOf(ot), b=numOf(nt);
+  if(!isFinite(a)||!isFinite(b)||a===b)return;
+  const up=b>a, tint=/buy|away|below|above|box/i.test(nt)?'':(up?' c-up':' c-dn');
+  let same=ot.length===nt.length;
+  for(let i=0;same&&i<nt.length;i++)if(isDig(nt[i])!==isDig(ot[i])||(!isDig(nt[i])&&nt[i]!==ot[i]))same=false;
+  if(!same){   // the number changed shape (99.95 → 100.02): a soft flash instead of a roll
+   el.classList.remove('rl','c-up','c-dn');void el.offsetWidth;
+   el.classList.add('rl',...tint.split(' ').filter(Boolean));
+   el.addEventListener('animationend',()=>el.classList.remove('rl','c-up','c-dn'),{once:true});
+   return;
+  }
+  let h='', n=0;
+  for(let i=0;i<nt.length;i++){
+   const c=nt[i];
+   h+=c!==ot[i]&&isDig(c)?'<span class="rd '+(up?'up':'dn')+tint+'" data-o="'+ot[i]+'" style="--i:'+Math.min(n++,4)+'"><span>'+c+'</span></span>':esc(c);
+  }
+  el.innerHTML=h;
+  setTimeout(()=>{if(el.isConnected&&el.textContent===nt)el.textContent=nt},1100);   // back to plain text for screen readers
+ }
+
+ /* Sliding highlight: Simple/Full, the candle sizes and both tab bars. One pill moves to the picked option.
+    (Levels/Gaps/VWAP switch on and off independently, so they keep their own highlights.) */
+ function slidePlace(box,anim){
+  const act=box.querySelector(box.classList.contains('seg')?'button[aria-pressed="true"]':'a.on');
+  let ind=box.querySelector(':scope>.slideind');
+  if(!ind){ind=document.createElement('i');ind.className='slideind';ind.setAttribute('aria-hidden','true');box.prepend(ind);anim=false}
+  const r=act&&act.getBoundingClientRect();
+  if(!r||!r.width){ind.style.opacity='0';return}
+  const p=box.getBoundingClientRect(), x=r.left-p.left-box.clientLeft, y=r.top-p.top-box.clientTop;
+  const jump=!anim||ind.style.opacity!=='1'||RMO.matches;
+  if(jump)ind.style.transition='none';
+  ind.style.width=r.width+'px';ind.style.height=r.height+'px';ind.style.transform='translate('+x+'px,'+y+'px)';ind.style.opacity='1';
+  if(jump){void ind.offsetWidth;ind.style.transition=''}
+ }
+ (function slideInit(){
+  if(!('ResizeObserver' in window)||!('MutationObserver' in window))return;
+  [[$('chartMode'),'aria-pressed'],[$('proTf'),'aria-pressed'],[document.querySelector('nav.links'),'class'],[document.querySelector('nav.tabbar'),'class']].forEach(([box,attr])=>{
+   if(!box)return;
+   box.classList.add('slide');
+   new MutationObserver(rs=>{if(rs.some(r=>r.target!==box&&!(r.target.classList&&r.target.classList.contains('slideind'))))slidePlace(box,true)})
+    .observe(box,{subtree:true,attributes:true,attributeFilter:[attr]});
+   new ResizeObserver(()=>slidePlace(box,false)).observe(box);
+  });
+ })();
+
  function render(D){
   if(!D)return;
+  queueMicrotask(rollNums);
   LAST=D;
   $('sample').hidden=!D.sample;
   const view=stocksFor(D);
