@@ -1,9 +1,9 @@
 {
  "v": 1,
- "built": "2026-12-04T16:20:36-05:00",
+ "built": "2026-12-06T16:20:36-05:00",
  "for": "2026-12-07",
  "for_label": "Monday, Dec 7",
- "title": "Plan for Monday",
+ "title": "Tomorrow's plan",
  "phase": "evening",
  "flags": [
   {
@@ -12,11 +12,11 @@
   },
   {
    "tone": "info",
-   "text": "SPX gamma (Dec 3): positive, the usual state. Moves tend to be calmer. Context only."
+   "text": "SPX gamma (Dec 4): positive, the usual state. Moves tend to be calmer. Context only."
   },
   {
    "tone": "warn",
-   "text": "VIX up 18% to 21.8. Bigger swings and pricier options today."
+   "text": "VIX up 18% to 21.7. Bigger swings and pricier options today."
   }
  ],
  "timeline": [
@@ -39,28 +39,31 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 21.83,
+   "price": 21.67,
    "prev": 18.45,
-   "chg_pct": 18.3,
-   "move": "Up 18.3% from yesterday's close of 18.5.",
-   "why": "Up 18.3% from yesterday's close of 18.5.",
-   "headline": null,
+   "chg_pct": 17.5,
+   "move": "Up 17.5% from yesterday's close of 18.5.",
+   "why": "Up 17.5% from yesterday's close of 18.5. Motley Fool: The Stock Market's \"Fear Gauge\" Just Spiked. History Has Good and Bad News for Investors.",
+   "headline": {
+    "source": "Motley Fool",
+    "title": "The Stock Market's \"Fear Gauge\" Just Spiked. History Has Good and Bad News for Investors."
+   },
    "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.11,
+   "price": 83.15,
    "prev": 83.57,
-   "chg_pct": -0.6,
-   "move": "Down 0.6% from yesterday's close of 83.57.",
-   "range": "Inside the last month, 79.07 to 97.15.",
-   "why": "Down 0.6% from yesterday's close of 83.57. Reuters: Oil falls after US employment declines, crude inventories build",
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 83.57.",
+   "range": "Inside the last month, 79.07 to 92.53.",
+   "why": "Down 0.5% from yesterday's close of 83.57. Simply Wall St.: BP Stock And Other Oil Majors Facing A New Strait Of Hormuz Supply Test",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil falls after US employment declines, crude inventories build"
+    "source": "Simply Wall St.",
+    "title": "BP Stock And Other Oil Majors Facing A New Strait Of Hormuz Supply Test"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -70,32 +73,32 @@
    "chg_bps": -5.4,
    "move": "10-year is 5.02%, down 5.4 bp."
   },
-  "asof": "2026-12-04T16:20:46-05:00"
+  "asof": "2026-12-06T16:20:38-05:00"
  },
  "market_news": [
   {
-   "title": "Crypto needs a full cryptography overhaul within the next 5 months 'at best'",
-   "source": "Yahoo Finance Video",
-   "time": "Fri 1:19 PM",
-   "url": "https://finance.yahoo.com/video/crypto-needs-a-full-cryptography-overhaul-within-the-next-5-months-at-best-181937878.html"
+   "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+   "source": "Yahoo Finance",
+   "time": "Sun 6:08 AM",
+   "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
   },
   {
-   "title": "Fed interest rate outlook set to test US stocks' fragile rebound",
-   "source": "Reuters",
-   "time": "Fri 4:13 PM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html"
+   "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+   "source": "Investor's Business Daily",
+   "time": "Sun 3:59 PM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo"
   },
   {
-   "title": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
-   "source": "International Business Times",
-   "time": "Fri 4:03 PM",
-   "url": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540"
+   "title": "Why S&P 500 investors may want dividends and cash",
+   "source": "TheStreet",
+   "time": "Sun 2:55 PM",
+   "url": "https://www.thestreet.com/investing/why-sp-500-investors-may-want-dividends-and-cash"
   },
   {
-   "title": "Update: US Equity Indexes Retreat as OpenAI's Revenue Slowdown Rumors Sink Mega-Cap Technology",
-   "source": "MT Newswires",
-   "time": "Fri 3:43 PM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-openai-204322395.html"
+   "title": "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
+   "source": "Moneywise",
+   "time": "Sun 2:30 PM",
+   "url": "https://finance.yahoo.com/economy/policy/articles/investors-expect-fed-pencil-2-193000129.html"
   }
  ],
  "tickers": {
