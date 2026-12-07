@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-07T11:15:52-05:00",
+  "asof": "2026-12-07T11:20:52-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.8% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.9% and the 10-year is down 0.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.8%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.8%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.9%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.9%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.34,
+   "price": 23.37,
    "prev": 21.65,
-   "chg_pct": 7.8,
-   "move": "Up 7.8% from yesterday's close of 21.6.",
-   "why": "Up 7.8% from yesterday's close of 21.6. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": 7.9,
+   "move": "Up 7.9% from yesterday's close of 21.6.",
+   "why": "Up 7.9% from yesterday's close of 21.6. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.88,
+   "price": 82.84,
    "prev": 84.44,
-   "chg_pct": -1.8,
-   "move": "Down 1.8% from yesterday's close of 84.44.",
+   "chg_pct": -1.9,
+   "move": "Down 1.9% from yesterday's close of 84.44.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 1.8% from yesterday's close of 84.44. IntelliNews: Iraq seeks to expand oil exports via Turkey as US-Qatari pipeline talks advance",
+   "why": "Down 1.9% from yesterday's close of 84.44. IntelliNews: Iraq seeks to expand oil exports via Turkey as US-Qatari pipeline talks advance",
    "headline": {
     "source": "IntelliNews",
     "title": "Iraq seeks to expand oil exports via Turkey as US-Qatari pipeline talks advance"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.02,
-   "chg_bps": -0.2,
-   "move": "10-year is 5.02%, flat."
+   "price": 5.016,
+   "chg_bps": -0.6,
+   "move": "10-year is 5.02%, down 0.6 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:20 AM",
+ "next_check": "11:25 AM",
  "mode": "paper",
- "updated": "2026-12-07T11:15:51-05:00",
+ "updated": "2026-12-07T11:20:51-05:00",
  "date": "Mon \u00b7 Dec 7",
  "day": {
   "pills": [
@@ -435,7 +435,8 @@
      "10:55",
      "11:00",
      "11:05",
-     "11:10"
+     "11:10",
+     "11:15"
     ],
     "closes": [
      724.42,
@@ -458,7 +459,8 @@
      721.56,
      721.63,
      722.01,
-     721.5
+     721.5,
+     721.67
     ],
     "box": {
      "hi": 725.64,
@@ -633,7 +635,7 @@
       "h": 721.82,
       "l": 721.0,
       "c": 721.63,
-      "v": 169567.433
+      "v": 343810.433
      },
      {
       "t": "11:05",
@@ -650,6 +652,14 @@
       "l": 721.12,
       "c": 721.5,
       "v": 106424.0
+     },
+     {
+      "t": "11:15",
+      "o": 721.47,
+      "h": 721.99,
+      "l": 721.35,
+      "c": 721.67,
+      "v": 102764.0
      }
     ],
     "opens": [
@@ -673,7 +683,8 @@
      722.6,
      721.53,
      721.64,
-     722.05
+     722.05,
+     721.47
     ],
     "highs": [
      725.41,
@@ -696,7 +707,8 @@
      723.2,
      721.82,
      722.07,
-     722.06
+     722.06,
+     721.99
     ],
     "lows": [
      722.08,
@@ -719,7 +731,8 @@
      721.56,
      721.0,
      721.36,
-     721.12
+     721.12,
+     721.35
     ],
     "volumes": [
      1515385.2543,
@@ -740,9 +753,10 @@
      461981.0,
      476503.571,
      343697.799473,
-     169567.433,
+     343810.433,
      114867.0,
-     106424.0
+     106424.0,
+     102764.0
     ],
     "shadows": [
      {
@@ -772,9 +786,10 @@
      723.5573,
      723.4815,
      723.4265,
-     723.3888,
-     723.3684,
-     723.347
+     723.3517,
+     723.3321,
+     723.3115,
+     723.2933
     ]
    },
    "levels": [
@@ -990,7 +1005,8 @@
      "10:55",
      "11:00",
      "11:05",
-     "11:10"
+     "11:10",
+     "11:15"
     ],
     "closes": [
      644.94,
@@ -1013,7 +1029,8 @@
      644.27,
      644.17,
      645.03,
-     644.21
+     644.21,
+     644.4
     ],
     "box": {
      "hi": 647.58,
@@ -1173,7 +1190,7 @@
       "h": 644.48,
       "l": 643.4,
       "c": 644.17,
-      "v": 164430.385263
+      "v": 262791.385263
      },
      {
       "t": "11:05",
@@ -1190,6 +1207,14 @@
       "l": 643.67,
       "c": 644.21,
       "v": 148528.0
+     },
+     {
+      "t": "11:15",
+      "o": 644.28,
+      "h": 644.89,
+      "l": 644.03,
+      "c": 644.4,
+      "v": 99922.405928
      }
     ],
     "opens": [
@@ -1213,7 +1238,8 @@
      645.47,
      644.22,
      644.16,
-     645.03
+     645.03,
+     644.28
     ],
     "highs": [
      647.58,
@@ -1236,7 +1262,8 @@
      646.38,
      644.48,
      645.1,
-     645.03
+     645.03,
+     644.89
     ],
     "lows": [
      642.15,
@@ -1259,7 +1286,8 @@
      644.27,
      643.4,
      643.93,
-     643.67
+     643.67,
+     644.03
     ],
     "volumes": [
      1510551.051569,
@@ -1280,9 +1308,10 @@
      333320.0,
      414891.06737,
      323493.06737,
-     164430.385263,
+     262791.385263,
      164255.628861,
-     148528.0
+     148528.0,
+     99922.405928
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1305,9 +1334,10 @@
      645.6895,
      645.6654,
      645.6437,
-     645.6181,
-     645.6037,
-     645.5858
+     645.6032,
+     645.5892,
+     645.5716,
+     645.5613
     ]
    },
    "levels": [
