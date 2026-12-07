@@ -1294,6 +1294,39 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
  const NS='http://www.w3.org/2000/svg', $=id=>document.getElementById(id);
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'\x26amp;','<':'\x26lt;','>':'\x26gt;','"':'\x26quot;',"'":'&#39;'}[c]));
  const mk=(tag,a,p,text)=>{const e=document.createElementNS(NS,tag);for(const k in a)if(a[k]!=null)e.setAttribute(k,a[k]);if(text!=null)e.textContent=text;p&&p.appendChild(e);return e};
+ /* Smooth refresh (Dec 7, 2026, Aaron: "the page flashes when it updates"). The page used to rebuild every card,
+    chip and the chart 3-4 times a minute, even when nothing had changed; Safari repaints the frosted-glass cards
+    when they are re-created, which reads as a flash. Now a refresh patches only the text and attributes that
+    changed, and skips a section whose markup is identical. */
+ function syncNode(x,y){
+  if(x.nodeType!==1){if(x.nodeValue!==y.nodeValue)x.nodeValue=y.nodeValue;return}
+  const xa=x.attributes, ya=y.attributes;
+  for(let i=xa.length-1;i>=0;i--){const n=xa[i].name;if(!y.hasAttribute(n))x.removeAttribute(n)}
+  for(let i=0;i<ya.length;i++){const n=ya[i].name,v=ya[i].value;if(x.getAttribute(n)!==v)x.setAttribute(n,v)}
+  morphKids(x,y);
+ }
+ function morphKids(a,b){   // make a's children match b's (b is a parsed copy), keeping every node that can stay
+  const an=[...a.childNodes], bn=[...b.childNodes];
+  bn.forEach((y,i)=>{const x=an[i];
+   if(!x)a.appendChild(y);
+   else if(x.nodeType!==y.nodeType||x.nodeName!==y.nodeName)a.replaceChild(y,x);
+   else syncNode(x,y);
+  });
+  for(let i=bn.length;i<an.length;i++)a.removeChild(an[i]);
+ }
+ function setH(el,html){   // innerHTML, but only what changed. Returns true when something changed.
+  if(!el)return false;
+  html=String(html);
+  if(el.__h===html&&el.isConnected)return false;
+  el.__h=html;
+  if(!el.firstChild||!html){el.innerHTML=html;return true}
+  const t=document.createElement('template');t.innerHTML=html;
+  morphKids(el,t.content);
+  return true;
+ }
+ const setT=(el,t)=>{t=String(t);if(el.__t===t&&el.isConnected)return;el.__t=t;el.textContent=t};      // text, only when it changed (keeps a roll running)
+ const setC=(el,c)=>{if(el.__c===c)return;el.__c=c;el.className=c};
+ function sameAs(el,key){if(el.__key===key&&el.firstChild)return true;el.__key=key;return false}   // a drawing whose inputs didn't change stays as is
  const OPEN=9*60+30, CLOSE=16*60;
  const WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
  const STATS={waiting:1,up:1,down:1,win:1,loss:1,skip:1,none:1,sitout:1,pending:1,trade:1};
@@ -1414,7 +1447,14 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   return {symbols:past.symbols, stocks:past.stocks, live:false, day};
  }
 
+ /* The published 5-minute candles, plus (live day only) the candle still forming from the browser's live quotes.
+    A forming candle has live:true; it is display only and is dropped once the publisher posts that candle. */
  function barsFrom(c){
+  const out=barsFrom0(c), lv=c&&c.__live;
+  if(lv&&lv.length){const t=out.length?out[out.length-1].t0:-1;lv.forEach(b=>{if(b.t0>t)out.push({t0:b.t0,t1:b.t0+5,o:b.o,h:b.h,l:b.l,c:b.c,v:null,real:true,live:true,at:b.at})})}
+  return out;
+ }
+ function barsFrom0(c){
   if(!c)return [];
   if(Array.isArray(c.bars)&&c.bars.length){
    return c.bars.map(b=>{
@@ -1563,9 +1603,32 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   return a;
  }
 
+ /* The drawn chart redraws only when what it shows changed (data, live price, size, mode, skin, or the minute the
+    "now" line sits on). A redraw draws the new picture next to the old one, then reshapes the old lines and candles
+    to match and drops the copy, all before the screen paints, so nothing is re-created or blinks. */
  function drawChart(stock, sym, recs, dayIso, live){
+  const svg=$('chart'), W=Math.round($('chartbox').clientWidth||640), phone=Math.max(320,W)<560;
+  const pub=JSON.stringify([sym,dayIso,!!live,W,chartMode(phone),document.documentElement.dataset.skin||'',stock,recs,live?sessionNow(dayIso):0],(k,v)=>k==='__live'?undefined:v);
+  const sig=pub+'|'+JSON.stringify(stock&&stock.chart&&stock.chart.__live||null);
+  if(svg.__sig===sig&&svg.firstChild)return svg.__ret;
+  if(svg.__pub===pub&&svg.dataset.zoomed&&svg.firstChild)return svg.__ret;   // zoomed in on a moment: live ticks wait
+  const old=[...svg.childNodes];
+  let ret;
+  try{ret=drawChart0(stock, sym, recs, dayIso, live)}
+  finally{
+   const fresh=[...svg.childNodes].slice(old.length);
+   fresh.forEach((y,i)=>{const x=old[i];
+    if(x&&x.nodeType===y.nodeType&&x.nodeName===y.nodeName){syncNode(x,y);svg.removeChild(y)}
+    else if(x)svg.replaceChild(y,x);
+   });
+   for(let i=fresh.length;i<old.length;i++)svg.removeChild(old[i]);
+  }
+  svg.__sig=sig; svg.__pub=pub; svg.__ret=ret;
+  return ret;
+ }
+ function drawChart0(stock, sym, recs, dayIso, live){
   const CLOSE=closeMin(dayIso);      // shadows the 4:00 default on early-close days
-  const svg=$('chart'); svg.textContent='';
+  const svg=$('chart');               // drawChart() keeps the old picture until this one is done
   const boxEl=$('chartbox');
   const W=Math.max(320, Math.round(boxEl.clientWidth||640));
   const phone=W<560;
@@ -1582,8 +1645,8 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    svg.setAttribute('viewBox','0 0 '+W+' 70');
    mk('text',{x:W/2,y:40,fill:T('--faint'),'text-anchor':'middle',style:'font-family:var(--display);font-size:13px'},svg,msg);
    svg.setAttribute('aria-label', sym+' '+msg);
-   $('hiPins').innerHTML=''; $('loPins').innerHTML='';
-   $('legend').innerHTML=''; $('legendNote').textContent=live?'':'The publisher can add this day under days[].charts without removing today.';
+   setH($('hiPins'),''); setH($('loPins'),'');
+   setH($('legend'),''); $('legendNote').textContent=live?'':'The publisher can add this day under days[].charts without removing today.';
    return {real:false, vol:false, vwap:false, pd:false, pm:false, shadow:false, b:false};
   }
   const trade=tradeOf(stock, ohlc);
@@ -1639,8 +1702,8 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    mk('line',{x1:L,x2:plotRight,y1:y,y2:y,stroke:col,'stroke-width':1,'stroke-dasharray':dash,'data-level':lv.name},svg);
    {const g=gloss(lv.name);hits.levels.push({y, html:tipHTML(lv.name, [['Price', pxFmt(lv.price)]])+(g?'<div class="gx">'+esc(g.text)+'</div>':'')})}
   });
-  $('hiPins').innerHTML=hiPins.sort((a,b)=>a.price-b.price).map(lv=>'<span class="pin" data-pin="hi">↑ '+esc(lv.name)+' <b>'+pxFmt(lv.price)+'</b></span>').join('');
-  $('loPins').innerHTML=loPins.sort((a,b)=>b.price-a.price).map(lv=>'<span class="pin" data-pin="lo">↓ '+esc(lv.name)+' <b>'+pxFmt(lv.price)+'</b></span>').join('');
+  setH($('hiPins'),hiPins.sort((a,b)=>a.price-b.price).map(lv=>'<span class="pin" data-pin="hi">↑ '+esc(lv.name)+' <b>'+pxFmt(lv.price)+'</b></span>').join(''));
+  setH($('loPins'),loPins.sort((a,b)=>b.price-a.price).map(lv=>'<span class="pin" data-pin="lo">↓ '+esc(lv.name)+' <b>'+pxFmt(lv.price)+'</b></span>').join(''));
 
   if(vwap){
    let d='';
@@ -1651,7 +1714,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const slot=Math.max(2, (xAt(OPEN+5)-xAt(OPEN))*0.62);
   const bodies=[];
   if(simple){
-   const acc=T('--accent')||'#ff8a3d', gid='ag'+Math.random().toString(36).slice(2,7);
+   const acc=T('--accent')||'#ff8a3d', gid='agMain';   // one fixed id: a new random id each redraw made Safari re-resolve the fill
    const g=mk('linearGradient',{id:gid,x1:0,y1:0,x2:0,y2:1},mk('defs',{},svg));
    mk('stop',{offset:0,'stop-color':acc,'stop-opacity':.28},g);mk('stop',{offset:1,'stop-color':acc,'stop-opacity':0},g);
    const P=ohlc.filter(b=>b.t0>=OPEN&&b.t0<CLOSE).map(b=>[xAt(b.t1),yP(b.c)]);
@@ -1685,13 +1748,13 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    if(simple)return;
    if(b.t0<OPEN||b.t0>=CLOSE)return;
    const x=xAt(b.t0+2.5), up=b.c>=b.o, col=up?T('--win'):T('--loss');
-   mk('line',{x1:x,x2:x,y1:yP(b.h),y2:yP(b.l),stroke:col,'stroke-width':1},svg);
+   mk('line',{x1:x,x2:x,y1:yP(b.h),y2:yP(b.l),stroke:col,'stroke-width':1,'stroke-opacity':b.live?.55:null},svg);
    const y1=yP(b.o), y2=yP(b.c), top=Math.min(y1,y2), hgt=Math.max(Math.abs(y2-y1),1);
-   mk('rect',{x:x-slot/2,y:top,width:slot,height:hgt,fill:col,'data-i':i,'data-t':fmtHM(b.t0)},svg);
+   mk('rect',{x:x-slot/2,y:top,width:slot,height:hgt,fill:col,'fill-opacity':b.live?.55:null,'data-i':i,'data-t':fmtHM(b.t0)},svg);   // the forming candle is lighter
    bodies.push({x1:x-slot/2-3, x2:x+slot/2+3, y1:yP(b.h)-3, y2:yP(b.l)+3});
    const rows=b.real?[['Open',pxFmt(b.o)],['High',pxFmt(b.h)],['Low',pxFmt(b.l)],['Close',pxFmt(b.c)],['Volume',b.v>0?fmtVol(b.v):'—']]:[['Close',pxFmt(b.c)],['Open, high, low','not in this file']];
    if(c.box)rows.push(['Vs the box', distText(b.c, c.box)]);
-   hits.bars.push({x, html:tipHTML(fmtHM(b.t0)+'–'+fmtHM(b.t1), rows)});
+   hits.bars.push({x, html:tipHTML(fmtHM(b.t0)+'–'+fmtHM(b.t1)+(b.live?' · forming, live':''), rows)});
   });
 
   if(hasVol){
@@ -1844,9 +1907,9 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
     $('runHead').hidden=false;
     // Lead with the change from yesterday's close (what "the day" means); the low-to-high run is the secondary line.
     const pc=c.prev_close, last=inS[inS.length-1].c, dch=pc?(last/pc-1)*100:null;
-    $('runHead').innerHTML=dch!=null
+    setH($('runHead'),dch!=null
      ? '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · vs yesterday\u2019s close '+pxFmt(pc)+'</div><div class="rh-v num">'+(up?'low to high ':'high to low ')+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+' ('+sgn1(mv)+')</div></div><div class="rh-x num '+(dch<0?'dn':'')+'"><span class="rh-xl">day</span>'+(Math.abs(dch)<0.095?(dch<0?'\u2212':'+')+Math.abs(dch).toFixed(2)+'%':sgn1(dch))+'</div>'
-     : '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · today\u2019s range, '+(up?'low to high':'high to low')+' (not the day\u2019s change)</div><div class="rh-v num">'+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+'</div></div><div class="rh-x num '+(up?'':'dn')+'"><span class="rh-xl">range</span>'+sgn1(mv)+'</div>';
+     : '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · today\u2019s range, '+(up?'low to high':'high to low')+' (not the day\u2019s change)</div><div class="rh-v num">'+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+'</div></div><div class="rh-x num '+(up?'':'dn')+'"><span class="rh-xl">range</span>'+sgn1(mv)+'</div>');
    }
    EVS.sort((p,q)=>p.t-q.t); svg.__evs=EVS;
    $('evGrid').hidden=!EVS.length;
@@ -1958,7 +2021,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    extras.some(e=>e._k==='b')?'<span>△ strategy B</span>':''
   ].filter(Boolean);
   if(fvgN&&!simple)legend.push('<span><i class="sw" style="background:var(--win);opacity:.35"></i><i class="sw" style="background:var(--loss);opacity:.35;margin-left:-2px"></i><span data-g="FVG">Gap (FVG), faded once filled</span></span>');
-  $('legend').innerHTML=simple?'<span class="pos">▲ Buy</span><span class="neg">▼ Sell</span><span><i class="sw box"></i>Opening range</span>'+(fvgN?'<span><i class="sw" style="background:var(--win);opacity:.35"></i><span data-g="FVG">Open gap (FVG)</span></span>':'')+'<span>Full shows levels, VWAP and volume</span>':legend.join('');
+  setH($('legend'),simple?'<span class="pos">▲ Buy</span><span class="neg">▼ Sell</span><span><i class="sw box"></i>Opening range</span>'+(fvgN?'<span><i class="sw" style="background:var(--win);opacity:.35"></i><span data-g="FVG">Open gap (FVG)</span></span>':'')+'<span>Full shows levels, VWAP and volume</span>':legend.join(''));
   document.querySelectorAll('#chartMode button').forEach(bt=>{bt.setAttribute('aria-pressed',String(bt.dataset.m===(simple?'simple':'full')));bt.onclick=()=>{store.set('bl.chart',bt.dataset.m);render(LAST)}});
   $('legendNote').textContent=real
    ?'Session stays 9:30–4:00 ET. Marks sit on the bar close, so a 9:50 buy is on 9:50. Far levels are pinned at the edge.'
@@ -2160,6 +2223,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
     if(!cur||cur.day!==d||cur.t0!==k){cur={time:utcOf(d,k),t0:k,day:d,o:b.o,h:b.h,l:b.l,c:b.c,v:b.v>0?b.v:0,vw:null};bars.push(cur);pos.set(d+'|'+k,bars.length-1)}
     else{cur.h=Math.max(cur.h,b.h);cur.l=Math.min(cur.l,b.l);cur.c=b.c;cur.v+=b.v>0?b.v:0}
     if(vw&&vw[i]!=null&&isFinite(vw[i]))cur.vw=vw[i];
+    if(b.live)cur.live=true;   // the forming candle (live quotes), drawn lighter
    });
    const i1=bars.length-1; if(i1<i0)return;
    const at=t=>{if(t==null||!isFinite(t))return null;const k=d+'|'+bk(t);return pos.has(k)?pos.get(k):null};
@@ -2212,7 +2276,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   $('proWait').hidden=!!bars.length;
   if(!bars.length)$('proWait').textContent=a.live?'The chart starts at 9:30.':'No intraday bars saved for this day.';
   const vr0=chart.timeScale().getVisibleLogicalRange(), wasHome=!!(PRO.home&&vr0&&Math.abs(vr0.from-PRO.home.from)<1.5&&Math.abs(vr0.to-PRO.home.to)<1.5);
-  PRO.c.setData(bars.map(b=>({time:b.time,open:b.o,high:b.h,low:b.l,close:b.c})));
+  PRO.c.setData(bars.map(b=>{const o={time:b.time,open:b.o,high:b.h,low:b.l,close:b.c};if(b.live){const k=rgbaOf(b.c>=b.o?C.win:C.loss,.5);o.color=k;o.wickColor=k}return o}));
   PRO.v.setData(bars.map(b=>({time:b.time,value:b.v,color:rgbaOf(b.c>=b.o?C.win:C.loss,.38)})));
   // VWAP restarts every morning, so each day is its own line (no line joining yesterday's close to today's open).
   while(PRO.vw.length<info.length)PRO.vw.push(chart.addLineSeries({lineWidth:1,priceLineVisible:false,lastValueVisible:false,crosshairMarkerVisible:false}));
@@ -2316,6 +2380,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   });
  }
  function drawAccount(svg, pts, opts){
+  if(sameAs(svg, JSON.stringify([pts,opts,svg.parentNode.clientWidth,document.documentElement.dataset.skin||''])))return;
   svg.textContent='';
   const W=Math.max(280, Math.round((svg.parentNode.clientWidth||640)-8));
   const H=opts.mini?110:188, L=opts.mini?36:46, R=8, TOP=8, B=opts.mini?18:34;
@@ -2376,10 +2441,10 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const isExplainer=h=>h&&/what is the vix|fear index explained/i.test(h.title||h);
   const news=[t.vix,t.oil].map(x=>x&&x.headline&&!isExplainer(x.headline)?(x.headline.source+': '+x.headline.title):'').filter(Boolean).join(' · ');
   const more=[t.vix&&t.vix.means, t.oil&&t.oil.means, t.oil&&t.oil.range, t.note].filter(Boolean);
-  el.innerHTML='<div class="chips">'+chips.join('')+'</div>'
+  setH(el,'<div class="chips">'+chips.join('')+'</div>'
    +(t.strategy?'<p class="strat">'+esc(t.strategy)+'</p>':'')
    +(news?'<p class="news">'+esc(news)+'</p>':'')
-   +((more.length||t.strategy)?'<details class="tapenote"><summary>Context</summary>'+(t.strategy?'<p class="strat-m">'+esc(t.strategy)+'</p>':'')+more.map(s=>'<p>'+esc(s)+'</p>').join('')+'</details>':'');
+   +((more.length||t.strategy)?'<details class="tapenote"><summary>Context</summary>'+(t.strategy?'<p class="strat-m">'+esc(t.strategy)+'</p>':'')+more.map(s=>'<p>'+esc(s)+'</p>').join('')+'</details>':''));
  }
 
  function renderKpis(D, saved){
@@ -2395,9 +2460,9 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const cell=(label,val,sub,extra,href)=>'<a class="kpi" href="'+href+'"><span class="kl">'+label+'</span><span class="kv">'+val+'</span>'+(extra||'')+'<span class="ks">'+sub+'</span></a>';
   const tv=today&&today.acct!=null?'<span class="'+cls(today.acct)+'">'+sgn1(today.acct)+'</span>':'—';
   const ts=today&&today.n?today.wins+' of '+today.n+' won':saved?'no trades':'no trades yet';
-  el.innerHTML=cell(saved?'That day':'Today',tv,ts,'','#today')
+  setH(el,cell(saved?'That day':'Today',tv,ts,'','#today')
    +cell('Account','<span class="'+cls(acct)+'">'+sgn1(acct)+'</span>',(D.max_dd!=null?'worst dip '+Number(D.max_dd).toFixed(1)+'%':'since start'),'','#record')
-   +cell('Real money',esc((n.value||'').replace(' of ','/'))||'—',ok+' of '+all+' checks pass','<span class="kbar"><i style="width:'+Math.round((n.progress||0)*100)+'%"></i></span>','#road');
+   +cell('Real money',esc((n.value||'').replace(' of ','/'))||'—',ok+' of '+all+' checks pass','<span class="kbar"><i style="width:'+Math.round((n.progress||0)*100)+'%"></i></span>','#road'));
  }
  /* Is the market closed right now? The file keeps session=true after the last publish, so judge from
     the clock too. Early-close days (PLAN flag) close at 1:00 pm. 2026-11-27: also drives the day chip's Live tag. */
@@ -2440,11 +2505,11 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const wk=monOf(active), choices=all.filter(d=>monOf(d.date)===wk);
   const prev=all.filter(d=>d.date<wk).pop(), liveWk=live&&monOf(live)!==wk;
   const nav=(lbl,d)=>'<button type="button" class="day daynav" data-d="'+esc(d)+'">'+lbl+'</button>';
-  $('days').innerHTML=(prev?nav('‹ Earlier',prev.date):'')+choices.map(d=>{
+  setH($('days'),(prev?nav('‹ Earlier',prev.date):'')+choices.map(d=>{
    const on=d.date===active;
    const acct=d.acct==null?'':'<span class="acct '+(d.acct>0?'pos':d.acct<0?'neg':'')+'"><span class="acctw">account</span> '+sgn1(d.acct)+'</span>';
    return '<button type="button" class="day'+(on?' on':'')+'" data-d="'+esc(d.date)+'" aria-pressed="'+(on?'true':'false')+'"><span>'+esc(shortDate(d.date))+'</span>'+(d.date===live&&!mktClosed(D)?'<span class="live">Live</span>':'')+acct+'</button>';
-  }).join('')+(liveWk?nav('This week ›',live):'');
+  }).join('')+(liveWk?nav('This week ›',live):''));
   $('days').querySelectorAll('.day').forEach(b=>b.onclick=()=>{DAY=b.dataset.d===fileDay(D)?null:b.dataset.d;render(LAST);if(DAY)fetchDay(DAY).then(()=>render(LAST))});
  }
 
@@ -2536,14 +2601,14 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   });
   rows.sort((a,b)=>a.k-b.k);
   $('callsBox').hidden=true;   // Aaron 12/2: repeated the ticker's own card right below. Kept for reuse.
-  $('calls').innerHTML=rows.map(r=>'<li><span class="cd '+r.cls+'"></span><span class="ct">'+esc(r.t)+'</span><span class="cnm">'+esc(r.name)+'<small>'+esc(r.sub)+'</small></span><span class="cp '+r.cls+'">'+esc(r.pill)+'</span></li>').join('');
+  setH($('calls'),rows.map(r=>'<li><span class="cd '+r.cls+'"></span><span class="ct">'+esc(r.t)+'</span><span class="cnm">'+esc(r.name)+'<small>'+esc(r.sub)+'</small></span><span class="cp '+r.cls+'">'+esc(r.pill)+'</span></li>').join(''));
   $('callsF').textContent='Paper';   // date and count were repeats of the day chip and the list (Aaron 12/2)
  }
 
  const ODDS_OPEN={};   // taps remembered per day+ticker, so the minute refresh doesn't undo them
  function renderOdds(b, archived){
   const o=b&&b.odds, box=$('oddsBox');
-  if(!o||!o.rates){box.hidden=true;box.innerHTML='';return}
+  if(!o||!o.rates){box.hidden=true;setH(box,'');return}
   const R=o.rates, f=v=>v==null?'—':Number(v).toFixed(2);
   const rows=s=>[
    ['h14','Hourly trend agrees','price '+f(o.px)+' vs hourly EMA 14 '+f(o.h14)],
@@ -2574,10 +2639,10 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   let sum='';
   const sides=broke?side(o.dir>0?'up':'down',o.dir>0?'It broke up · calls':'It broke down · puts'):side('up','If it breaks up · calls')+side('down','If it breaks down · puts');
   box.classList.toggle('shut',!open);
-  box.innerHTML='<button type="button" class="oh" aria-expanded="'+open+'"><b>Odds check</b><span>'+(open?(broke?'at the '+esc(o.at)+' break':'as of the '+esc(o.at)+' close · updates each candle until a break'):(broke?esc(sum):'before the break'))+'</span><i class="ochev" aria-hidden="true">'+(open?'−':'+')+'</i></button>'+
+  setH(box,'<button type="button" class="oh" aria-expanded="'+open+'"><b>Odds check</b><span>'+(open?(broke?'at the '+esc(o.at)+' break':'as of the '+esc(o.at)+' close · updates each candle until a break'):(broke?esc(sum):'before the break'))+'</span><i class="ochev" aria-hidden="true">'+(open?'−':'+')+'</i></button>'+
    '<div class="obody"'+(open?'':' hidden')+'><div class="os">'+sides+'</div>'+
    (o.gex_sign?'<p class="of" style="margin-bottom:6px"><b>SPX gamma ('+esc(o.gex_date?shortDate(o.gex_date):'last close')+'): '+esc(o.gex_sign)+'.</b> '+(o.gex_sign==='negative'?'Dealers\u2019 hedging tends to push moves further. Past breaks after a negative day ran further more often, in both directions. Mostly a high-VIX effect, and only 23 recent cases.':'The usual state: dealers\u2019 hedging tends to calm moves.')+' Context only, not one of the five signs.</p>':'')+
-   '<p class="of">Info for your decision, not a signal to buy. The percent is how often the <b>stock</b> moved 0.3% or more the break\u2019s way by 3:30. It is not how often the option made money: a same-day option can still lose on a 0.3% move. Five signs picked on 2018–2022, then checked once on '+R.n+' breakouts from 2023–2025, which is where these percentages come from. The bot does not use them yet.</p></div>';
+   '<p class="of">Info for your decision, not a signal to buy. The percent is how often the <b>stock</b> moved 0.3% or more the break\u2019s way by 3:30. It is not how often the option made money: a same-day option can still lose on a 0.3% move. Five signs picked on 2018–2022, then checked once on '+R.n+' breakouts from 2023–2025, which is where these percentages come from. The bot does not use them yet.</p></div>');
   box.querySelector('.oh').onclick=()=>{ODDS_OPEN[okey]=!open;renderOdds(b, archived)};
   box.hidden=false;
  }
@@ -2663,17 +2728,17 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   $('todayDate').textContent=view.arch?niceDate(DAY):view.live?(D.date||''):(view.day?niceDate(view.day.date):'');
   if(view.arch){
    const ad=view.arch.day||{};
-   $('pills').innerHTML='<span class="pill sit">Saved day</span>';
+   setH($('pills'),'<span class="pill sit">Saved day</span>');
    $('dayHead').textContent=niceDate(DAY)+(ad.headline?' \u00b7 '+ad.headline.replace(/^No trades yet\..*/,'No trades.'):'');
    $('daySub').textContent='How the day looked at the close. Tap the newest date to go back to live.';
   }else if(view.live){
    const day=D.day||D.today||{};
-   $('pills').innerHTML=(day.pills||[]).map(p=>'<span class="pill '+(pillCls[p]||'sit')+'">'+esc(p)+'</span>').join('');
+   setH($('pills'),(day.pills||[]).map(p=>'<span class="pill '+(pillCls[p]||'sit')+'">'+esc(p)+'</span>').join(''));
    $('dayHead').textContent=day.headline||'';
    $('daySub').textContent=day.sub||'';
   }else{
    const d=view.day;
-   $('pills').innerHTML='<span class="pill sit">Review</span>';
+   setH($('pills'),'<span class="pill sit">Review</span>');
    $('dayHead').textContent=niceDate(d.date)+(d.n!=null?' · '+d.wins+' of '+d.n+' won':'');
    $('daySub').textContent=d.acct==null?'Reviewing a saved day.':'That day on the paper account: '+sgn1(d.acct)+'. Intraday bars are kept for the latest session.';
   }
@@ -2685,19 +2750,19 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   }
   const focusSym=document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains('tk')?document.activeElement.dataset.s:null;
   $('tickers').style.setProperty('--ntk',Math.max(1,syms.length+CS.length));
-  $('tickers').innerHTML=syms.map(sym=>{
+  setH($('tickers'),syms.map(sym=>{
    const b=S[sym]||{};
    const ohlc=barsFrom(b.chart);
    const last=ohlc.length?ohlc[ohlc.length-1]:null;
    const res=b.result;
    const wide=boxNote(b);
    const price=view.live&&last
-    ?'<span class="num px">'+pxFmt(last.c)+'</span><span class="asof">'+fmtHM(last.t1)+'</span>'
+    ?'<span class="num px">'+pxFmt(last.c)+'</span><span class="asof">'+fmtHM(last.live?last.at:last.t1)+'</span>'
     :'<span class="num px '+(res>0?'pos':res<0?'neg':'')+'">'+(res==null?'—':sgn(res))+'</span>';
    const dist=view.live&&last?distText(last.c, b.chart&&b.chart.box):(view.live?'Waiting for 9:30':(b.sub||''));
    const chip=wide&&/very wide|wider than usual/i.test(wide.note)?'<span class="tagwide">Wide</span>':'';
    return '<button type="button" class="tk" role="tab" data-s="'+esc(sym)+'" aria-selected="'+(sym===SEL?'true':'false')+'" aria-controls="stockPanel"><span class="t1"><span class="s">'+esc(sym)+'</span>'+chip+'<span class="dot '+statCls(b.status||'')+'"></span></span><span class="pxline">'+price+'</span><span class="dist">'+esc(dist)+'</span><span class="l '+(res>0?'pos':res<0?'neg':'')+'">'+esc(view.live?tileStatus(b):(b.label||''))+'</span><span class="ls '+(res>0?'pos':res<0?'neg':'')+'">'+esc(shortStatus(b))+'</span></button>';
-  }).join('')+CS.map(cryptoTile).join('');
+  }).join('')+CS.map(cryptoTile).join(''));
   document.querySelectorAll('.tk').forEach(t=>t.onclick=()=>{SEL=t.dataset.s;store.set('bl.sym',SEL);render(LAST)});
   if(focusSym){const again=document.querySelector('.tk[data-s="'+focusSym+'"]');if(again)again.focus()}
 
@@ -2706,12 +2771,12 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const ohlc=barsFrom(b.chart);
   const last=ohlc.length?ohlc[ohlc.length-1]:null;
   if(view.live&&last){
-   $('pxNow').textContent=pxFmt(last.c); $('pxNow').className='num pxbig';
-   $('pxAsOf').textContent=fmtHM(last.t1)+' ET';
+   setT($('pxNow'),pxFmt(last.c)); setC($('pxNow'),'num pxbig');
+   $('pxAsOf').textContent=last.live?fmtHM(last.at)+' ET \u00b7 live':fmtHM(last.t1)+' ET';
    $('pxDist').textContent=distText(last.c, b.chart&&b.chart.box);
   }else{
-   $('pxNow').textContent=b.result==null?'—':sgn(b.result);
-   $('pxNow').className='num pxbig '+(b.result>0?'pos':b.result<0?'neg':'');
+   setT($('pxNow'),b.result==null?'—':sgn(b.result));
+   setC($('pxNow'),'num pxbig '+(b.result>0?'pos':b.result<0?'neg':''));
    $('pxAsOf').textContent='';
    $('pxDist').textContent=view.live?'':'No intraday price in this file';
   }
@@ -2721,13 +2786,13 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const ST=stateOf(b, SEL, view, dayIso);
   $('act').className='act t-'+ST.tone;
   $('act').hidden=false;
-  $('stIcon').innerHTML=ICON[ST.icon]||'';
+  setH($('stIcon'),ICON[ST.icon]||'');
   $('stKind').textContent=SEL+' · '+ST.kind;
-  $('stMeta').textContent=ST.meta||'';
-  $('actWord').innerHTML=esc(ST.word)+(ST.unit?' <span class="st-unit">'+esc(ST.unit)+'</span>':'');
+  setT($('stMeta'),ST.meta||'');
+  setH($('actWord'),esc(ST.word)+(ST.unit?' <span class="st-unit">'+esc(ST.unit)+'</span>':''));
   $('stSay').textContent=tidyPct(ST.say||'');
-  $('stDo').hidden=!ST.do; $('stDo').innerHTML=ST.do?'<span class="tri">▶</span> <b>'+esc(ST.do[0])+'</b>'+(ST.do[1]?' — '+esc(ST.do[1]):''):'';
-  $('stSide').hidden=!ST.side; $('stSide').innerHTML=ST.side||'';
+  $('stDo').hidden=!ST.do; setH($('stDo'),ST.do?'<span class="tri">▶</span> <b>'+esc(ST.do[0])+'</b>'+(ST.do[1]?' — '+esc(ST.do[1]):''):'');
+  $('stSide').hidden=!ST.side; setH($('stSide'),ST.side||'');
   /* Details skip what the card already says in big type (Aaron 12/2): the "why" when it matches the
      line under the headline, and the result when the headline already shows that percent. */
   const norm=x=>String(x||'').toLowerCase().replace(/[^a-z0-9%]+/g,' ').trim();
@@ -2739,24 +2804,24 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    return '<dt>'+esc(l[0])+'</dt><dd>'+esc(v)+'</dd>';
   }).filter(Boolean);
   $('stMore').hidden=!lines.length;
-  $('actLines').innerHTML=lines.join('');
+  setH($('actLines'),lines.join(''));
   try{renderOdds(b, !!view.arch)}catch(err){console.error(err);$('oddsBox').hidden=true}
   $('sub').textContent='';
   renderCalls(S, syms, view, dayIso);
   try{drawChart(b, SEL, view.arch?asRows(view.arch):recs, dayIso, view.live)}catch(err){console.error(err);$('legendNote').textContent='Chart failed to draw. The rest of the page is still live.'}
   try{proSync(b, SEL, dayIso, view.live)}catch(err){console.error(err);$('chartbox').classList.remove('pro');$('proChart').hidden=true}
   TAPE_LIVE=!view.arch&&sessionNow(dayIso)!=null;
-  try{drawTape(barsFrom(b.chart))}catch(err){console.error(err);$('ptapeBox').hidden=true}
+  try{drawTape(barsFrom0(b.chart))}catch(err){console.error(err);$('ptapeBox').hidden=true}
 
   const levs=b.chart||b.levels?collectLevels(b):[];
-  $('levels').innerHTML=levs.map(l=>'<dt>'+esc(l.name)+'</dt><dd class="'+(l.kind==='pivot'||l.kind==='box'?'key':'')+'">'+pxFmt(l.price)+'</dd>').join('')||'<dt>Levels post with the morning book.</dt><dd></dd>';
-  $('measures').innerHTML=(b.measures||[]).map(m=>'<div><dt>'+esc(m[0])+'</dt><dd>'+esc(fmtMeasure(m[0], m[1]))+'</dd>'+(m[2]?'<dd class="nt">'+esc(m[2])+'</dd>':'')+'</div>').join('')||'<div><dt>Numbers show up after the open.</dt></div>';
+  setH($('levels'),levs.map(l=>'<dt>'+esc(l.name)+'</dt><dd class="'+(l.kind==='pivot'||l.kind==='box'?'key':'')+'">'+pxFmt(l.price)+'</dd>').join('')||'<dt>Levels post with the morning book.</dt><dd></dd>');
+  setH($('measures'),(b.measures||[]).map(m=>'<div><dt>'+esc(m[0])+'</dt><dd>'+esc(fmtMeasure(m[0], m[1]))+'</dd>'+(m[2]?'<dd class="nt">'+esc(m[2])+'</dd>':'')+'</div>').join('')||'<div><dt>Numbers show up after the open.</dt></div>');
   const plan=b.plan||[];
   $('planBox').hidden=!plan.length;
-  $('plan').innerHTML=plan.map(p=>'<li class="'+(p[2]?'done':'')+'"><b>'+esc(p[0])+'</b><span>'+esc(honestPlan(p[1]))+'</span></li>').join('');
+  setH($('plan'),plan.map(p=>'<li class="'+(p[2]?'done':'')+'"><b>'+esc(p[0])+'</b><span>'+esc(honestPlan(p[1]))+'</span></li>').join(''));
   const isCrypto=CS.includes(SEL);
   $('cryptoDesk').hidden=!isCrypto; $('stockPanel').hidden=isCrypto; $('sideWrap').hidden=isCrypto;
-  if(isCrypto){try{$('cryptoDesk').innerHTML=coinView(SEL);wireSpark();wireCoinEvents()}catch(e){console.error(e);$('cryptoDesk').innerHTML='<div class="panel"><p class="cnote">This coin\u2019s data is incomplete right now. It refreshes after the 8:10 pm check.</p></div>'}}
+  if(isCrypto){try{if(setH($('cryptoDesk'),coinView(SEL))){wireSpark();wireCoinEvents()}}catch(e){console.error(e);$('cryptoDesk').__h=null;$('cryptoDesk').innerHTML='<div class="panel"><p class="cnote">This coin\u2019s data is incomplete right now. It refreshes after the 8:10 pm check.</p></div>'}}
 
   const size=(D.size_pct||4)/100;
   const mine=recs.filter(r=>r.symbol===SEL&&r.result!=null).slice().reverse();
@@ -2764,7 +2829,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const mpts=[{acct:0, date:mine[0]&&mine[0].date, start:true}];
   mine.forEach(r=>{acc+=r.result*size;mpts.push({acct:acc, date:r.date, symbol:r.symbol, result:r.result})});
   $('miniTitle').textContent=(SEL||'This name')+' on the account';
-  $('miniNow').innerHTML=mine.length?'<b class="'+(acc>=0?'pos':'neg')+'">'+sgn1(acc)+'</b>':'';
+  setH($('miniNow'),mine.length?'<b class="'+(acc>=0?'pos':'neg')+'">'+sgn1(acc)+'</b>':'');
   drawAccount($('mini'), mine.length?mpts:[], {mini:true, empty:'No closed trade on this name yet.', selected:dayIso});
 
   const P=D.progress;
@@ -2773,10 +2838,10 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    $('roadHead').textContent=P.ready?'Every check passes. Going live is still your call.':'Not yet. Paper trading continues until every box below is checked.';
    const closed=recs.filter(r=>r.result!=null);
    const avgTrade=closed.length?closed.reduce((s,r)=>s+r.result,0)/closed.length:null;
-   $('checks').innerHTML=(P.checks||[]).map(c=>{
+   setH($('checks'),(P.checks||[]).map(c=>{
     const val=/average trade/i.test(c.name)&&avgTrade!=null?sgn1(avgTrade):c.value;
     return '<li class="'+(c.ok?'ok':'')+'"><span class="ic">'+(c.ok?'✓':'')+'</span><span>'+esc(c.name)+'</span><span class="vl">'+esc(val)+'</span>'+(c.progress!=null?'<span class="bar"><i style="width:'+Math.round(c.progress*100)+'%"></i></span>':'')+(c.need?'<span class="nd">needs '+esc(c.need)+'</span>':'')+'</li>';
-   }).join('');
+   }).join(''));
    const fc=$('checks').querySelector('li:not(.ok)'); if(fc)fc.classList.add('focal');
   }
 
@@ -2789,30 +2854,30 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const nTr=recs.filter(r=>r.result!=null).length, nOff=recs.length-nTr;
   more.textContent=showAll?'Show fewer':'Show all '+nTr+' trades'+(nOff?' (+'+nOff+' day'+(nOff>1?'s':'')+' off)':'');
   more.onclick=()=>{window.__recAll=!showAll;render(LAST);if(showAll)$('rows').closest('.panel').scrollIntoView({block:'nearest'})};
-  $('rows').innerHTML=shown.map(r=>{
+  setH($('rows'),shown.map(r=>{
    const sit=r.result==null, cls=sit?'flat':r.result>0?'pos':'neg';
    const call=r.call==='skip'?'Sat out':r.call==='none'?'No trade':(r.call||'');
    const on=r.date===activeDay?' class="on"':'';
    return '<tr'+on+'><td class="d">'+esc(r.date?niceDate(r.date):'')+'</td><td>'+esc(call)+(r.tag?'<span class="tagwide">'+esc(r.tag)+'</span>':'')+'</td><td class="note">'+esc(tidyPct(honestExit(r.note, r.result)))+runLine(r)+'</td><td class="r '+cls+'">'+(sit?'—':sgn(r.result))+'</td></tr>';
-  }).join('')||'<tr><td colspan="4" class="note">No trades yet.</td></tr>';
+  }).join('')||'<tr><td colspan="4" class="note">No trades yet.</td></tr>');
   const tr=recs.filter(r=>r.result!=null), w=tr.filter(r=>r.result>0), l=tr.filter(r=>r.result<0);
   const avg=a=>a.length?a.reduce((s,r)=>s+r.result,0)/a.length:0;
   const st=[[tr.length?sgn1(avg(tr)):'—','Average trade · '+tr.length+' closed',tr.length?(avg(tr)>0?'pos':'neg'):''],[tr.length?Math.round(w.length/tr.length*100)+'%':'—','Win rate · '+w.length+' of '+tr.length,''],[w.length?sgn1(avg(w)):'—','Average winner','pos'],[l.length?sgn1(avg(l)):'—','Average loser','neg']];
-  $('stats').innerHTML=st.map(s=>'<div class="stat"><div class="n '+s[2]+'">'+s[0]+'</div><div class="l">'+s[1]+'</div></div>').join('');
+  setH($('stats'),st.map(s=>'<div class="stat"><div class="n '+s[2]+'">'+s[0]+'</div><div class="l">'+s[1]+'</div></div>').join(''));
   const symsAll=syms.concat([...new Set(tr.map(q=>q.symbol).filter(x=>x&&!syms.includes(x)))]);
   const bySym=symsAll.map(x=>{const r=tr.filter(q=>q.symbol===x), ww=r.filter(q=>q.result>0);const a=r.length?Math.round(r.reduce((s,q)=>s+q.result,0)/r.length):0;return [x, r.length, r.length?Math.round(ww.length/r.length*100)+'%':'—', r.length?sgn(a):'—', r.length?sgn(Math.max(...r.map(q=>q.result))):'—', r.length?sgn(Math.min(...r.map(q=>q.result))):'—', a, r.length?Math.max(...r.map(q=>q.result)):0, r.length?Math.min(...r.map(q=>q.result)):0]});
-  $('byTick').innerHTML=bySym.map(r=>'<tr><td>'+esc(r[0])+(syms.includes(r[0])?'':' <small style="color:var(--dim)">dropped</small>')+'</td><td class="r">'+r[1]+'</td><td class="r">'+r[2]+'</td><td class="r '+(r[1]?(r[6]>0?'pos':'neg'):'')+'">'+r[3]+'</td><td class="r '+(r[7]>0?'pos':r[7]<0?'neg':'')+'">'+r[4]+'</td><td class="r '+(r[8]>0?'pos':r[8]<0?'neg':'')+'">'+r[5]+'</td></tr>').join('');
+  setH($('byTick'),bySym.map(r=>'<tr><td>'+esc(r[0])+(syms.includes(r[0])?'':' <small style="color:var(--dim)">dropped</small>')+'</td><td class="r">'+r[1]+'</td><td class="r">'+r[2]+'</td><td class="r '+(r[1]?(r[6]>0?'pos':'neg'):'')+'">'+r[3]+'</td><td class="r '+(r[7]>0?'pos':r[7]<0?'neg':'')+'">'+r[4]+'</td><td class="r '+(r[8]>0?'pos':r[8]<0?'neg':'')+'">'+r[5]+'</td></tr>').join(''));
 
   const attached=attachTrades(D.curve||[], recs, D.size_pct);
   const cpts=attached.length?[{acct:0, date:attached[0].date, start:true}].concat(attached):[];
   const end=attached.length?attached[attached.length-1].acct:0;
-  $('acctNow').innerHTML='Paper account <b class="'+(end>=0?'pos':'neg')+'">'+sgn1(end)+'</b>';
+  setH($('acctNow'),'Paper account <b class="'+(end>=0?'pos':'neg')+'">'+sgn1(end)+'</b>');
   $('acctNote').textContent=attached.length?('each trade sized at '+(D.size_pct||4)+'% · worst dip '+(D.max_dd||0).toFixed(1)+'%'):'';
   drawAccount($('curve'), cpts, {selected:dayIso, empty:'The account line starts with the first closed trade'});
   try{renderCal(D, recs)}catch(err){console.error(err);const cb=$('calBox');if(cb)cb.hidden=true}
   try{renderVers(D)}catch(err){console.error(err);$('versBox').hidden=true}
 
-  const bs=$('bars'); bs.textContent='';
+  const bs=$('bars'); if(sameAs(bs, JSON.stringify([tr,bs.parentNode.clientWidth,document.documentElement.dataset.skin||''])))return; bs.textContent='';
   const seq=tr.slice().reverse();
   $('barsNote').textContent=seq.length?(seq.length+' closed · tap a bar'):'';
   const BW=Math.max(300, Math.round((bs.parentNode.clientWidth||640)-16)), pad=36;
@@ -2851,11 +2916,11 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   $('plan-h').textContent=live?'This morning\u2019s plan':P.title;
   const b=new Date(P.built);
   $('planMeta').textContent=P.for_label+' \u00b7 updated '+b.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'});
-  $('pFlags').innerHTML=(P.flags||[]).map(f=>'<div class="pflag '+esc(f.tone)+'">'+esc(f.text)+'</div>').join('');
-  $('pTime').innerHTML=(P.timeline||[]).map(t=>'<li><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></li>').join('');
+  setH($('pFlags'),(P.flags||[]).map(f=>'<div class="pflag '+esc(f.tone)+'">'+esc(f.text)+'</div>').join(''));
+  setH($('pTime'),(P.timeline||[]).map(t=>'<li><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></li>').join(''));
   const f2=v=>v==null?'\u2014':Number(v).toFixed(2);
   const wide=matchMedia('(min-width:641px)').matches;
-  $('pTick').innerHTML=Object.entries(P.tickers).map(([sym,t],i)=>{
+  setH($('pTick'),Object.entries(P.tickers).map(([sym,t],i)=>{
    const pv=Object.entries(t.piv||{}), upv=pv.filter(x=>x[1]>t.last).sort((a,b)=>a[1]-b[1]).slice(0,2), dnv=pv.filter(x=>x[1]<t.last).sort((a,b)=>b[1]-a[1]).slice(0,2);
    const rows=[...upv,...dnv].map(x=>[x[0]==='P'?'Pivot P':x[0],x[1],'tp']).concat(Object.entries(t.walls||{}).map(([n,v])=>[n,v,'wall'])).concat([['Prior-day high',t.ph],['Pre-market high',t.pmh],['Yesterday\u2019s close',t.pc],['Pre-market low',t.pml],['Prior-day low',t.pl]]).filter(r=>r[1]!=null);
    if(t.gap_pct!=null)rows.push(['Now',t.last,'now']);
@@ -2876,17 +2941,17 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
     +'<ul class="watch">'+(t.watch||[]).map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul>'
     +'<div class="pnote">'+notes.map(x=>'<span>'+x+'</span>').join('')+'</div>'
     +(nw?'<ul class="nlist">'+nw+'</ul>':'')+'</details>';
-  }).join('');
+  }).join(''));
   /* newest headline first (times are like "Thu 4:14 PM" in ET) */
   const nowWd=WD.indexOf(new Date().toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short'}));
   const nKey=x=>{const m=String(x.time||'').match(/^(\w{3})\s+(\d{1,2}):(\d{2})\s*([AP]M)/i);if(!m)return 1e9;const d=WD.indexOf(m[1]);const ago=d<0||nowWd<0?0:(nowWd-d+7)%7;const mins=(+m[2]%12+(/p/i.test(m[4])?12:0))*60+(+m[3]);return ago*1440-mins};
   const isExplainerNews=x=>x&&/what is the vix|fear index explained/i.test(x.title||'');
   const mn=(P.market_news||[]).filter(x=>!isExplainerNews(x)).sort((p,q)=>nKey(p)-nKey(q));
   $('pNewsBox').hidden=!mn.length;
-  $('pNews').innerHTML=mn.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a><span class="src">'+esc(x.source)+' \u00b7 '+esc(x.time)+'</span></li>').join('');
+  setH($('pNews'),mn.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a><span class="src">'+esc(x.source)+' \u00b7 '+esc(x.time)+'</span></li>').join(''));
  }
  const loadPlan=pre=>(pre||fetch('plan.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null)).then(p=>{PLAN=p;renderPlan();if(LAST)try{render(LAST)}catch(e){}}).catch(()=>{});
- const load=pre=>(pre||fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json())).then(d=>{d=fixDeep(d);LAST=d;render(d)}).catch(()=>{if(!LAST){$('dayHead').textContent='Couldn’t load today’s data.';$('daySub').textContent='Refresh in a minute.'}});
+ const load=pre=>(pre||fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json())).then(d=>{d=fixDeep(d);LAST=d;applyLive(d);render(d)}).catch(()=>{if(!LAST){$('dayHead').textContent='Couldn’t load today’s data.';$('daySub').textContent='Refresh in a minute.'}});
  /* first paint waits for both files (fetched together), then the page shows in one go */
  const PRE=window.__pre||{}; window.__pre=null;
  Promise.allSettled([load(PRE.d),loadPlan(PRE.p)]).then(()=>requestAnimationFrame(()=>document.documentElement.classList.remove('boot')));
@@ -2962,15 +3027,13 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
  }
  function wireSpark(){
   document.querySelectorAll('svg.spk').forEach(svg=>{
-   if(svg.dataset.wired)return; svg.dataset.wired=1;
-   const D=SPK[svg.id]; if(!D)return;
-   const vl=svg.querySelector('.spx'), dot=svg.querySelector('.spd');
-   const show=ev=>{const q=svgPoint(svg,ev);if(!q)return;let i=Math.round((q.x-D.L)/D.pw*(D.n-1));i=Math.max(0,Math.min(D.n-1,i));
+   if(svg.__wired||!SPK[svg.id])return; svg.__wired=1;
+   const show=ev=>{const D=SPK[svg.id], vl=svg.querySelector('.spx'), dot=svg.querySelector('.spd');if(!D||!vl||!dot)return;const q=svgPoint(svg,ev);if(!q)return;let i=Math.round((q.x-D.L)/D.pw*(D.n-1));i=Math.max(0,Math.min(D.n-1,i));
     const X=D.x(i);vl.setAttribute('x1',X);vl.setAttribute('x2',X);vl.setAttribute('opacity','1');dot.setAttribute('cx',X);dot.setAttribute('cy',D.y(D.cl[i]));dot.setAttribute('opacity','1');
     const f=v=>isFinite(v)?'$'+(v>=1000?Math.round(v).toLocaleString('en-US'):fmtC(v)):'—';
     const sg=(SPKSIG[D.sym]||[]).find(z=>z.i===i);moveTip(ev,tipHTML(new Date(D.dates[i]+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}),[['Close',f(D.cl[i])],['Buy line',f(D.hi[i])],['Sell line',f(D.lo[i])]].concat(sg?[['Signal',sg.k==='pbuy'?'Potential BUY: entered the very cheap zone (Mayer under 0.8)':sg.k==='buy'?'BUY: closed above the 20-day high':'SELL: closed below the 10-day low']]:[])))};
    svg.addEventListener('pointermove',show); svg.addEventListener('pointerdown',show);
-   svg.addEventListener('pointerleave',()=>{vl.setAttribute('opacity','0');dot.setAttribute('opacity','0');tip.hidden=true});
+   svg.addEventListener('pointerleave',()=>{const vl=svg.querySelector('.spx'), dot=svg.querySelector('.spd');if(vl)vl.setAttribute('opacity','0');if(dot)dot.setAttribute('opacity','0');tip.hidden=true});
   });
  }
  const COINICON={
@@ -2988,13 +3051,13 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const V=(D.versions||[]).slice().reverse(), box=$('versBox');
   if(!V.length){box.hidden=true;return}
   box.hidden=false;
-  $('versRows').innerHTML=V.map((v,i)=>{
+  setH($('versRows'),V.map((v,i)=>{
    const d=new Date(v.since+'T12:00:00'), when=d.toLocaleDateString('en-US',{month:'short',day:'numeric'});
    const avg=v.avg==null?'—':sgn(Math.round(v.avg)), cls=v.avg==null?'':v.avg>0?'pos':'neg';
    return '<tr><td><b>'+esc(v.ver)+'</b> <span class="meta">'+esc(when)+(i===0?' · now':'')+'</span><div class="vnote">'+esc(v.note)+'</div></td>'
     +'<td class="r">'+v.n+(v.n?'<div class="vnote">'+v.bets+' bet'+(v.bets===1?'':'s')+'</div>':'')+'</td>'
     +'<td class="r">'+(v.n?Math.round(v.wins/v.n*100)+'%':'—')+'</td><td class="r '+cls+'">'+avg+'</td></tr>';
-  }).join('');
+  }).join(''));
  }
 
  function renderCal(D, recs){
@@ -3036,7 +3099,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    if(dow===5)flush();
   }
   flush();
-  grid.innerHTML=h;
+  setH(grid,h);
   const T=$('calTot'); T.className='caltot '+(tdays?cls(tot):''); T.textContent=tdays?v1(tot):'';
   $('calSub').textContent=tdays?green+' green · '+red+' red · '+tdays+' trading day'+(tdays>1?'s':''):'No closed trades this month';
   grid.querySelectorAll('button.calcell').forEach(b=>b.onclick=()=>{
@@ -3048,8 +3111,8 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const tr=(recs||[]).filter(r=>r.result!=null), w=tr.filter(r=>r.result>0);
   const end=(D.curve||[]).length?D.curve[D.curve.length-1].acct:null;
   const gw=tr.filter(r=>r.result>0).reduce((s,r)=>s+r.result,0), gl=-tr.filter(r=>r.result<0).reduce((s,r)=>s+r.result,0);
-  $('stratNow').innerHTML=tr.length?'So far on paper: <b>'+tr.length+' trades</b>, '+Math.round(w.length/tr.length*100)+'% winners, average trade <b class="'+cls(tr.reduce((s,r)=>s+r.result,0)/tr.length)+'">'+sgn1(tr.reduce((s,r)=>s+r.result,0)/tr.length)+'</b>'+(gl>0?', profit factor '+(gw/gl).toFixed(2):'')+(end!=null?'. Paper account <b class="'+cls(end)+'">'+sgn1(end)+'</b>.':'.')
-   :'No closed paper trades yet.';
+  setH($('stratNow'),tr.length?'So far on paper: <b>'+tr.length+' trades</b>, '+Math.round(w.length/tr.length*100)+'% winners, average trade <b class="'+cls(tr.reduce((s,r)=>s+r.result,0)/tr.length)+'">'+sgn1(tr.reduce((s,r)=>s+r.result,0)/tr.length)+'</b>'+(gl>0?', profit factor '+(gw/gl).toFixed(2):'')+(end!=null?'. Paper account <b class="'+cls(end)+'">'+sgn1(end)+'</b>.':'.')
+   :'No closed paper trades yet.');
  }
  /* ---------- What it's learning (learn.json, nightly, no AI) ---------- */
  let LRN=null;
@@ -3249,7 +3312,9 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   const keep=sc0.dataset.sym===SEL&&sc0.scrollWidth>0&&sc0.scrollLeft<sc0.scrollWidth-sc0.clientWidth-30, oldLeft=sc0.scrollLeft;
   const o=ohlc.filter(b=>b.real&&isFinite(b.o)&&isFinite(b.h));
   if(o.length<3){box.hidden=true;return}
-  box.hidden=false; svg.textContent='';
+  box.hidden=false;
+  if(sameAs(svg, JSON.stringify([o,TAPE_SEL,TAPE_LIVE,SEL,innerWidth,sc0.clientWidth,document.documentElement.dataset.skin||''])))return;
+  svg.textContent='';
   const phone=innerWidth<641, cw=phone?14:12, H=phone?230:220, TP=14, PH=H-40, W=o.length*cw+16;
   const vis=$('ptScroll').clientWidth||600;
   svg.setAttribute('viewBox','0 0 '+Math.max(W,vis)+' '+H); svg.setAttribute('width',Math.max(W,vis)); svg.setAttribute('height',H);
@@ -3374,9 +3439,61 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
     ok++;
    }catch(e){}
   }));
-  if(ok){CLIVE_AT=new Date(); if(LAST&&!document.querySelector('.tip:not([hidden])'))render(LAST)}
+  if(ok){CLIVE_AT=new Date(); if(LAST&&!document.querySelector('.tip:not([hidden])'))renderSoon()}
  }
  setInterval(liveCrypto,30000);
+
+ /* ---------- live SPY/QQQ in the browser (Dec 7, 2026; Aaron: "the chart waits for the candle to update") ----------
+    The 5-minute publish stays the record and the bot's word. In between, every 10 seconds during regular hours, the
+    page reads the last trade from CNBC's public quote feed (no key, no server, like the Coinbase crypto prices),
+    moves the price and grows the candle that is still forming. That candle is drawn lighter and is never traded on:
+    the bot only acts on the 5-minute close it publishes, which replaces it. If the feed fails, nothing changes. */
+ const LIVEB={};          // sym -> {slot start (minutes ET) -> {t0,o,h,l,c,at}}
+ let RQ=0;
+ function renderSoon(){if(RQ)return;RQ=requestAnimationFrame(()=>{RQ=0;if(LAST)try{render(LAST)}catch(e){console.error(e)}})}
+ function applyLive(D){
+  if(!D)return;
+  const S=normalize(D).stocks||{};
+  for(const sym in S){const c=S[sym]&&S[sym].chart;if(!c)continue;
+   const m=LIVEB[sym];c.__live=m?Object.values(m).sort((a,b)=>a.t0-b.t0):null}
+ }
+ async function liveStocks(){
+  if(!LAST||document.hidden)return;
+  const dayIso=fileDay(LAST), now=sessionNow(dayIso); if(now==null)return;     // regular hours on the file's day only
+  const S=normalize(LAST).stocks||{}, syms=Object.keys(S).filter(s=>/^[A-Z]{1,5}$/.test(s)&&S[s].chart); if(!syms.length)return;
+  let qs;
+  try{
+   const r=await fetch('https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols='+syms.join('%7C')+'&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json',{cache:'no-store'});
+   if(!r.ok)return;
+   qs=((await r.json()).FormattedQuoteResult||{}).FormattedQuote||[];
+  }catch(e){return}
+  let changed=false;
+  qs.forEach(q=>{
+   const sym=q&&q.symbol; if(!S[sym]||q.curmktstatus!=='REG_MKT')return;
+   const px=parseFloat(String(q.last||'').replace(/,/g,'')), at=new Date(String(q.last_time||'').replace(/([+-]\d\d)(\d\d)$/,'$1:$2'));
+   if(!isFinite(px)||px<=0||isNaN(at))return;
+   if(Date.now()-at>120000)return;                                             // a stale quote: leave the chart alone
+   const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(at).map(x=>[x.type,x.value]));
+   if(p.year+'-'+p.month+'-'+p.day!==dayIso)return;
+   const t=(+p.hour)*60+(+p.minute); if(t<OPEN||t>=closeMin(dayIso))return;
+   const pub=barsFrom0(S[sym].chart), lastPub=pub[pub.length-1];
+   if(lastPub&&Math.abs(px/lastPub.c-1)>0.03)return;                          // more than 3% off the last candle: bad print
+   const slot=t-(t-OPEN)%5;
+   if(lastPub&&slot<=lastPub.t0)return;                                         // the publisher already has this candle
+   const m=LIVEB[sym]||(LIVEB[sym]={});
+   let b=m[slot];
+   if(!b){
+    const prev=Object.values(m).filter(x=>x.t0<slot).sort((x,y)=>y.t0-x.t0)[0];
+    const o=prev&&(!lastPub||prev.t0>lastPub.t0)?prev.c:lastPub?lastPub.c:px;
+    b=m[slot]={t0:slot,o,h:Math.max(o,px),l:Math.min(o,px),c:px,at:t};changed=true;
+   }else if(b.c!==px||b.at!==t){b.h=Math.max(b.h,px);b.l=Math.min(b.l,px);b.c=px;b.at=t;changed=true}
+   for(const k in m)if(+k<slot-30)delete m[k];
+  });
+  if(changed){applyLive(LAST);renderSoon()}
+ }
+ setInterval(liveStocks,10000);
+ setTimeout(liveStocks,1500);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)liveStocks()});
 
 
  /* ---------- glossary: one list powers the Learn tab and hover explanations ---------- */
