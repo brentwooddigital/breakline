@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-07T14:20:52-05:00",
+  "asof": "2026-12-07T14:25:52-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.7% and the 10-year is down 0.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.9% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.7%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.7%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.9%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.9%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.87,
+   "price": 23.61,
    "prev": 21.65,
-   "chg_pct": 10.3,
-   "move": "Up 10.3% from yesterday's close of 21.6.",
-   "why": "Up 10.3% from yesterday's close of 21.6. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": 9.1,
+   "move": "Up 9.1% from yesterday's close of 21.6.",
+   "why": "Up 9.1% from yesterday's close of 21.6. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,23 +129,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.13,
+   "price": 82.03,
    "prev": 84.44,
-   "chg_pct": -2.7,
-   "move": "Down 2.7% from yesterday's close of 84.44.",
+   "chg_pct": -2.9,
+   "move": "Down 2.9% from yesterday's close of 84.44.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 2.7% from yesterday's close of 84.44. IntelliNews: DR Congo proposes interministerial task force ahead of 2027 African oil producers\u2019 presidency",
+   "why": "Down 2.9% from yesterday's close of 84.44. Reuters: Oil falls $1 on mixed supply outlook",
    "headline": {
-    "source": "IntelliNews",
-    "title": "DR Congo proposes interministerial task force ahead of 2027 African oil producers\u2019 presidency"
+    "source": "Reuters",
+    "title": "Oil falls $1 on mixed supply outlook"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.016,
-   "chg_bps": -0.6,
-   "move": "10-year is 5.02%, down 0.6 bp."
+   "price": 5.022,
+   "chg_bps": 0.0,
+   "move": "10-year is 5.02%, flat."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "2:25 PM",
+ "next_check": "2:30 PM",
  "mode": "paper",
- "updated": "2026-12-07T14:20:52-05:00",
+ "updated": "2026-12-07T14:25:52-05:00",
  "date": "Mon \u00b7 Dec 7",
  "day": {
   "pills": [
@@ -472,7 +472,8 @@
      "14:00",
      "14:05",
      "14:10",
-     "14:15"
+     "14:15",
+     "14:20"
     ],
     "closes": [
      724.42,
@@ -532,7 +533,8 @@
      720.29,
      720.75,
      720.41,
-     720.63
+     720.63,
+     719.93
     ],
     "box": {
      "hi": 725.64,
@@ -1004,11 +1006,11 @@
      },
      {
       "t": "14:05",
-      "o": 720.38,
+      "o": 720.33,
       "h": 720.93,
       "l": 720.1,
       "c": 720.75,
-      "v": 94447.461656
+      "v": 195022.461656
      },
      {
       "t": "14:10",
@@ -1025,6 +1027,14 @@
       "l": 720.17,
       "c": 720.63,
       "v": 151702.0
+     },
+     {
+      "t": "14:20",
+      "o": 720.62,
+      "h": 720.62,
+      "l": 719.87,
+      "c": 719.93,
+      "v": 92994.0
      }
     ],
     "opens": [
@@ -1083,9 +1093,10 @@
      720.62,
      720.27,
      719.58,
-     720.38,
+     720.33,
      720.76,
-     720.38
+     720.38,
+     720.62
     ],
     "highs": [
      725.41,
@@ -1145,7 +1156,8 @@
      720.4,
      720.93,
      720.97,
-     720.73
+     720.73,
+     720.62
     ],
     "lows": [
      722.08,
@@ -1205,7 +1217,8 @@
      719.57,
      720.1,
      720.36,
-     720.17
+     720.17,
+     719.87
     ],
     "volumes": [
      1515385.2543,
@@ -1263,9 +1276,10 @@
      220292.760741,
      281154.647268,
      199563.065403,
-     94447.461656,
+     195022.461656,
      103780.0,
-     151702.0
+     151702.0,
+     92994.0
     ],
     "shadows": [
      {
@@ -1332,9 +1346,10 @@
      722.0874,
      722.0504,
      722.0276,
-     722.0197,
-     722.0111,
-     721.9981
+     722.0115,
+     722.003,
+     721.9901,
+     721.9804
     ]
    },
    "levels": [
@@ -1451,7 +1466,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-07",
     "planned_exit": "15:30",
-    "last_c": 720.63
+    "last_c": 719.93
    },
    "action": {
     "word": "NO BUY",
@@ -1597,7 +1612,8 @@
      "14:00",
      "14:05",
      "14:10",
-     "14:15"
+     "14:15",
+     "14:20"
     ],
     "closes": [
      644.94,
@@ -1657,7 +1673,8 @@
      643.07,
      643.78,
      643.42,
-     643.61
+     643.61,
+     642.92
     ],
     "box": {
      "hi": 647.58,
@@ -2119,7 +2136,7 @@
       "h": 644.02,
       "l": 642.87,
       "c": 643.78,
-      "v": 125298.93227
+      "v": 208356.93227
      },
      {
       "t": "14:10",
@@ -2136,6 +2153,14 @@
       "l": 643.16,
       "c": 643.61,
       "v": 96452.0
+     },
+     {
+      "t": "14:20",
+      "o": 643.52,
+      "h": 643.6,
+      "l": 642.8,
+      "c": 642.92,
+      "v": 82277.76222
      }
     ],
     "opens": [
@@ -2196,7 +2221,8 @@
      642.23,
      643.05,
      643.81,
-     643.45
+     643.45,
+     643.52
     ],
     "highs": [
      647.58,
@@ -2256,7 +2282,8 @@
      643.22,
      644.02,
      644.02,
-     643.74
+     643.74,
+     643.6
     ],
     "lows": [
      642.15,
@@ -2316,7 +2343,8 @@
      642.22,
      642.87,
      643.41,
-     643.16
+     643.16,
+     642.8
     ],
     "volumes": [
      1510551.051569,
@@ -2374,9 +2402,10 @@
      157352.463794,
      167021.0,
      143202.0,
-     125298.93227,
+     208356.93227,
      98914.0,
-     96452.0
+     96452.0,
+     82277.76222
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2436,9 +2465,10 @@
      644.7145,
      644.6944,
      644.6795,
-     644.6718,
-     644.666,
-     644.6599
+     644.6667,
+     644.661,
+     644.6549,
+     644.648
     ]
    },
    "levels": [
@@ -2550,7 +2580,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-07",
     "planned_exit": "15:30",
-    "last_c": 643.61
+    "last_c": 642.92
    },
    "action": {
     "word": "NO TRADE",
