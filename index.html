@@ -427,6 +427,10 @@ details.pcard:not([open]){gap:0}
 .ladder .tp dt{color:var(--text)}
 ul.watch{margin:0;padding-left:1.1em;display:grid;gap:5px;font-size:var(--fs-ui);color:var(--dim)}
 ul.watch li::marker{color:var(--teal)}
+/* Overnight line (Dec 6, 2026): what the stock did in Nasdaq's 9 pm-4 am night session. Shows only when the feed has those bars. */
+.pnight{margin:0 0 4px;font-size:var(--fs-ui);line-height:1.45;color:var(--dim)}
+.pnight b{color:var(--text);font-weight:600}
+.pnight .pn-t{color:var(--faint)}
 .pnote{font-size:var(--fs-sm);color:var(--dim);display:flex;gap:6px 14px;flex-wrap:wrap}
 .pnote .warnx{color:var(--warn)}
 ul.nlist{margin:0;padding:0;list-style:none;display:grid;gap:8px}
@@ -2864,7 +2868,10 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    if(t.last_result)notes.push('Last paper trade <span class="'+(t.last_result.r>0?'pos':'neg')+'">'+esc(t.last_result.dir)+' '+sgn(t.last_result.r)+'</span>');
    if(t.earnings)notes.push('<span class="warnx">'+esc(t.earnings)+'</span>');
    const nw=(t.news||[]).map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a><span class="src">'+esc(x.source)+' \u00b7 '+esc(x.time)+'</span></li>').join('');
+   const nt=t.night, ncl=nt&&nt.chg_pct>0?'pos':nt&&nt.chg_pct<0?'neg':'';
+   const night=nt&&nt.hi!=null?'<p class="pnight"><b>Overnight</b> <span class="pn-t">9 pm\u20134 am</span> \u00b7 <span class="num '+ncl+'">'+(nt.chg_pct>0?'+':nt.chg_pct<0?'\u2212':'')+Math.abs(nt.chg_pct).toFixed(1)+'%</span> since the close \u00b7 range <span class="num">'+f2(nt.lo)+'\u2013'+f2(nt.hi)+'</span></p>':'';
    return '<details class="panel pcard"'+(wide||i===0?' open':'')+'><summary class="pch"><span class="sym">'+esc(sym)+'</span><span class="num pxbig">'+f2(t.last)+'</span>'+gap+'<span class="chev" aria-hidden="true"></span></summary>'
+    +night
     +'<dl class="ladder">'+lad+'</dl>'
     +'<ul class="watch">'+(t.watch||[]).map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul>'
     +'<div class="pnote">'+notes.map(x=>'<span>'+x+'</span>').join('')+'</div>'
@@ -3410,6 +3417,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    ['Prior-day high / low (PDH / PDL)','Yesterday’s highest and lowest price. Breakouts often stall or bounce at these.',['prior-day high','prior-day low','pdh','pdl','prior day']],
    ['Yesterday’s close','Where the stock ended yesterday. A gap is measured from here.',['yesterday’s close','yesterday\'s close','close']],
    ['Pre-market high / low (PMH / PML)','The highest and lowest price between 4:00 and 9:30 am, before the market opens.',['pre-market high','pre-market low','pmh','pml','pre-market']],
+   ['Overnight session','From Dec 6, 2026, Nasdaq stocks also trade from 9 pm to 4 am ET. Options don’t, so the trade still starts at 9:30 and the pre-market levels still use 4:00 to 9:30. The Plan tab shows what the stock did overnight.',['overnight','night session','23/5']],
    ['Gap','How far the price opens above or below yesterday’s close. Big gaps make wide, fast boxes.',['gap','pre-mkt']],
    ['VWAP','Volume-weighted average price: the average price paid today, weighted by volume. Price far above or below it tends to snap back.',['vwap']]]],
   ['Options walls',[
