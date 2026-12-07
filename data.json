@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-07T15:40:54-05:00",
+  "asof": "2026-12-07T15:45:52-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.6% and the 10-year is down 1.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.7% and the 10-year is down 1.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.6%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.6%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.7%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.7%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.57,
+   "price": 23.54,
    "prev": 21.65,
-   "chg_pct": 8.9,
-   "move": "Up 8.9% from yesterday's close of 21.6.",
-   "why": "Up 8.9% from yesterday's close of 21.6. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": 8.7,
+   "move": "Up 8.7% from yesterday's close of 21.6.",
+   "why": "Up 8.7% from yesterday's close of 21.6. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.36,
+   "price": 81.31,
    "prev": 84.44,
-   "chg_pct": -3.6,
-   "move": "Down 3.6% from yesterday's close of 84.44.",
+   "chg_pct": -3.7,
+   "move": "Down 3.7% from yesterday's close of 84.44.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 3.6% from yesterday's close of 84.44. Reuters: Oil settles down almost 2% on mixed supply outlook",
+   "why": "Down 3.7% from yesterday's close of 84.44. Reuters: Oil settles down almost 2% on mixed supply outlook",
    "headline": {
     "source": "Reuters",
     "title": "Oil settles down almost 2% on mixed supply outlook"
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "3:45 PM",
+ "next_check": "3:50 PM",
  "mode": "paper",
- "updated": "2026-12-07T15:40:51-05:00",
+ "updated": "2026-12-07T15:45:52-05:00",
  "date": "Mon \u00b7 Dec 7",
  "day": {
   "pills": [
@@ -488,7 +488,8 @@
      "15:20",
      "15:25",
      "15:30",
-     "15:35"
+     "15:35",
+     "15:40"
     ],
     "closes": [
      724.42,
@@ -564,7 +565,8 @@
      720.02,
      719.89,
      719.66,
-     720.48
+     720.48,
+     720.35
     ],
     "box": {
      "hi": 725.64,
@@ -1169,11 +1171,11 @@
      },
      {
       "t": "15:25",
-      "o": 720.08,
+      "o": 720.03,
       "h": 720.09,
       "l": 719.66,
       "c": 719.89,
-      "v": 192646.0
+      "v": 388304.0
      },
      {
       "t": "15:30",
@@ -1190,6 +1192,14 @@
       "l": 719.6,
       "c": 720.48,
       "v": 211482.536726
+     },
+     {
+      "t": "15:40",
+      "o": 720.46,
+      "h": 721.0,
+      "l": 720.28,
+      "c": 720.35,
+      "v": 236756.260036
      }
     ],
     "opens": [
@@ -1264,9 +1274,10 @@
      720.03,
      720.25,
      720.04,
-     720.08,
+     720.03,
      719.88,
-     719.62
+     719.62,
+     720.46
     ],
     "highs": [
      725.41,
@@ -1342,7 +1353,8 @@
      720.23,
      720.09,
      720.14,
-     720.53
+     720.53,
+     721.0
     ],
     "lows": [
      722.08,
@@ -1418,7 +1430,8 @@
      719.78,
      719.66,
      719.61,
-     719.6
+     719.6,
+     720.28
     ],
     "volumes": [
      1515385.2543,
@@ -1492,9 +1505,10 @@
      262714.0,
      313295.0,
      246161.0,
-     192646.0,
+     388304.0,
      162511.0,
-     211482.536726
+     211482.536726,
+     236756.260036
     ],
     "shadows": [
      {
@@ -1577,9 +1591,10 @@
      721.6476,
      721.6259,
      721.6071,
-     721.5916,
-     721.5781,
-     721.5647
+     721.5761,
+     721.5628,
+     721.5497,
+     721.539
     ]
    },
    "levels": [
@@ -1858,7 +1873,8 @@
      "15:20",
      "15:25",
      "15:30",
-     "15:35"
+     "15:35",
+     "15:40"
     ],
     "closes": [
      644.94,
@@ -1932,9 +1948,10 @@
      643.29,
      643.15,
      642.97,
-     643.06,
+     643.05,
      642.6,
-     643.48
+     643.48,
+     643.33
     ],
     "box": {
      "hi": 647.58,
@@ -2528,8 +2545,8 @@
       "o": 642.99,
       "h": 643.07,
       "l": 642.66,
-      "c": 643.06,
-      "v": 146493.387614
+      "c": 643.05,
+      "v": 264624.387614
      },
      {
       "t": "15:30",
@@ -2546,6 +2563,14 @@
       "l": 642.33,
       "c": 643.48,
       "v": 179132.0
+     },
+     {
+      "t": "15:40",
+      "o": 643.47,
+      "h": 644.0,
+      "l": 643.25,
+      "c": 643.33,
+      "v": 174097.1
      }
     ],
     "opens": [
@@ -2622,7 +2647,8 @@
      643.15,
      642.99,
      643.0,
-     642.55
+     642.55,
+     643.47
     ],
     "highs": [
      647.58,
@@ -2698,7 +2724,8 @@
      643.43,
      643.07,
      643.4,
-     643.54
+     643.54,
+     644.0
     ],
     "lows": [
      642.15,
@@ -2774,7 +2801,8 @@
      642.67,
      642.66,
      642.43,
-     642.33
+     642.33,
+     643.25
     ],
     "volumes": [
      1510551.051569,
@@ -2848,9 +2876,10 @@
      200707.0,
      243271.0,
      211436.44854,
-     146493.387614,
+     264624.387614,
      152272.0,
-     179132.0
+     179132.0,
+     174097.1
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2926,9 +2955,10 @@
      644.4178,
      644.4049,
      644.391,
-     644.3808,
-     644.3696,
-     644.3591
+     644.3727,
+     644.3616,
+     644.3513,
+     644.3447
     ]
    },
    "levels": [
