@@ -101,42 +101,45 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-05T16:23:09-05:00",
-  "lean": "quiet",
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "asof": "2026-12-07T07:00:52-05:00",
+  "lean": "bullish",
+  "label": "Lean up",
+  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is down 5.4 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.67,
-   "prev": 18.45,
-   "chg_pct": 17.5,
-   "move": "Up 17.5% from yesterday's close of 18.5.",
-   "why": "Up 17.5% from yesterday's close of 18.5.",
-   "headline": null,
-   "means": "Fear picked up and VIX is still under 35, so size stays normal."
+   "price": 21.57,
+   "prev": 21.65,
+   "chg_pct": -0.4,
+   "move": "Down 0.4% from yesterday's close of 21.6.",
+   "why": "Down 0.4% from yesterday's close of 21.6. Motley Fool: The Stock Market's \"Fear Gauge\" Just Spiked. History Has Good and Bad News for Investors.",
+   "headline": {
+    "source": "Motley Fool",
+    "title": "The Stock Market's \"Fear Gauge\" Just Spiked. History Has Good and Bad News for Investors."
+   },
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.15,
-   "prev": 83.57,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 83.57.",
-   "range": "Inside the last month, 79.07 to 92.53.",
-   "why": "Down 0.5% from yesterday's close of 83.57. 24/7 Wall St.: Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks",
+   "price": 83.14,
+   "prev": 84.44,
+   "chg_pct": -1.5,
+   "move": "Down 1.5% from yesterday's close of 84.44.",
+   "range": "Inside the last month, 79.07 to 91.42.",
+   "why": "Down 1.5% from yesterday's close of 84.44. Trefis: Oil Fell 21%, Exxon Stock 9%. What's Priced In?",
    "headline": {
-    "source": "24/7 Wall St.",
-    "title": "Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks"
+    "source": "Trefis",
+    "title": "Oil Fell 21%, Exxon Stock 9%. What's Priced In?"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
@@ -389,8 +392,8 @@
  "session": false,
  "next_check": null,
  "mode": "paper",
- "updated": "2026-12-05T16:23:09-05:00",
- "date": "Sat \u00b7 Dec 5",
+ "updated": "2026-12-07T07:00:52-05:00",
+ "date": "Mon \u00b7 Dec 7",
  "day": {
   "pills": [
    "Paper",
