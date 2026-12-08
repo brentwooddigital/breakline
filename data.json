@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T11:50:52-05:00",
+  "asof": "2026-12-08T11:55:52-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.15,
+   "price": 22.9,
    "prev": 23.26,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 23.3.",
-   "why": "Down 0.5% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": -1.5,
+   "move": "Down 1.5% from yesterday's close of 23.3.",
+   "why": "Down 1.5% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.58,
+   "price": 81.82,
    "prev": 81.23,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 81.23.",
+   "chg_pct": 0.7,
+   "move": "Up 0.7% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.4% from yesterday's close of 81.23. MT Newswires: Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says",
+   "why": "Up 0.7% from yesterday's close of 81.23. MT Newswires: Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says",
    "headline": {
     "source": "MT Newswires",
     "title": "Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.975,
-   "chg_bps": -2.9,
-   "move": "10-year is 4.97%, down 2.9 bp."
+   "price": 4.979,
+   "chg_bps": -2.5,
+   "move": "10-year is 4.98%, down 2.5 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:55 AM",
+ "next_check": "12:00 PM",
  "mode": "paper",
- "updated": "2026-12-08T11:50:51-05:00",
+ "updated": "2026-12-08T11:55:51-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -442,7 +442,8 @@
      "11:30",
      "11:35",
      "11:40",
-     "11:45"
+     "11:45",
+     "11:50"
     ],
     "closes": [
      723.37,
@@ -470,9 +471,10 @@
      720.3,
      720.29,
      719.77,
-     720.39,
+     720.34,
      720.83,
-     721.0
+     721.0,
+     722.03
     ],
     "box": {
      "hi": 724.51,
@@ -712,8 +714,8 @@
       "o": 719.72,
       "h": 720.55,
       "l": 719.72,
-      "c": 720.39,
-      "v": 91893.0
+      "c": 720.34,
+      "v": 171351.0
      },
      {
       "t": "11:40",
@@ -730,6 +732,14 @@
       "l": 720.2,
       "c": 721.0,
       "v": 132814.261086
+     },
+     {
+      "t": "11:50",
+      "o": 720.98,
+      "h": 722.11,
+      "l": 720.97,
+      "c": 722.03,
+      "v": 107878.0
      }
     ],
     "opens": [
@@ -760,7 +770,8 @@
      720.31,
      719.72,
      720.31,
-     720.86
+     720.86,
+     720.98
     ],
     "highs": [
      724.04,
@@ -790,7 +801,8 @@
      720.31,
      720.55,
      720.97,
-     721.09
+     721.09,
+     722.11
     ],
     "lows": [
      722.05,
@@ -820,7 +832,8 @@
      719.73,
      719.72,
      720.08,
-     720.2
+     720.2,
+     720.97
     ],
     "volumes": [
      820014.0,
@@ -848,9 +861,10 @@
      146694.0,
      232230.02157,
      184435.0,
-     91893.0,
+     171351.0,
      95343.0,
-     132814.261086
+     132814.261086,
+     107878.0
     ],
     "shadows": [
      {
@@ -887,9 +901,10 @@
      722.3199,
      722.267,
      722.2186,
-     722.1981,
-     722.1816,
-     722.1611
+     722.1804,
+     722.1642,
+     722.1442,
+     722.1391
     ]
    },
    "levels": [
@@ -1122,7 +1137,8 @@
      "11:30",
      "11:35",
      "11:40",
-     "11:45"
+     "11:45",
+     "11:50"
     ],
     "closes": [
      647.38,
@@ -1152,7 +1168,8 @@
      644.38,
      645.4,
      645.86,
-     645.74
+     645.74,
+     647.12
     ],
     "box": {
      "hi": 649.92,
@@ -1178,6 +1195,11 @@
       "i": 18,
       "kind": "move",
       "label": "MOVE \u2193"
+     },
+     {
+      "i": 28,
+      "kind": "moveexit",
+      "label": "-0.47%"
      }
     ],
     "prev_close": 644.06,
@@ -1388,7 +1410,7 @@
       "h": 645.64,
       "l": 644.33,
       "c": 645.4,
-      "v": 202645.0
+      "v": 245682.0
      },
      {
       "t": "11:40",
@@ -1405,6 +1427,14 @@
       "l": 644.74,
       "c": 645.74,
       "v": 105301.811942
+     },
+     {
+      "t": "11:50",
+      "o": 645.69,
+      "h": 647.29,
+      "l": 645.65,
+      "c": 647.12,
+      "v": 145188.0
      }
     ],
     "opens": [
@@ -1435,7 +1465,8 @@
      644.91,
      644.35,
      645.39,
-     645.88
+     645.88,
+     645.69
     ],
     "highs": [
      648.24,
@@ -1465,7 +1496,8 @@
      645.02,
      645.64,
      646.0,
-     645.91
+     645.91,
+     647.29
     ],
     "lows": [
      645.5,
@@ -1495,7 +1527,8 @@
      644.32,
      644.33,
      645.12,
-     644.74
+     644.74,
+     645.65
     ],
     "volumes": [
      736222.0,
@@ -1523,9 +1556,10 @@
      244608.30697,
      276308.0,
      167883.424459,
-     202645.0,
+     245682.0,
      177146.0,
-     105301.811942
+     105301.811942,
+     145188.0
     ],
     "shadows": [
      {
@@ -1562,9 +1596,10 @@
      647.271,
      647.2076,
      647.1637,
-     647.1236,
-     647.0988,
-     647.0825
+     647.1152,
+     647.0907,
+     647.0746,
+     647.0693
     ]
    },
    "levels": [
@@ -1678,15 +1713,15 @@
     "level": 644.28,
     "entry": 644.23,
     "stop": 646.49,
-    "status": "open",
-    "exit_time": null,
-    "exit": null,
-    "result": null,
-    "reason": null,
+    "status": "closed",
+    "exit_time": "11:55",
+    "exit": 647.12,
+    "result": -0.47,
+    "reason": "stop",
     "option": "puts, paper context only",
     "date": "2026-12-08",
     "planned_exit": "15:30",
-    "last_c": 645.74
+    "last_c": 647.12
    },
    "action": {
     "word": "NO BUY",
