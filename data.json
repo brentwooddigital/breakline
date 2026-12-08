@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T11:30:52-05:00",
+  "asof": "2026-12-08T11:35:54-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.2,
+   "price": 23.05,
    "prev": 23.26,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 23.3.",
-   "why": "Down 0.3% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": -0.9,
+   "move": "Down 0.9% from yesterday's close of 23.3.",
+   "why": "Down 0.9% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,15 +129,15 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.36,
+   "price": 81.46,
    "prev": 81.23,
-   "chg_pct": 0.2,
-   "move": "Up 0.2% from yesterday's close of 81.23.",
+   "chg_pct": 0.3,
+   "move": "Up 0.3% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.2% from yesterday's close of 81.23. Reuters: Oil prices hold near two-week low as economic worries weigh",
+   "why": "Up 0.3% from yesterday's close of 81.23. Simply Wall St.: Chevron (CVX) Joins Iraq Oil Export Pipeline Push Through Turkey",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil prices hold near two-week low as economic worries weigh"
+    "source": "Simply Wall St.",
+    "title": "Chevron (CVX) Joins Iraq Oil Export Pipeline Push Through Turkey"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:35 AM",
+ "next_check": "11:40 AM",
  "mode": "paper",
- "updated": "2026-12-08T11:30:51-05:00",
+ "updated": "2026-12-08T11:35:51-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -438,7 +438,8 @@
      "11:10",
      "11:15",
      "11:20",
-     "11:25"
+     "11:25",
+     "11:30"
     ],
     "closes": [
      723.37,
@@ -464,7 +465,8 @@
      720.76,
      720.43,
      720.3,
-     720.29
+     720.29,
+     719.77
     ],
     "box": {
      "hi": 724.51,
@@ -666,9 +668,9 @@
       "t": "11:15",
       "o": 720.73,
       "h": 720.76,
-      "l": 720.19,
+      "l": 720.17,
       "c": 720.43,
-      "v": 90426.0
+      "v": 191320.0
      },
      {
       "t": "11:20",
@@ -685,6 +687,14 @@
       "l": 720.09,
       "c": 720.29,
       "v": 125000.02157
+     },
+     {
+      "t": "11:30",
+      "o": 720.31,
+      "h": 720.31,
+      "l": 719.73,
+      "c": 719.77,
+      "v": 105521.0
      }
     ],
     "opens": [
@@ -711,7 +721,8 @@
      720.42,
      720.73,
      720.38,
-     720.26
+     720.26,
+     720.31
     ],
     "highs": [
      724.04,
@@ -737,7 +748,8 @@
      720.8,
      720.76,
      720.65,
-     720.65
+     720.65,
+     720.31
     ],
     "lows": [
      722.05,
@@ -761,9 +773,10 @@
      719.41,
      719.36,
      719.97,
-     720.19,
+     720.17,
      719.98,
-     720.09
+     720.09,
+     719.73
     ],
     "volumes": [
      820014.0,
@@ -787,9 +800,10 @@
      290493.0,
      377051.0,
      211934.0,
-     90426.0,
+     191320.0,
      75047.0,
-     125000.02157
+     125000.02157,
+     105521.0
     ],
     "shadows": [
      {
@@ -822,9 +836,10 @@
      722.5678,
      722.4508,
      722.4002,
-     722.3788,
-     722.3601,
-     722.3301
+     722.3554,
+     722.3371,
+     722.3078,
+     722.2788
     ]
    },
    "levels": [
@@ -852,11 +867,6 @@
      "Range high",
      724.51,
      true
-    ],
-    [
-     "Busiest strike",
-     723.0,
-     false
     ],
     [
      "Pre-market low",
@@ -946,7 +956,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-08",
     "planned_exit": "15:30",
-    "last_c": 720.29
+    "last_c": 719.77
    },
    "action": {
     "word": "NO BUY",
@@ -965,8 +975,8 @@
    },
    "walls": {
     "expiration": "2026-12-08",
-    "price": 719.98,
-    "at": "2026-12-08T11:00:53-05:00",
+    "price": 719.77,
+    "at": "2026-12-08T11:35:53-05:00",
     "call_wall": {
      "strike": 733.0,
      "oi": 11450
@@ -981,8 +991,8 @@
      "share": 8
     },
     "busiest": {
-     "strike": 723.0,
-     "vol": 340548
+     "strike": 720.0,
+     "vol": 406198
     }
    },
    "odds": {
@@ -1058,7 +1068,8 @@
      "11:10",
      "11:15",
      "11:20",
-     "11:25"
+     "11:25",
+     "11:30"
     ],
     "closes": [
      647.38,
@@ -1082,9 +1093,10 @@
      644.23,
      645.38,
      645.25,
-     644.95,
+     644.93,
      644.91,
-     644.93
+     644.93,
+     644.38
     ],
     "box": {
      "hi": 649.92,
@@ -1285,10 +1297,10 @@
      {
       "t": "11:15",
       "o": 645.17,
-      "h": 645.35,
+      "h": 645.39,
       "l": 644.52,
-      "c": 644.95,
-      "v": 144880.0
+      "c": 644.93,
+      "v": 251062.0
      },
      {
       "t": "11:20",
@@ -1305,6 +1317,14 @@
       "l": 644.63,
       "c": 644.93,
       "v": 174649.0
+     },
+     {
+      "t": "11:30",
+      "o": 644.91,
+      "h": 645.02,
+      "l": 644.33,
+      "c": 644.38,
+      "v": 119442.424459
      }
     ],
     "opens": [
@@ -1331,7 +1351,8 @@
      645.36,
      645.17,
      644.88,
-     644.88
+     644.88,
+     644.91
     ],
     "highs": [
      648.24,
@@ -1355,9 +1376,10 @@
      645.15,
      645.58,
      645.36,
-     645.35,
+     645.39,
      645.38,
-     645.42
+     645.42,
+     645.02
     ],
     "lows": [
      645.5,
@@ -1383,7 +1405,8 @@
      644.48,
      644.52,
      644.39,
-     644.63
+     644.63,
+     644.33
     ],
     "volumes": [
      736222.0,
@@ -1407,9 +1430,10 @@
      380545.12511,
      304531.07411,
      242166.0,
-     144880.0,
+     251062.0,
      144682.30697,
-     174649.0
+     174649.0,
+     119442.424459
     ],
     "shadows": [
      {
@@ -1442,9 +1466,10 @@
      647.5496,
      647.4628,
      647.3984,
-     647.3601,
-     647.3222,
-     647.2799
+     647.3329,
+     647.2959,
+     647.2545,
+     647.222
     ]
    },
    "levels": [
@@ -1479,14 +1504,14 @@
      true
     ],
     [
-     "Busiest strike",
-     647.0,
-     false
-    ],
-    [
      "Range low",
      645.5,
      true
+    ],
+    [
+     "Busiest strike",
+     645.0,
+     false
     ],
     [
      "Pre-market low",
@@ -1566,7 +1591,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-08",
     "planned_exit": "15:30",
-    "last_c": 644.93
+    "last_c": 644.38
    },
    "action": {
     "word": "NO BUY",
@@ -1585,8 +1610,8 @@
    },
    "walls": {
     "expiration": "2026-12-08",
-    "price": 644.84,
-    "at": "2026-12-08T11:00:55-05:00",
+    "price": 644.38,
+    "at": "2026-12-08T11:35:54-05:00",
     "call_wall": {
      "strike": 651.0,
      "oi": 6722
@@ -1601,8 +1626,8 @@
      "share": 10
     },
     "busiest": {
-     "strike": 647.0,
-     "vol": 214277
+     "strike": 645.0,
+     "vol": 263816
     }
    }
   }
