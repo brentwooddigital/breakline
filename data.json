@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T11:05:52-05:00",
+  "asof": "2026-12-08T11:10:52-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.23,
+   "price": 23.19,
    "prev": 23.26,
-   "chg_pct": -0.1,
-   "move": "Down 0.1% from yesterday's close of 23.3.",
-   "why": "Down 0.1% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 23.3.",
+   "why": "Down 0.3% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.57,
+   "price": 81.39,
    "prev": 81.23,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 81.23.",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.4% from yesterday's close of 81.23. Reuters: Oil prices hold near two-week low as economic worries weigh",
+   "why": "Up 0.2% from yesterday's close of 81.23. Reuters: Oil prices hold near two-week low as economic worries weigh",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices hold near two-week low as economic worries weigh"
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:10 AM",
+ "next_check": "11:15 AM",
  "mode": "paper",
- "updated": "2026-12-08T11:05:51-05:00",
+ "updated": "2026-12-08T11:10:52-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -433,7 +433,8 @@
      "10:45",
      "10:50",
      "10:55",
-     "11:00"
+     "11:00",
+     "11:05"
     ],
     "closes": [
      723.37,
@@ -454,7 +455,8 @@
      720.82,
      720.93,
      719.98,
-     719.58
+     719.58,
+     720.42
     ],
     "box": {
      "hi": 724.51,
@@ -618,7 +620,7 @@
       "h": 721.52,
       "l": 720.58,
       "c": 720.93,
-      "v": 187943.0
+      "v": 336800.0
      },
      {
       "t": "10:55",
@@ -635,6 +637,14 @@
       "l": 719.41,
       "c": 719.58,
       "v": 168847.0
+     },
+     {
+      "t": "11:05",
+      "o": 719.61,
+      "h": 720.56,
+      "l": 719.36,
+      "c": 720.42,
+      "v": 267513.0
      }
     ],
     "opens": [
@@ -656,7 +666,8 @@
      720.12,
      720.86,
      720.94,
-     719.95
+     719.95,
+     719.61
     ],
     "highs": [
      724.04,
@@ -677,7 +688,8 @@
      721.32,
      721.52,
      721.16,
-     720.27
+     720.27,
+     720.56
     ],
     "lows": [
      722.05,
@@ -698,7 +710,8 @@
      719.71,
      720.58,
      719.98,
-     719.41
+     719.41,
+     719.36
     ],
     "volumes": [
      820014.0,
@@ -717,9 +730,10 @@
      353451.0,
      650145.0,
      463544.0,
-     187943.0,
+     336800.0,
      134163.054804,
-     168847.0
+     168847.0,
+     267513.0
     ],
     "shadows": [
      {
@@ -747,9 +761,10 @@
      723.3281,
      723.0228,
      722.855,
-     722.8043,
-     722.7575,
-     722.6865
+     722.7661,
+     722.721,
+     722.6523,
+     722.5624
     ]
    },
    "levels": [
@@ -871,7 +886,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-08",
     "planned_exit": "15:30",
-    "last_c": 719.58
+    "last_c": 720.42
    },
    "action": {
     "word": "NO BUY",
@@ -978,7 +993,8 @@
      "10:45",
      "10:50",
      "10:55",
-     "11:00"
+     "11:00",
+     "11:05"
     ],
     "closes": [
      647.38,
@@ -999,7 +1015,8 @@
      646.13,
      646.35,
      644.84,
-     644.23
+     644.23,
+     645.38
     ],
     "box": {
      "hi": 649.92,
@@ -1163,7 +1180,7 @@
       "h": 647.09,
       "l": 645.71,
       "c": 646.35,
-      "v": 178597.0
+      "v": 283290.0
      },
      {
       "t": "10:55",
@@ -1180,6 +1197,14 @@
       "l": 643.97,
       "c": 644.23,
       "v": 249168.12511
+     },
+     {
+      "t": "11:05",
+      "o": 644.29,
+      "h": 645.57,
+      "l": 644.07,
+      "c": 645.38,
+      "v": 204397.07411
      }
     ],
     "opens": [
@@ -1201,7 +1226,8 @@
      645.15,
      646.14,
      646.39,
-     644.77
+     644.77,
+     644.29
     ],
     "highs": [
      648.24,
@@ -1222,7 +1248,8 @@
      646.64,
      647.09,
      646.7,
-     645.15
+     645.15,
+     645.57
     ],
     "lows": [
      645.5,
@@ -1243,7 +1270,8 @@
      644.51,
      645.71,
      644.83,
-     643.97
+     643.97,
+     644.07
     ],
     "volumes": [
      736222.0,
@@ -1262,9 +1290,10 @@
      375673.0,
      525313.0,
      523359.0,
-     178597.0,
+     283290.0,
      125814.169814,
-     249168.12511
+     249168.12511,
+     204397.07411
     ],
     "shadows": [
      {
@@ -1292,9 +1321,10 @@
      648.1651,
      647.9525,
      647.8039,
-     647.7718,
-     647.7355,
-     647.6366
+     647.7536,
+     647.7181,
+     647.6209,
+     647.5587
     ]
    },
    "levels": [
@@ -1416,7 +1446,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-08",
     "planned_exit": "15:30",
-    "last_c": 644.23
+    "last_c": 645.38
    },
    "action": {
     "word": "NO BUY",
