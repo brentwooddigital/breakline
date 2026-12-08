@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T09:51:03-05:00",
+  "asof": "2026-12-08T09:55:53-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.15,
+   "price": 22.18,
    "prev": 23.26,
-   "chg_pct": -4.8,
-   "move": "Down 4.8% from yesterday's close of 23.3.",
-   "why": "Down 4.8% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": -4.6,
+   "move": "Down 4.6% from yesterday's close of 23.3.",
+   "why": "Down 4.6% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.49,
+   "price": 81.74,
    "prev": 81.23,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 81.23.",
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.3% from yesterday's close of 81.23. Investing.com: Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
+   "why": "Up 0.6% from yesterday's close of 81.23. Investing.com: Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
    "headline": {
     "source": "Investing.com",
     "title": "Canadian dollar steadies as oil weighs, traders await central bank rate decisions"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.987,
-   "chg_bps": -1.7,
-   "move": "10-year is 4.99%, down 1.7 bp."
+   "price": 4.992,
+   "chg_bps": -1.2,
+   "move": "10-year is 4.99%, down 1.2 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "9:55 AM",
+ "next_check": "10:00 AM",
  "mode": "paper",
- "updated": "2026-12-08T09:50:59-05:00",
+ "updated": "2026-12-08T09:55:52-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -418,13 +418,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      723.37,
-     724.36,
+     724.3,
      724.41,
-     725.04
+     725.04,
+     725.4
     ],
     "box": {
      "hi": 724.51,
@@ -459,11 +461,11 @@
      },
      {
       "t": "9:35",
-      "o": 723.34,
-      "h": 724.42,
-      "l": 723.05,
-      "c": 724.36,
-      "v": 164901.705682
+      "o": 723.35,
+      "h": 724.45,
+      "l": 723.03,
+      "c": 724.3,
+      "v": 391211.705682
      },
      {
       "t": "9:40",
@@ -480,31 +482,43 @@
       "l": 724.29,
       "c": 725.04,
       "v": 193998.954489
+     },
+     {
+      "t": "9:50",
+      "o": 725.08,
+      "h": 725.82,
+      "l": 724.98,
+      "c": 725.4,
+      "v": 190791.0
      }
     ],
     "opens": [
      722.79,
-     723.34,
+     723.35,
      724.26,
-     724.43
+     724.43,
+     725.08
     ],
     "highs": [
      724.04,
-     724.42,
+     724.45,
      724.51,
-     725.05
+     725.05,
+     725.82
     ],
     "lows": [
      722.05,
-     723.05,
+     723.03,
      723.68,
-     724.29
+     724.29,
+     724.98
     ],
     "volumes": [
      820014.0,
-     164901.705682,
+     391211.705682,
      125948.168296,
-     193998.954489
+     193998.954489,
+     190791.0
     ],
     "shadows": [
      {
@@ -517,9 +531,10 @@
     "strategy_b": [],
     "vwap": [
      723.1533,
-     723.2856,
-     723.3893,
-     723.598
+     723.4031,
+     723.4782,
+     723.6448,
+     723.8393
     ]
    },
    "levels": [
@@ -613,8 +628,8 @@
     ],
     [
      "Skipped breaks",
-     "3",
-     "would have averaged -20%"
+     "4",
+     "would have averaged -16%"
     ],
     [
      "Backtest",
@@ -713,13 +728,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      647.38,
      649.2,
      649.76,
-     650.92
+     650.92,
+     651.16
     ],
     "box": {
      "hi": 649.92,
@@ -754,11 +771,11 @@
      },
      {
       "t": "9:35",
-      "o": 647.31,
+      "o": 647.34,
       "h": 649.37,
       "l": 647.1,
       "c": 649.2,
-      "v": 316050.0
+      "v": 504823.0
      },
      {
       "t": "9:40",
@@ -775,31 +792,43 @@
       "l": 649.34,
       "c": 650.92,
       "v": 370424.268086
+     },
+     {
+      "t": "9:50",
+      "o": 650.96,
+      "h": 652.18,
+      "l": 650.91,
+      "c": 651.16,
+      "v": 291671.383373
      }
     ],
     "opens": [
      646.22,
-     647.31,
+     647.34,
      649.19,
-     649.83
+     649.83,
+     650.96
     ],
     "highs": [
      648.24,
      649.37,
      649.92,
-     651.03
+     651.03,
+     652.18
     ],
     "lows": [
      645.5,
      647.1,
      648.07,
-     649.34
+     649.34,
+     650.91
     ],
     "volumes": [
      736222.0,
-     316050.0,
+     504823.0,
      256131.676327,
-     370424.268086
+     370424.268086,
+     291671.383373
     ],
     "shadows": [
      {
@@ -812,9 +841,10 @@
     "strategy_b": [],
     "vwap": [
      647.04,
-     647.4955,
-     647.839,
-     648.4107
+     647.6569,
+     647.9295,
+     648.4254,
+     648.8295
     ]
    },
    "levels": [
@@ -913,8 +943,8 @@
     ],
     [
      "Skipped breaks",
-     "3",
-     "would have averaged -22%"
+     "4",
+     "would have averaged -20%"
     ],
     [
      "Backtest",
