@@ -101,18 +101,18 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T09:30:57-05:00",
+  "asof": "2026-12-08T09:35:55-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.53,
+   "price": 81.7,
    "prev": 81.23,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 81.23.",
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.4% from yesterday's close of 81.23. The Wall Street Journal: Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
+   "why": "Up 0.6% from yesterday's close of 81.23. The Wall Street Journal: Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
    "headline": {
     "source": "The Wall Street Journal",
     "title": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.996,
-   "chg_bps": -0.8,
-   "move": "10-year is 5.00%, down 0.8 bp."
+   "price": 4.992,
+   "chg_bps": -1.2,
+   "move": "10-year is 4.99%, down 1.2 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "9:35 AM",
+ "next_check": "9:40 AM",
  "mode": "paper",
- "updated": "2026-12-08T09:30:56-05:00",
+ "updated": "2026-12-08T09:35:54-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
