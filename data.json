@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T12:30:53-05:00",
+  "asof": "2026-12-08T12:35:52-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.39,
+   "price": 22.35,
    "prev": 23.26,
-   "chg_pct": -3.7,
-   "move": "Down 3.7% from yesterday's close of 23.3.",
-   "why": "Down 3.7% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": -3.9,
+   "move": "Down 3.9% from yesterday's close of 23.3.",
+   "why": "Down 3.9% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.47,
+   "price": 81.53,
    "prev": 81.23,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 81.23.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.3% from yesterday's close of 81.23. MT Newswires: Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says",
+   "why": "Up 0.4% from yesterday's close of 81.23. MT Newswires: Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says",
    "headline": {
     "source": "MT Newswires",
     "title": "Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.979,
-   "chg_bps": -2.5,
-   "move": "10-year is 4.98%, down 2.5 bp."
+   "price": 4.977,
+   "chg_bps": -2.7,
+   "move": "10-year is 4.98%, down 2.7 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "12:35 PM",
+ "next_check": "12:40 PM",
  "mode": "paper",
- "updated": "2026-12-08T12:30:52-05:00",
+ "updated": "2026-12-08T12:35:52-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -450,7 +450,8 @@
      "12:10",
      "12:15",
      "12:20",
-     "12:25"
+     "12:25",
+     "12:30"
     ],
     "closes": [
      723.37,
@@ -488,7 +489,8 @@
      722.37,
      722.28,
      722.26,
-     721.95
+     721.95,
+     722.09
     ],
     "box": {
      "hi": 724.51,
@@ -789,11 +791,11 @@
      },
      {
       "t": "12:15",
-      "o": 722.36,
-      "h": 722.36,
+      "o": 722.35,
+      "h": 722.38,
       "l": 721.79,
       "c": 722.28,
-      "v": 61450.496627
+      "v": 134762.496627
      },
      {
       "t": "12:20",
@@ -810,6 +812,14 @@
       "l": 721.77,
       "c": 721.95,
       "v": 73776.04636
+     },
+     {
+      "t": "12:30",
+      "o": 721.94,
+      "h": 722.38,
+      "l": 721.52,
+      "c": 722.09,
+      "v": 88398.704112
      }
     ],
     "opens": [
@@ -846,9 +856,10 @@
      721.83,
      722.04,
      721.96,
-     722.36,
+     722.35,
      722.34,
-     722.28
+     722.28,
+     721.94
     ],
     "highs": [
      724.04,
@@ -884,9 +895,10 @@
      722.8,
      722.39,
      722.46,
-     722.36,
+     722.38,
      722.47,
-     722.28
+     722.28,
+     722.38
     ],
     "lows": [
      722.05,
@@ -924,7 +936,8 @@
      721.86,
      721.79,
      721.94,
-     721.77
+     721.77,
+     721.52
     ],
     "volumes": [
      820014.0,
@@ -960,9 +973,10 @@
      248471.0,
      223315.0,
      183359.0,
-     61450.496627,
+     134762.496627,
      59035.0,
-     73776.04636
+     73776.04636,
+     88398.704112
     ],
     "shadows": [
      {
@@ -1007,9 +1021,10 @@
      722.1052,
      722.1048,
      722.107,
-     722.1072,
-     722.1079,
-     722.1071
+     722.1075,
+     722.1082,
+     722.1074,
+     722.1065
     ]
    },
    "levels": [
@@ -1245,7 +1260,8 @@
      "12:10",
      "12:15",
      "12:20",
-     "12:25"
+     "12:25",
+     "12:30"
     ],
     "closes": [
      647.38,
@@ -1283,7 +1299,8 @@
      646.89,
      646.93,
      647.2,
-     647.01
+     647.01,
+     647.61
     ],
     "box": {
      "hi": 649.92,
@@ -1588,7 +1605,7 @@
       "h": 646.99,
       "l": 646.22,
       "c": 646.93,
-      "v": 84256.811393
+      "v": 127841.811393
      },
      {
       "t": "12:20",
@@ -1605,6 +1622,14 @@
       "l": 646.6,
       "c": 647.01,
       "v": 66777.0
+     },
+     {
+      "t": "12:30",
+      "o": 647.02,
+      "h": 647.89,
+      "l": 646.56,
+      "c": 647.61,
+      "v": 121813.701316
      }
     ],
     "opens": [
@@ -1643,7 +1668,8 @@
      646.63,
      646.91,
      646.92,
-     647.21
+     647.21,
+     647.02
     ],
     "highs": [
      648.24,
@@ -1681,7 +1707,8 @@
      647.2,
      646.99,
      647.37,
-     647.21
+     647.21,
+     647.89
     ],
     "lows": [
      645.5,
@@ -1719,7 +1746,8 @@
      646.43,
      646.22,
      646.55,
-     646.6
+     646.6,
+     646.56
     ],
     "volumes": [
      736222.0,
@@ -1755,9 +1783,10 @@
      221040.0,
      237694.0,
      163122.989812,
-     84256.811393,
+     127841.811393,
      48297.454642,
-     66777.0
+     66777.0,
+     121813.701316
     ],
     "shadows": [
      {
@@ -1802,9 +1831,10 @@
      647.0375,
      647.0323,
      647.0296,
-     647.0274,
-     647.0274,
-     647.0269
+     647.0262,
+     647.0263,
+     647.0258,
+     647.0291
     ]
    },
    "levels": [
