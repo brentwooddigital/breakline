@@ -909,6 +909,95 @@ html[data-skin=ledger] nav.links.slide>.slideind{background:#f5f3ef;box-shadow:n
 html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide>.slideind{background:#fff;box-shadow:none}
 @media (prefers-reduced-motion:reduce){.slideind{transition:opacity .15s}.rd>span,.rd::before,.rl{animation:none}}
 
+/* ================= CONGRESS tab (Dec 8) =================
+   Aaron's own tracker of disclosed congressional stock trades, separate from the trading side.
+   Data: congress.json (+ congress/{id}.json, congress/px/{T}.json), loaded only when the tab opens.
+   Every class is cg-* so nothing here touches the rest of the page. Phone rules are in the PHONE section. */
+#congress{max-width:760px;margin:0 auto}
+.cg-seg{display:flex;margin:4px 0 8px}
+#congress .cg-seg button{flex:1;justify-content:center;text-align:center;min-height:34px;padding:0}
+.cg-sub{margin:4px 2px 14px;font-size:var(--fs-sm);color:var(--faint)}
+.cg-msg{color:var(--dim);font-size:var(--fs-ui);padding:16px 2px}
+.cg-foot{margin:18px 2px 0;font-size:var(--fs-cap);line-height:1.45;color:var(--faint)}
+.cg-h{margin:20px 2px 8px;font:600 var(--fs-cap)/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.cg-h:first-child{margin-top:4px}
+.cg-av{width:38px;height:38px;border-radius:50%;object-fit:cover;object-position:50% 18%;flex:none;border:1px solid var(--line-2);background:var(--panel-2)}
+.cg-av.ini{display:inline-grid;place-items:center;font:600 13px/1 var(--display);color:var(--dim)}
+.cg-av.big{width:64px;height:64px;font-size:20px}
+.cg-av.sm{width:26px;height:26px;margin-left:-8px;border:2px solid var(--ink);box-shadow:0 0 0 1.5px var(--win);font-size:10px}
+.cg-av.sm.s{box-shadow:0 0 0 1.5px var(--loss)}
+.cg-av.sm:first-child{margin-left:0}
+.cg-card{padding:12px 14px;margin-bottom:10px}
+.cg-card>header{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.cg-who{display:flex;gap:10px;align-items:center;min-width:0;flex:1;min-height:44px;color:inherit;text-decoration:none}
+.cg-nm{display:grid;min-width:0;flex:1}
+.cg-nm b{font-weight:600;font-size:var(--fs-body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cg-nm span{font-size:var(--fs-cap);color:var(--dim)}
+.cg-nm .cnt{font:400 var(--fs-cap)/1.3 var(--mono);color:var(--faint);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cg-rep{display:grid;align-content:center;min-height:44px;text-align:right;font:500 var(--fs-cap)/1.35 var(--mono);color:var(--dim);text-decoration:none}
+.cg-rep .lag{color:var(--faint)}
+.cg-tag{font:600 11px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--warn);margin-left:6px}
+.cg-tr{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line);width:100%;min-height:44px;
+ background:none;border-left:0;border-right:0;border-bottom:0;color:inherit;font:inherit;text-align:left}
+button.cg-tr{cursor:pointer}
+button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
+.cg-act{justify-self:start;font:600 11px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:4px 6px;border-radius:6px;border:1px solid}
+.cg-act.b{color:var(--win);border-color:color-mix(in srgb,var(--win) 40%,transparent)}
+.cg-act.s,.cg-act.p{color:var(--loss);border-color:color-mix(in srgb,var(--loss) 40%,transparent)}
+.cg-act.e{color:var(--dim);border-color:var(--line-2)}
+.cg-tkm{display:grid;gap:3px;min-width:0}
+.cg-tk{font:600 var(--fs-ui)/1.1 var(--mono)}
+.cg-tk.nm{font:500 var(--fs-sm)/1.25 var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cg-meta{font:400 var(--fs-cap)/1.3 var(--mono);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cg-rv{display:grid;justify-items:end;gap:3px}
+.cg-rv i{font:normal 400 11px/1 var(--mono);color:var(--faint);letter-spacing:.02em;white-space:nowrap}
+.cg-pc{font:600 var(--fs-body)/1 var(--mono)}
+.cg-pc.up{color:var(--win)}.cg-pc.dn{color:var(--loss)}.cg-pc.mut{color:var(--dim);font-weight:500;font-size:var(--fs-sm)}
+.cg-bulk{padding:8px 0 6px;border-top:1px solid var(--line);font-size:var(--fs-ui);color:var(--dim)}
+.cg-more>summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;border-top:1px solid var(--line);font-size:var(--fs-cap);color:var(--dim);cursor:pointer}
+.cg-more>summary::-webkit-details-marker{display:none}
+.cg-more>summary span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cg-more>summary::after{content:"";flex:none;margin-left:auto;width:7px;height:7px;border-right:1.5px solid var(--faint);border-bottom:1.5px solid var(--faint);transform:translateY(-2px) rotate(45deg)}
+.cg-more[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.cg-paper{display:flex;align-items:center;min-height:44px;border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--dim);text-decoration:none}
+.cg-paper b{font-weight:500;color:var(--teal);margin-left:4px}
+.cg-q{width:100%;margin:0 0 10px;padding:10px 12px;border-radius:12px;border:1px solid var(--line-2);background:var(--panel);color:var(--text);font:400 16px/1.2 var(--display)}
+.cg-pr{display:flex;gap:10px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;min-height:56px}
+.cg-score{display:grid;justify-items:end;gap:3px}
+.cg-score i{font:normal 400 11px/1 var(--mono);color:var(--faint);letter-spacing:.03em}
+.cg-faces{display:flex;flex-wrap:wrap;gap:12px 6px}
+.cg-fc{display:grid;justify-items:center;gap:4px;width:62px;min-height:60px;color:inherit;text-decoration:none}
+.cg-fc em{font:normal 400 var(--fs-cap)/1.1 var(--display);color:var(--dim);max-width:62px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cg-back{display:inline-flex;align-items:center;min-height:44px;font-size:var(--fs-ui);color:var(--teal);text-decoration:none}
+.cg-ph{display:flex;gap:12px;align-items:center}
+.cg-ph h3{margin:0 0 2px;font:600 20px/1.15 var(--display)}
+.cg-ph span{font-size:var(--fs-cap);color:var(--dim)}
+.cg-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:14px 0}
+.cg-stats div{display:grid;gap:4px;padding:9px 10px}
+.cg-stats b{font:600 var(--fs-body)/1 var(--mono)}.cg-stats b.up{color:var(--win)}.cg-stats b.dn{color:var(--loss)}
+.cg-stats span{font-size:11px;line-height:1.2;color:var(--faint)}
+.cg-chart{padding:10px 12px 6px}
+.cg-cl{display:flex;align-items:baseline;gap:8px}
+.cg-cl b{font:600 var(--fs-ui)/1 var(--mono)}.cg-cl span{font-size:11px;color:var(--faint);flex:1}
+.cg-chart svg{display:block;width:100%;height:auto;margin-top:6px}
+.cg-chart .ln{fill:none;stroke:var(--silver-lo);stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.cg-chart .bd{fill:var(--win);stroke:var(--ink);stroke-width:2}
+.cg-chart .sd{fill:var(--loss);stroke:var(--ink);stroke-width:2}
+.cg-chart .now{fill:var(--text)}
+.cg-note{font-size:11px;color:var(--faint);margin:10px 2px 0}
+.cg-sr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:11px 4px;border-bottom:1px solid var(--line)}
+.cg-sl{display:grid;gap:3px;min-width:0}
+.cg-sl .cnt{font:400 var(--fs-cap)/1 var(--mono);color:var(--faint)}
+.cg-split{display:flex;gap:2px;height:4px;width:84px;border-radius:2px;overflow:hidden;margin-top:2px}
+.cg-split i{display:block;min-width:0}.cg-split .bb{background:var(--win)}.cg-split .sb{background:var(--loss)}
+.cg-snote{font-size:var(--fs-cap);line-height:1.3;color:var(--teal)}
+.cg-stack{display:flex;padding-left:8px}
+.cg-trw{display:grid;grid-template-columns:minmax(0,1fr) 36px;align-items:center;border-top:1px solid var(--line)}
+.cg-trw .cg-tr{border-top:0}
+.cg-fl{display:grid;place-items:center;min-height:44px;color:var(--faint);text-decoration:none;font-size:var(--fs-ui)}
+.cg-showmore{all:unset;display:block;width:100%;min-height:44px;text-align:center;font-size:var(--fs-sm);color:var(--teal);cursor:pointer}
+#congress.cg-person .cg-seg,#congress.cg-person .cg-sub{display:none}
+
 /* ================= PHONE (one section, Dec 8) =================
    Phone or computer is decided once, by the first script in the page head: class "phone" on the html element on a phone
    (a touch screen with a phone-sized short side, upright or sideways) and in a computer window 640px or narrower.
@@ -923,7 +1012,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
 :where(.phone) .word{font-size:17px}
 :where(.phone) .skinbtn{margin-left:auto;padding:6px 10px}
 :where(.phone) nav.links{display:none}
-:where(.phone) .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+:where(.phone) .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
 :where(.phone) .tabbar a{display:grid;justify-items:center;gap:3px;padding:6px 0;color:var(--faint);text-decoration:none;font:500 var(--fs-cap)/1 var(--display);border-radius:10px}
 :where(.phone) .tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 :where(.phone) .tabbar a.on{color:var(--text)}
@@ -1070,6 +1159,12 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
 
 /* small links get a 44px-tall tap area without moving the text (12/8) */
 :where(.phone) .credit a,:where(.phone) .stratlink{padding:14px 0}
+/* Congress tab (12/8): five tabs in the bar; tighter rows */
+:where(.phone) .cg-card{padding:12px}
+:where(.phone) .cg-tr{grid-template-columns:52px minmax(0,1fr) auto;gap:8px}
+:where(.phone) .cg-stats div{padding:8px 9px}
+:where(.phone) .cg-ph h3{font-size:19px}
+:where(.phone) .cg-split{width:72px}
 </style>
 </head>
 <body>
@@ -1087,7 +1182,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    <span class="word">Breakline</span>
   </a>
   <nav class="links" aria-label="Sections">
-   <a href="#today" data-go="today">Today</a><a href="#plan" data-go="plan">Plan</a><a href="#record" data-go="record">Record</a><a href="#how" data-go="how">Learn</a>
+   <a href="#today" data-go="today">Today</a><a href="#plan" data-go="plan">Plan</a><a href="#record" data-go="record">Record</a><a href="#congress" data-go="congress">Congress</a><a href="#how" data-go="how">Learn</a>
   </nav>
   <button type="button" class="skinbtn" id="skinBtn" title="Switch look (Haze / Ledger / Ember)">
    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" class="half"/></svg>
@@ -1317,12 +1412,20 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   <div class="ggrid" id="gList"></div>
  </section>
 
+ <section id="congress" data-tab="congress" aria-labelledby="cg-h">
+  <div class="sh"><h2 id="cg-h">Congress</h2><span class="meta" id="cgUpd"></span></div>
+  <div class="seg cg-seg" id="cgSeg" role="group" aria-label="Congress view"><button type="button" data-v="latest" aria-pressed="true">Latest</button><button type="button" data-v="people" aria-pressed="false">People</button><button type="button" data-v="stocks" aria-pressed="false">Stocks</button></div>
+  <p class="cg-sub" id="cgSub">Every new filing, newest first. Buys show how they’re doing since the buy.</p>
+  <div id="cgBody"><p class="cg-msg">Loading the filings…</p></div>
+  <p class="cg-foot">From public STOCK Act filings, which can come up to 45 days after the trade. Filings don’t include the price paid, so each trade is priced at that day’s close. Amounts are the ranges filed. Not advice.</p>
+ </section>
  </main>
 
  <nav class="tabbar" aria-label="Tabs">
  <a href="#today" data-go="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9"/></svg><span>Today</span></a>
  <a href="#plan" data-go="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg><span>Plan</span></a>
  <a href="#record" data-go="record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M10 20V4M15 20v-7M20 20v-11"/></svg><span>Record</span></a>
+ <a href="#congress" data-go="congress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5L12 4l8.5 5.5"/><path d="M4 20h16M6 11v7M10 11v7M14 11v7M18 11v7"/></svg><span>Congress</span></a>
  <a href="#how" data-go="how"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 11v5M12 8h.01"/></svg><span>Learn</span></a>
 </nav>
 <footer data-tab="how">
@@ -2763,7 +2866,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
  }
  (function slideInit(){
   if(!('ResizeObserver' in window)||!('MutationObserver' in window))return;
-  [[$('chartMode'),'aria-pressed'],[$('proTf'),'aria-pressed'],[document.querySelector('nav.links'),'class'],[document.querySelector('nav.tabbar'),'class']].forEach(([box,attr])=>{
+  [[$('chartMode'),'aria-pressed'],[$('cgSeg'),'aria-pressed'],[$('proTf'),'aria-pressed'],[document.querySelector('nav.links'),'class'],[document.querySelector('nav.tabbar'),'class']].forEach(([box,attr])=>{
    if(!box)return;
    box.classList.add('slide');
    new MutationObserver(rs=>{if(rs.some(r=>r.target!==box&&!(r.target.classList&&r.target.classList.contains('slideind'))))slidePlace(box,true)})
@@ -3692,7 +3795,122 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
  paintSkin();
 
  /* tabs: one page, four views, each with its own address */
- const TABS=['today','plan','record','how'];
+ /* ================= CONGRESS tab (Dec 8) =================
+    Aaron's own tracker of disclosed congressional stock trades. Loads congress.json only when the tab opens
+    (never on page load or the 5-minute refresh). Views: Latest / People / Stocks, and one page per person
+    at #congress/{bioguide}. Percents use each trade day's close: filings don't include the price paid. */
+ const CG={d:null,prom:null,p:{},px:{},view:'latest',q:'',more:false,pid:null};
+ const CGMON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ function cgDate(iso){if(!iso)return '';const [y,m,d]=iso.split('-').map(Number), ty=CG.d&&CG.d.today?Number(CG.d.today.slice(0,4)):y;
+  return CGMON[m-1]+' '+d+(y!==ty?' ’'+String(y).slice(2):'')}
+ function cgDates(d){return Array.isArray(d)?(d[0].slice(0,7)===d[1].slice(0,7)?cgDate(d[0])+'–'+Number(d[1].slice(8)):cgDate(d[0])+' – '+cgDate(d[1])):cgDate(d)}
+ function cgPct(v,col){if(v==null)return '<b class="cg-pc mut">—</b>';const s=v>0?'+':v<0?'−':'';return '<b class="cg-pc '+(col||'mut')+'">'+s+Math.abs(v).toFixed(1)+'%</b>'}
+ function cgAv(id,cls){const m=CG.d.members[id]||{};const c='cg-av'+(cls?' '+cls:'');
+  if(m.photo)return '<img class="'+c+'" src="'+esc(m.photo)+'" alt="" loading="lazy" decoding="async">';
+  const ini=(m.n||id).split(/\s+/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]);return '<span class="'+c+' ini" aria-hidden="true">'+esc((ini[0]||'')+(ini.length>1?ini[ini.length-1]:''))+'</span>'}
+ function cgWho(id){const m=CG.d.members[id]||{};return esc([m.p,m.st,m.ch].filter(Boolean).join(' · ')+(m.former?' · former':''))}
+ const CGACT={b:'Bought',s:'Sold',p:'Sold',e:'Swap'};
+ function cgRow(r,tag,attrs){
+  const tk=r.t?'<span class="cg-tk">'+esc(r.t)+(r.x>1?' ×'+r.x:'')+'</span>':'<span class="cg-tk nm">'+esc(r.n||'Other asset')+'</span>';
+  const meta=[r.r,cgDates(r.d),r.a==='p'||r.p?'part':'',r.o||''].filter(Boolean).join(' · ');
+  const a=r.a||(r.st?'b':'s');
+  return '<'+(tag||'div')+' class="cg-tr"'+(attrs||'')+'><span class="cg-act '+a+'">'+CGACT[a]+'</span><span class="cg-tkm">'+tk+'<span class="cg-meta">'+esc(meta)+'</span></span>'+
+   '<span class="cg-rv">'+cgPct(r.pct,r.col)+'<i>'+esc(r.lab||'')+'</i></span></'+(tag||'div')+'>'}
+ function cgCard(c){
+  const m=CG.d.members[c.m]||{n:c.m};
+  const own=c.owner?' · '+(c.owner==='spouse'?'spouse':c.owner==='joint'?'joint':'child'):'';
+  let h='<article class="panel cg-card"><header><a class="cg-who" href="#congress/'+esc(c.m)+'">'+cgAv(c.m)+'<span class="cg-nm"><b>'+esc(m.n)+'</b><span>'+cgWho(c.m)+esc(own)+'</span></span></a>'+
+   '<a class="cg-rep" href="'+esc(c.url)+'" target="_blank" rel="noopener"><span>Reported '+cgDate(c.filed)+'</span>'+(c.lag!=null?'<span class="lag">'+c.lag+(c.lag===1?' day':' days')+' after</span>':'')+'</a></header>';
+  if(c.backup)h+='<span class="cg-tag">backup source</span>';
+  if(c.paper&&!c.rows.length)return h+'<a class="cg-paper" href="'+esc(c.url)+'" target="_blank" rel="noopener">Filed on paper or unreadable.<b>Open the filing ↗</b></a></article>';
+  const rows=c.rows.slice(), sells=rows.filter(r=>r.a!=='b'), bulk=sells.length>=10;
+  if(bulk){const ds={};sells.forEach(r=>{const d=Array.isArray(r.d)?r.d[1]:r.d;ds[d]=(ds[d]||0)+r.x});const top=Object.keys(ds).sort((a,b)=>ds[b]-ds[a])[0];
+   h+='<div class="cg-bulk">Sold '+sells.reduce((n,r)=>n+r.x,0)+' holdings'+(top?', mostly on '+cgDate(top):'')+'</div>'}
+  const pri=r=>r.a==='b'?0:/^held/.test(r.lab||'')?1:2;
+  rows.sort((a,b)=>pri(a)-pri(b));
+  const vis=bulk?rows.filter(r=>pri(r)<2).slice(0,3):rows.slice(0,3), rest=rows.filter(r=>!vis.includes(r));
+  h+=vis.map(r=>cgRow(r)).join('');
+  if(rest.length){const names=rest.map(r=>r.t||'other').filter((t,i,a)=>a.indexOf(t)===i);
+   h+='<details class="cg-more"><summary><span>+ '+rest.length+' more: '+esc(names.slice(0,8).join(', '))+(names.length>8?'…':'')+'</span></summary>'+rest.map(r=>cgRow(r)).join('')+'</details>'}
+  return h+'</article>'}
+ function cgLatest(){const f=CG.d.feed||[], n=CG.more?f.length:25;
+  if(!f.length)return '<p class="cg-msg">No new filings in the last 60 days.</p>';
+  return f.slice(0,n).map(cgCard).join('')+(f.length>n?'<button type="button" class="cg-showmore" data-cg="more">Show '+(f.length-n)+' more filings</button>':'')}
+ function cgPerson(id,h3){const m=CG.d.members[id];if(!m)return '';
+  return '<a class="cg-pr" href="#congress/'+esc(id)+'">'+cgAv(id)+'<span class="cg-nm"><b>'+esc(m.n)+'</b><span>'+cgWho(id)+'</span><span class="cnt">'+
+   m.nb+(m.nb===1?' buy':' buys')+' · '+m.ns+(m.ns===1?' sale':' sales')+(m.last?' · '+cgDate(m.last):'')+'</span></span>'+
+   '<span class="cg-score">'+cgPct(m.avg,m.avg>0?'up':m.avg<0?'dn':'mut')+'<i>avg buy</i></span></a>'}
+ function cgMatch(id){if(!CG.q)return true;const m=CG.d.members[id]||{};return (m.n+' '+m.st+' '+m.p+' '+m.ch).toLowerCase().includes(CG.q)}
+ function cgPeople(){const d=CG.d, r=d.ranked.filter(cgMatch), f=d.few.filter(cgMatch), s=d.sellers.filter(cgMatch);
+  let h=(d.ranked.length+d.few.length>20?'<input class="cg-q" type="search" id="cgQ" placeholder="Search a name or state" aria-label="Search people" value="'+esc(CG.q)+'">':'');
+  if(r.length)h+='<h3 class="cg-h">How their buys are doing · 12 months</h3>'+r.map(id=>cgPerson(id)).join('');
+  if(f.length)h+='<h3 class="cg-h">Fewer than 3 buys</h3>'+f.map(id=>cgPerson(id)).join('');
+  if(s.length)h+='<h3 class="cg-h">Only selling lately</h3><div class="cg-faces">'+s.map(id=>'<a class="cg-fc" href="#congress/'+esc(id)+'">'+cgAv(id)+'<em>'+esc((d.members[id].n||'').split(' ').slice(-1)[0])+'</em></a>').join('')+'</div>';
+  return h||'<p class="cg-msg">No one matches.</p>'}
+ function cgStocks(){const d=CG.d, s=(d.stocks||[]).filter(x=>!CG.q||x.t.toLowerCase().includes(CG.q));
+  let h=((d.stocks||[]).length>20?'<input class="cg-q" type="search" id="cgQ" placeholder="Search a ticker" aria-label="Search stocks" value="'+esc(CG.q)+'">':'')+'<h3 class="cg-h">Most traded · reported in the last 30 days</h3>';
+  h+=s.map(x=>{const lab=[x.b?x.b+(x.b===1?' buy':' buys'):'',x.s?x.s+(x.s===1?' sale':' sales'):''].filter(Boolean).join(' · ');
+   const late=(x.late||[])[0], ln=late&&d.members[late[0]]?'<span class="cg-snote">'+esc(d.members[late[0]].n.split(' ').slice(-1)[0])+'’s '+late[1]+' was reported '+late[2]+' days late</span>':'';
+   return '<div class="cg-sr"><span class="cg-sl"><b class="cg-tk">'+esc(x.t)+'</b><span class="cnt">'+lab+'</span><span class="cg-split"><i class="bb" style="flex:'+x.b+'"></i><i class="sb" style="flex:'+x.s+'"></i></span>'+ln+'</span>'+
+    '<span class="cg-stack" aria-label="'+x.people+(x.people===1?' person':' people')+'">'+x.faces.slice(0,4).map(([id,k])=>cgAv(id,'sm '+k)).join('')+'</span>'+
+    '<span class="cg-score">'+cgPct(x.m30,x.m30>0?'up':x.m30<0?'dn':'mut')+'<i>30 days</i></span></div>'}).join('');
+  return h}
+ const CGSUB={latest:'Every new filing, newest first. Buys show how they’re doing since the buy.',people:'Everyone who traded in the last year, ranked by how their buys have done.',stocks:'What Congress is buying and selling.'};
+ function cgRender(){const sec=$('congress');sec.classList.remove('cg-person');
+  document.querySelectorAll('#cgSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===CG.view)));
+  $('cgSub').textContent=CGSUB[CG.view];
+  $('cgBody').innerHTML=CG.view==='people'?cgPeople():CG.view==='stocks'?cgStocks():cgLatest()}
+ function cgChart(id,t){const box=$('cgChart');if(!box||!t){if(box)box.hidden=true;return}
+  const P=CG.p[id], row=P.buys.find(b=>b.t===t)||P.sales.find(s=>s.t===t);
+  const draw=s=>{if(!s||!s.c||s.c.length<2){box.hidden=true;return}box.hidden=false;
+   const ev=[...P.buys.filter(b=>b.t===t).map(b=>[b.d,'bd']),...P.sales.filter(x=>x.t===t).map(x=>[x.d,'sd'])];
+   const first=ev.map(e=>e[0]).sort()[0], from=new Date(Date.parse(first)-30*864e5).toISOString().slice(0,10);
+   const c=s.c.filter(p=>p[0]>=from);if(c.length<2){box.hidden=true;return}
+   const W=320,H=96,pad=6,lo=Math.min(...c.map(p=>p[1])),hi=Math.max(...c.map(p=>p[1])),X=i=>pad+i*(W-2*pad)/(c.length-1),Y=v=>pad+(hi-v)*(H-2*pad)/((hi-lo)||1);
+   const idx=d=>{let i=c.findIndex(p=>p[0]>=d);return i<0?c.length-1:i};
+   box.innerHTML='<div class="cg-cl"><b>'+esc(t)+'</b><span>since '+cgDate(c[0][0])+' · green dots are buys, red are sales</span>'+(row?cgPct(row.pct,row.col):'')+'</div>'+
+    '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(t)+' price with their trades"><polyline class="ln" points="'+c.map((p,i)=>X(i).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')+'"/>'+
+    ev.map(([d,k])=>{const i=idx(d);return '<circle class="'+k+'" cx="'+X(i).toFixed(1)+'" cy="'+Y(c[i][1]).toFixed(1)+'" r="4"/>'}).join('')+
+    '<circle class="now" cx="'+X(c.length-1).toFixed(1)+'" cy="'+Y(c[c.length-1][1]).toFixed(1)+'" r="3"/></svg>';
+   document.querySelectorAll('#cgBody button.cg-tr').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===t)))};
+  if(CG.px[t])return draw(CG.px[t]);
+  fetch('congress/px/'+encodeURIComponent(t)+'.json').then(r=>r.ok?r.json():null).then(s=>{CG.px[t]=s;if(CG.pid===id)draw(s)}).catch(()=>{box.hidden=true})}
+ function cgPage(id){const sec=$('congress'), m=CG.d.members[id];sec.classList.add('cg-person');CG.pid=id;
+  if(!m){$('cgBody').innerHTML='<a class="cg-back" href="#congress">‹ Back</a><p class="cg-msg">No filings for this person in the last year.</p>';return}
+  const show=P=>{if(CG.pid!==id)return;
+   const own=[...P.buys,...P.sales].length, sp=CG.d.feed.filter(c=>c.m===id&&c.owner==='spouse').length;
+   const late=m.late?' · '+m.late+' late':'';
+   let h='<a class="cg-back" href="#congress">‹ Back</a><div class="cg-ph">'+cgAv(id,'big')+'<div><h3>'+esc(m.n)+'</h3><span>'+cgWho(id)+(sp?' · some trades are a spouse’s':'')+'</span></div></div>'+
+    '<div class="cg-stats"><div class="panel"><b class="'+(m.avg>0?'up':m.avg<0?'dn':'')+'">'+(m.avg==null?'—':(m.avg>0?'+':m.avg<0?'−':'')+Math.abs(m.avg).toFixed(1)+'%')+'</b><span>avg buy · 12 mo</span></div>'+
+    '<div class="panel"><b>'+m.up+' of '+(m.np||m.nb)+'</b><span>buys up</span></div><div class="panel"><b>'+(m.lag==null?'—':m.lag+' days')+'</b><span>avg to report'+esc(late)+'</span></div></div>'+
+    '<div class="panel cg-chart" id="cgChart" hidden></div>';
+   const one=(r,a)=>'<div class="cg-trw">'+cgRow(Object.assign({a},r),r.t?'button':'div',r.t?' type="button" data-t="'+esc(r.t)+'" aria-pressed="false"':'')+
+    (r.url?'<a class="cg-fl" href="'+esc(r.url)+'" target="_blank" rel="noopener" aria-label="Open the filing">↗</a>':'')+'</div>';
+   if(P.buys.length)h+='<h3 class="cg-h">Buys</h3>'+P.buys.map(b=>one(b,'b')).join('');
+   if(P.sales.length)h+='<h3 class="cg-h">Sales</h3>'+P.sales.map(s=>one(s,s.p?'p':'s')).join('');
+   if(!own)h+='<p class="cg-msg">No trades in the last year.</p>';
+   h+='<p class="cg-note">Tap a trade to chart it; ↗ opens the filing. Calls and puts show the stock’s move; the options themselves aren’t priced.</p>';
+   $('cgBody').innerHTML=h;cgChart(id,P.chart)};
+  if(CG.p[id])return show(CG.p[id]);
+  $('cgBody').innerHTML='<a class="cg-back" href="#congress">‹ Back</a><p class="cg-msg">Loading…</p>';
+  fetch('congress/'+encodeURIComponent(id)+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(P=>{CG.p[id]=P;show(P)})
+   .catch(()=>{if(CG.pid===id)$('cgBody').innerHTML='<a class="cg-back" href="#congress">‹ Back</a><p class="cg-msg">Couldn’t load this person’s trades.</p>'})}
+ function cgLoad(){if(CG.prom)return CG.prom;
+  CG.prom=fetch('congress.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{CG.d=d;
+   const u=d.updated||'', ud=u.slice(0,10), t=new Date(u);
+   $('cgUpd').textContent=u?'updated '+(ud===d.today&&!isNaN(t)?t.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}):cgDate(ud)):'';
+   return d}).catch(e=>{CG.prom=null;throw e});
+  return CG.prom}
+ function cgShow(pid){
+  if(!CG.d)$('cgBody').innerHTML='<p class="cg-msg">Loading the filings…</p>';
+  cgLoad().then(()=>{if(pid)cgPage(pid);else{CG.pid=null;cgRender()}})
+   .catch(()=>{$('cgBody').innerHTML='<p class="cg-msg">Couldn’t load the Congress filings right now. Try again in a minute.</p>'})}
+ $('cgSeg').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b||!CG.d)return;CG.view=b.dataset.v;CG.q='';cgRender()});
+ $('cgBody').addEventListener('click',e=>{
+  const mo=e.target.closest('[data-cg="more"]');if(mo){CG.more=true;cgRender();return}
+  const tr=e.target.closest('button.cg-tr[data-t]');if(tr&&CG.pid)cgChart(CG.pid,tr.dataset.t)});
+ $('cgBody').addEventListener('input',e=>{if(e.target.id!=='cgQ')return;CG.q=e.target.value.trim().toLowerCase();const pos=e.target.selectionStart;cgRender();const q=$('cgQ');if(q){q.focus();try{q.setSelectionRange(pos,pos)}catch(_){}}});
+ const TABS=['today','plan','record','congress','how'];
  function defaultTab(){
   const n=etParts(new Date()), m=Number(n.hour)*60+Number(n.minute);
   const wd=new Date().toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short'});
@@ -3703,11 +3921,13 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
   let h=(location.hash||'').slice(1), anchor=null;
   if(h==='road'){anchor='road';h='record'}
   if(h==='gameplan')h='plan';
+  let cgP=null;if(h.startsWith('congress/')){cgP=decodeURIComponent(h.slice(9));h='congress'}
   const tab=TABS.includes(h)?h:defaultTab();
   document.querySelectorAll('[data-tab]').forEach(el=>el.classList.toggle('tabon',el.dataset.tab.split(' ').includes(tab)));
   document.querySelectorAll('[data-go]').forEach(a=>{const on=a.dataset.go===tab;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(fromHash){if(anchor){const el=document.getElementById(anchor);if(el)el.scrollIntoView()}else window.scrollTo(0,0)}
   if(tab==='today'&&LAST)render(LAST);
+  if(tab==='congress')cgShow(cgP);
  }
 
  /* polish preview: display-only hooks */
