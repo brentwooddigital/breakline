@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T13:25:53-05:00",
+  "asof": "2026-12-08T13:30:52-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.87,
+   "price": 21.83,
    "prev": 23.26,
-   "chg_pct": -6.0,
-   "move": "Down 6.0% from yesterday's close of 23.3.",
-   "why": "Down 6.0% from yesterday's close of 23.3.",
+   "chg_pct": -6.1,
+   "move": "Down 6.1% from yesterday's close of 23.3.",
+   "why": "Down 6.1% from yesterday's close of 23.3.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.88,
+   "price": 81.8,
    "prev": 81.23,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 81.23.",
+   "chg_pct": 0.7,
+   "move": "Up 0.7% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.8% from yesterday's close of 81.23. Reuters: Oil prices hold near two-week low as economic worries weigh",
+   "why": "Up 0.7% from yesterday's close of 81.23. Reuters: Oil prices hold near two-week low as economic worries weigh",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices hold near two-week low as economic worries weigh"
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "1:30 PM",
+ "next_check": "1:35 PM",
  "mode": "paper",
- "updated": "2026-12-08T13:25:52-05:00",
+ "updated": "2026-12-08T13:30:51-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -458,7 +458,8 @@
      "13:05",
      "13:10",
      "13:15",
-     "13:20"
+     "13:20",
+     "13:25"
     ],
     "closes": [
      723.37,
@@ -507,7 +508,8 @@
      723.36,
      723.67,
      723.63,
-     723.42
+     723.42,
+     723.39
     ],
     "box": {
      "hi": 724.51,
@@ -897,10 +899,10 @@
      {
       "t": "13:10",
       "o": 723.35,
-      "h": 724.01,
+      "h": 724.02,
       "l": 723.32,
       "c": 723.67,
-      "v": 71421.0
+      "v": 134592.0
      },
      {
       "t": "13:15",
@@ -917,6 +919,14 @@
       "l": 723.25,
       "c": 723.42,
       "v": 64625.80502
+     },
+     {
+      "t": "13:25",
+      "o": 723.46,
+      "h": 723.48,
+      "l": 723.12,
+      "c": 723.39,
+      "v": 86899.0
      }
     ],
     "opens": [
@@ -966,7 +976,8 @@
      723.67,
      723.35,
      723.7,
-     723.62
+     723.62,
+     723.46
     ],
     "highs": [
      724.04,
@@ -1013,9 +1024,10 @@
      723.8,
      723.92,
      723.74,
-     724.01,
+     724.02,
      723.82,
-     723.62
+     723.62,
+     723.48
     ],
     "lows": [
      722.05,
@@ -1064,7 +1076,8 @@
      723.36,
      723.32,
      723.59,
-     723.25
+     723.25,
+     723.12
     ],
     "volumes": [
      820014.0,
@@ -1111,9 +1124,10 @@
      211525.0,
      164972.0,
      136068.0,
-     71421.0,
+     134592.0,
      49818.0,
-     64625.80502
+     64625.80502,
+     86899.0
     ],
     "shadows": [
      {
@@ -1169,9 +1183,10 @@
      722.1693,
      722.1892,
      722.2036,
-     722.2122,
-     722.2181,
-     722.2244
+     722.2196,
+     722.2255,
+     722.2318,
+     722.2394
     ]
    },
    "levels": [
@@ -1423,7 +1438,8 @@
      "13:05",
      "13:10",
      "13:15",
-     "13:20"
+     "13:20",
+     "13:25"
     ],
     "closes": [
      647.38,
@@ -1472,7 +1488,8 @@
      648.9,
      649.39,
      649.1,
-     648.66
+     648.66,
+     648.36
     ],
     "box": {
      "hi": 649.92,
@@ -1862,10 +1879,10 @@
      {
       "t": "13:10",
       "o": 648.85,
-      "h": 649.88,
+      "h": 649.9,
       "l": 648.85,
       "c": 649.39,
-      "v": 80064.0
+      "v": 123750.0
      },
      {
       "t": "13:15",
@@ -1882,6 +1899,14 @@
       "l": 648.42,
       "c": 648.66,
       "v": 128896.0
+     },
+     {
+      "t": "13:25",
+      "o": 648.63,
+      "h": 648.72,
+      "l": 648.13,
+      "c": 648.36,
+      "v": 74182.0
      }
     ],
     "opens": [
@@ -1931,7 +1956,8 @@
      649.32,
      648.85,
      649.39,
-     649.05
+     649.05,
+     648.63
     ],
     "highs": [
      648.24,
@@ -1978,9 +2004,10 @@
      649.79,
      649.79,
      649.42,
-     649.88,
+     649.9,
      649.52,
-     649.05
+     649.05,
+     648.72
     ],
     "lows": [
      645.5,
@@ -2029,7 +2056,8 @@
      648.86,
      648.85,
      649.06,
-     648.42
+     648.42,
+     648.13
     ],
     "volumes": [
      736222.0,
@@ -2076,9 +2104,10 @@
      220435.518468,
      135460.579181,
      154853.0,
-     80064.0,
+     123750.0,
      83554.0,
-     128896.0
+     128896.0,
+     74182.0
     ],
     "shadows": [
      {
@@ -2134,9 +2163,10 @@
      647.167,
      647.1891,
      647.2102,
-     647.2228,
-     647.2349,
-     647.2485
+     647.2297,
+     647.2416,
+     647.2551,
+     647.2612
     ]
    },
    "levels": [
