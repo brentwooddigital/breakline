@@ -101,48 +101,48 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T14:20:53-05:00",
-  "lean": "quiet",
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "asof": "2026-12-08T14:25:53-05:00",
+  "lean": "mixed",
+  "label": "Tape split",
+  "strategy": "Calls and puts both stay open. Oil is up 1.1% and the 10-year is down 1.1 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil and yields disagree. This trade is the opening-range break.",
+  "agree_puts": "Oil and yields disagree. This trade is the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.72,
+   "price": 21.63,
    "prev": 23.26,
-   "chg_pct": -6.6,
-   "move": "Down 6.6% from yesterday's close of 23.3.",
-   "why": "Down 6.6% from yesterday's close of 23.3.",
+   "chg_pct": -7.0,
+   "move": "Down 7.0% from yesterday's close of 23.3.",
+   "why": "Down 7.0% from yesterday's close of 23.3.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.91,
+   "price": 82.15,
    "prev": 81.23,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 81.23.",
+   "chg_pct": 1.1,
+   "move": "Up 1.1% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.8% from yesterday's close of 81.23. Investing.com: US crude output set for record fourth straight year in 2026",
+   "why": "Up 1.1% from yesterday's close of 81.23. Investing.com: US crude output set for record fourth straight year in 2026",
    "headline": {
     "source": "Investing.com",
     "title": "US crude output set for record fourth straight year in 2026"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.992,
-   "chg_bps": -1.2,
-   "move": "10-year is 4.99%, down 1.2 bp."
+   "price": 4.993,
+   "chg_bps": -1.1,
+   "move": "10-year is 4.99%, down 1.1 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "2:25 PM",
+ "next_check": "2:30 PM",
  "mode": "paper",
- "updated": "2026-12-08T14:20:52-05:00",
+ "updated": "2026-12-08T14:25:52-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -469,7 +469,8 @@
      "14:00",
      "14:05",
      "14:10",
-     "14:15"
+     "14:15",
+     "14:20"
     ],
     "closes": [
      723.37,
@@ -529,7 +530,8 @@
      724.12,
      724.35,
      724.42,
-     724.75
+     724.75,
+     724.62
     ],
     "box": {
      "hi": 724.51,
@@ -1010,7 +1012,7 @@
       "h": 724.56,
       "l": 723.96,
       "c": 724.35,
-      "v": 109464.0
+      "v": 192433.0
      },
      {
       "t": "14:10",
@@ -1027,6 +1029,14 @@
       "l": 724.39,
       "c": 724.75,
       "v": 112203.0
+     },
+     {
+      "t": "14:20",
+      "o": 724.75,
+      "h": 725.0,
+      "l": 724.59,
+      "c": 724.62,
+      "v": 147888.0
      }
     ],
     "opens": [
@@ -1087,7 +1097,8 @@
      723.64,
      724.13,
      724.33,
-     724.42
+     724.42,
+     724.75
     ],
     "highs": [
      724.04,
@@ -1147,7 +1158,8 @@
      724.16,
      724.56,
      724.47,
-     724.92
+     724.92,
+     725.0
     ],
     "lows": [
      722.05,
@@ -1207,7 +1219,8 @@
      723.63,
      723.96,
      724.24,
-     724.39
+     724.39,
+     724.59
     ],
     "volumes": [
      820014.0,
@@ -1265,9 +1278,10 @@
      123706.0,
      112466.0,
      257134.10061,
-     109464.0,
+     192433.0,
      42503.64661,
-     112203.0
+     112203.0,
+     147888.0
     ],
     "shadows": [
      {
@@ -1334,9 +1348,10 @@
      722.3248,
      722.3355,
      722.3659,
-     722.381,
-     722.3871,
-     722.4055
+     722.3924,
+     722.3984,
+     722.4165,
+     722.4405
     ]
    },
    "levels": [
@@ -1599,7 +1614,8 @@
      "14:00",
      "14:05",
      "14:10",
-     "14:15"
+     "14:15",
+     "14:20"
     ],
     "closes": [
      647.38,
@@ -1659,7 +1675,8 @@
      649.15,
      649.48,
      649.58,
-     649.88
+     649.88,
+     649.73
     ],
     "box": {
      "hi": 649.92,
@@ -2140,7 +2157,7 @@
       "h": 649.78,
       "l": 648.81,
       "c": 649.48,
-      "v": 106204.0
+      "v": 165187.0
      },
      {
       "t": "14:10",
@@ -2157,6 +2174,14 @@
       "l": 649.52,
       "c": 649.88,
       "v": 116630.0
+     },
+     {
+      "t": "14:20",
+      "o": 649.88,
+      "h": 650.4,
+      "l": 649.63,
+      "c": 649.73,
+      "v": 95861.905569
      }
     ],
     "opens": [
@@ -2217,7 +2242,8 @@
      648.57,
      649.15,
      649.48,
-     649.54
+     649.54,
+     649.88
     ],
     "highs": [
      648.24,
@@ -2277,7 +2303,8 @@
      649.19,
      649.78,
      649.58,
-     650.16
+     650.16,
+     650.4
     ],
     "lows": [
      645.5,
@@ -2337,7 +2364,8 @@
      648.45,
      648.81,
      649.28,
-     649.52
+     649.52,
+     649.63
     ],
     "volumes": [
      736222.0,
@@ -2395,9 +2423,10 @@
      106362.0,
      88709.0,
      127004.436392,
-     106204.0,
+     165187.0,
      73836.0,
-     116630.0
+     116630.0,
+     95861.905569
     ],
     "shadows": [
      {
@@ -2464,9 +2493,10 @@
      647.345,
      647.3527,
      647.3659,
-     647.3797,
-     647.3897,
-     647.4083
+     647.3873,
+     647.3973,
+     647.4157,
+     647.431
     ]
    },
    "levels": [
