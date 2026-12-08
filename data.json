@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T12:05:52-05:00",
+  "asof": "2026-12-08T12:11:04-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.71,
+   "price": 22.47,
    "prev": 23.26,
-   "chg_pct": -2.4,
-   "move": "Down 2.4% from yesterday's close of 23.3.",
-   "why": "Down 2.4% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": -3.4,
+   "move": "Down 3.4% from yesterday's close of 23.3.",
+   "why": "Down 3.4% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.64,
+   "price": 81.54,
    "prev": 81.23,
-   "chg_pct": 0.5,
-   "move": "Up 0.5% from yesterday's close of 81.23.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.5% from yesterday's close of 81.23. MT Newswires: Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says",
+   "why": "Up 0.4% from yesterday's close of 81.23. MT Newswires: Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says",
    "headline": {
     "source": "MT Newswires",
     "title": "Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says"
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "12:10 PM",
+ "next_check": "12:15 PM",
  "mode": "paper",
- "updated": "2026-12-08T12:05:52-05:00",
+ "updated": "2026-12-08T12:10:54-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -445,7 +445,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      723.37,
@@ -478,7 +479,8 @@
      721.0,
      722.03,
      721.82,
-     722.05
+     722.05,
+     721.96
     ],
     "box": {
      "hi": 724.51,
@@ -743,7 +745,7 @@
       "h": 722.11,
       "l": 720.97,
       "c": 722.03,
-      "v": 107878.0
+      "v": 193355.0
      },
      {
       "t": "11:55",
@@ -760,6 +762,14 @@
       "l": 721.76,
       "c": 722.05,
       "v": 147385.0
+     },
+     {
+      "t": "12:05",
+      "o": 722.04,
+      "h": 722.39,
+      "l": 721.91,
+      "c": 721.96,
+      "v": 103756.0
      }
     ],
     "opens": [
@@ -793,7 +803,8 @@
      720.85,
      720.98,
      722.04,
-     721.8
+     721.8,
+     722.04
     ],
     "highs": [
      724.04,
@@ -826,7 +837,8 @@
      721.09,
      722.11,
      722.14,
-     722.8
+     722.8,
+     722.39
     ],
     "lows": [
      722.05,
@@ -859,7 +871,8 @@
      720.19,
      720.97,
      721.6,
-     721.76
+     721.76,
+     721.91
     ],
     "volumes": [
      820014.0,
@@ -890,9 +903,10 @@
      171351.0,
      189428.0,
      221459.261086,
-     107878.0,
+     193355.0,
      120311.0,
-     147385.0
+     147385.0,
+     103756.0
     ],
     "shadows": [
      {
@@ -932,9 +946,10 @@
      722.1804,
      722.1486,
      722.1161,
-     722.1114,
-     722.1082,
-     722.1096
+     722.1078,
+     722.1047,
+     722.1061,
+     722.1059
     ]
    },
    "levels": [
@@ -974,7 +989,7 @@
      true
     ],
     [
-     "Most open",
+     "Most puts",
      720.0,
      false
     ],
@@ -987,11 +1002,6 @@
      "S1 pivot",
      718.0999999999998,
      true
-    ],
-    [
-     "Most puts",
-     715.0,
-     false
     ]
    ],
    "plan": [],
@@ -1070,24 +1080,24 @@
    },
    "walls": {
     "expiration": "2026-12-08",
-    "price": 719.77,
-    "at": "2026-12-08T11:35:53-05:00",
+    "price": 721.96,
+    "at": "2026-12-08T12:11:02-05:00",
     "call_wall": {
      "strike": 733.0,
      "oi": 11450
     },
     "put_wall": {
-     "strike": 715.0,
-     "oi": 9443
+     "strike": 720.0,
+     "oi": 10154
     },
     "magnet": {
      "strike": 720.0,
      "oi": 14085,
-     "share": 8
+     "share": 7
     },
     "busiest": {
      "strike": 720.0,
-     "vol": 406198
+     "vol": 533656
     }
    },
    "odds": {
@@ -1170,7 +1180,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      647.38,
@@ -1203,7 +1214,8 @@
      645.74,
      647.12,
      646.46,
-     646.72
+     646.72,
+     646.64
     ],
     "box": {
      "hi": 649.92,
@@ -1468,7 +1480,7 @@
       "h": 647.29,
       "l": 645.65,
       "c": 647.12,
-      "v": 145188.0
+      "v": 225337.0
      },
      {
       "t": "11:55",
@@ -1485,6 +1497,14 @@
       "l": 646.4,
       "c": 646.72,
       "v": 159715.0
+     },
+     {
+      "t": "12:05",
+      "o": 646.68,
+      "h": 647.13,
+      "l": 646.55,
+      "c": 646.64,
+      "v": 139480.0
      }
     ],
     "opens": [
@@ -1518,7 +1538,8 @@
      645.88,
      645.69,
      647.13,
-     646.42
+     646.42,
+     646.68
     ],
     "highs": [
      648.24,
@@ -1551,7 +1572,8 @@
      645.91,
      647.29,
      647.23,
-     647.69
+     647.69,
+     647.13
     ],
     "lows": [
      645.5,
@@ -1584,7 +1606,8 @@
      644.74,
      645.65,
      646.17,
-     646.4
+     646.4,
+     646.55
     ],
     "volumes": [
      736222.0,
@@ -1615,9 +1638,10 @@
      245682.0,
      239751.0,
      170350.811942,
-     145188.0,
+     225337.0,
      166394.0,
-     159715.0
+     159715.0,
+     139480.0
     ],
     "shadows": [
      {
@@ -1657,9 +1681,10 @@
      647.1152,
      647.0824,
      647.0568,
-     647.0518,
-     647.0453,
-     647.0438
+     647.0492,
+     647.0428,
+     647.0413,
+     647.038
     ]
    },
    "levels": [
@@ -1699,7 +1724,7 @@
      true
     ],
     [
-     "Busiest strike",
+     "Most puts",
      645.0,
      false
     ],
@@ -1711,11 +1736,6 @@
     [
      "Prior-day low",
      641.28,
-     false
-    ],
-    [
-     "Most puts",
-     641.0,
      false
     ],
     [
@@ -1800,15 +1820,15 @@
    },
    "walls": {
     "expiration": "2026-12-08",
-    "price": 644.38,
-    "at": "2026-12-08T11:35:54-05:00",
+    "price": 646.64,
+    "at": "2026-12-08T12:11:04-05:00",
     "call_wall": {
      "strike": 651.0,
      "oi": 6722
     },
     "put_wall": {
-     "strike": 641.0,
-     "oi": 3783
+     "strike": 645.0,
+     "oi": 6503
     },
     "magnet": {
      "strike": 660.0,
@@ -1817,7 +1837,7 @@
     },
     "busiest": {
      "strike": 645.0,
-     "vol": 263816
+     "vol": 348974
     }
    }
   }
