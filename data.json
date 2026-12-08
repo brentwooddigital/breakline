@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T10:20:52-05:00",
+  "asof": "2026-12-08T10:25:55-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.79,
+   "price": 22.62,
    "prev": 23.26,
-   "chg_pct": -2.0,
-   "move": "Down 2.0% from yesterday's close of 23.3.",
-   "why": "Down 2.0% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": -2.8,
+   "move": "Down 2.8% from yesterday's close of 23.3.",
+   "why": "Down 2.8% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.86,
+   "price": 81.96,
    "prev": 81.23,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 81.23.",
+   "chg_pct": 0.9,
+   "move": "Up 0.9% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.8% from yesterday's close of 81.23. Associated Press: BC-Crude Oil Futures",
+   "why": "Up 0.9% from yesterday's close of 81.23. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.983,
-   "chg_bps": -2.1,
-   "move": "10-year is 4.98%, down 2.1 bp."
+   "price": 4.987,
+   "chg_bps": -1.7,
+   "move": "10-year is 4.99%, down 1.7 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "10:25 AM",
+ "next_check": "10:30 AM",
  "mode": "paper",
- "updated": "2026-12-08T10:20:52-05:00",
+ "updated": "2026-12-08T10:25:52-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -424,7 +424,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      723.37,
@@ -434,9 +435,10 @@
      725.4,
      722.86,
      722.74,
-     723.1,
+     722.95,
      722.06,
-     723.24
+     723.24,
+     722.96
     ],
     "box": {
      "hi": 724.51,
@@ -522,8 +524,8 @@
       "o": 722.68,
       "h": 723.17,
       "l": 722.32,
-      "c": 723.1,
-      "v": 149502.52183
+      "c": 722.95,
+      "v": 305573.52183
      },
      {
       "t": "10:10",
@@ -540,6 +542,14 @@
       "l": 721.64,
       "c": 723.24,
       "v": 251400.098954
+     },
+     {
+      "t": "10:20",
+      "o": 723.24,
+      "h": 723.47,
+      "l": 722.45,
+      "c": 722.96,
+      "v": 158491.0
      }
     ],
     "opens": [
@@ -552,7 +562,8 @@
      722.91,
      722.68,
      722.92,
-     722.05
+     722.05,
+     723.24
     ],
     "highs": [
      724.04,
@@ -564,7 +575,8 @@
      723.55,
      723.17,
      722.95,
-     723.48
+     723.48,
+     723.47
     ],
     "lows": [
      722.05,
@@ -576,7 +588,8 @@
      722.0,
      722.32,
      722.05,
-     721.64
+     721.64,
+     722.45
     ],
     "volumes": [
      820014.0,
@@ -586,9 +599,10 @@
      400581.0,
      380157.112619,
      568572.29135,
-     149502.52183,
+     305573.52183,
      142127.11406,
-     251400.098954
+     251400.098954,
+     158491.0
     ],
     "shadows": [
      {
@@ -607,9 +621,10 @@
      724.1164,
      724.0692,
      723.8466,
-     723.8044,
-     723.7475,
-     723.6852
+     723.7598,
+     723.707,
+     723.6496,
+     723.6235
     ]
    },
    "levels": [
@@ -640,7 +655,7 @@
     ],
     [
      "Busiest strike",
-     724.0,
+     723.0,
      false
     ],
     [
@@ -730,8 +745,8 @@
    },
    "walls": {
     "expiration": "2026-12-08",
-    "price": 725.04,
-    "at": "2026-12-08T09:51:02-05:00",
+    "price": 722.96,
+    "at": "2026-12-08T10:25:53-05:00",
     "call_wall": {
      "strike": 733.0,
      "oi": 11450
@@ -746,8 +761,8 @@
      "share": 8
     },
     "busiest": {
-     "strike": 724.0,
-     "vol": 103146
+     "strike": 723.0,
+     "vol": 235471
     }
    },
    "odds": {
@@ -809,7 +824,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      647.38,
@@ -821,7 +837,8 @@
      647.27,
      647.94,
      646.5,
-     648.02
+     648.02,
+     647.19
     ],
     "box": {
      "hi": 649.92,
@@ -908,7 +925,7 @@
       "h": 648.13,
       "l": 646.88,
       "c": 647.94,
-      "v": 232275.0
+      "v": 417529.0
      },
      {
       "t": "10:10",
@@ -925,6 +942,14 @@
       "l": 645.92,
       "c": 648.02,
       "v": 267106.0
+     },
+     {
+      "t": "10:20",
+      "o": 648.09,
+      "h": 648.29,
+      "l": 646.5,
+      "c": 647.19,
+      "v": 216358.0
      }
     ],
     "opens": [
@@ -937,7 +962,8 @@
      647.44,
      647.34,
      647.89,
-     646.49
+     646.49,
+     648.09
     ],
     "highs": [
      648.24,
@@ -949,7 +975,8 @@
      648.46,
      648.13,
      647.93,
-     648.5
+     648.5,
+     648.29
     ],
     "lows": [
      645.5,
@@ -961,7 +988,8 @@
      646.4,
      646.88,
      646.49,
-     645.92
+     645.92,
+     646.5
     ],
     "volumes": [
      736222.0,
@@ -971,9 +999,10 @@
      473008.383373,
      540974.805595,
      718552.713374,
-     232275.0,
+     417529.0,
      224691.26108,
-     267106.0
+     267106.0,
+     216358.0
     ],
     "shadows": [
      {
@@ -992,9 +1021,10 @@
      649.1762,
      649.1201,
      648.8139,
-     648.7513,
-     648.6635,
-     648.5978
+     648.7061,
+     648.6238,
+     648.5627,
+     648.5114
     ]
    },
    "levels": [
@@ -1120,8 +1150,8 @@
    },
    "walls": {
     "expiration": "2026-12-08",
-    "price": 650.92,
-    "at": "2026-12-08T09:51:03-05:00",
+    "price": 647.19,
+    "at": "2026-12-08T10:25:55-05:00",
     "call_wall": {
      "strike": 651.0,
      "oi": 6722
@@ -1137,7 +1167,7 @@
     },
     "busiest": {
      "strike": 650.0,
-     "vol": 79123
+     "vol": 164956
     }
    }
   }
