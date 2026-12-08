@@ -804,15 +804,14 @@ html[data-skin=ledger]{--wall:#d39a6a}
 @media (max-width:640px){
  .chips{flex-wrap:wrap;overflow:visible;mask-image:none;-webkit-mask-image:none;padding-right:0}
  .daybar{display:flex;flex-direction:column;align-items:stretch;gap:8px}
- .switchers{display:flex;flex-wrap:nowrap;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none;
-  -webkit-overflow-scrolling:touch;
-  mask-image:linear-gradient(to right,#000 0%,#000 calc(100% - 28px),transparent);
-  -webkit-mask-image:linear-gradient(to right,#000 0%,#000 calc(100% - 28px),transparent);
-  padding-right:16px}
+ /* Phone (Aaron 12/7: the day buttons crowded the tickers): the tickers get the whole first line,
+    the days get their own line under them and scroll on their own */
+ .switchers{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
  .switchers::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}
- .daypick{flex:none;overflow:visible;max-width:none}
- .tickers{display:flex;flex:none;overflow:visible;gap:6px;margin-inline:0;padding-inline:0;grid-template-columns:none}
- .tk{min-width:56px;flex:none}
+ .daypick{flex:1 1 100%;min-width:0;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .tickers{display:flex;flex:1 1 100%;min-width:0;overflow-x:auto;scrollbar-width:none;gap:6px;margin-inline:0;padding-inline:0;grid-template-columns:none}
+ .tickers::-webkit-scrollbar{display:none}
+ .tk{min-width:56px;flex:1 0 auto}
  .act{display:flex;flex-wrap:nowrap;align-items:baseline;gap:8px 10px;padding:8px 12px;margin:0 0 8px}
  .act .st-top{flex:none;margin:0}
  .act .aw{font-size:18px;margin:0;line-height:1.15}
@@ -2511,6 +2510,10 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
    return '<button type="button" class="day'+(on?' on':'')+'" data-d="'+esc(d.date)+'" aria-pressed="'+(on?'true':'false')+'"><span>'+esc(shortDate(d.date))+'</span>'+(d.date===live&&!mktClosed(D)?'<span class="live">Live</span>':'')+acct+'</button>';
   }).join('')+(liveWk?nav('This week ›',live):''));
   $('days').querySelectorAll('.day').forEach(b=>b.onclick=()=>{DAY=b.dataset.d===fileDay(D)?null:b.dataset.d;render(LAST);if(DAY)fetchDay(DAY).then(()=>render(LAST))});
+  /* When the day changes and the row is too long (late in the week on a phone), slide the chosen day into view once */
+  const dp=$('days');
+  if(dp.__act!==active&&dp.clientWidth){dp.__act=active;const on=dp.querySelector('.day.on');
+   if(on){const a=dp.getBoundingClientRect(),b=on.getBoundingClientRect();if(b.right>a.right-24)dp.scrollLeft+=b.right-a.right+24;else if(b.left<a.left)dp.scrollLeft-=a.left-b.left}}
  }
 
  function chartMode(phone){const v=store.get('bl.chart');return v==='simple'||v==='full'?v:(phone?'simple':'full')}
