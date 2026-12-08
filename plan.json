@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-08T09:00:46-05:00",
+ "built": "2026-12-08T09:15:46-05:00",
  "for": "2026-12-08",
  "for_label": "Tuesday, Dec 8",
  "title": "Today's plan",
@@ -34,15 +34,15 @@
   ]
  ],
  "tape": {
-  "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.2% and the 10-year is flat, so they disagree. The opening-range close picks the side.",
+  "label": "Oil quiet",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 22.58,
+   "price": 22.68,
    "prev": 23.26,
-   "chg_pct": -2.9,
-   "move": "Down 2.9% from yesterday's close of 23.3.",
-   "why": "Down 2.9% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
+   "chg_pct": -2.5,
+   "move": "Down 2.5% from yesterday's close of 23.3.",
+   "why": "Down 2.5% from yesterday's close of 23.3. Barrons.com: Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street \u2018Fear Gauge\u2019 Rises as Fed and Nvidia Keep Markets On Edge"
@@ -51,27 +51,39 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.24,
+   "price": 81.91,
    "prev": 81.23,
-   "chg_pct": 1.2,
-   "move": "Up 1.2% from yesterday's close of 81.23.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 1.2% from yesterday's close of 81.23. Reuters: Oil prices rise as Hormuz shipping risk outweighs surplus concern",
+   "why": "Up 0.8% from yesterday's close of 81.23. Reuters: Oil prices rise as Hormuz shipping risk outweighs surplus concern",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices rise as Hormuz shipping risk outweighs surplus concern"
    },
-   "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
+   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.0,
-   "chg_bps": -0.4,
-   "move": "10-year is 5.00%, flat."
+   "price": 4.996,
+   "chg_bps": -0.8,
+   "move": "10-year is 5.00%, down 0.8 bp."
   },
-  "asof": "2026-12-08T09:00:46-05:00"
+  "asof": "2026-12-08T09:15:47-05:00"
  },
  "market_news": [
+  {
+   "title": "Deutsche Bank\u2019s Top Consumer Staples Picks for 2027",
+   "source": "Investing.com",
+   "time": "Tue 9:03 AM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-top-consumer-staples-140330450.html"
+  },
+  {
+   "title": "Stock Market Today: Tech Futures Bounce Ahead Of Fed Meet; Tesla Extends Losses (Live Coverage)",
+   "source": "Investor's Business Daily",
+   "time": "Tue 8:54 AM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/?src=A00220&yptr=yahoo"
+  },
   {
    "title": "Update: US Equity Futures Rise Pre-Bell as AI Stocks Bounce Back",
    "source": "MT Newswires",
@@ -82,19 +94,7 @@
    "title": "Nasdaq Futures Rise as AI Trade Steadies",
    "source": "The Wall Street Journal",
    "time": "Tue 8:39 AM",
-   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546"
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms",
-   "source": "Yahoo Finance",
-   "time": "Tue 4:14 AM",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-  },
-  {
-   "title": "US Equity Futures Rise Pre-Bell as AI Stocks Bounce Back",
-   "source": "MT Newswires",
-   "time": "Tue 8:16 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-131623021.html"
+   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?siteid=yhoof2&yptr=yahoo"
   }
  ],
  "tickers": {
@@ -105,7 +105,7 @@
     "Most puts": 720.0,
     "Busiest strike": 725.0
    },
-   "last": 722.54,
+   "last": 722.88,
    "pc": 721.05,
    "ph": 725.64,
    "pl": 718.92,
@@ -119,9 +119,9 @@
     "R2": 728.59,
     "R3": 731.54
    },
-   "gap_pct": 0.21,
+   "gap_pct": 0.25,
    "pmh": 725.32,
-   "pml": 722.5,
+   "pml": 722.3,
    "typ_box_pct": 0.341,
    "typ_box_usd": 2.46,
    "trend5": -0.7,
@@ -147,7 +147,7 @@
     "Most open": 660.0,
     "Busiest strike": 640.0
    },
-   "last": 646.54,
+   "last": 646.59,
    "pc": 644.06,
    "ph": 648.66,
    "pl": 641.28,
