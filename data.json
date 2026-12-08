@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-08T13:00:53-05:00",
+  "asof": "2026-12-08T13:05:53-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.06,
+   "price": 21.99,
    "prev": 23.26,
-   "chg_pct": -5.2,
-   "move": "Down 5.2% from yesterday's close of 23.3.",
-   "why": "Down 5.2% from yesterday's close of 23.3.",
+   "chg_pct": -5.5,
+   "move": "Down 5.5% from yesterday's close of 23.3.",
+   "why": "Down 5.5% from yesterday's close of 23.3.",
    "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.77,
+   "price": 81.89,
    "prev": 81.23,
-   "chg_pct": 0.7,
-   "move": "Up 0.7% from yesterday's close of 81.23.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 81.23.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.7% from yesterday's close of 81.23. MT Newswires: Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says",
+   "why": "Up 0.8% from yesterday's close of 81.23. MT Newswires: Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says",
    "headline": {
     "source": "MT Newswires",
     "title": "Packaging Stocks Could Benefit From Lower Oil, Interest Rates and Dollar, BofA Says"
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.987,
-   "chg_bps": -1.7,
-   "move": "10-year is 4.99%, down 1.7 bp."
+   "price": 4.985,
+   "chg_bps": -1.9,
+   "move": "10-year is 4.98%, down 1.9 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "1:05 PM",
+ "next_check": "1:10 PM",
  "mode": "paper",
- "updated": "2026-12-08T13:00:52-05:00",
+ "updated": "2026-12-08T13:05:52-05:00",
  "date": "Tue \u00b7 Dec 8",
  "day": {
   "pills": [
@@ -453,7 +453,8 @@
      "12:40",
      "12:45",
      "12:50",
-     "12:55"
+     "12:55",
+     "13:00"
     ],
     "closes": [
      723.37,
@@ -497,7 +498,8 @@
      722.68,
      723.0,
      723.41,
-     723.6
+     723.6,
+     723.69
     ],
     "box": {
      "hi": 724.51,
@@ -850,7 +852,7 @@
       "h": 723.23,
       "l": 722.68,
       "c": 723.0,
-      "v": 102971.0
+      "v": 181127.0
      },
      {
       "t": "12:50",
@@ -867,6 +869,14 @@
       "l": 723.25,
       "c": 723.6,
       "v": 115621.0
+     },
+     {
+      "t": "13:00",
+      "o": 723.55,
+      "h": 723.92,
+      "l": 723.28,
+      "c": 723.69,
+      "v": 93955.0
      }
     ],
     "opens": [
@@ -911,7 +921,8 @@
      722.37,
      722.69,
      723.0,
-     723.42
+     723.42,
+     723.55
     ],
     "highs": [
      724.04,
@@ -955,7 +966,8 @@
      722.8,
      723.23,
      723.45,
-     723.8
+     723.8,
+     723.92
     ],
     "lows": [
      722.05,
@@ -999,7 +1011,8 @@
      722.35,
      722.68,
      723.0,
-     723.25
+     723.25,
+     723.28
     ],
     "volumes": [
      820014.0,
@@ -1041,9 +1054,10 @@
      159801.704112,
      172759.0,
      132310.0,
-     102971.0,
+     181127.0,
      84147.0,
-     115621.0
+     115621.0,
+     93955.0
     ],
     "shadows": [
      {
@@ -1094,9 +1108,10 @@
      722.1058,
      722.1083,
      722.1142,
-     722.1219,
-     722.1304,
-     722.1445
+     722.1276,
+     722.136,
+     722.15,
+     722.1617
     ]
    },
    "levels": [
@@ -1343,7 +1358,8 @@
      "12:40",
      "12:45",
      "12:50",
-     "12:55"
+     "12:55",
+     "13:00"
     ],
     "closes": [
      647.38,
@@ -1387,7 +1403,8 @@
      648.46,
      648.85,
      649.41,
-     649.45
+     649.45,
+     649.39
     ],
     "box": {
      "hi": 649.92,
@@ -1736,11 +1753,11 @@
      },
      {
       "t": "12:45",
-      "o": 648.45,
+      "o": 648.48,
       "h": 649.19,
       "l": 648.45,
       "c": 648.85,
-      "v": 125027.0
+      "v": 206068.0
      },
      {
       "t": "12:50",
@@ -1757,6 +1774,14 @@
       "l": 649.02,
       "c": 649.45,
       "v": 148766.518468
+     },
+     {
+      "t": "13:00",
+      "o": 649.4,
+      "h": 649.78,
+      "l": 648.96,
+      "c": 649.39,
+      "v": 95346.579181
      }
     ],
     "opens": [
@@ -1799,8 +1824,9 @@
      647.02,
      647.63,
      648.07,
-     648.45,
+     648.48,
      648.85,
+     649.4,
      649.4
     ],
     "highs": [
@@ -1845,7 +1871,8 @@
      648.72,
      649.19,
      649.51,
-     649.79
+     649.79,
+     649.78
     ],
     "lows": [
      645.5,
@@ -1889,7 +1916,8 @@
      647.96,
      648.45,
      648.8,
-     649.02
+     649.02,
+     648.96
     ],
     "volumes": [
      736222.0,
@@ -1931,9 +1959,10 @@
      174652.701316,
      209819.0,
      275445.0,
-     125027.0,
+     206068.0,
      109508.598581,
-     148766.518468
+     148766.518468,
+     95346.579181
     ],
     "shadows": [
      {
@@ -1984,9 +2013,10 @@
      647.0303,
      647.0453,
      647.074,
-     647.0909,
-     647.109,
-     647.135
+     647.1018,
+     647.1196,
+     647.1454,
+     647.1613
     ]
    },
    "levels": [
