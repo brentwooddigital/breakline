@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T12:05:50-05:00",
+  "asof": "2026-12-09T12:10:51-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.38,
+   "price": 21.52,
    "prev": 21.83,
-   "chg_pct": -2.1,
-   "move": "Down 2.1% from yesterday's close of 21.8.",
-   "why": "Down 2.1% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": -1.4,
+   "move": "Down 1.4% from yesterday's close of 21.8.",
+   "why": "Down 1.4% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.15,
+   "price": 82.08,
    "prev": 82.47,
-   "chg_pct": -0.4,
-   "move": "Down 0.4% from yesterday's close of 82.47.",
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.4% from yesterday's close of 82.47. Oilprice.com: U.S. Oil Inventories Climb Again",
+   "why": "Down 0.5% from yesterday's close of 82.47. Oilprice.com: U.S. Oil Inventories Climb Again",
    "headline": {
     "source": "Oilprice.com",
     "title": "U.S. Oil Inventories Climb Again"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.965,
-   "chg_bps": -3.9,
-   "move": "10-year is 4.97%, down 3.9 bp."
+   "price": 4.963,
+   "chg_bps": -4.1,
+   "move": "10-year is 4.96%, down 4.1 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "12:10 PM",
+ "next_check": "12:15 PM",
  "mode": "paper",
- "updated": "2026-12-09T12:05:49-05:00",
+ "updated": "2026-12-09T12:10:50-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -446,7 +446,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      724.33,
@@ -477,9 +478,10 @@
      724.67,
      724.35,
      723.97,
-     723.7,
+     723.69,
      722.65,
-     722.91
+     722.91,
+     722.66
     ],
     "box": null,
     "lines": [],
@@ -712,11 +714,11 @@
      },
      {
       "t": "11:50",
-      "o": 723.99,
+      "o": 723.98,
       "h": 724.04,
       "l": 723.49,
-      "c": 723.7,
-      "v": 121959.0
+      "c": 723.69,
+      "v": 234250.0
      },
      {
       "t": "11:55",
@@ -733,6 +735,14 @@
       "l": 722.53,
       "c": 722.91,
       "v": 155807.245497
+     },
+     {
+      "t": "12:05",
+      "o": 722.9,
+      "h": 723.14,
+      "l": 722.58,
+      "c": 722.66,
+      "v": 120873.0
      }
     ],
     "opens": [
@@ -764,9 +774,10 @@
      724.74,
      724.64,
      724.34,
-     723.99,
+     723.98,
      723.71,
-     722.63
+     722.63,
+     722.9
     ],
     "highs": [
      724.43,
@@ -799,7 +810,8 @@
      724.59,
      724.04,
      723.74,
-     723.03
+     723.03,
+     723.14
     ],
     "lows": [
      721.95,
@@ -832,7 +844,8 @@
      723.85,
      723.49,
      722.53,
-     722.53
+     722.53,
+     722.58
     ],
     "volumes": [
      848134.41085,
@@ -863,9 +876,10 @@
      181166.0,
      141692.222534,
      167240.0,
-     121959.0,
+     234250.0,
      132033.0,
-     155807.245497
+     155807.245497,
+     120873.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -898,17 +912,13 @@
      725.3822,
      725.3659,
      725.3424,
-     725.3205,
-     725.286,
-     725.2442
+     725.3007,
+     725.267,
+     725.2259,
+     725.1946
     ]
    },
    "levels": [
-    [
-     "Most calls",
-     738.0,
-     false
-    ],
     [
      "R1 pivot",
      727.0066666666668,
@@ -920,7 +930,7 @@
      false
     ],
     [
-     "Busiest strike",
+     "Most calls",
      725.0,
      false
     ],
@@ -992,11 +1002,11 @@
    },
    "walls": {
     "expiration": "2026-12-09",
-    "price": 724.67,
-    "at": "2026-12-09T11:40:50-05:00",
+    "price": 722.66,
+    "at": "2026-12-09T12:10:51-05:00",
     "call_wall": {
-     "strike": 738.0,
-     "oi": 9049
+     "strike": 725.0,
+     "oi": 7058
     },
     "put_wall": {
      "strike": 715.0,
@@ -1005,11 +1015,11 @@
     "magnet": {
      "strike": 715.0,
      "oi": 76453,
-     "share": 29
+     "share": 30
     },
     "busiest": {
      "strike": 725.0,
-     "vol": 283028
+     "vol": 314102
     }
    }
   },
@@ -1052,7 +1062,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      650.96,
@@ -1085,7 +1096,8 @@
      651.9,
      651.53,
      650.14,
-     650.88
+     650.88,
+     650.4
     ],
     "box": null,
     "lines": [],
@@ -1318,11 +1330,11 @@
      },
      {
       "t": "11:50",
-      "o": 651.99,
+      "o": 651.96,
       "h": 652.02,
       "l": 651.34,
       "c": 651.53,
-      "v": 117621.872525
+      "v": 196817.872525
      },
      {
       "t": "11:55",
@@ -1339,6 +1351,14 @@
       "l": 650.14,
       "c": 650.88,
       "v": 159682.09605
+     },
+     {
+      "t": "12:05",
+      "o": 650.82,
+      "h": 651.03,
+      "l": 650.33,
+      "c": 650.4,
+      "v": 76764.841506
      }
     ],
     "opens": [
@@ -1370,9 +1390,10 @@
      653.09,
      652.91,
      652.51,
-     651.99,
+     651.96,
      651.58,
-     650.14
+     650.14,
+     650.82
     ],
     "highs": [
      651.05,
@@ -1405,7 +1426,8 @@
      652.79,
      652.02,
      651.62,
-     650.97
+     650.97,
+     651.03
     ],
     "lows": [
      646.48,
@@ -1438,7 +1460,8 @@
      651.77,
      651.34,
      650.05,
-     650.14
+     650.14,
+     650.33
     ],
     "volumes": [
      909185.4329,
@@ -1469,9 +1492,10 @@
      117020.0,
      106473.0,
      246837.49768,
-     117621.872525,
+     196817.872525,
      152145.979049,
-     159682.09605
+     159682.09605,
+     76764.841506
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1504,9 +1528,10 @@
      652.6358,
      652.6354,
      652.6226,
-     652.6101,
-     652.5781,
-     652.5465
+     652.6019,
+     652.5702,
+     652.539,
+     652.5238
     ]
    },
    "levels": [
