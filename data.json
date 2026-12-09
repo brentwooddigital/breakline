@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T11:15:50-05:00",
+  "asof": "2026-12-09T11:20:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.0%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.0%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.0%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.15,
+   "price": 21.09,
    "prev": 21.83,
-   "chg_pct": -3.1,
-   "move": "Down 3.1% from yesterday's close of 21.8.",
-   "why": "Down 3.1% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": -3.4,
+   "move": "Down 3.4% from yesterday's close of 21.8.",
+   "why": "Down 3.4% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.42,
+   "price": 82.5,
    "prev": 82.47,
-   "chg_pct": -0.1,
-   "move": "Down 0.1% from yesterday's close of 82.47.",
+   "chg_pct": 0.0,
+   "move": "Flat from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.1% from yesterday's close of 82.47. The Wall Street Journal: Crude Oil Extends Trend Higher",
+   "why": "Flat from yesterday's close of 82.47. The Wall Street Journal: Crude Oil Extends Trend Higher",
    "headline": {
     "source": "The Wall Street Journal",
     "title": "Crude Oil Extends Trend Higher"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.973,
-   "chg_bps": -3.1,
-   "move": "10-year is 4.97%, down 3.1 bp."
+   "price": 4.977,
+   "chg_bps": -2.7,
+   "move": "10-year is 4.98%, down 2.7 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:20 AM",
+ "next_check": "11:25 AM",
  "mode": "paper",
- "updated": "2026-12-09T11:15:50-05:00",
+ "updated": "2026-12-09T11:20:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -436,7 +436,8 @@
      "10:55",
      "11:00",
      "11:05",
-     "11:10"
+     "11:10",
+     "11:15"
     ],
     "closes": [
      724.33,
@@ -459,7 +460,8 @@
      725.01,
      725.52,
      725.13,
-     724.95
+     724.95,
+     725.0
     ],
     "box": null,
     "lines": [],
@@ -616,7 +618,7 @@
       "h": 725.62,
       "l": 724.84,
       "c": 725.52,
-      "v": 103097.0
+      "v": 188767.0
      },
      {
       "t": "11:05",
@@ -633,6 +635,14 @@
       "l": 724.95,
       "c": 724.95,
       "v": 200451.0
+     },
+     {
+      "t": "11:15",
+      "o": 725.0,
+      "h": 725.24,
+      "l": 724.76,
+      "c": 725.0,
+      "v": 99209.0
      }
     ],
     "opens": [
@@ -656,7 +666,8 @@
      725.65,
      725.03,
      725.51,
-     725.11
+     725.11,
+     725.0
     ],
     "highs": [
      724.43,
@@ -679,7 +690,8 @@
      725.84,
      725.62,
      725.78,
-     725.82
+     725.82,
+     725.24
     ],
     "lows": [
      721.95,
@@ -702,7 +714,8 @@
      724.81,
      724.84,
      725.11,
-     724.95
+     724.95,
+     724.76
     ],
     "volumes": [
      848134.41085,
@@ -723,9 +736,10 @@
      200531.0,
      245583.0,
      223957.0,
-     103097.0,
+     188767.0,
      81082.0,
-     200451.0
+     200451.0,
+     99209.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -748,9 +762,10 @@
      725.4903,
      725.4996,
      725.4903,
-     725.4878,
-     725.4861,
-     725.4792
+     725.4859,
+     725.4842,
+     725.4774,
+     725.471
     ]
    },
    "levels": [
@@ -892,7 +907,8 @@
      "10:55",
      "11:00",
      "11:05",
-     "11:10"
+     "11:10",
+     "11:15"
     ],
     "closes": [
      650.96,
@@ -915,7 +931,8 @@
      653.3,
      654.21,
      654.01,
-     653.39
+     653.39,
+     653.43
     ],
     "box": null,
     "lines": [],
@@ -1068,11 +1085,11 @@
      },
      {
       "t": "11:00",
-      "o": 653.41,
+      "o": 653.27,
       "h": 654.34,
       "l": 653.24,
       "c": 654.21,
-      "v": 94767.961331
+      "v": 160154.961331
      },
      {
       "t": "11:05",
@@ -1089,6 +1106,14 @@
       "l": 653.39,
       "c": 653.39,
       "v": 98507.0
+     },
+     {
+      "t": "11:15",
+      "o": 653.46,
+      "h": 653.67,
+      "l": 653.16,
+      "c": 653.43,
+      "v": 88546.0
      }
     ],
     "opens": [
@@ -1110,9 +1135,10 @@
      653.16,
      654.25,
      654.15,
-     653.41,
+     653.27,
      654.2,
-     654.02
+     654.02,
+     653.46
     ],
     "highs": [
      651.05,
@@ -1135,7 +1161,8 @@
      654.43,
      654.34,
      654.55,
-     654.6
+     654.6,
+     653.67
     ],
     "lows": [
      646.48,
@@ -1158,7 +1185,8 @@
      652.98,
      653.24,
      653.87,
-     653.39
+     653.39,
+     653.16
     ],
     "volumes": [
      909185.4329,
@@ -1179,9 +1207,10 @@
      246047.0,
      232443.398863,
      180390.442079,
-     94767.961331,
+     160154.961331,
      74018.0,
-     98507.0
+     98507.0,
+     88546.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1204,9 +1233,10 @@
      652.4541,
      652.5087,
      652.5332,
-     652.55,
-     652.5648,
-     652.5798
+     652.5613,
+     652.5759,
+     652.5906,
+     652.5996
     ]
    },
    "levels": [
