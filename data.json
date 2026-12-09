@@ -101,18 +101,18 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T13:55:50-05:00",
+  "asof": "2026-12-09T14:00:52-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.08,
+   "price": 82.19,
    "prev": 82.47,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 82.47.",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.5% from yesterday's close of 82.47. Reuters: Oil falls on larger-than-expected build in US crude stockpiles",
+   "why": "Down 0.3% from yesterday's close of 82.47. Reuters: Oil falls on larger-than-expected build in US crude stockpiles",
    "headline": {
     "source": "Reuters",
     "title": "Oil falls on larger-than-expected build in US crude stockpiles"
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "2:00 PM",
+ "next_check": "2:05 PM",
  "mode": "paper",
- "updated": "2026-12-09T13:55:49-05:00",
+ "updated": "2026-12-09T14:00:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -468,7 +468,8 @@
      "13:35",
      "13:40",
      "13:45",
-     "13:50"
+     "13:50",
+     "13:55"
     ],
     "closes": [
      724.33,
@@ -521,9 +522,10 @@
      723.09,
      723.53,
      723.39,
-     723.13,
+     723.14,
      723.27,
-     723.52
+     723.52,
+     723.4
     ],
     "box": null,
     "lines": [],
@@ -935,8 +937,8 @@
       "o": 723.38,
       "h": 723.54,
       "l": 723.11,
-      "c": 723.13,
-      "v": 81803.0
+      "c": 723.14,
+      "v": 132318.0
      },
      {
       "t": "13:45",
@@ -953,6 +955,14 @@
       "l": 722.9,
       "c": 723.52,
       "v": 78707.0
+     },
+     {
+      "t": "13:55",
+      "o": 723.5,
+      "h": 723.65,
+      "l": 723.36,
+      "c": 723.4,
+      "v": 124772.610171
      }
     ],
     "opens": [
@@ -1008,7 +1018,8 @@
      723.56,
      723.38,
      723.15,
-     723.28
+     723.28,
+     723.5
     ],
     "highs": [
      724.43,
@@ -1063,7 +1074,8 @@
      723.9,
      723.54,
      723.41,
-     723.58
+     723.58,
+     723.65
     ],
     "lows": [
      721.95,
@@ -1118,7 +1130,8 @@
      723.37,
      723.11,
      723.15,
-     722.9
+     722.9,
+     723.36
     ],
     "volumes": [
      848134.41085,
@@ -1171,9 +1184,10 @@
      106289.0,
      121723.0,
      163213.0,
-     81803.0,
+     132318.0,
      84966.0,
-     78707.0
+     78707.0,
+     124772.610171
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1228,9 +1242,10 @@
      724.7017,
      724.6893,
      724.6741,
-     724.6647,
-     724.6552,
-     724.6468
+     724.659,
+     724.6495,
+     724.6412,
+     724.6297
     ]
    },
    "levels": [
@@ -1399,7 +1414,8 @@
      "13:35",
      "13:40",
      "13:45",
-     "13:50"
+     "13:50",
+     "13:55"
     ],
     "closes": [
      650.96,
@@ -1454,7 +1470,8 @@
      651.5,
      651.24,
      651.45,
-     651.91
+     651.91,
+     651.85
     ],
     "box": null,
     "lines": [],
@@ -1864,10 +1881,10 @@
      {
       "t": "13:40",
       "o": 651.51,
-      "h": 651.68,
+      "h": 651.69,
       "l": 651.21,
       "c": 651.24,
-      "v": 53060.0
+      "v": 93132.0
      },
      {
       "t": "13:45",
@@ -1884,6 +1901,14 @@
       "l": 651.0,
       "c": 651.91,
       "v": 69399.0
+     },
+     {
+      "t": "13:55",
+      "o": 651.9,
+      "h": 652.14,
+      "l": 651.76,
+      "c": 651.85,
+      "v": 83433.50009
      }
     ],
     "opens": [
@@ -1939,7 +1964,8 @@
      651.78,
      651.51,
      651.26,
-     651.42
+     651.42,
+     651.9
     ],
     "highs": [
      651.05,
@@ -1992,9 +2018,10 @@
      651.52,
      652.07,
      652.1,
-     651.68,
+     651.69,
      651.6,
-     651.97
+     651.97,
+     652.14
     ],
     "lows": [
      646.48,
@@ -2049,7 +2076,8 @@
      651.5,
      651.21,
      651.23,
-     651.0
+     651.0,
+     651.76
     ],
     "volumes": [
      909185.4329,
@@ -2102,9 +2130,10 @@
      88961.79169,
      144780.0,
      121112.0,
-     53060.0,
+     93132.0,
      114474.0,
-     69399.0
+     69399.0,
+     83433.50009
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2159,9 +2188,10 @@
      652.1888,
      652.183,
      652.1782,
-     652.1747,
-     652.1678,
-     652.1648
+     652.1722,
+     652.1653,
+     652.1623,
+     652.1607
     ]
    },
    "levels": [
@@ -2253,8 +2283,8 @@
    },
    "walls": {
     "expiration": "2026-12-09",
-    "price": 650.59,
-    "at": "2026-12-09T13:25:52-05:00",
+    "price": 651.85,
+    "at": "2026-12-09T14:00:52-05:00",
     "call_wall": {
      "strike": 664.0,
      "oi": 9827
@@ -2270,7 +2300,7 @@
     },
     "busiest": {
      "strike": 653.0,
-     "vol": 182237
+     "vol": 190727
     }
    }
   }
