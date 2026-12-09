@@ -101,7 +101,7 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T10:10:50-05:00",
+  "asof": "2026-12-09T10:15:49-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
@@ -116,17 +116,17 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.64,
+   "price": 20.75,
    "prev": 21.83,
-   "chg_pct": -5.5,
-   "move": "Down 5.5% from yesterday's close of 21.8.",
-   "why": "Down 5.5% from yesterday's close of 21.8.",
+   "chg_pct": -4.9,
+   "move": "Down 4.9% from yesterday's close of 21.8.",
+   "why": "Down 4.9% from yesterday's close of 21.8.",
    "headline": null,
-   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.09,
+   "price": 83.12,
    "prev": 82.47,
    "chg_pct": 0.8,
    "move": "Up 0.8% from yesterday's close of 82.47.",
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.983,
-   "chg_bps": -2.1,
-   "move": "10-year is 4.98%, down 2.1 bp."
+   "price": 4.985,
+   "chg_bps": -1.9,
+   "move": "10-year is 4.98%, down 1.9 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:15 AM",
+ "next_check": "10:20 AM",
  "mode": "paper",
- "updated": "2026-12-09T10:10:49-05:00",
+ "updated": "2026-12-09T10:15:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
