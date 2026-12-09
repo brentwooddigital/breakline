@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T10:00:50-05:00",
+  "asof": "2026-12-09T10:05:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.97,
+   "price": 20.76,
    "prev": 21.83,
-   "chg_pct": -3.9,
-   "move": "Down 3.9% from yesterday's close of 21.8.",
-   "why": "Down 3.9% from yesterday's close of 21.8.",
+   "chg_pct": -4.9,
+   "move": "Down 4.9% from yesterday's close of 21.8.",
+   "why": "Down 4.9% from yesterday's close of 21.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.06,
+   "price": 83.17,
    "prev": 82.47,
-   "chg_pct": 0.7,
-   "move": "Up 0.7% from yesterday's close of 82.47.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.7% from yesterday's close of 82.47. Reuters: Oil climbs on Hormuz shipping risks",
+   "why": "Up 0.8% from yesterday's close of 82.47. Reuters: Oil climbs on Hormuz shipping risks",
    "headline": {
     "source": "Reuters",
     "title": "Oil climbs on Hormuz shipping risks"
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.987,
-   "chg_bps": -1.7,
-   "move": "10-year is 4.99%, down 1.7 bp."
+   "price": 4.983,
+   "chg_bps": -2.1,
+   "move": "10-year is 4.98%, down 2.1 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:05 AM",
+ "next_check": "10:10 AM",
  "mode": "paper",
- "updated": "2026-12-09T10:00:49-05:00",
+ "updated": "2026-12-09T10:05:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
