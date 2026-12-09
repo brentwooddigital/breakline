@@ -101,7 +101,7 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T10:30:53-05:00",
+  "asof": "2026-12-09T10:35:49-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
@@ -116,33 +116,33 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.81,
+   "price": 21.05,
    "prev": 21.83,
-   "chg_pct": -4.7,
-   "move": "Down 4.7% from yesterday's close of 21.8.",
-   "why": "Down 4.7% from yesterday's close of 21.8.",
+   "chg_pct": -3.6,
+   "move": "Down 3.6% from yesterday's close of 21.8.",
+   "why": "Down 3.6% from yesterday's close of 21.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.05,
+   "price": 83.02,
    "prev": 82.47,
    "chg_pct": 0.7,
    "move": "Up 0.7% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.7% from yesterday's close of 82.47. MT Newswires: Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East",
+   "why": "Up 0.7% from yesterday's close of 82.47. Oilprice.com: SLB Brings Electric Reservoir Control to Brazil\u2019s Most Prolific Oilfield",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East"
+    "source": "Oilprice.com",
+    "title": "SLB Brings Electric Reservoir Control to Brazil\u2019s Most Prolific Oilfield"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.975,
-   "chg_bps": -2.9,
-   "move": "10-year is 4.97%, down 2.9 bp."
+   "price": 4.967,
+   "chg_bps": -3.7,
+   "move": "10-year is 4.97%, down 3.7 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:35 AM",
+ "next_check": "10:40 AM",
  "mode": "paper",
- "updated": "2026-12-09T10:30:49-05:00",
+ "updated": "2026-12-09T10:35:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -424,7 +424,8 @@
      "10:10",
      "10:15",
      "10:20",
-     "10:25"
+     "10:25",
+     "10:30"
     ],
     "closes": [
      724.33,
@@ -438,7 +439,8 @@
      727.07,
      725.72,
      725.44,
-     724.75
+     724.75,
+     723.85
     ],
     "box": null,
     "lines": [],
@@ -519,11 +521,11 @@
      },
      {
       "t": "10:15",
-      "o": 727.14,
-      "h": 727.37,
+      "o": 727.12,
+      "h": 727.38,
       "l": 725.62,
       "c": 725.72,
-      "v": 188850.608319
+      "v": 322039.608319
      },
      {
       "t": "10:20",
@@ -540,6 +542,14 @@
       "l": 724.45,
       "c": 724.75,
       "v": 200649.0
+     },
+     {
+      "t": "10:30",
+      "o": 724.76,
+      "h": 724.8,
+      "l": 723.67,
+      "c": 723.85,
+      "v": 180771.0
      }
     ],
     "opens": [
@@ -552,9 +562,10 @@
      726.97,
      726.61,
      727.32,
-     727.14,
+     727.12,
      725.77,
-     725.45
+     725.45,
+     724.76
     ],
     "highs": [
      724.43,
@@ -566,9 +577,10 @@
      727.39,
      727.53,
      727.64,
-     727.37,
+     727.38,
      726.28,
-     725.45
+     725.45,
+     724.8
     ],
     "lows": [
      721.95,
@@ -582,7 +594,8 @@
      726.91,
      725.62,
      725.22,
-     724.45
+     724.45,
+     723.67
     ],
     "volumes": [
      848134.41085,
@@ -594,9 +607,10 @@
      301843.0,
      260128.0,
      418532.932064,
-     188850.608319,
+     322039.608319,
      203847.0,
-     200649.0
+     200649.0,
+     180771.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -610,9 +624,10 @@
      725.376,
      725.5025,
      725.6816,
-     725.7067,
-     725.7039,
-     725.6679
+     725.7233,
+     725.7199,
+     725.6842,
+     725.6259
     ]
    },
    "levels": [
@@ -745,7 +760,8 @@
      "10:10",
      "10:15",
      "10:20",
-     "10:25"
+     "10:25",
+     "10:30"
     ],
     "closes": [
      650.96,
@@ -759,7 +775,8 @@
      654.68,
      653.31,
      653.15,
-     652.2
+     652.2,
+     651.0
     ],
     "box": null,
     "lines": [],
@@ -844,7 +861,7 @@
       "h": 655.05,
       "l": 652.9,
       "c": 653.31,
-      "v": 265412.0
+      "v": 438998.0
      },
      {
       "t": "10:20",
@@ -861,6 +878,14 @@
       "l": 651.84,
       "c": 652.2,
       "v": 237663.849386
+     },
+     {
+      "t": "10:30",
+      "o": 652.19,
+      "h": 652.27,
+      "l": 650.81,
+      "c": 651.0,
+      "v": 223434.0
      }
     ],
     "opens": [
@@ -875,7 +900,8 @@
      655.11,
      654.71,
      653.35,
-     653.18
+     653.18,
+     652.19
     ],
     "highs": [
      651.05,
@@ -889,7 +915,8 @@
      655.39,
      655.05,
      653.98,
-     653.2
+     653.2,
+     652.27
     ],
     "lows": [
      646.48,
@@ -903,7 +930,8 @@
      654.47,
      652.9,
      652.86,
-     651.84
+     651.84,
+     650.81
     ],
     "volumes": [
      909185.4329,
@@ -915,9 +943,10 @@
      470024.0,
      412400.068407,
      379511.353363,
-     265412.0,
+     438998.0,
      147323.0,
-     237663.849386
+     237663.849386,
+     223434.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -931,9 +960,10 @@
      651.8372,
      652.0928,
      652.3001,
-     652.3728,
-     652.3986,
-     652.3992
+     652.4165,
+     652.4404,
+     652.4393,
+     652.3997
     ]
    },
    "levels": [
