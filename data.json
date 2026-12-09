@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T15:20:52-05:00",
+  "asof": "2026-12-09T15:25:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.52,
+   "price": 21.6,
    "prev": 21.83,
-   "chg_pct": -1.4,
-   "move": "Down 1.4% from yesterday's close of 21.8.",
-   "why": "Down 1.4% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": -1.1,
+   "move": "Down 1.1% from yesterday's close of 21.8.",
+   "why": "Down 1.1% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.03,
+   "price": 81.93,
    "prev": 82.47,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 82.47.",
+   "chg_pct": -0.7,
+   "move": "Down 0.7% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.5% from yesterday's close of 82.47. Associated Press: BC-OILS",
+   "why": "Down 0.7% from yesterday's close of 82.47. Associated Press: BC-OILS",
    "headline": {
     "source": "Associated Press",
     "title": "BC-OILS"
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "3:25 PM",
+ "next_check": "3:30 PM",
  "mode": "paper",
- "updated": "2026-12-09T15:20:51-05:00",
+ "updated": "2026-12-09T15:25:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -485,7 +485,8 @@
      "15:00",
      "15:05",
      "15:10",
-     "15:15"
+     "15:15",
+     "15:20"
     ],
     "closes": [
      724.33,
@@ -557,7 +558,8 @@
      721.17,
      720.54,
      720.2,
-     717.48
+     717.48,
+     716.7
     ],
     "box": null,
     "lines": [],
@@ -1103,10 +1105,10 @@
      {
       "t": "15:05",
       "o": 721.01,
-      "h": 722.21,
+      "h": 722.22,
       "l": 720.31,
       "c": 720.54,
-      "v": 302368.0
+      "v": 452552.0
      },
      {
       "t": "15:10",
@@ -1123,6 +1125,14 @@
       "l": 717.36,
       "c": 717.48,
       "v": 334048.0
+     },
+     {
+      "t": "15:20",
+      "o": 717.45,
+      "h": 717.46,
+      "l": 714.55,
+      "c": 716.7,
+      "v": 675734.344726
      }
     ],
     "opens": [
@@ -1195,7 +1205,8 @@
      721.23,
      721.01,
      720.59,
-     720.2
+     720.2,
+     717.45
     ],
     "highs": [
      724.43,
@@ -1265,9 +1276,10 @@
      720.71,
      722.47,
      721.42,
-     722.21,
+     722.22,
      721.18,
-     720.41
+     720.41,
+     717.46
     ],
     "lows": [
      721.95,
@@ -1339,7 +1351,8 @@
      719.67,
      720.31,
      719.97,
-     717.36
+     717.36,
+     714.55
     ],
     "volumes": [
      848134.41085,
@@ -1409,9 +1422,10 @@
      348628.189324,
      612699.0,
      327473.0,
-     302368.0,
+     452552.0,
      150035.0,
-     334048.0
+     334048.0,
+     675734.344726
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1483,9 +1497,10 @@
      722.7716,
      722.7219,
      722.6915,
-     722.668,
-     722.6527,
-     722.5883
+     722.6567,
+     722.6415,
+     722.5777,
+     722.3899
     ]
    },
    "levels": [
@@ -1671,7 +1686,8 @@
      "15:00",
      "15:05",
      "15:10",
-     "15:15"
+     "15:15",
+     "15:20"
     ],
     "closes": [
      650.96,
@@ -1743,7 +1759,8 @@
      649.3,
      648.97,
      648.32,
-     644.9
+     644.9,
+     643.98
     ],
     "box": null,
     "lines": [],
@@ -2288,11 +2305,11 @@
      },
      {
       "t": "15:05",
-      "o": 649.27,
+      "o": 649.3,
       "h": 651.02,
       "l": 648.73,
       "c": 648.97,
-      "v": 223239.538
+      "v": 375875.538
      },
      {
       "t": "15:10",
@@ -2309,6 +2326,14 @@
       "l": 644.76,
       "c": 644.9,
       "v": 328463.0
+     },
+     {
+      "t": "15:20",
+      "o": 644.86,
+      "h": 644.86,
+      "l": 641.4,
+      "c": 643.98,
+      "v": 685150.0
      }
     ],
     "opens": [
@@ -2379,9 +2404,10 @@
      647.35,
      648.23,
      650.03,
-     649.27,
+     649.3,
      649.01,
-     648.4
+     648.4,
+     644.86
     ],
     "highs": [
      651.05,
@@ -2453,7 +2479,8 @@
      650.03,
      651.02,
      649.63,
-     648.6
+     648.6,
+     644.86
     ],
     "lows": [
      646.48,
@@ -2525,7 +2552,8 @@
      647.78,
      648.73,
      648.1,
-     644.76
+     644.76,
+     641.4
     ],
     "volumes": [
      909185.4329,
@@ -2595,9 +2623,10 @@
      372802.120624,
      625335.82767,
      383239.911,
-     223239.538,
+     375875.538,
      180605.0,
-     328463.0
+     328463.0,
+     685150.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2669,9 +2698,10 @@
      650.6567,
      650.6348,
      650.6068,
-     650.5963,
-     650.5808,
-     650.5154
+     650.5893,
+     650.5739,
+     650.5091,
+     650.3014
     ]
    },
    "levels": [
