@@ -997,6 +997,19 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 .cg-fl{display:grid;place-items:center;min-height:44px;color:var(--faint);text-decoration:none;font-size:var(--fs-ui)}
 .cg-showmore{all:unset;display:block;width:100%;min-height:44px;text-align:center;font-size:var(--fs-sm);color:var(--teal);cursor:pointer}
 #congress.cg-person .cg-seg,#congress.cg-person .cg-sub{display:none}
+/* computer: use the page width. Latest = card grid, People/Stocks = multi-column lists, person page = two panes */
+.cg-main>.cg-h:first-child{margin-top:20px}
+:where(html:not(.phone)) #congress{max-width:none}
+:where(html:not(.phone)) .cg-seg{max-width:420px}
+:where(html:not(.phone)) .cg-q{max-width:420px}
+:where(html:not(.phone)) .cg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:12px;align-items:start}
+:where(html:not(.phone)) .cg-grid .cg-card{margin-bottom:0}
+:where(html:not(.phone)) .cg-grid .cg-showmore{grid-column:1/-1}
+:where(html:not(.phone)) .cg-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));column-gap:28px}
+:where(html:not(.phone)) .cg-faces{gap:14px 10px}
+:where(html:not(.phone)) .cg-pg{display:grid;grid-template-columns:minmax(320px,420px) minmax(0,1fr);gap:8px 32px;align-items:start}
+:where(html:not(.phone)) .cg-side{position:sticky;top:calc(var(--hdr) + 12px)}
+:where(html:not(.phone)) .cg-main>.cg-h:first-child{margin-top:4px}
 
 /* ================= PHONE (one section, Dec 8) =================
    Phone or computer is decided once, by the first script in the page head: class "phone" on the html element on a phone
@@ -3835,7 +3848,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   return h+'</article>'}
  function cgLatest(){const f=CG.d.feed||[], n=CG.more?f.length:25;
   if(!f.length)return '<p class="cg-msg">No new filings in the last 60 days.</p>';
-  return f.slice(0,n).map(cgCard).join('')+(f.length>n?'<button type="button" class="cg-showmore" data-cg="more">Show '+(f.length-n)+' more filings</button>':'')}
+  return '<div class="cg-grid">'+f.slice(0,n).map(cgCard).join('')+(f.length>n?'<button type="button" class="cg-showmore" data-cg="more">Show '+(f.length-n)+' more filings</button>':'')+'</div>'}
  function cgPerson(id,h3){const m=CG.d.members[id];if(!m)return '';
   return '<a class="cg-pr" href="#congress/'+esc(id)+'">'+cgAv(id)+'<span class="cg-nm"><b>'+esc(m.n)+'</b><span>'+cgWho(id)+'</span><span class="cnt">'+
    m.nb+(m.nb===1?' buy':' buys')+' · '+m.ns+(m.ns===1?' sale':' sales')+(m.last?' · '+cgDate(m.last):'')+'</span></span>'+
@@ -3843,17 +3856,17 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
  function cgMatch(id){if(!CG.q)return true;const m=CG.d.members[id]||{};return (m.n+' '+m.st+' '+m.p+' '+m.ch).toLowerCase().includes(CG.q)}
  function cgPeople(){const d=CG.d, r=d.ranked.filter(cgMatch), f=d.few.filter(cgMatch), s=d.sellers.filter(cgMatch);
   let h=(d.ranked.length+d.few.length>20?'<input class="cg-q" type="search" id="cgQ" placeholder="Search a name or state" aria-label="Search people" value="'+esc(CG.q)+'">':'');
-  if(r.length)h+='<h3 class="cg-h">How their buys are doing · 12 months</h3>'+r.map(id=>cgPerson(id)).join('');
-  if(f.length)h+='<h3 class="cg-h">Fewer than 3 buys</h3>'+f.map(id=>cgPerson(id)).join('');
+  if(r.length)h+='<h3 class="cg-h">How their buys are doing · 12 months</h3><div class="cg-list">'+r.map(id=>cgPerson(id)).join('')+'</div>';
+  if(f.length)h+='<h3 class="cg-h">Fewer than 3 buys</h3><div class="cg-list">'+f.map(id=>cgPerson(id)).join('')+'</div>';
   if(s.length)h+='<h3 class="cg-h">Only selling lately</h3><div class="cg-faces">'+s.map(id=>'<a class="cg-fc" href="#congress/'+esc(id)+'">'+cgAv(id)+'<em>'+esc((d.members[id].n||'').split(' ').slice(-1)[0])+'</em></a>').join('')+'</div>';
   return h||'<p class="cg-msg">No one matches.</p>'}
  function cgStocks(){const d=CG.d, s=(d.stocks||[]).filter(x=>!CG.q||x.t.toLowerCase().includes(CG.q));
-  let h=((d.stocks||[]).length>20?'<input class="cg-q" type="search" id="cgQ" placeholder="Search a ticker" aria-label="Search stocks" value="'+esc(CG.q)+'">':'')+'<h3 class="cg-h">Most traded · reported in the last 30 days</h3>';
+  let h=((d.stocks||[]).length>20?'<input class="cg-q" type="search" id="cgQ" placeholder="Search a ticker" aria-label="Search stocks" value="'+esc(CG.q)+'">':'')+'<h3 class="cg-h">Most traded · reported in the last 30 days</h3><div class="cg-list">';
   h+=s.map(x=>{const lab=[x.b?x.b+(x.b===1?' buy':' buys'):'',x.s?x.s+(x.s===1?' sale':' sales'):''].filter(Boolean).join(' · ');
    const late=(x.late||[])[0], ln=late&&d.members[late[0]]?'<span class="cg-snote">'+esc(d.members[late[0]].n.split(' ').slice(-1)[0])+'’s '+late[1]+' was reported '+late[2]+' days late</span>':'';
    return '<div class="cg-sr"><span class="cg-sl"><b class="cg-tk">'+esc(x.t)+'</b><span class="cnt">'+lab+'</span><span class="cg-split"><i class="bb" style="flex:'+x.b+'"></i><i class="sb" style="flex:'+x.s+'"></i></span>'+ln+'</span>'+
     '<span class="cg-stack" aria-label="'+x.people+(x.people===1?' person':' people')+'">'+x.faces.slice(0,4).map(([id,k])=>cgAv(id,'sm '+k)).join('')+'</span>'+
-    '<span class="cg-score">'+cgPct(x.m30,x.m30>0?'up':x.m30<0?'dn':'mut')+'<i>30 days</i></span></div>'}).join('');
+    '<span class="cg-score">'+cgPct(x.m30,x.m30>0?'up':x.m30<0?'dn':'mut')+'<i>30 days</i></span></div>'}).join('')+'</div>';
   return h}
  const CGSUB={latest:'Every new filing, newest first. Buys show how they’re doing since the buy.',people:'Everyone who traded in the last year, ranked by how their buys have done.',stocks:'What Congress is buying and selling.'};
  function cgRender(){const sec=$('congress');sec.classList.remove('cg-person');
@@ -3880,16 +3893,16 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   const show=P=>{if(CG.pid!==id)return;
    const own=[...P.buys,...P.sales].length, sp=CG.d.feed.filter(c=>c.m===id&&c.owner==='spouse').length;
    const late=m.late?' · '+m.late+' late':'';
-   let h='<a class="cg-back" href="#congress">‹ Back</a><div class="cg-ph">'+cgAv(id,'big')+'<div><h3>'+esc(m.n)+'</h3><span>'+cgWho(id)+(sp?' · some trades are a spouse’s':'')+'</span></div></div>'+
+   let h='<div class="cg-pg"><div class="cg-side"><a class="cg-back" href="#congress">‹ Back</a><div class="cg-ph">'+cgAv(id,'big')+'<div><h3>'+esc(m.n)+'</h3><span>'+cgWho(id)+(sp?' · some trades are a spouse’s':'')+'</span></div></div>'+
     '<div class="cg-stats"><div class="panel"><b class="'+(m.avg>0?'up':m.avg<0?'dn':'')+'">'+(m.avg==null?'—':(m.avg>0?'+':m.avg<0?'−':'')+Math.abs(m.avg).toFixed(1)+'%')+'</b><span>avg buy · 12 mo</span></div>'+
     '<div class="panel"><b>'+m.up+' of '+(m.np||m.nb)+'</b><span>buys up</span></div><div class="panel"><b>'+(m.lag==null?'—':m.lag+' days')+'</b><span>avg to report'+esc(late)+'</span></div></div>'+
-    '<div class="panel cg-chart" id="cgChart" hidden></div>';
+    '<div class="panel cg-chart" id="cgChart" hidden></div></div><div class="cg-main">';
    const one=(r,a)=>'<div class="cg-trw">'+cgRow(Object.assign({a},r),r.t?'button':'div',r.t?' type="button" data-t="'+esc(r.t)+'" aria-pressed="false"':'')+
     (r.url?'<a class="cg-fl" href="'+esc(r.url)+'" target="_blank" rel="noopener" aria-label="Open the filing">↗</a>':'')+'</div>';
    if(P.buys.length)h+='<h3 class="cg-h">Buys</h3>'+P.buys.map(b=>one(b,'b')).join('');
    if(P.sales.length)h+='<h3 class="cg-h">Sales</h3>'+P.sales.map(s=>one(s,s.p?'p':'s')).join('');
    if(!own)h+='<p class="cg-msg">No trades in the last year.</p>';
-   h+='<p class="cg-note">Tap a trade to chart it; ↗ opens the filing. Calls and puts show the stock’s move; the options themselves aren’t priced.</p>';
+   h+='<p class="cg-note">'+(document.documentElement.classList.contains('phone')?'Tap':'Click')+' a trade to chart it; ↗ opens the filing. Calls and puts show the stock’s move; the options themselves aren’t priced.</p></div></div>';
    $('cgBody').innerHTML=h;cgChart(id,P.chart)};
   if(CG.p[id])return show(CG.p[id]);
   $('cgBody').innerHTML='<a class="cg-back" href="#congress">‹ Back</a><p class="cg-msg">Loading…</p>';
