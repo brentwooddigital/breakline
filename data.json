@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T11:05:51-05:00",
+  "asof": "2026-12-09T11:10:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.08,
+   "price": 21.15,
    "prev": 21.83,
-   "chg_pct": -3.4,
-   "move": "Down 3.4% from yesterday's close of 21.8.",
-   "why": "Down 3.4% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": -3.1,
+   "move": "Down 3.1% from yesterday's close of 21.8.",
+   "why": "Down 3.1% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.24,
+   "price": 82.28,
    "prev": 82.47,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 82.47.",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.3% from yesterday's close of 82.47. Oilprice.com: SLB Brings Electric Reservoir Control to Brazil\u2019s Most Prolific Oilfield",
+   "why": "Down 0.2% from yesterday's close of 82.47. Oilprice.com: SLB Brings Electric Reservoir Control to Brazil\u2019s Most Prolific Oilfield",
    "headline": {
     "source": "Oilprice.com",
     "title": "SLB Brings Electric Reservoir Control to Brazil\u2019s Most Prolific Oilfield"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.979,
-   "chg_bps": -2.5,
-   "move": "10-year is 4.98%, down 2.5 bp."
+   "price": 4.975,
+   "chg_bps": -2.9,
+   "move": "10-year is 4.97%, down 2.9 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:10 AM",
+ "next_check": "11:15 AM",
  "mode": "paper",
- "updated": "2026-12-09T11:05:48-05:00",
+ "updated": "2026-12-09T11:10:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -434,7 +434,8 @@
      "10:45",
      "10:50",
      "10:55",
-     "11:00"
+     "11:00",
+     "11:05"
     ],
     "closes": [
      724.33,
@@ -455,7 +456,8 @@
      725.75,
      725.66,
      725.01,
-     725.52
+     725.52,
+     725.13
     ],
     "box": null,
     "lines": [],
@@ -596,7 +598,7 @@
       "h": 726.12,
       "l": 725.43,
       "c": 725.66,
-      "v": 131250.0
+      "v": 245583.0
      },
      {
       "t": "10:55",
@@ -613,6 +615,14 @@
       "l": 724.84,
       "c": 725.52,
       "v": 103097.0
+     },
+     {
+      "t": "11:05",
+      "o": 725.51,
+      "h": 725.78,
+      "l": 725.11,
+      "c": 725.13,
+      "v": 81082.0
      }
     ],
     "opens": [
@@ -634,7 +644,8 @@
      725.1,
      725.78,
      725.65,
-     725.03
+     725.03,
+     725.51
     ],
     "highs": [
      724.43,
@@ -655,7 +666,8 @@
      725.95,
      726.12,
      725.84,
-     725.62
+     725.62,
+     725.78
     ],
     "lows": [
      721.95,
@@ -676,7 +688,8 @@
      724.92,
      725.43,
      724.81,
-     724.84
+     724.84,
+     725.11
     ],
     "volumes": [
      848134.41085,
@@ -695,9 +708,10 @@
      441660.0,
      230893.694993,
      200531.0,
-     131250.0,
+     245583.0,
      128635.0,
-     103097.0
+     103097.0,
+     81082.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -718,9 +732,10 @@
      725.4958,
      725.4887,
      725.4903,
-     725.4953,
-     725.4899,
-     725.4874
+     725.4996,
+     725.4942,
+     725.4916,
+     725.4898
     ]
    },
    "levels": [
@@ -860,7 +875,8 @@
      "10:45",
      "10:50",
      "10:55",
-     "11:00"
+     "11:00",
+     "11:05"
     ],
     "closes": [
      650.96,
@@ -881,7 +897,8 @@
      654.21,
      654.11,
      653.34,
-     654.21
+     654.21,
+     654.01
     ],
     "box": null,
     "lines": [],
@@ -1018,11 +1035,11 @@
      },
      {
       "t": "10:50",
-      "o": 654.29,
+      "o": 654.25,
       "h": 654.82,
       "l": 653.8,
       "c": 654.11,
-      "v": 149379.398863
+      "v": 232443.398863
      },
      {
       "t": "10:55",
@@ -1039,6 +1056,14 @@
       "l": 653.24,
       "c": 654.21,
       "v": 94767.961331
+     },
+     {
+      "t": "11:05",
+      "o": 654.2,
+      "h": 654.55,
+      "l": 653.87,
+      "c": 654.01,
+      "v": 74018.0
      }
     ],
     "opens": [
@@ -1058,9 +1083,10 @@
      650.97,
      652.95,
      653.16,
-     654.29,
+     654.25,
      654.12,
-     653.41
+     653.41,
+     654.2
     ],
     "highs": [
      651.05,
@@ -1081,7 +1107,8 @@
      654.55,
      654.82,
      654.43,
-     654.34
+     654.34,
+     654.55
     ],
     "lows": [
      646.48,
@@ -1102,7 +1129,8 @@
      652.97,
      653.8,
      652.98,
-     653.24
+     653.24,
+     653.87
     ],
     "volumes": [
      909185.4329,
@@ -1121,9 +1149,10 @@
      359224.0,
      199430.0,
      246047.0,
-     149379.398863,
+     232443.398863,
      107065.442079,
-     94767.961331
+     94767.961331,
+     74018.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1144,9 +1173,10 @@
      652.382,
      652.4039,
      652.4541,
-     652.4896,
-     652.5049,
-     652.5223
+     652.5087,
+     652.5236,
+     652.5406,
+     652.5556
     ]
    },
    "levels": [
