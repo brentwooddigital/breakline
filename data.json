@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T14:50:50-05:00",
+  "asof": "2026-12-09T14:55:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.54,
+   "price": 21.9,
    "prev": 21.83,
-   "chg_pct": 3.3,
-   "move": "Up 3.3% from yesterday's close of 21.8.",
-   "why": "Up 3.3% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": 0.3,
+   "move": "Up 0.3% from yesterday's close of 21.8.",
+   "why": "Up 0.3% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.23,
+   "price": 82.06,
    "prev": 82.47,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 82.47.",
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.3% from yesterday's close of 82.47. Reuters: Oil falls on larger-than-expected build in US crude stockpiles",
+   "why": "Down 0.5% from yesterday's close of 82.47. Reuters: Oil falls on larger-than-expected build in US crude stockpiles",
    "headline": {
     "source": "Reuters",
     "title": "Oil falls on larger-than-expected build in US crude stockpiles"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.961,
-   "chg_bps": -4.3,
-   "move": "10-year is 4.96%, down 4.3 bp."
+   "price": 4.951,
+   "chg_bps": -5.3,
+   "move": "10-year is 4.95%, down 5.3 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "2:55 PM",
+ "next_check": "3:00 PM",
  "mode": "paper",
- "updated": "2026-12-09T14:50:49-05:00",
+ "updated": "2026-12-09T14:55:50-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -479,7 +479,8 @@
      "14:30",
      "14:35",
      "14:40",
-     "14:45"
+     "14:45",
+     "14:50"
     ],
     "closes": [
      724.33,
@@ -545,7 +546,8 @@
      718.66,
      720.4,
      720.15,
-     718.96
+     718.96,
+     719.53
     ],
     "box": null,
     "lines": [],
@@ -1046,7 +1048,7 @@
       "h": 721.9,
       "l": 716.77,
       "c": 720.4,
-      "v": 724934.722314
+      "v": 1194354.722314
      },
      {
       "t": "14:40",
@@ -1063,6 +1065,14 @@
       "l": 718.22,
       "c": 718.96,
       "v": 271795.405152
+     },
+     {
+      "t": "14:50",
+      "o": 718.87,
+      "h": 720.71,
+      "l": 718.77,
+      "c": 719.53,
+      "v": 189718.189324
      }
     ],
     "opens": [
@@ -1129,7 +1139,8 @@
      717.28,
      718.55,
      720.51,
-     720.13
+     720.13,
+     718.87
     ],
     "highs": [
      724.43,
@@ -1195,7 +1206,8 @@
      719.22,
      721.9,
      721.5,
-     720.52
+     720.52,
+     720.71
     ],
     "lows": [
      721.95,
@@ -1261,7 +1273,8 @@
      717.2,
      716.77,
      719.14,
-     718.22
+     718.22,
+     718.77
     ],
     "volumes": [
      848134.41085,
@@ -1325,9 +1338,10 @@
      472841.0,
      272200.0,
      446981.0,
-     724934.722314,
+     1194354.722314,
      440647.159728,
-     271795.405152
+     271795.405152,
+     189718.189324
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1393,9 +1407,10 @@
      723.4664,
      723.3732,
      723.2452,
-     723.1039,
-     723.0368,
-     722.9823
+     723.0182,
+     722.9548,
+     722.9027,
+     722.8714
     ]
    },
    "levels": [
@@ -1575,7 +1590,8 @@
      "14:30",
      "14:35",
      "14:40",
-     "14:45"
+     "14:45",
+     "14:50"
     ],
     "closes": [
      650.96,
@@ -1641,7 +1657,8 @@
      647.11,
      649.46,
      648.67,
-     647.33
+     647.33,
+     648.01
     ],
     "box": null,
     "lines": [],
@@ -2142,7 +2159,7 @@
       "h": 651.07,
       "l": 644.94,
       "c": 649.46,
-      "v": 826970.550164
+      "v": 1358572.550164
      },
      {
       "t": "14:40",
@@ -2159,6 +2176,14 @@
       "l": 646.56,
       "c": 647.33,
       "v": 267493.610151
+     },
+     {
+      "t": "14:50",
+      "o": 647.35,
+      "h": 649.31,
+      "l": 647.25,
+      "c": 648.01,
+      "v": 208479.120624
      }
     ],
     "opens": [
@@ -2225,7 +2250,8 @@
      645.53,
      647.03,
      649.46,
-     648.59
+     648.59,
+     647.35
     ],
     "highs": [
      651.05,
@@ -2291,7 +2317,8 @@
      647.75,
      651.07,
      650.66,
-     649.11
+     649.11,
+     649.31
     ],
     "lows": [
      646.48,
@@ -2357,7 +2384,8 @@
      645.38,
      644.94,
      647.6,
-     646.56
+     646.56,
+     647.25
     ],
     "volumes": [
      909185.4329,
@@ -2421,9 +2449,10 @@
      442453.102627,
      436905.798811,
      468189.381049,
-     826970.550164,
+     1358572.550164,
      490537.78236,
-     267493.610151
+     267493.610151,
+     208479.120624
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2489,9 +2518,10 @@
      651.2819,
      651.1504,
      651.0344,
-     650.9213,
-     650.8713,
-     650.827
+     650.8537,
+     650.8068,
+     650.7646,
+     650.7379
     ]
    },
    "levels": [
