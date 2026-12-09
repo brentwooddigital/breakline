@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T10:25:50-05:00",
+  "asof": "2026-12-09T10:30:53-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.75,
+   "price": 20.81,
    "prev": 21.83,
-   "chg_pct": -4.9,
-   "move": "Down 4.9% from yesterday's close of 21.8.",
-   "why": "Down 4.9% from yesterday's close of 21.8.",
+   "chg_pct": -4.7,
+   "move": "Down 4.7% from yesterday's close of 21.8.",
+   "why": "Down 4.7% from yesterday's close of 21.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.17,
+   "price": 83.05,
    "prev": 82.47,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 82.47.",
+   "chg_pct": 0.7,
+   "move": "Up 0.7% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.8% from yesterday's close of 82.47. MT Newswires: Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East",
+   "why": "Up 0.7% from yesterday's close of 82.47. MT Newswires: Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East",
    "headline": {
     "source": "MT Newswires",
     "title": "Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East"
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.977,
-   "chg_bps": -2.7,
-   "move": "10-year is 4.98%, down 2.7 bp."
+   "price": 4.975,
+   "chg_bps": -2.9,
+   "move": "10-year is 4.97%, down 2.9 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:30 AM",
+ "next_check": "10:35 AM",
  "mode": "paper",
- "updated": "2026-12-09T10:25:49-05:00",
+ "updated": "2026-12-09T10:30:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -423,7 +423,8 @@
      "10:05",
      "10:10",
      "10:15",
-     "10:20"
+     "10:20",
+     "10:25"
     ],
     "closes": [
      724.33,
@@ -436,7 +437,8 @@
      727.36,
      727.07,
      725.72,
-     725.44
+     725.44,
+     724.75
     ],
     "box": null,
     "lines": [],
@@ -509,11 +511,11 @@
      },
      {
       "t": "10:10",
-      "o": 727.29,
-      "h": 727.62,
-      "l": 726.92,
+      "o": 727.32,
+      "h": 727.64,
+      "l": 726.91,
       "c": 727.07,
-      "v": 228133.932064
+      "v": 418532.932064
      },
      {
       "t": "10:15",
@@ -530,6 +532,14 @@
       "l": 725.22,
       "c": 725.44,
       "v": 203847.0
+     },
+     {
+      "t": "10:25",
+      "o": 725.45,
+      "h": 725.45,
+      "l": 724.45,
+      "c": 724.75,
+      "v": 200649.0
      }
     ],
     "opens": [
@@ -541,9 +551,10 @@
      727.13,
      726.97,
      726.61,
-     727.29,
+     727.32,
      727.14,
-     725.77
+     725.77,
+     725.45
     ],
     "highs": [
      724.43,
@@ -554,9 +565,10 @@
      727.41,
      727.39,
      727.53,
-     727.62,
+     727.64,
      727.37,
-     726.28
+     726.28,
+     725.45
     ],
     "lows": [
      721.95,
@@ -567,9 +579,10 @@
      726.39,
      726.52,
      726.44,
-     726.92,
+     726.91,
      725.62,
-     725.22
+     725.22,
+     724.45
     ],
     "volumes": [
      848134.41085,
@@ -580,9 +593,10 @@
      252035.0,
      301843.0,
      260128.0,
-     228133.932064,
+     418532.932064,
      188850.608319,
-     203847.0
+     203847.0,
+     200649.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -595,9 +609,10 @@
      725.2289,
      725.376,
      725.5025,
-     725.6048,
-     725.6348,
-     725.6354
+     725.6816,
+     725.7067,
+     725.7039,
+     725.6679
     ]
    },
    "levels": [
@@ -612,13 +627,13 @@
      true
     ],
     [
-     "Prior-day high",
-     725.82,
+     "Busiest strike",
+     727.0,
      false
     ],
     [
-     "Busiest strike",
-     725.0,
+     "Prior-day high",
+     725.82,
      false
     ],
     [
@@ -689,8 +704,8 @@
    },
    "walls": {
     "expiration": "2026-12-09",
-    "price": 727.2,
-    "at": "2026-12-09T09:55:51-05:00",
+    "price": 724.75,
+    "at": "2026-12-09T10:30:52-05:00",
     "call_wall": {
      "strike": 738.0,
      "oi": 9049
@@ -702,11 +717,11 @@
     "magnet": {
      "strike": 715.0,
      "oi": 76453,
-     "share": 30
+     "share": 29
     },
     "busiest": {
-     "strike": 725.0,
-     "vol": 62077
+     "strike": 727.0,
+     "vol": 133306
     }
    }
   },
@@ -729,7 +744,8 @@
      "10:05",
      "10:10",
      "10:15",
-     "10:20"
+     "10:20",
+     "10:25"
     ],
     "closes": [
      650.96,
@@ -742,7 +758,8 @@
      655.14,
      654.68,
      653.31,
-     653.15
+     653.15,
+     652.2
     ],
     "box": null,
     "lines": [],
@@ -819,7 +836,7 @@
       "h": 655.39,
       "l": 654.47,
       "c": 654.68,
-      "v": 194880.353363
+      "v": 379511.353363
      },
      {
       "t": "10:15",
@@ -836,6 +853,14 @@
       "l": 652.86,
       "c": 653.15,
       "v": 147323.0
+     },
+     {
+      "t": "10:25",
+      "o": 653.18,
+      "h": 653.2,
+      "l": 651.84,
+      "c": 652.2,
+      "v": 237663.849386
      }
     ],
     "opens": [
@@ -849,7 +874,8 @@
      653.81,
      655.11,
      654.71,
-     653.35
+     653.35,
+     653.18
     ],
     "highs": [
      651.05,
@@ -862,7 +888,8 @@
      655.35,
      655.39,
      655.05,
-     653.98
+     653.98,
+     653.2
     ],
     "lows": [
      646.48,
@@ -875,7 +902,8 @@
      653.69,
      654.47,
      652.9,
-     652.86
+     652.86,
+     651.84
     ],
     "volumes": [
      909185.4329,
@@ -886,9 +914,10 @@
      518197.034271,
      470024.0,
      412400.068407,
-     194880.353363,
+     379511.353363,
      265412.0,
-     147323.0
+     147323.0,
+     237663.849386
     ],
     "shadows": [],
     "strategy_b": [],
@@ -901,9 +930,10 @@
      651.5886,
      651.8372,
      652.0928,
-     652.2033,
-     652.2836,
-     652.3129
+     652.3001,
+     652.3728,
+     652.3986,
+     652.3992
     ]
    },
    "levels": [
@@ -913,23 +943,18 @@
      false
     ],
     [
-     "Most open",
-     660.0,
-     false
-    ],
-    [
      "R1 pivot",
      653.2366666666667,
      true
     ],
     [
-     "Prior-day high",
-     652.18,
+     "Busiest strike",
+     653.0,
      false
     ],
     [
-     "Busiest strike",
-     652.0,
+     "Prior-day high",
+     652.18,
      false
     ],
     [
@@ -943,11 +968,6 @@
      true
     ],
     [
-     "Most puts",
-     645.0,
-     false
-    ],
-    [
      "Prior-day low",
      643.97,
      false
@@ -955,6 +975,11 @@
     [
      "Pre-market low",
      642.38,
+     false
+    ],
+    [
+     "Most puts",
+     637.0,
      false
     ]
    ],
@@ -1000,24 +1025,24 @@
    },
    "walls": {
     "expiration": "2026-12-09",
-    "price": 653.73,
-    "at": "2026-12-09T09:55:52-05:00",
+    "price": 652.2,
+    "at": "2026-12-09T10:30:53-05:00",
     "call_wall": {
      "strike": 664.0,
      "oi": 9827
     },
     "put_wall": {
-     "strike": 645.0,
-     "oi": 5689
+     "strike": 637.0,
+     "oi": 13946
     },
     "magnet": {
-     "strike": 660.0,
-     "oi": 11396,
-     "share": 9
+     "strike": 637.0,
+     "oi": 14084,
+     "share": 10
     },
     "busiest": {
-     "strike": 652.0,
-     "vol": 43587
+     "strike": 653.0,
+     "vol": 80163
     }
    }
   }
