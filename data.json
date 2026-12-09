@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T10:20:49-05:00",
+  "asof": "2026-12-09T10:25:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.83,
+   "price": 20.75,
    "prev": 21.83,
-   "chg_pct": -4.6,
-   "move": "Down 4.6% from yesterday's close of 21.8.",
-   "why": "Down 4.6% from yesterday's close of 21.8.",
+   "chg_pct": -4.9,
+   "move": "Down 4.9% from yesterday's close of 21.8.",
+   "why": "Down 4.9% from yesterday's close of 21.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.18,
+   "price": 83.17,
    "prev": 82.47,
-   "chg_pct": 0.9,
-   "move": "Up 0.9% from yesterday's close of 82.47.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.9% from yesterday's close of 82.47. MT Newswires: Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East",
+   "why": "Up 0.8% from yesterday's close of 82.47. MT Newswires: Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East",
    "headline": {
     "source": "MT Newswires",
     "title": "Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East"
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.979,
-   "chg_bps": -2.5,
-   "move": "10-year is 4.98%, down 2.5 bp."
+   "price": 4.977,
+   "chg_bps": -2.7,
+   "move": "10-year is 4.98%, down 2.7 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:25 AM",
+ "next_check": "10:30 AM",
  "mode": "paper",
- "updated": "2026-12-09T10:20:49-05:00",
+ "updated": "2026-12-09T10:25:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -422,7 +422,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      724.33,
@@ -432,9 +433,10 @@
      727.13,
      726.96,
      726.61,
-     727.38,
+     727.36,
      727.07,
-     725.72
+     725.72,
+     725.44
     ],
     "box": null,
     "lines": [],
@@ -500,10 +502,10 @@
      {
       "t": "10:05",
       "o": 726.61,
-      "h": 727.52,
-      "l": 726.45,
-      "c": 727.38,
-      "v": 124490.0
+      "h": 727.53,
+      "l": 726.44,
+      "c": 727.36,
+      "v": 260128.0
      },
      {
       "t": "10:10",
@@ -520,6 +522,14 @@
       "l": 725.62,
       "c": 725.72,
       "v": 188850.608319
+     },
+     {
+      "t": "10:20",
+      "o": 725.77,
+      "h": 726.28,
+      "l": 725.22,
+      "c": 725.44,
+      "v": 203847.0
      }
     ],
     "opens": [
@@ -532,7 +542,8 @@
      726.97,
      726.61,
      727.29,
-     727.14
+     727.14,
+     725.77
     ],
     "highs": [
      724.43,
@@ -542,9 +553,10 @@
      727.19,
      727.41,
      727.39,
-     727.52,
+     727.53,
      727.62,
-     727.37
+     727.37,
+     726.28
     ],
     "lows": [
      721.95,
@@ -554,9 +566,10 @@
      726.16,
      726.39,
      726.52,
-     726.45,
+     726.44,
      726.92,
-     725.62
+     725.62,
+     725.22
     ],
     "volumes": [
      848134.41085,
@@ -566,9 +579,10 @@
      373516.0,
      252035.0,
      301843.0,
-     124490.0,
+     260128.0,
      228133.932064,
-     188850.608319
+     188850.608319,
+     203847.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -580,9 +594,10 @@
      725.074,
      725.2289,
      725.376,
-     725.4392,
-     725.5492,
-     725.583
+     725.5025,
+     725.6048,
+     725.6348,
+     725.6354
     ]
    },
    "levels": [
@@ -713,7 +728,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      650.96,
@@ -723,9 +739,10 @@
      653.58,
      653.43,
      653.81,
-     655.2,
+     655.14,
      654.68,
-     653.31
+     653.31,
+     653.15
     ],
     "box": null,
     "lines": [],
@@ -792,9 +809,9 @@
       "t": "10:05",
       "o": 653.81,
       "h": 655.35,
-      "l": 653.7,
-      "c": 655.2,
-      "v": 202219.068407
+      "l": 653.69,
+      "c": 655.14,
+      "v": 412400.068407
      },
      {
       "t": "10:10",
@@ -811,6 +828,14 @@
       "l": 652.9,
       "c": 653.31,
       "v": 265412.0
+     },
+     {
+      "t": "10:20",
+      "o": 653.35,
+      "h": 653.98,
+      "l": 652.86,
+      "c": 653.15,
+      "v": 147323.0
      }
     ],
     "opens": [
@@ -823,7 +848,8 @@
      653.43,
      653.81,
      655.11,
-     654.71
+     654.71,
+     653.35
     ],
     "highs": [
      651.05,
@@ -835,7 +861,8 @@
      654.58,
      655.35,
      655.39,
-     655.05
+     655.05,
+     653.98
     ],
     "lows": [
      646.48,
@@ -845,9 +872,10 @@
      651.66,
      652.72,
      653.12,
-     653.7,
+     653.69,
      654.47,
-     652.9
+     652.9,
+     652.86
     ],
     "volumes": [
      909185.4329,
@@ -857,9 +885,10 @@
      437913.195293,
      518197.034271,
      470024.0,
-     202219.068407,
+     412400.068407,
      194880.353363,
-     265412.0
+     265412.0,
+     147323.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -871,9 +900,10 @@
      651.3051,
      651.5886,
      651.8372,
-     651.9695,
-     652.0902,
-     652.18
+     652.0928,
+     652.2033,
+     652.2836,
+     652.3129
     ]
    },
    "levels": [
