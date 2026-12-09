@@ -101,7 +101,7 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T10:05:50-05:00",
+  "asof": "2026-12-09T10:10:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
@@ -116,25 +116,25 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.76,
+   "price": 20.64,
    "prev": 21.83,
-   "chg_pct": -4.9,
-   "move": "Down 4.9% from yesterday's close of 21.8.",
-   "why": "Down 4.9% from yesterday's close of 21.8.",
+   "chg_pct": -5.5,
+   "move": "Down 5.5% from yesterday's close of 21.8.",
+   "why": "Down 5.5% from yesterday's close of 21.8.",
    "headline": null,
-   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
+   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.17,
+   "price": 83.09,
    "prev": 82.47,
    "chg_pct": 0.8,
    "move": "Up 0.8% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.8% from yesterday's close of 82.47. Reuters: Oil climbs on Hormuz shipping risks",
+   "why": "Up 0.8% from yesterday's close of 82.47. MT Newswires: Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil climbs on Hormuz shipping risks"
+    "source": "MT Newswires",
+    "title": "Canada Commodities: Oil Prices Higher as Fighting Continues in The Middle East"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:10 AM",
+ "next_check": "10:15 AM",
  "mode": "paper",
- "updated": "2026-12-09T10:05:49-05:00",
+ "updated": "2026-12-09T10:10:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
