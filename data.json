@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T12:30:50-05:00",
+  "asof": "2026-12-09T12:35:49-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.76,
+   "price": 21.78,
    "prev": 21.83,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 21.8.",
-   "why": "Down 0.3% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 21.8.",
+   "why": "Down 0.2% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.35,
+   "price": 82.34,
    "prev": 82.47,
-   "chg_pct": -0.1,
-   "move": "Down 0.1% from yesterday's close of 82.47.",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.1% from yesterday's close of 82.47. Reuters: Oil falls on larger-than-expected build in US crude stockpiles",
+   "why": "Down 0.2% from yesterday's close of 82.47. Reuters: Oil falls on larger-than-expected build in US crude stockpiles",
    "headline": {
     "source": "Reuters",
     "title": "Oil falls on larger-than-expected build in US crude stockpiles"
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "12:35 PM",
+ "next_check": "12:40 PM",
  "mode": "paper",
- "updated": "2026-12-09T12:30:49-05:00",
+ "updated": "2026-12-09T12:35:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -451,7 +451,8 @@
      "12:10",
      "12:15",
      "12:20",
-     "12:25"
+     "12:25",
+     "12:30"
     ],
     "closes": [
      724.33,
@@ -489,7 +490,8 @@
      722.83,
      722.75,
      723.57,
-     723.13
+     723.13,
+     722.91
     ],
     "box": null,
     "lines": [],
@@ -766,7 +768,7 @@
       "h": 723.13,
       "l": 722.6,
       "c": 722.75,
-      "v": 95606.0
+      "v": 173900.0
      },
      {
       "t": "12:20",
@@ -783,6 +785,14 @@
       "l": 722.97,
       "c": 723.13,
       "v": 95883.0
+     },
+     {
+      "t": "12:30",
+      "o": 723.1,
+      "h": 723.31,
+      "l": 722.73,
+      "c": 722.91,
+      "v": 62239.0
      }
     ],
     "opens": [
@@ -821,7 +831,8 @@
      722.65,
      722.81,
      722.78,
-     723.55
+     723.55,
+     723.1
     ],
     "highs": [
      724.43,
@@ -859,7 +870,8 @@
      723.18,
      723.13,
      723.67,
-     723.66
+     723.66,
+     723.31
     ],
     "lows": [
      721.95,
@@ -897,7 +909,8 @@
      722.38,
      722.6,
      722.68,
-     722.97
+     722.97,
+     722.73
     ],
     "volumes": [
      848134.41085,
@@ -933,9 +946,10 @@
      296735.245497,
      208847.0,
      271457.479515,
-     95606.0,
+     173900.0,
      141492.0,
-     95883.0
+     95883.0,
+     62239.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -973,9 +987,10 @@
      725.1627,
      725.1119,
      725.0491,
-     725.0281,
-     725.0044,
-     724.9881
+     725.0112,
+     724.9879,
+     724.9719,
+     724.9601
     ]
    },
    "levels": [
@@ -1127,7 +1142,8 @@
      "12:10",
      "12:15",
      "12:20",
-     "12:25"
+     "12:25",
+     "12:30"
     ],
     "closes": [
      650.96,
@@ -1165,7 +1181,8 @@
      650.5,
      650.32,
      651.28,
-     650.74
+     650.74,
+     650.43
     ],
     "box": null,
     "lines": [],
@@ -1442,7 +1459,7 @@
       "h": 650.93,
       "l": 650.15,
       "c": 650.32,
-      "v": 97997.0
+      "v": 160746.0
      },
      {
       "t": "12:20",
@@ -1459,6 +1476,14 @@
       "l": 650.67,
       "c": 650.74,
       "v": 67824.0
+     },
+     {
+      "t": "12:30",
+      "o": 650.77,
+      "h": 650.94,
+      "l": 650.19,
+      "c": 650.43,
+      "v": 102647.0
      }
     ],
     "opens": [
@@ -1497,7 +1522,8 @@
      650.38,
      650.5,
      650.33,
-     651.35
+     651.35,
+     650.77
     ],
     "highs": [
      651.05,
@@ -1535,7 +1561,8 @@
      650.95,
      650.93,
      651.47,
-     651.35
+     651.35,
+     650.94
     ],
     "lows": [
      646.48,
@@ -1573,7 +1600,8 @@
      649.88,
      650.15,
      650.22,
-     650.67
+     650.67,
+     650.19
     ],
     "volumes": [
      909185.4329,
@@ -1609,9 +1637,10 @@
      271988.09605,
      130428.841506,
      202266.035,
-     97997.0,
+     160746.0,
      79232.0,
-     67824.0
+     67824.0,
+     102647.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1649,9 +1678,10 @@
      652.4985,
      652.4737,
      652.4339,
-     652.4154,
-     652.4046,
-     652.395
+     652.4037,
+     652.3931,
+     652.3836,
+     652.3658
     ]
    },
    "levels": [
