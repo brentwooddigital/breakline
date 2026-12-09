@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T10:35:49-05:00",
+  "asof": "2026-12-09T10:40:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.05,
+   "price": 21.3,
    "prev": 21.83,
-   "chg_pct": -3.6,
-   "move": "Down 3.6% from yesterday's close of 21.8.",
-   "why": "Down 3.6% from yesterday's close of 21.8.",
+   "chg_pct": -2.4,
+   "move": "Down 2.4% from yesterday's close of 21.8.",
+   "why": "Down 2.4% from yesterday's close of 21.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.02,
+   "price": 82.96,
    "prev": 82.47,
-   "chg_pct": 0.7,
-   "move": "Up 0.7% from yesterday's close of 82.47.",
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.7% from yesterday's close of 82.47. Oilprice.com: SLB Brings Electric Reservoir Control to Brazil\u2019s Most Prolific Oilfield",
+   "why": "Up 0.6% from yesterday's close of 82.47. Oilprice.com: SLB Brings Electric Reservoir Control to Brazil\u2019s Most Prolific Oilfield",
    "headline": {
     "source": "Oilprice.com",
     "title": "SLB Brings Electric Reservoir Control to Brazil\u2019s Most Prolific Oilfield"
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.967,
-   "chg_bps": -3.7,
-   "move": "10-year is 4.97%, down 3.7 bp."
+   "price": 4.971,
+   "chg_bps": -3.3,
+   "move": "10-year is 4.97%, down 3.3 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:40 AM",
+ "next_check": "10:45 AM",
  "mode": "paper",
- "updated": "2026-12-09T10:35:49-05:00",
+ "updated": "2026-12-09T10:40:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -425,7 +425,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      724.33,
@@ -438,9 +439,10 @@
      727.36,
      727.07,
      725.72,
-     725.44,
+     725.45,
      724.75,
-     723.85
+     723.85,
+     725.2
     ],
     "box": null,
     "lines": [],
@@ -529,11 +531,11 @@
      },
      {
       "t": "10:20",
-      "o": 725.77,
+      "o": 725.74,
       "h": 726.28,
       "l": 725.22,
-      "c": 725.44,
-      "v": 203847.0
+      "c": 725.45,
+      "v": 380592.0
      },
      {
       "t": "10:25",
@@ -550,6 +552,14 @@
       "l": 723.67,
       "c": 723.85,
       "v": 180771.0
+     },
+     {
+      "t": "10:35",
+      "o": 723.82,
+      "h": 725.34,
+      "l": 723.7,
+      "c": 725.2,
+      "v": 232367.0
      }
     ],
     "opens": [
@@ -563,9 +573,10 @@
      726.61,
      727.32,
      727.12,
-     725.77,
+     725.74,
      725.45,
-     724.76
+     724.76,
+     723.82
     ],
     "highs": [
      724.43,
@@ -580,7 +591,8 @@
      727.38,
      726.28,
      725.45,
-     724.8
+     724.8,
+     725.34
     ],
     "lows": [
      721.95,
@@ -595,7 +607,8 @@
      725.62,
      725.22,
      724.45,
-     723.67
+     723.67,
+     723.7
     ],
     "volumes": [
      848134.41085,
@@ -608,9 +621,10 @@
      260128.0,
      418532.932064,
      322039.608319,
-     203847.0,
+     380592.0,
      200649.0,
-     180771.0
+     180771.0,
+     232367.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -625,9 +639,10 @@
      725.5025,
      725.6816,
      725.7233,
-     725.7199,
-     725.6842,
-     725.6259
+     725.7174,
+     725.6831,
+     725.6269,
+     725.5883
     ]
    },
    "levels": [
@@ -761,7 +776,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      650.96,
@@ -776,7 +792,8 @@
      653.31,
      653.15,
      652.2,
-     651.0
+     651.0,
+     652.89
     ],
     "box": null,
     "lines": [],
@@ -865,11 +882,11 @@
      },
      {
       "t": "10:20",
-      "o": 653.35,
+      "o": 653.32,
       "h": 653.98,
       "l": 652.86,
       "c": 653.15,
-      "v": 147323.0
+      "v": 287612.0
      },
      {
       "t": "10:25",
@@ -886,6 +903,14 @@
       "l": 650.81,
       "c": 651.0,
       "v": 223434.0
+     },
+     {
+      "t": "10:35",
+      "o": 651.02,
+      "h": 653.02,
+      "l": 650.81,
+      "c": 652.89,
+      "v": 225526.0
      }
     ],
     "opens": [
@@ -899,9 +924,10 @@
      653.81,
      655.11,
      654.71,
-     653.35,
+     653.32,
      653.18,
-     652.19
+     652.19,
+     651.02
     ],
     "highs": [
      651.05,
@@ -916,7 +942,8 @@
      655.05,
      653.98,
      653.2,
-     652.27
+     652.27,
+     653.02
     ],
     "lows": [
      646.48,
@@ -931,6 +958,7 @@
      652.9,
      652.86,
      651.84,
+     650.81,
      650.81
     ],
     "volumes": [
@@ -944,9 +972,10 @@
      412400.068407,
      379511.353363,
      438998.0,
-     147323.0,
+     287612.0,
      237663.849386,
-     223434.0
+     223434.0,
+     225526.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -961,9 +990,10 @@
      652.0928,
      652.3001,
      652.4165,
-     652.4404,
-     652.4393,
-     652.3997
+     652.462,
+     652.4601,
+     652.4207,
+     652.4144
     ]
    },
    "levels": [
