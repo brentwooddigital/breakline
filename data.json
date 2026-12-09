@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T12:20:50-05:00",
+  "asof": "2026-12-09T12:25:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.72,
+   "price": 21.76,
    "prev": 21.83,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 21.8.",
-   "why": "Down 0.5% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 21.8.",
+   "why": "Down 0.3% from yesterday's close of 21.8. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.31,
+   "price": 82.36,
    "prev": 82.47,
-   "chg_pct": -0.2,
-   "move": "Down 0.2% from yesterday's close of 82.47.",
+   "chg_pct": -0.1,
+   "move": "Down 0.1% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.2% from yesterday's close of 82.47. Reuters: Oil falls on larger-than-expected build in US crude stockpiles",
+   "why": "Down 0.1% from yesterday's close of 82.47. Reuters: Oil falls on larger-than-expected build in US crude stockpiles",
    "headline": {
     "source": "Reuters",
     "title": "Oil falls on larger-than-expected build in US crude stockpiles"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.967,
-   "chg_bps": -3.7,
-   "move": "10-year is 4.97%, down 3.7 bp."
+   "price": 4.971,
+   "chg_bps": -3.3,
+   "move": "10-year is 4.97%, down 3.3 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "12:25 PM",
+ "next_check": "12:30 PM",
  "mode": "paper",
- "updated": "2026-12-09T12:20:49-05:00",
+ "updated": "2026-12-09T12:25:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
@@ -449,7 +449,8 @@
      "12:00",
      "12:05",
      "12:10",
-     "12:15"
+     "12:15",
+     "12:20"
     ],
     "closes": [
      724.33,
@@ -485,7 +486,8 @@
      722.9,
      722.66,
      722.83,
-     722.75
+     722.75,
+     723.57
     ],
     "box": null,
     "lines": [],
@@ -746,7 +748,7 @@
       "h": 723.14,
       "l": 722.58,
       "c": 722.66,
-      "v": 120873.0
+      "v": 208847.0
      },
      {
       "t": "12:10",
@@ -763,6 +765,14 @@
       "l": 722.6,
       "c": 722.75,
       "v": 95606.0
+     },
+     {
+      "t": "12:20",
+      "o": 722.78,
+      "h": 723.67,
+      "l": 722.68,
+      "c": 723.57,
+      "v": 141492.0
      }
     ],
     "opens": [
@@ -799,7 +809,8 @@
      722.63,
      722.9,
      722.65,
-     722.81
+     722.81,
+     722.78
     ],
     "highs": [
      724.43,
@@ -835,7 +846,8 @@
      723.03,
      723.14,
      723.18,
-     723.13
+     723.13,
+     723.67
     ],
     "lows": [
      721.95,
@@ -871,7 +883,8 @@
      722.53,
      722.58,
      722.38,
-     722.6
+     722.6,
+     722.68
     ],
     "volumes": [
      848134.41085,
@@ -905,9 +918,10 @@
      234250.0,
      247566.0,
      296735.245497,
-     120873.0,
+     208847.0,
      149838.479515,
-     95606.0
+     95606.0,
+     141492.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -943,9 +957,10 @@
      725.3007,
      725.238,
      725.1627,
-     725.1331,
-     725.0973,
-     725.0754
+     725.1119,
+     725.0768,
+     725.0553,
+     725.0309
     ]
    },
    "levels": [
@@ -1095,7 +1110,8 @@
      "12:00",
      "12:05",
      "12:10",
-     "12:15"
+     "12:15",
+     "12:20"
     ],
     "closes": [
      650.96,
@@ -1131,7 +1147,8 @@
      650.82,
      650.4,
      650.5,
-     650.32
+     650.32,
+     651.28
     ],
     "box": null,
     "lines": [],
@@ -1388,11 +1405,11 @@
      },
      {
       "t": "12:05",
-      "o": 650.82,
+      "o": 650.8,
       "h": 651.03,
-      "l": 650.33,
+      "l": 650.32,
       "c": 650.4,
-      "v": 76764.841506
+      "v": 130428.841506
      },
      {
       "t": "12:10",
@@ -1409,6 +1426,14 @@
       "l": 650.15,
       "c": 650.32,
       "v": 97997.0
+     },
+     {
+      "t": "12:20",
+      "o": 650.33,
+      "h": 651.47,
+      "l": 650.22,
+      "c": 651.28,
+      "v": 79232.0
      }
     ],
     "opens": [
@@ -1443,9 +1468,10 @@
      651.96,
      651.56,
      650.14,
-     650.82,
+     650.8,
      650.38,
-     650.5
+     650.5,
+     650.33
     ],
     "highs": [
      651.05,
@@ -1481,7 +1507,8 @@
      651.0,
      651.03,
      650.95,
-     650.93
+     650.93,
+     651.47
     ],
     "lows": [
      646.48,
@@ -1515,9 +1542,10 @@
      651.34,
      650.05,
      650.14,
-     650.33,
+     650.32,
      649.88,
-     650.15
+     650.15,
+     650.22
     ],
     "volumes": [
      909185.4329,
@@ -1551,9 +1579,10 @@
      196817.872525,
      251088.979049,
      271988.09605,
-     76764.841506,
+     130428.841506,
      105834.035,
-     97997.0
+     97997.0,
+     79232.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1589,9 +1618,10 @@
      652.6019,
      652.5502,
      652.4985,
-     652.4839,
-     652.4626,
-     652.4435
+     652.4737,
+     652.4527,
+     652.4338,
+     652.4228
     ]
    },
    "levels": [
