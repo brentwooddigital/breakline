@@ -101,48 +101,48 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T09:45:50-05:00",
-  "lean": "quiet",
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "asof": "2026-12-09T09:50:49-05:00",
+  "lean": "mixed",
+  "label": "Tape split",
+  "strategy": "Calls and puts both stay open. Oil is up 1.0% and the 10-year is down 2.1 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil and yields disagree. This trade is the opening-range break.",
+  "agree_puts": "Oil and yields disagree. This trade is the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.89,
+   "price": 21.49,
    "prev": 21.83,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 21.8.",
-   "why": "Up 0.3% from yesterday's close of 21.8.",
+   "chg_pct": -1.6,
+   "move": "Down 1.6% from yesterday's close of 21.8.",
+   "why": "Down 1.6% from yesterday's close of 21.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 83.12,
+   "price": 83.31,
    "prev": 82.47,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 82.47.",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.8% from yesterday's close of 82.47. Reuters: Oil climbs on Hormuz shipping risks",
+   "why": "Up 1.0% from yesterday's close of 82.47. Reuters: Oil climbs on Hormuz shipping risks",
    "headline": {
     "source": "Reuters",
     "title": "Oil climbs on Hormuz shipping risks"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.973,
-   "chg_bps": -3.1,
-   "move": "10-year is 4.97%, down 3.1 bp."
+   "price": 4.983,
+   "chg_bps": -2.1,
+   "move": "10-year is 4.98%, down 2.1 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "9:50 AM",
+ "next_check": "9:55 AM",
  "mode": "paper",
- "updated": "2026-12-09T09:45:49-05:00",
+ "updated": "2026-12-09T09:50:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
