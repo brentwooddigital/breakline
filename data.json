@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T09:20:53-05:00",
+  "asof": "2026-12-09T09:30:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.92,
+   "price": 21.82,
    "prev": 21.83,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 21.8.",
-   "why": "Up 0.4% from yesterday's close of 21.8.",
+   "chg_pct": -0.0,
+   "move": "Flat from yesterday's close of 21.8.",
+   "why": "Flat from yesterday's close of 21.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 82.97,
+   "price": 82.86,
    "prev": 82.47,
-   "chg_pct": 0.6,
-   "move": "Up 0.6% from yesterday's close of 82.47.",
+   "chg_pct": 0.5,
+   "move": "Up 0.5% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Up 0.6% from yesterday's close of 82.47. 24/7 Wall St.: 3 Oil Producers Built to Pay Dividends in Bad Years and Return Extra Cash in Good Ones",
+   "why": "Up 0.5% from yesterday's close of 82.47. 24/7 Wall St.: 3 Oil Producers Built to Pay Dividends in Bad Years and Return Extra Cash in Good Ones",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "3 Oil Producers Built to Pay Dividends in Bad Years and Return Extra Cash in Good Ones"
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.983,
-   "chg_bps": -2.1,
-   "move": "10-year is 4.98%, down 2.1 bp."
+   "price": 4.979,
+   "chg_bps": -2.5,
+   "move": "10-year is 4.98%, down 2.5 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "9:25 AM",
+ "next_check": "9:35 AM",
  "mode": "paper",
- "updated": "2026-12-09T09:20:50-05:00",
+ "updated": "2026-12-09T09:30:49-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
