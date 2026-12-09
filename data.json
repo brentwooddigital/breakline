@@ -101,48 +101,48 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-09T07:02:10-05:00",
+  "asof": "2026-12-09T09:20:53-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.0%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.84,
+   "price": 21.92,
    "prev": 21.83,
-   "chg_pct": 4.6,
-   "move": "Up 4.6% from yesterday's close of 21.8.",
-   "why": "Up 4.6% from yesterday's close of 21.8.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 21.8.",
+   "why": "Up 0.4% from yesterday's close of 21.8.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 82.45,
+   "price": 82.97,
    "prev": 82.47,
-   "chg_pct": -0.0,
-   "move": "Flat from yesterday's close of 82.47.",
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 82.47.",
    "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Flat from yesterday's close of 82.47. MT Newswires: Fed Outlook, Oil Bills Undergird European Bourses Midday",
+   "why": "Up 0.6% from yesterday's close of 82.47. 24/7 Wall St.: 3 Oil Producers Built to Pay Dividends in Bad Years and Return Extra Cash in Good Ones",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Fed Outlook, Oil Bills Undergird European Bourses Midday"
+    "source": "24/7 Wall St.",
+    "title": "3 Oil Producers Built to Pay Dividends in Bad Years and Return Extra Cash in Good Ones"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.004,
-   "chg_bps": 0.0,
-   "move": "10-year is 5.00%, flat."
+   "price": 4.983,
+   "chg_bps": -2.1,
+   "move": "10-year is 4.98%, down 2.1 bp."
   }
  },
  "curve": [
@@ -386,18 +386,18 @@
    ]
   }
  ],
- "session": false,
- "next_check": null,
+ "session": true,
+ "next_check": "9:25 AM",
  "mode": "paper",
- "updated": "2026-12-09T07:02:10-05:00",
+ "updated": "2026-12-09T09:20:50-05:00",
  "date": "Wed \u00b7 Dec 9",
  "day": {
   "pills": [
-   "Paper",
-   "New day"
+   "Sitting out",
+   "Paper"
   ],
-  "headline": "No trades yet. The box forms 9:30\u20139:45.",
-  "sub": "Levels and targets are on the Plan tab. Buy alerts can start at 9:45."
+  "headline": "Sitting out today: Fed decision day.",
+  "sub": ""
  },
  "symbols": [
   "SPY",
@@ -405,15 +405,71 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "sitout",
+   "label": "No trade today",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "Sitting out today: Fed decision day.",
+   "sub": "Some days the odds are worse than usual. No trade is a position too.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     738.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     727.0066666666668,
+     true
+    ],
+    [
+     "Prior-day high",
+     725.82,
+     false
+    ],
+    [
+     "Pre-market high",
+     723.98,
+     false
+    ],
+    [
+     "Busiest strike",
+     723.0,
+     false
+    ],
+    [
+     "S1 pivot",
+     720.5466666666667,
+     true
+    ],
+    [
+     "Pre-market low",
+     719.66,
+     false
+    ],
+    [
+     "Prior-day low",
+     719.36,
+     false
+    ],
+    [
+     "Most puts",
+     715.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.34%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "26%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "7 trades",
@@ -432,27 +488,105 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait",
+    "word": "NO TRADE",
+    "tone": "none",
+    "tile": "No trade today",
     "lines": [
      [
-      "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "Why",
+      "Fed decision day"
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-09",
+    "price": 723.61,
+    "at": "2026-12-09T09:20:51-05:00",
+    "call_wall": {
+     "strike": 738.0,
+     "oi": 9049
+    },
+    "put_wall": {
+     "strike": 715.0,
+     "oi": 75995
+    },
+    "magnet": {
+     "strike": 715.0,
+     "oi": 76453,
+     "share": 29
+    },
+    "busiest": {
+     "strike": 723.0,
+     "vol": 5261
+    }
    }
   },
   "QQQ": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "sitout",
+   "label": "No trade today",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "Sitting out today: Fed decision day.",
+   "sub": "Some days the odds are worse than usual. No trade is a position too.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     664.0,
+     false
+    ],
+    [
+     "Busiest strike",
+     659.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     653.2366666666667,
+     true
+    ],
+    [
+     "Prior-day high",
+     652.18,
+     false
+    ],
+    [
+     "Pre-market high",
+     650.22,
+     false
+    ],
+    [
+     "S1 pivot",
+     645.0266666666668,
+     true
+    ],
+    [
+     "Prior-day low",
+     643.97,
+     false
+    ],
+    [
+     "Pre-market low",
+     642.38,
+     false
+    ],
+    [
+     "Most puts",
+     637.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.68%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "41%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "6 trades",
@@ -471,15 +605,37 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait",
+    "word": "NO TRADE",
+    "tone": "none",
+    "tile": "No trade today",
     "lines": [
      [
-      "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "Why",
+      "Fed decision day"
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-09",
+    "price": 648.18,
+    "at": "2026-12-09T09:20:53-05:00",
+    "call_wall": {
+     "strike": 664.0,
+     "oi": 9827
+    },
+    "put_wall": {
+     "strike": 637.0,
+     "oi": 13946
+    },
+    "magnet": {
+     "strike": 637.0,
+     "oi": 14084,
+     "share": 11
+    },
+    "busiest": {
+     "strike": 659.0,
+     "vol": 2688
+    }
    }
   }
  },
