@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-10T15:30:50-05:00",
+  "asof": "2026-12-10T15:35:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 25.85,
+   "price": 25.93,
    "prev": 20.71,
-   "chg_pct": 24.8,
-   "move": "Up 24.8% from yesterday's close of 20.7.",
-   "why": "Up 24.8% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "chg_pct": 25.2,
+   "move": "Up 25.2% from yesterday's close of 20.7.",
+   "why": "Up 25.2% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.76,
+   "price": 81.66,
    "prev": 82.1,
-   "chg_pct": -0.4,
-   "move": "Down 0.4% from yesterday's close of 82.10.",
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 82.10.",
    "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Down 0.4% from yesterday's close of 82.10. Reuters: Oil\u00a0settles\u00a0higher as tanker attacks outweigh oversupply concerns",
+   "why": "Down 0.5% from yesterday's close of 82.10. Reuters: Oil\u00a0settles\u00a0higher as tanker attacks outweigh oversupply concerns",
    "headline": {
     "source": "Reuters",
     "title": "Oil\u00a0settles\u00a0higher as tanker attacks outweigh oversupply concerns"
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "3:35 PM",
+ "next_check": "3:40 PM",
  "mode": "paper",
- "updated": "2026-12-10T15:30:49-05:00",
+ "updated": "2026-12-10T15:35:50-05:00",
  "date": "Thu \u00b7 Dec 10",
  "day": {
   "pills": [
@@ -487,7 +487,8 @@
      "15:10",
      "15:15",
      "15:20",
-     "15:25"
+     "15:25",
+     "15:30"
     ],
     "closes": [
      721.11,
@@ -559,9 +560,10 @@
      705.28,
      705.31,
      705.19,
-     705.13,
+     705.14,
      704.3,
-     704.65
+     704.65,
+     705.86
     ],
     "box": {
      "hi": 725.58,
@@ -1125,11 +1127,11 @@
      },
      {
       "t": "15:15",
-      "o": 705.15,
+      "o": 705.17,
       "h": 705.37,
       "l": 704.77,
-      "c": 705.13,
-      "v": 229714.0
+      "c": 705.14,
+      "v": 438256.0
      },
      {
       "t": "15:20",
@@ -1146,6 +1148,14 @@
       "l": 704.21,
       "c": 704.65,
       "v": 300597.0
+     },
+     {
+      "t": "15:30",
+      "o": 704.61,
+      "h": 706.2,
+      "l": 704.6,
+      "c": 705.86,
+      "v": 572560.0
      }
     ],
     "opens": [
@@ -1218,9 +1228,10 @@
      705.39,
      705.25,
      705.31,
-     705.15,
+     705.17,
      705.1,
-     704.26
+     704.26,
+     704.61
     ],
     "highs": [
      722.62,
@@ -1294,7 +1305,8 @@
      705.64,
      705.37,
      705.3,
-     704.69
+     704.69,
+     706.2
     ],
     "lows": [
      717.85,
@@ -1368,7 +1380,8 @@
      704.74,
      704.77,
      704.29,
-     704.21
+     704.21,
+     704.6
     ],
     "volumes": [
      1433425.973523,
@@ -1440,9 +1453,10 @@
      360118.0,
      322063.0,
      508093.0,
-     229714.0,
+     438256.0,
      320537.0,
-     300597.0
+     300597.0,
+     572560.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1516,9 +1530,10 @@
      712.2415,
      712.1784,
      712.0785,
-     712.0336,
-     711.9678,
-     711.9062
+     711.9934,
+     711.9283,
+     711.8674,
+     711.7701
     ]
    },
    "levels": [
@@ -1726,7 +1741,8 @@
      "15:10",
      "15:15",
      "15:20",
-     "15:25"
+     "15:25",
+     "15:30"
     ],
     "closes": [
      651.04,
@@ -1798,9 +1814,10 @@
      634.47,
      634.8,
      634.57,
-     634.5,
+     634.54,
      633.76,
-     634.4
+     634.4,
+     635.83
     ],
     "box": {
      "hi": 657.37,
@@ -2367,8 +2384,8 @@
       "o": 634.54,
       "h": 634.74,
       "l": 634.02,
-      "c": 634.5,
-      "v": 122131.0
+      "c": 634.54,
+      "v": 205079.0
      },
      {
       "t": "15:20",
@@ -2385,6 +2402,14 @@
       "l": 633.63,
       "c": 634.4,
       "v": 176507.0
+     },
+     {
+      "t": "15:30",
+      "o": 634.35,
+      "h": 636.2,
+      "l": 634.34,
+      "c": 635.83,
+      "v": 327041.893887
      }
     ],
     "opens": [
@@ -2459,7 +2484,8 @@
      634.83,
      634.54,
      634.51,
-     633.72
+     633.72,
+     634.35
     ],
     "highs": [
      652.51,
@@ -2533,7 +2559,8 @@
      635.18,
      634.74,
      634.75,
-     634.41
+     634.41,
+     636.2
     ],
     "lows": [
      646.56,
@@ -2607,7 +2634,8 @@
      634.13,
      634.02,
      633.74,
-     633.63
+     633.63,
+     634.34
     ],
     "volumes": [
      1252253.374787,
@@ -2679,9 +2707,10 @@
      267827.0,
      189532.25,
      244458.0,
-     122131.0,
+     205079.0,
      181434.0,
-     176507.0
+     176507.0,
+     327041.893887
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2755,9 +2784,10 @@
      643.6839,
      643.6301,
      643.56,
-     643.5246,
-     643.4705,
-     643.4189
+     643.5008,
+     643.447,
+     643.3957,
+     643.3153
     ]
    },
    "levels": [
@@ -2887,6 +2917,14 @@
   }
  },
  "record": [
+  {
+   "date": "2026-12-10",
+   "symbol": "",
+   "call": "skip",
+   "result": null,
+   "note": "CPI/PPI morning. Sat out.",
+   "tag": ""
+  },
   {
    "date": "2026-12-09",
    "symbol": "",
