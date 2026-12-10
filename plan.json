@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-10T08:30:43-05:00",
+ "built": "2026-12-10T08:45:43-05:00",
  "for": "2026-12-10",
  "for_label": "Thursday, Dec 10",
  "title": "Today's plan",
@@ -38,15 +38,15 @@
   ]
  ],
  "tape": {
-  "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.2% and the 10-year is down 6.7 bp, so they disagree. The opening-range close picks the side.",
+  "label": "Oil quiet",
+  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 21.07,
+   "price": 20.79,
    "prev": 20.71,
-   "chg_pct": 1.7,
-   "move": "Up 1.7% from yesterday's close of 20.7.",
-   "why": "Up 1.7% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 20.7.",
+   "why": "Up 0.4% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
@@ -55,31 +55,31 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 83.06,
+   "price": 82.87,
    "prev": 82.1,
-   "chg_pct": 1.2,
-   "move": "Up 1.2% from yesterday's close of 82.10.",
+   "chg_pct": 0.9,
+   "move": "Up 0.9% from yesterday's close of 82.10.",
    "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Up 1.2% from yesterday's close of 82.10. MT Newswires: Commerzbank Says Treasuries Rebound, US Equity Futures Lower, Oil Prices Stable",
+   "why": "Up 0.9% from yesterday's close of 82.10. 24/7 Wall St.: Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Commerzbank Says Treasuries Rebound, US Equity Futures Lower, Oil Prices Stable"
+    "source": "24/7 Wall St.",
+    "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next"
    },
-   "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
+   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.937,
-   "chg_bps": -6.7,
-   "move": "10-year is 4.94%, down 6.7 bp."
+   "price": 4.967,
+   "chg_bps": 3.0,
+   "move": "10-year is 4.97%, up 3.0 bp."
   },
-  "asof": "2026-12-10T08:30:44-05:00"
+  "asof": "2026-12-10T08:45:44-05:00"
  },
  "market_news": [
   {
-   "title": "CPI Data Due After Hawkish Fed Outlook (Live Coverage)",
+   "title": "CPI Inflation Fails To Provide Relief After Hawkish Fed (Live Coverage)",
    "source": "Investor's Business Daily",
-   "time": "Thu 8:15 AM",
+   "time": "Thu 8:39 AM",
    "url": "https://www.investors.com/news/cpi-inflation-hawkish-federal-reserve-sp-500/?src=A00220&yptr=yahoo"
   },
   {
@@ -109,7 +109,7 @@
     "Most puts": 715.0,
     "Busiest strike": 707.0
    },
-   "last": 721.6,
+   "last": 718.38,
    "pc": 724.64,
    "ph": 727.64,
    "pl": 714.55,
@@ -123,9 +123,9 @@
     "R2": 735.37,
     "R3": 743.09
    },
-   "gap_pct": -0.42,
-   "pmh": 722.25,
-   "pml": 718.45,
+   "gap_pct": -0.86,
+   "pmh": 723.97,
+   "pml": 718.0,
    "typ_box_pct": 0.343,
    "typ_box_usd": 2.49,
    "trend5": -1.0,
@@ -139,6 +139,7 @@
    "watch": [
     "Break up: take 1/3 at P 722.28, then R1 730.00. Prior-day high 727.64 is in the way.",
     "Break down: take 1/3 at S1 716.91, then S2 709.19. Prior-day low 714.55 is in the way.",
+    "Gapping down 0.9%. Expect a wide box; over 2\u00d7 normal means size down.",
     "Open interest (yesterday's close): most calls at 730, most puts at 715. Most open overall at 730. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
@@ -150,7 +151,7 @@
     "Most puts": 637.0,
     "Busiest strike": 642.0
    },
-   "last": 650.11,
+   "last": 646.78,
    "pc": 653.84,
    "ph": 655.39,
    "pl": 641.4,
@@ -164,8 +165,8 @@
     "R2": 664.2,
     "R3": 673.01
    },
-   "gap_pct": -0.57,
-   "pmh": 651.07,
+   "gap_pct": -1.08,
+   "pmh": 652.37,
    "pml": 644.9,
    "typ_box_pct": 0.68,
    "typ_box_usd": 4.45,
@@ -180,7 +181,7 @@
    "watch": [
     "Break up: take 1/3 at P 650.21, then R1 659.02. Prior-day high 655.39 is in the way.",
     "Break down: take 1/3 at S1 645.03, then S2 636.22. Prior-day low 641.40 is in the way.",
-    "Gapping down 0.6%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Gapping down 1.1%. Expect a wide box; over 2\u00d7 normal means size down.",
     "Open interest (yesterday's close): most calls at 650, most puts at 637. Most open overall at 650. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
