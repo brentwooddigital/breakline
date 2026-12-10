@@ -3143,7 +3143,8 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   if(cl.length<2)return '';
   const wide=big&&!blPhone(), id='spk'+Math.random().toString(36).slice(2,8);
   const W=wide?1100:340, H=wide?300:(big?210:170), L=6, R=wide?118:92, T=10, B=22, pw=W-L-R, ph=H-T-B;
-  const all=cl.concat(hi.filter(isFinite),lo.filter(isFinite)); let mn=Math.min(...all), mx=Math.max(...all); const pad=(mx-mn)*.06; mn-=pad; mx+=pad;
+  const smaM=new Map(c.sma||[]), sma=dates.map(d=>{const v=smaM.get(d);return v==null?NaN:+v});   // BTC 200-day average (the filter)
+  const all=cl.concat(hi.filter(isFinite),lo.filter(isFinite),sma.filter(isFinite)); let mn=Math.min(...all), mx=Math.max(...all); const pad=(mx-mn)*.06; mn-=pad; mx+=pad;
   const x=i=>L+i*pw/(cl.length-1), y=v=>T+(mx-v)/(mx-mn||1)*ph;
   const path=a=>a.map((v,i)=>isFinite(v)?(i&&isFinite(a[i-1])?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1):'').join(' ');
   let g='';
@@ -3151,15 +3152,16 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   // month marks along the bottom
   let lastM='';dates.forEach((d,i)=>{const m=d.slice(0,7);if(m!==lastM){lastM=m;if(i>2&&i<dates.length-4){g+='<line x1="'+x(i).toFixed(1)+'" x2="'+x(i).toFixed(1)+'" y1="'+T+'" y2="'+(T+ph)+'" stroke="var(--line)"/><text x="'+(x(i)+3).toFixed(1)+'" y="'+(H-6)+'" fill="var(--faint)">'+new Date(d+'T12:00:00Z').toLocaleString('en-US',{month:'short'})+'</text>'}}});
   // right-edge labels: where each line ends today, nudged apart so they never overlap
-  const end=cl.length-1, labs=[['Buy',c.buy_line??hi[end],'var(--win)'],['Now',c.price??cl[end],'var(--text)'],['Sell',c.sell_line??lo[end],'var(--loss)']].filter(r=>isFinite(r[1])).map(r=>({t:r[0]+' '+(r[1]>=1000?Math.round(r[1]).toLocaleString('en-US'):fmtC(r[1])),v:r[1],c:r[2],y:y(r[1])}));
+  const end=cl.length-1, labs=[['Buy',c.buy_line??hi[end],'var(--win)'],['Now',c.price??cl[end],'var(--text)'],['Sell',c.sell_line??lo[end],'var(--loss)'],['200-day',sma[end],'var(--dim)']].filter(r=>isFinite(r[1])).map(r=>({t:r[0]+' '+(r[1]>=1000?Math.round(r[1]).toLocaleString('en-US'):fmtC(r[1])),v:r[1],c:r[2],y:y(r[1])}));
   labs.sort((p,q)=>p.y-q.y);for(let k=1;k<labs.length;k++)if(labs[k].y-labs[k-1].y<13)labs[k].y=labs[k-1].y+13;
   const over=labs.length?labs[labs.length-1].y-(T+ph+4):0;if(over>0)labs.forEach(l=>l.y-=over);
   labs.forEach(l=>{g+='<line x1="'+(L+pw)+'" x2="'+(L+pw+5)+'" y1="'+y(l.v).toFixed(1)+'" y2="'+l.y.toFixed(1)+'" stroke="'+l.c+'" opacity=".6"/><text x="'+(L+pw+8)+'" y="'+(l.y+3.5).toFixed(1)+'" fill="'+l.c+'">'+esc(l.t)+'</text>'});
   // BUY/SELL markers: the breakout rule replayed over the days shown (filled), and the value
   // track's "very cheap" entries (outlined Potential BUY). Same rules as crypto.py / value.py.
-  const sig=[]; let holdx=false;
+  // Buys need the Bitcoin filter that day (btc_gate.series), like the live rule; days without a flag count as allowed.
+  const sig=[]; let holdx=false; const gday=new Map((CRY&&CRY.btc_gate&&CRY.btc_gate.series)||[]);
   for(let i=0;i<cl.length;i++){
-   if(!holdx&&isFinite(hi[i])&&cl[i]>hi[i]){holdx=true;sig.push({i,k:'buy',t:'BUY'})}
+   if(!holdx&&isFinite(hi[i])&&cl[i]>hi[i]&&gday.get(dates[i])!==false){holdx=true;sig.push({i,k:'buy',t:'BUY'})}
    else if(holdx&&isFinite(lo[i])&&cl[i]<lo[i]){holdx=false;sig.push({i,k:'sell',t:'SELL'})}
   }
   const vh=(VAL&&VAL.coins&&VAL.coins[sym]&&VAL.coins[sym].mayer_hist)||[], vm=new Map(vh);
@@ -3175,10 +3177,11 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
    .concat([{i:iHi,k:'ring',label:'The high'},{i:iLo,k:'ring',label:'The low'}]).sort((a,b)=>a.i-b.i).map(e=>Object.assign(e,{date:dates[e.i],px:cl[e.i]}));
   let ent='';
   if(c.status==='in'&&c.entry_date){const i=dates.findIndex(d=>d>=c.entry_date);if(i>=0)ent='<line x1="'+x(i)+'" x2="'+x(end)+'" y1="'+y(c.entry)+'" y2="'+y(c.entry)+'" stroke="var(--text)" stroke-opacity=".55" stroke-dasharray="5 5"/><circle cx="'+x(i)+'" cy="'+y(c.entry)+'" r="8" fill="var(--ink)" stroke="var(--win)" stroke-width="2"/><circle cx="'+x(i)+'" cy="'+y(c.entry)+'" r="4" fill="var(--accent)"/>'}
-  SPK[id]={dates,cl,hi,lo,L,pw,W,n:cl.length,x,y,T,ph,sym};
+  SPK[id]={dates,cl,hi,lo,sma,L,pw,W,n:cl.length,x,y,T,ph,sym};
   return '<svg class="spk" id="'+id+'" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Last '+cl.length+' days: daily close with the buy line and sell line">'+g
    +'<path d="'+path(hi)+'" fill="none" stroke="var(--win)" stroke-width="1.1" stroke-dasharray="4 3" opacity=".85"/>'
    +'<path d="'+path(lo)+'" fill="none" stroke="var(--loss)" stroke-width="1.1" stroke-dasharray="4 3" opacity=".85"/>'
+   +(sma.some(isFinite)?'<path d="'+path(sma)+'" fill="none" stroke="var(--dim)" stroke-width="1.4" opacity=".8"/>':'')
    +'<defs><linearGradient id="'+id+'g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".26"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs>'
    +'<path d="'+path(cl)+' L'+x(end).toFixed(1)+' '+(T+ph)+' L'+x(0).toFixed(1)+' '+(T+ph)+' Z" fill="url(#'+id+'g)"/>'
    +'<path d="'+path(cl)+'" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>'+ent+mk2+rings
@@ -3206,7 +3209,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
    const show=ev=>{const D=SPK[svg.id], vl=svg.querySelector('.spx'), dot=svg.querySelector('.spd');if(!D||!vl||!dot)return;const q=svgPoint(svg,ev);if(!q)return;let i=Math.round((q.x-D.L)/D.pw*(D.n-1));i=Math.max(0,Math.min(D.n-1,i));
     const X=D.x(i);vl.setAttribute('x1',X);vl.setAttribute('x2',X);vl.setAttribute('opacity','1');dot.setAttribute('cx',X);dot.setAttribute('cy',D.y(D.cl[i]));dot.setAttribute('opacity','1');
     const f=v=>isFinite(v)?'$'+(v>=1000?Math.round(v).toLocaleString('en-US'):fmtC(v)):'—';
-    const sg=(SPKSIG[D.sym]||[]).find(z=>z.i===i);moveTip(ev,tipHTML(new Date(D.dates[i]+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}),[['Close',f(D.cl[i])],['Buy line',f(D.hi[i])],['Sell line',f(D.lo[i])]].concat(sg?[['Signal',sg.k==='pbuy'?'Potential BUY: entered the very cheap zone (Mayer under 0.8)':sg.k==='buy'?'BUY: closed above the 20-day high':'SELL: closed below the 10-day low']]:[])))};
+    const sg=(SPKSIG[D.sym]||[]).find(z=>z.i===i);moveTip(ev,tipHTML(new Date(D.dates[i]+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}),[['Close',f(D.cl[i])],['Buy line',f(D.hi[i])],['Sell line',f(D.lo[i])]].concat(isFinite(D.sma&&D.sma[i])?[['200-day average',f(D.sma[i])]]:[]).concat(sg?[['Signal',sg.k==='pbuy'?'Potential BUY: entered the very cheap zone (Mayer under 0.8)':sg.k==='buy'?'BUY: closed above the 20-day high':'SELL: closed below the 10-day low']]:[])))};
    svg.addEventListener('pointermove',show); svg.addEventListener('pointerdown',show);
    svg.addEventListener('pointerleave',()=>{const vl=svg.querySelector('.spx'), dot=svg.querySelector('.spd');if(vl)vl.setAttribute('opacity','0');if(dot)dot.setAttribute('opacity','0');tip.hidden=true});
   });
@@ -3544,24 +3547,29 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
  function cryptoTile(sym){
   const c=CRY&&CRY.coins&&CRY.coins[sym];
   if(!c)return '<button type="button" class="tk" role="tab" data-s="'+sym+'" aria-selected="'+(sym===SEL?'true':'false')+'"><span class="t1"><span class="s">'+coinName(sym)+'</span><span class="dot pending"></span></span><span class="pxline"><span class="num px">—</span><span class="asof">swing</span></span><span class="dist">Starts 8:10 pm ET</span><span class="l">Swing</span><span class="ls">Swing</span></button>';
-  const inn=c.status==='in', st=inn?'Holding '+pc(c.open_pct):'Waiting · buy '+pc(c.to_buy_pct);
+  const G=CRY&&CRY.btc_gate, paused=G&&G.on===false;
+  const need=G&&(G.need_pct!=null?G.need_pct:(G.sma&&G.close?(G.sma/G.close-1)*100:null));
+  const inn=c.status==='in', st=inn?'Holding '+pc(c.open_pct):paused?'Paused'+(need!=null?' · BTC needs '+pc(need):''):'Waiting · buy '+pc(c.to_buy_pct);
   return '<button type="button" class="tk" role="tab" data-s="'+sym+'" aria-selected="'+(sym===SEL?'true':'false')+'"><span class="t1"><span class="s">'+coinName(sym)+'</span><span class="tagwide" style="color:var(--dim);border-color:var(--line-2)">Swing</span><span class="dot '+(inn?'up':'pending')+'"></span></span><span class="pxline"><span class="num px">$'+fmtC(c.price)+'</span><span class="asof '+((c.chg24h_pct||0)>0?'pos':(c.chg24h_pct||0)<0?'neg':'')+'">'+pc(c.chg24h_pct)+'</span></span><span class="dist">'+(VAL&&VAL.coins&&VAL.coins[sym]?'<span class="zt '+zoneCls(VAL.coins[sym].zone)+'">'+VAL.coins[sym].zone+' \u00b7 buy '+VAL.coins[sym].mult+'\u00d7</span>':(inn?'Sell line $'+fmtC(c.sell_line):'Buy line $'+fmtC(c.buy_line)))+'</span><span class="l '+(inn&&c.open_pct>0?'pos':inn&&c.open_pct<0?'neg':'')+'">'+st+'</span><span class="ls '+(inn&&c.open_pct>0?'pos':inn&&c.open_pct<0?'neg':'')+'">'+(VAL&&VAL.coins&&VAL.coins[sym]?VAL.coins[sym].zone.replace('Very cheap','V. cheap'):(inn?pc(c.open_pct):'Wait'))+'</span></button>';
  }
  function coinState(sym,c){
   const inn=c.status==='in', v=VAL&&VAL.coins&&VAL.coins[sym];
   const f=n=>'$'+(n>=1000?Math.round(n).toLocaleString('en-US'):fmtC(n));
-  const side=v?'Value track (a separate weekly buy, not this rule): <b class="'+(/cheap/i.test(v.zone)?'pos':/pricey|expensive/i.test(v.zone)?'neg':'')+'">'+esc(v.zone)+'</b> · this week’s smart buy '+v.mult+'× ('+esc(v.gauge)+' '+Number(v.reading).toFixed(2)+'). Buys every Sunday.':'';
+  const mood=VAL&&VAL.fng!=null?' Market mood: Fear &amp; Greed <b>'+esc(VAL.fng)+'</b> ('+esc(VAL.fng_word||'')+'), context only.':'';
+  const side=(v?'Value track (a separate weekly buy, not this rule): <b class="'+(/cheap/i.test(v.zone)?'pos':/pricey|expensive/i.test(v.zone)?'neg':'')+'">'+esc(v.zone)+'</b> · this week’s smart buy '+v.mult+'× ('+esc(v.gauge)+' '+Number(v.reading).toFixed(2)+'). Buys every Sunday.':'')+mood;
+  const late=(CRY&&CRY.fresh===false)||c.stale;
+  const ruleAt=c.rule_close!=null&&c.rule_day?' The rule uses the daily close ('+f(c.rule_close)+' on '+shortDate(c.rule_day)+'), not the live price.':'';
   if(inn)return {tone:'in',icon:'up',kind:'Swing · holding',word:'Holding '+pc(c.open_pct),meta:c.entry_date?'since '+shortDate(c.entry_date):'',
    say:'Bought at '+f(c.entry)+' after a daily close above the 20-day high.',do:['HOLD','sell only on a daily close below '+f(c.sell_line)+' ('+pc(c.to_sell_pct)+' away).'],side};
   const G=CRY&&CRY.btc_gate, off=G&&G.on===false;
-  const gateTxt=G&&G.sma?'Bitcoin '+f(G.close)+' vs its 200-day average '+f(G.sma)+' ('+pc((G.close/G.sma-1)*100)+').':'';
-  if(off)return {tone:'out',icon:'pause',kind:'Swing · buys paused',word:'Buys paused',meta:'Bitcoin filter',
-   say:'New buys only happen while Bitcoin closes above its 200-day average. '+gateTxt,
-   do:['WAIT','no new swing buys until Bitcoin closes back above '+(G.sma?f(G.sma):'its 200-day average')+'. The Value track still buys every Sunday.'],side};
-  if(c.to_buy_pct!=null&&c.to_buy_pct<=3)return {tone:'watch',icon:'eye',kind:'Swing · close to a buy',word:'Near the buy line',
-   say:'Price is '+pc(c.to_buy_pct)+' under the 20-day high ('+f(c.buy_line)+'). A daily close above it is a BUY.',do:['WATCH','the 8:10 pm check decides. Nothing to do before then.'],side};
-  return {tone:'wait',icon:'clock',kind:'Swing · no position',word:'Waiting',
-   say:'No position. The rule buys on a daily close above the 20-day high, '+f(c.buy_line)+' ('+pc(c.to_buy_pct)+' away).',
+  const gateTxt=G&&G.sma?'Bitcoin closed at '+f(G.close)+', '+pc((G.close/G.sma-1)*100)+' vs its 200-day average of '+f(G.sma)+'. It needs a close above '+f(G.sma)+' ('+pc((G.sma/G.close-1)*100)+') to turn buys back on.':'';
+  if(off)return {tone:'out',icon:'pause',kind:'Swing · buys paused',word:'Buys paused',meta:late?'Data late':'Bitcoin filter',
+   say:(late?'Tonight’s daily candle hadn’t arrived; this is the last good check. ':'')+'New buys only happen while Bitcoin closes above its 200-day average. '+gateTxt,
+   do:['TODAY',v?'no swing buys while paused. Sunday’s value buy is '+v.mult+'× ('+v.zone.toLowerCase()+').':'no swing buys while paused.'],side};
+  if(c.to_buy_pct!=null&&c.to_buy_pct<=3)return {tone:'watch',icon:'eye',kind:'Swing · close to a buy',word:'Near the buy line',meta:late?'Data late':'',
+   say:'Price is '+pc(c.to_buy_pct)+' under the 20-day high ('+f(c.buy_line)+'). A daily close above it is a BUY.'+ruleAt,do:['WATCH','the 8:10 pm check decides. Nothing to do before then.'],side};
+  return {tone:'wait',icon:'clock',kind:'Swing · no position',word:'Waiting',meta:late?'Data late':'',
+   say:'No position. The rule buys on a daily close above the 20-day high, '+f(c.buy_line)+' ('+pc(c.to_buy_pct)+' away).'+ruleAt,
    do:['WAIT',v&&/cheap/i.test(v.zone)?'nothing on the breakout rule. The Value track is the buy-low side.':'nothing to do until a daily close above '+f(c.buy_line)+'.'],side};
  }
  function coinView(sym){
@@ -3577,7 +3585,11 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   const a=cl[0], z=c.price??cl[cl.length-1], mv=a?(z/a-1)*100:null;
   const ev=(SPKEV[sym]||[]).slice(-8);
   const detail=[['Buy line (20-day high)',f(c.buy_line)+' · '+pc(c.to_buy_pct)+' away'],['Sell line (10-day low)',f(c.sell_line)+(c.to_sell_pct!=null?' · '+pc(c.to_sell_pct)+' away':'')]]
-   .concat(bt.total_pct!=null?[['Backtest'+(bt.n?' · '+bt.n+' trades':'')+(bt.pf!=null?' · PF '+Number(bt.pf).toFixed(2):''),pc(bt.total_pct)+' vs holding '+pc(bt.hold_total_pct)+', worst drop '+pc(bt.max_dd_pct)+' · since '+(sym==='SOL'?'2020':'2018')]]:[])
+   .concat(c.rule_close!=null&&c.rule_day?[['Close the rule uses',f(c.rule_close)+' · '+shortDate(c.rule_day)+' (UTC day)'+(c.stale?' · late':'')]]:[])
+   .concat(cl.length?(()=>{const m=Math.max(...cl), i=cl.indexOf(m);return [['Highest close, last '+cl.length+' days',f(m)+' on '+shortDate(c.closes[i][0])+' · now '+pc((z/m-1)*100)]]})():[])
+   .concat((()=>{const b=D.coins.BTC, p30=a2=>{const q=(a2.closes||[]).map(x=>x[1]);return q.length>30?(q[q.length-1]/q[q.length-31]-1)*100:null};
+     if(sym==='BTC'||!b)return [];const me=p30(c), bt30=p30(b);return me!=null&&bt30!=null?[['vs Bitcoin, 30 days',sym+' '+pc(me)+' · BTC '+pc(bt30)+' → '+(me>=bt30?'stronger':'weaker')+' by '+Math.abs(me-bt30).toFixed(1)+' pts']]:[]})())
+   .concat(bt.total_pct!=null?[['Backtest'+(D.backtest_note?' (with the Bitcoin filter)':'')+(bt.n?' · '+bt.n+' trades':'')+(bt.pf!=null?' · PF '+Number(bt.pf).toFixed(2):''),pc(bt.total_pct)+' vs holding '+pc(bt.hold_total_pct)+', worst drop '+pc(bt.max_dd_pct)+' · since '+(sym==='SOL'?'2020':'2018')]]:[])
    .concat([['Crypto paper account',pc(S.account_pct||0)+' · '+(S.n||0)+' trade'+(S.n===1?'':'s')]])
    .concat(u?[['Rule checked',u.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})]]:[])
    .concat(CLIVE_AT?[['Live price',CLIVE_AT.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})+' ET (Coinbase)']]:[]);
@@ -3591,7 +3603,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
    +(mv!=null?'<div class="runhead"><div class="rh-l"><div class="rh-k">'+sym+' · last '+cl.length+' days'+(d0?' (since '+shortDate(d0[0])+')':'')+'</div><div class="rh-v num">'+f(a)+' <span class="arr">→</span> '+f(z)+'</div></div><div class="rh-x num '+(mv<0?'dn':'')+'">'+sgn1(mv)+'</div></div>':'')
    +chart
    +(ev.length?'<ol class="evgrid cev">'+ev.map(e=>'<li data-i="'+e.i+'"><span class="evd '+(e.k==='ring'?'ring':e.k==='sell'?'wht':'acc')+'"></span><span class="evt num">'+shortDate(e.date)+' · '+f(e.px)+'</span><span class="evl">'+esc(e.label)+'</span></li>').join('')+'</ol>':'')
-   +'<div class="legend"><span><i class="sw" style="background:var(--accent);height:2px"></i>Daily close</span><span><i class="sw" style="background:var(--win);height:2px"></i><span data-g="20-day high">Buy line</span></span><span><i class="sw" style="background:var(--loss);height:2px"></i><span data-g="10-day low">Sell line</span></span></div>'
+   +'<div class="legend"><span><i class="sw" style="background:var(--accent);height:2px"></i>Daily close</span><span><i class="sw" style="background:var(--win);height:2px"></i><span data-g="20-day high">Buy line</span></span><span><i class="sw" style="background:var(--loss);height:2px"></i><span data-g="10-day low">Sell line</span></span>'+(c.sma&&c.sma.length?'<span><i class="sw" style="background:var(--dim);height:2px"></i>200-day average (Bitcoin filter)</span>':'')+'</div>'
    +(T.length?'<div class="tablewrap bytick"><table><thead><tr><th>In</th><th>Out</th><th class="r">Days</th><th class="r">Result</th></tr></thead><tbody>'+T.map(t=>'<tr><td class="d">'+esc(t.entry_date)+' @ $'+fmtC(t.entry)+'</td><td class="d">'+esc(t.exit_date)+' @ $'+fmtC(t.exit)+'</td><td class="r">'+esc(t.days)+'</td><td class="r '+(t.result_pct>0?'pos':'neg')+'">'+pc(t.result_pct)+'</td></tr>').join('')+'</tbody></table></div>':'')
    +'</div>'+valueView(sym)+RULE;
  }
