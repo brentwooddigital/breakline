@@ -562,7 +562,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
 .cx{display:grid;gap:10px}
 .cx .panel{padding:16px}
 .cx-k{font:var(--lab);color:var(--dim);margin:0 0 8px}
-.cx-ans .aw{margin:14px 0 6px;font-size:26px}
+.cx-ans .aw{margin:2px 0 6px;font-size:24px}
 .cx-ans .sub{margin:0;color:var(--dim);font-size:var(--fs-ui);line-height:1.5}
 .cx-ans .mood{margin:8px 0 0;color:var(--faint);font-size:var(--fs-cap)}
 .cx-meter{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:4px 0 6px}
@@ -584,7 +584,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
 .cx-tag{display:inline-block;font:600 11px/1.6 var(--display);padding:0 8px;border-radius:999px;border:1px solid var(--line-2);color:var(--dim);margin-right:6px;vertical-align:1px}
 .cx-tag.Rules{color:var(--warn);border-color:var(--warn)}.cx-tag.Funds{color:var(--accent);border-color:var(--accent)}
 .cx .cx-more{padding:0}
-.cx-more dl.al dt{white-space:normal}
+.cx dl.al dt{white-space:normal}
 .cx-more>summary{cursor:pointer;color:var(--dim);font:var(--lab);padding:14px 16px;list-style:none}.cx-more>summary::-webkit-details-marker{display:none}
 .cx-more>summary:before{content:'+ '}.cx-more[open]>summary:before{content:'\2212 '}
 .cx-more>.cx-in{display:grid;gap:10px;padding:0 0 4px}
@@ -1211,9 +1211,9 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 /* crypto coin view (Dec 10) */
 :where(.phone) .cx-two{grid-template-columns:1fr}
 :where(.phone) .cx .panel:not(.cx-more){padding:14px}
-:where(.phone) .cx-more dl.al{grid-template-columns:1fr;gap:0}
-:where(.phone) .cx-more dl.al dt{white-space:normal}
-:where(.phone) .cx-more dl.al dd{margin-bottom:8px}
+:where(.phone) .cx dl.al{grid-template-columns:1fr;gap:0}
+:where(.phone) .cx dl.al dt{white-space:normal}
+:where(.phone) .cx dl.al dd{margin-bottom:8px}
 :where(.phone) .cx-mlab{font-size:10.5px}
 </style>
 </head>
@@ -3654,14 +3654,6 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   return '<div class="panel cx-newsp"><p class="cx-k">'+sym+' news'+(at&&!isNaN(at)?' · as of '+at.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'')+'</p><ul class="cx-news">'
    +N.map(n=>'<li><span class="cx-tag '+esc(n.tag||'Price')+'">'+esc(n.tag||'Price')+'</span><a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.title)+'</a><span class="src">'+esc(n.source||'')+(n.date?' · '+shortDate(n.date):'')+'</span></li>').join('')+'</ul></div>';
  }
- function coinSimpleChart(sym,c){
-  const m=coinMode(c), sm=(c.sma||[]), last=sm.length?sm[sm.length-1][1]:null, cl=c.closes||[], z=cl.length?cl[cl.length-1][1]:null;
-  const head=m==='paused'?sym+' vs its 200-day average':m==='hold'?sym+' vs the sell line':sym+' vs the buy line';
-  const note=m==='paused'?(last&&z?sym+' is '+pc((z/last-1)*100)+' vs its own 200-day average ('+cMoney(last)+'). The orange bar is that gap.':''):m==='hold'?'A daily close below the red line sells.':'A daily close above the green line buys.';
-  const key=m==='paused'?'<span><i class="sw" style="background:var(--dim);height:2px"></i>200-day average</span>':m==='hold'?'<span><i class="sw" style="background:var(--loss);height:2px"></i>Sell line</span>':'<span><i class="sw" style="background:var(--win);height:2px"></i>Buy line</span>';
-  return '<div class="panel chartp cx-chart"><p class="cx-k">'+esc(head)+' · last '+cl.length+' days</p>'+spark(c,true,sym,'simple')
-   +'<div class="legend"><span><i class="sw" style="background:var(--accent);height:2px"></i>Daily close</span>'+key+'</div>'+(note?'<p class="cx-note">'+esc(note)+'</p>':'')+'</div>';
- }
  function coinView(sym){
   const D=CRY, c=D&&D.coins&&D.coins[sym];
   if(!c)return '<div class="panel ccard big"><div class="top"><span class="cn">'+coinName(sym)+'</span><span class="st pill out">Swing</span></div><p class="cnote">Crypto is a swing trade, not same-day: it’s checked once each evening after the daily close. Tracking starts tonight at 8:10 pm ET.</p></div>'+RULE;
@@ -3685,21 +3677,22 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
    .concat([['Crypto paper account',pc(S.account_pct||0)+' · '+(S.n||0)+' trade'+(S.n===1?'':'s')]])
    .concat(u?[['Rule checked',u.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})]]:[])
    .concat(CLIVE_AT?[['Live price',CLIVE_AT.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})+' ET (Coinbase)']]:[]);
-  const old='<div class="panel chartp cview">'
-   +'<p class="cx-k">Buy and sell lines</p><dl class="al">'+detail.map(r=>'<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>').join('')+'</dl>'
+  const head='<div class="stockhead"><span class="sym cn">'+coinName(sym)+'</span><span class="num pxbig">'+f(c.price)+'</span><span class="asofbig '+((c.chg24h_pct||0)>0?'pos':(c.chg24h_pct||0)<0?'neg':'')+'">'+pc(c.chg24h_pct)+' today</span><span class="tagwide" style="color:var(--dim);border-color:var(--line-2)">Swing</span></div>';
+  // Dec 10 (Aaron): the full chart is the focal point: where price is now, the buy/sell lines and the signals on it. Everything else sits below.
+  const main='<div class="panel chartp cview cx-main">'+head
    +(mv!=null?'<div class="runhead"><div class="rh-l"><div class="rh-k">'+sym+' · last '+cl.length+' days'+(d0?' (since '+shortDate(d0[0])+')':'')+'</div><div class="rh-v num">'+f(a)+' <span class="arr">→</span> '+f(z)+'</div></div><div class="rh-x num '+(mv<0?'dn':'')+'">'+sgn1(mv)+'</div></div>':'')
    +chart
-   +(ev.length?'<ol class="evgrid cev">'+ev.map(e=>'<li data-i="'+e.i+'"><span class="evd '+(e.k==='ring'?'ring':e.k==='sell'?'wht':'acc')+'"></span><span class="evt num">'+shortDate(e.date)+' · '+f(e.px)+'</span><span class="evl">'+esc(e.label)+'</span></li>').join('')+'</ol>':'')
    +'<div class="legend"><span><i class="sw" style="background:var(--accent);height:2px"></i>Daily close</span><span><i class="sw" style="background:var(--win);height:2px"></i><span data-g="20-day high">Buy line</span></span><span><i class="sw" style="background:var(--loss);height:2px"></i><span data-g="10-day low">Sell line</span></span>'+(c.sma&&c.sma.length?'<span><i class="sw" style="background:var(--dim);height:2px"></i>200-day average</span>':'')+'</div>'
+   +(ev.length?'<ol class="evgrid cev">'+ev.map(e=>'<li data-i="'+e.i+'"><span class="evd '+(e.k==='ring'?'ring':e.k==='sell'?'wht':'acc')+'"></span><span class="evt num">'+shortDate(e.date)+' · '+f(e.px)+'</span><span class="evl">'+esc(e.label)+'</span></li>').join('')+'</ol>':'')
    +(T.length?'<div class="tablewrap bytick"><table><thead><tr><th>In</th><th>Out</th><th class="r">Days</th><th class="r">Result</th></tr></thead><tbody>'+T.map(t=>'<tr><td class="d">'+esc(t.entry_date)+' @ $'+fmtC(t.entry)+'</td><td class="d">'+esc(t.exit_date)+' @ $'+fmtC(t.exit)+'</td><td class="r">'+esc(t.days)+'</td><td class="r '+(t.result_pct>0?'pos':'neg')+'">'+pc(t.result_pct)+'</td></tr>').join('')+'</tbody></table></div>':'')
    +'</div>';
-  return '<div class="cx">'
-   +'<div class="panel cview cx-ans"><div class="stockhead"><span class="sym cn">'+coinName(sym)+'</span><span class="num pxbig">'+f(c.price)+'</span><span class="asofbig '+((c.chg24h_pct||0)>0?'pos':(c.chg24h_pct||0)<0?'neg':'')+'">'+pc(c.chg24h_pct)+' today</span><span class="tagwide" style="color:var(--dim);border-color:var(--line-2)">Swing</span></div>'
-   +'<div class="aw">'+esc(A.word)+'</div><p class="sub">'+esc(A.sub)+'</p>'
+  const lines='<div class="panel cx-lines"><p class="cx-k">Buy and sell lines</p><dl class="al">'+detail.map(r=>'<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>').join('')+'</dl></div>';
+  return '<div class="cx">'+main
+   +'<div class="panel cx-ans"><div class="aw">'+esc(A.word)+'</div><p class="sub">'+esc(A.sub)+'</p>'
    +(late?'<p class="mood" style="color:var(--warn)">Data late: tonight’s daily candle hadn’t arrived, so this is the last good check.</p>':'')
    +(mood?'<p class="mood">'+mood+'</p>':'')+'</div>'
-   +coinMeter(sym)+btcBar()+coinSimpleChart(sym,c)+coinWhy(sym,c)+coinNews(sym,c)
-   +'<details class="panel cx-more"'+(CXMORE?' open':'')+'><summary>More: buy/sell lines, past signals, gauges, backtest</summary><div class="cx-in">'+old+valueView(sym)+RULE+'</div></details>'
+   +lines+coinMeter(sym)+btcBar()+coinWhy(sym,c)+coinNews(sym,c)
+   +'<details class="panel cx-more"'+(CXMORE?' open':'')+'><summary>More: value gauges and the rule</summary><div class="cx-in">'+valueView(sym)+RULE+'</div></details>'
    +'</div>';
  }
  const RULE='<div class="panel box crule"><h3>The crypto rule</h3><p><b>Buy</b> when a coin closes a day above its <span data-g="20-day high">20-day high</span>. <b>Sell</b> when it closes below its <span data-g="10-day low">10-day low</span>. <b>Bitcoin filter:</b> new buys only while Bitcoin closes above its 200-day average (sells are never blocked). Rule added Nov 27, 2026. Long only, held days to weeks, checked each evening at 8:10 pm ET, after the daily candle closes (midnight UTC). Alerts go to Telegram.</p><p class="meta">Backtest 2018–2025 (SOL from 2020), 1% cost per trade: beat holding on all three with smaller drops, but drops were still large. About 40% wins. With the Bitcoin filter (2026 re-test): smaller worst drops on all three (BTC −52%→−45%, SOL −79%→−59%, XRP −79%→−71%).</p></div>';
