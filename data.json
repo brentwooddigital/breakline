@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-10T11:15:50-05:00",
+  "asof": "2026-12-10T11:20:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.66,
+   "price": 23.83,
    "prev": 20.71,
-   "chg_pct": 14.2,
-   "move": "Up 14.2% from yesterday's close of 20.7.",
-   "why": "Up 14.2% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "chg_pct": 15.1,
+   "move": "Up 15.1% from yesterday's close of 20.7.",
+   "why": "Up 15.1% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.59,
+   "price": 81.54,
    "prev": 82.1,
-   "chg_pct": -0.6,
-   "move": "Down 0.6% from yesterday's close of 82.10.",
+   "chg_pct": -0.7,
+   "move": "Down 0.7% from yesterday's close of 82.10.",
    "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Down 0.6% from yesterday's close of 82.10. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 0.7% from yesterday's close of 82.10. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.933,
-   "chg_bps": -0.4,
-   "move": "10-year is 4.93%, flat."
+   "price": 4.927,
+   "chg_bps": -1.0,
+   "move": "10-year is 4.93%, down 1.0 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:20 AM",
+ "next_check": "11:25 AM",
  "mode": "paper",
- "updated": "2026-12-10T11:15:49-05:00",
+ "updated": "2026-12-10T11:20:49-05:00",
  "date": "Thu \u00b7 Dec 10",
  "day": {
   "pills": [
@@ -436,7 +436,8 @@
      "10:55",
      "11:00",
      "11:05",
-     "11:10"
+     "11:10",
+     "11:15"
     ],
     "closes": [
      721.11,
@@ -459,7 +460,8 @@
      711.63,
      711.62,
      712.24,
-     713.0
+     713.0,
+     712.9
     ],
     "box": {
      "hi": 725.58,
@@ -619,7 +621,7 @@
       "h": 712.46,
       "l": 711.18,
       "c": 711.62,
-      "v": 381846.0
+      "v": 722619.0
      },
      {
       "t": "11:05",
@@ -636,6 +638,14 @@
       "l": 711.65,
       "c": 713.0,
       "v": 275913.044454
+     },
+     {
+      "t": "11:15",
+      "o": 712.91,
+      "h": 713.13,
+      "l": 712.1,
+      "c": 712.9,
+      "v": 135211.0
      }
     ],
     "opens": [
@@ -659,7 +669,8 @@
      714.54,
      711.65,
      711.62,
-     712.26
+     712.26,
+     712.91
     ],
     "highs": [
      722.62,
@@ -682,7 +693,8 @@
      714.67,
      712.46,
      712.69,
-     713.29
+     713.29,
+     713.13
     ],
     "lows": [
      717.85,
@@ -705,7 +717,8 @@
      711.53,
      711.18,
      711.24,
-     711.65
+     711.65,
+     712.1
     ],
     "volumes": [
      1433425.973523,
@@ -726,9 +739,10 @@
      537707.0,
      399158.0,
      605721.0,
-     381846.0,
+     722619.0,
      304300.2423,
-     275913.044454
+     275913.044454,
+     135211.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -751,9 +765,10 @@
      718.812,
      718.6839,
      718.3939,
-     718.1998,
-     718.06,
-     717.9505
+     718.0359,
+     717.9032,
+     717.7995,
+     717.7508
     ]
    },
    "levels": [
@@ -910,7 +925,8 @@
      "10:55",
      "11:00",
      "11:05",
-     "11:10"
+     "11:10",
+     "11:15"
     ],
     "closes": [
      651.04,
@@ -931,9 +947,10 @@
      645.74,
      644.9,
      641.11,
-     640.99,
+     641.0,
      642.01,
-     643.09
+     643.09,
+     642.98
     ],
     "box": {
      "hi": 657.37,
@@ -1089,11 +1106,11 @@
      },
      {
       "t": "11:00",
-      "o": 641.09,
+      "o": 641.1,
       "h": 642.11,
       "l": 640.46,
-      "c": 640.99,
-      "v": 502069.0
+      "c": 641.0,
+      "v": 814044.0
      },
      {
       "t": "11:05",
@@ -1110,6 +1127,14 @@
       "l": 641.26,
       "c": 643.09,
       "v": 218023.599307
+     },
+     {
+      "t": "11:15",
+      "o": 643.1,
+      "h": 643.28,
+      "l": 642.0,
+      "c": 642.98,
+      "v": 165636.0
      }
     ],
     "opens": [
@@ -1131,9 +1156,10 @@
      646.09,
      645.74,
      644.95,
-     641.09,
+     641.1,
      641.0,
-     642.02
+     642.02,
+     643.1
     ],
     "highs": [
      652.51,
@@ -1156,7 +1182,8 @@
      645.07,
      642.11,
      642.44,
-     643.45
+     643.45,
+     643.28
     ],
     "lows": [
      646.56,
@@ -1179,7 +1206,8 @@
      640.93,
      640.46,
      640.49,
-     641.26
+     641.26,
+     642.0
     ],
     "volumes": [
      1252253.374787,
@@ -1200,9 +1228,10 @@
      610894.495289,
      361242.066488,
      578323.967888,
-     502069.0,
+     814044.0,
      263975.0,
-     218023.599307
+     218023.599307,
+     165636.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1225,9 +1254,10 @@
      649.9675,
      649.853,
      649.5673,
-     649.2985,
-     649.1716,
-     649.0828
+     649.1402,
+     649.0183,
+     648.9332,
+     648.8716
     ]
    },
    "levels": [
