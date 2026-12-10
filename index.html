@@ -163,6 +163,8 @@ h2{margin:0;font:400 24px/1.2 var(--display);letter-spacing:-.035em}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--faint);margin-left:auto;flex:none}
 .dot.win,.dot.up{background:var(--win)}.dot.loss,.dot.down{background:var(--loss)}
 .dot.skip,.dot.none,.dot.sitout,.dot.pending,.dot.waiting{background:transparent;border:1px solid var(--faint)}
+/* the status dot shares its class with the .sitout card and the .skip link; keep it a dot (Dec 10, Aaron: SPY/QQQ pills showed a big empty oval on sit-out days) */
+.dot.sitout,.dot.skip{position:static;display:block;min-height:0;padding:0;margin-top:0;gap:0;border-radius:50%;color:inherit;font:inherit;transform:none;z-index:auto}
 .tagwide{font:600 var(--fs-cap)/1 var(--display);letter-spacing:0;text-transform:none;color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 50%,transparent);border-radius:999px;padding:3px 6px}
 .desk{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:start}
 @media (min-width:980px){.desk{grid-template-columns:minmax(0,1.8fr) minmax(260px,340px)}}
