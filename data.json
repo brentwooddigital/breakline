@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-10T15:50:50-05:00",
+  "asof": "2026-12-10T15:55:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 25.73,
+   "price": 25.47,
    "prev": 20.71,
-   "chg_pct": 24.2,
-   "move": "Up 24.2% from yesterday's close of 20.7.",
-   "why": "Up 24.2% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "chg_pct": 23.0,
+   "move": "Up 23.0% from yesterday's close of 20.7.",
+   "why": "Up 23.0% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.64,
+   "price": 81.53,
    "prev": 82.1,
-   "chg_pct": -0.6,
-   "move": "Down 0.6% from yesterday's close of 82.10.",
+   "chg_pct": -0.7,
+   "move": "Down 0.7% from yesterday's close of 82.10.",
    "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Down 0.6% from yesterday's close of 82.10. Reuters: Oil\u00a0settles\u00a0higher as tanker attacks outweigh oversupply concerns",
+   "why": "Down 0.7% from yesterday's close of 82.10. Reuters: Oil\u00a0settles\u00a0higher as tanker attacks outweigh oversupply concerns",
    "headline": {
     "source": "Reuters",
     "title": "Oil\u00a0settles\u00a0higher as tanker attacks outweigh oversupply concerns"
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "3:55 PM",
+ "next_check": "4:00 PM",
  "mode": "paper",
- "updated": "2026-12-10T15:50:49-05:00",
+ "updated": "2026-12-10T15:55:49-05:00",
  "date": "Thu \u00b7 Dec 10",
  "day": {
   "pills": [
@@ -491,7 +491,8 @@
      "15:30",
      "15:35",
      "15:40",
-     "15:45"
+     "15:45",
+     "15:50"
     ],
     "closes": [
      721.11,
@@ -569,7 +570,8 @@
      705.86,
      706.05,
      705.78,
-     705.2
+     705.2,
+     704.07
     ],
     "box": {
      "hi": 725.58,
@@ -1169,7 +1171,7 @@
       "h": 706.14,
       "l": 705.37,
       "c": 706.05,
-      "v": 313033.0
+      "v": 663930.0
      },
      {
       "t": "15:40",
@@ -1186,6 +1188,14 @@
       "l": 705.11,
       "c": 705.2,
       "v": 500794.0
+     },
+     {
+      "t": "15:50",
+      "o": 705.31,
+      "h": 706.02,
+      "l": 704.06,
+      "c": 704.07,
+      "v": 883763.01816
      }
     ],
     "opens": [
@@ -1264,7 +1274,8 @@
      704.64,
      705.87,
      706.05,
-     705.8
+     705.8,
+     705.31
     ],
     "highs": [
      722.62,
@@ -1342,7 +1353,8 @@
      706.2,
      706.14,
      706.42,
-     705.92
+     705.92,
+     706.02
     ],
     "lows": [
      717.85,
@@ -1420,7 +1432,8 @@
      704.58,
      705.37,
      705.47,
-     705.11
+     705.11,
+     704.06
     ],
     "volumes": [
      1433425.973523,
@@ -1496,9 +1509,10 @@
      596665.0,
      616083.0,
      1032632.0,
-     313033.0,
+     663930.0,
      421353.815,
-     500794.0
+     500794.0,
+     883763.01816
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1576,9 +1590,10 @@
      711.8731,
      711.7513,
      711.5836,
-     711.5371,
-     711.476,
-     711.399
+     711.4858,
+     711.4258,
+     711.3501,
+     711.2059
     ]
    },
    "levels": [
@@ -1785,7 +1800,8 @@
      "15:30",
      "15:35",
      "15:40",
-     "15:45"
+     "15:45",
+     "15:50"
     ],
     "closes": [
      651.04,
@@ -1863,7 +1879,8 @@
      635.83,
      635.99,
      635.49,
-     635.06
+     635.06,
+     633.36
     ],
     "box": {
      "hi": 657.37,
@@ -2463,7 +2480,7 @@
       "h": 636.12,
       "l": 635.14,
       "c": 635.99,
-      "v": 211682.0
+      "v": 335830.0
      },
      {
       "t": "15:40",
@@ -2480,6 +2497,14 @@
       "l": 634.74,
       "c": 635.06,
       "v": 292676.96397
+     },
+     {
+      "t": "15:50",
+      "o": 635.07,
+      "h": 636.2,
+      "l": 633.36,
+      "c": 633.36,
+      "v": 503038.351096
      }
     ],
     "opens": [
@@ -2558,7 +2583,8 @@
      634.37,
      635.79,
      636.04,
-     635.49
+     635.49,
+     635.07
     ],
     "highs": [
      652.51,
@@ -2636,7 +2662,8 @@
      636.2,
      636.12,
      636.39,
-     635.74
+     635.74,
+     636.2
     ],
     "lows": [
      646.56,
@@ -2714,7 +2741,8 @@
      634.34,
      635.14,
      635.06,
-     634.74
+     634.74,
+     633.36
     ],
     "volumes": [
      1252253.374787,
@@ -2790,9 +2818,10 @@
      302687.0,
      305946.0,
      483560.893887,
-     211682.0,
+     335830.0,
      232184.576033,
-     292676.96397
+     292676.96397,
+     503038.351096
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2870,9 +2899,10 @@
      643.4114,
      643.3235,
      643.2072,
-     643.1592,
-     643.1066,
-     643.0372
+     643.1314,
+     643.0791,
+     643.0102,
+     642.8817
     ]
    },
    "levels": [
