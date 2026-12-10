@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-10T09:00:43-05:00",
+ "built": "2026-12-10T09:15:43-05:00",
  "for": "2026-12-10",
  "for_label": "Thursday, Dec 10",
  "title": "Today's plan",
@@ -39,28 +39,28 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 21.71,
+   "price": 22.03,
    "prev": 20.71,
-   "chg_pct": 4.8,
-   "move": "Up 4.8% from yesterday's close of 20.7.",
-   "why": "Up 4.8% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "chg_pct": 6.4,
+   "move": "Up 6.4% from yesterday's close of 20.7.",
+   "why": "Up 6.4% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
    },
-   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
+   "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 82.44,
+   "price": 82.91,
    "prev": 82.1,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 82.10.",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 82.10.",
    "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Up 0.4% from yesterday's close of 82.10. 24/7 Wall St.: Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
+   "why": "Up 1.0% from yesterday's close of 82.10. 24/7 Wall St.: Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next"
@@ -69,13 +69,19 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.947,
-   "chg_bps": 1.0,
-   "move": "10-year is 4.95%, up 1.0 bp."
+   "price": 4.951,
+   "chg_bps": 1.4,
+   "move": "10-year is 4.95%, up 1.4 bp."
   },
-  "asof": "2026-12-10T09:00:44-05:00"
+  "asof": "2026-12-10T09:15:44-05:00"
  },
  "market_news": [
+  {
+   "title": "CPI Keeps The Fed And S&P 500 On Collision Course (Live Coverage)",
+   "source": "Investor's Business Daily",
+   "time": "Thu 9:01 AM",
+   "url": "https://www.investors.com/news/cpi-inflation-hawkish-federal-reserve-sp-500/?src=A00220&yptr=yahoo"
+  },
   {
    "title": "Update: US Equity Futures Drop Pre-Bell as Traders Assess Fresh Inflation Data, Further Rate Increases in 2027",
    "source": "MT Newswires",
@@ -87,12 +93,6 @@
    "source": "Yahoo Finance",
    "time": "Thu 7:45 AM",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-  },
-  {
-   "title": "CPI Inflation Fails To Provide Relief After Hawkish Fed (Live Coverage)",
-   "source": "Investor's Business Daily",
-   "time": "Thu 8:47 AM",
-   "url": "https://www.investors.com/news/cpi-inflation-hawkish-federal-reserve-sp-500/?src=A00220&yptr=yahoo"
   },
   {
    "title": "Stock Market Today: Dow Sells Off 500 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
@@ -109,7 +109,7 @@
     "Most puts": 715.0,
     "Busiest strike": 707.0
    },
-   "last": 717.6,
+   "last": 717.36,
    "pc": 724.64,
    "ph": 727.64,
    "pl": 714.55,
@@ -123,7 +123,7 @@
     "R2": 735.37,
     "R3": 743.09
    },
-   "gap_pct": -0.97,
+   "gap_pct": -1.0,
    "pmh": 724.0,
    "pml": 716.96,
    "typ_box_pct": 0.343,
@@ -151,7 +151,7 @@
     "Most puts": 637.0,
     "Busiest strike": 642.0
    },
-   "last": 645.66,
+   "last": 645.4,
    "pc": 653.84,
    "ph": 655.39,
    "pl": 641.4,
@@ -165,7 +165,7 @@
     "R2": 664.2,
     "R3": 673.01
    },
-   "gap_pct": -1.25,
+   "gap_pct": -1.29,
    "pmh": 652.37,
    "pml": 644.5,
    "typ_box_pct": 0.68,
