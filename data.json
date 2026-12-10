@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-10T14:35:53-05:00",
+  "asof": "2026-12-10T14:40:49-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 26.04,
+   "price": 25.62,
    "prev": 20.71,
-   "chg_pct": 25.7,
-   "move": "Up 25.7% from yesterday's close of 20.7.",
-   "why": "Up 25.7% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "chg_pct": 23.7,
+   "move": "Up 23.7% from yesterday's close of 20.7.",
+   "why": "Up 23.7% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.95,
+   "price": 81.87,
    "prev": 82.1,
-   "chg_pct": -0.2,
-   "move": "Down 0.2% from yesterday's close of 82.10.",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 82.10.",
    "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Down 0.2% from yesterday's close of 82.10. Yahoo Finance: Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
+   "why": "Down 0.3% from yesterday's close of 82.10. Yahoo Finance: Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says",
    "headline": {
     "source": "Yahoo Finance",
     "title": "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.921,
-   "chg_bps": -1.6,
-   "move": "10-year is 4.92%, down 1.6 bp."
+   "price": 4.923,
+   "chg_bps": -1.4,
+   "move": "10-year is 4.92%, down 1.4 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "2:40 PM",
+ "next_check": "2:45 PM",
  "mode": "paper",
- "updated": "2026-12-10T14:35:50-05:00",
+ "updated": "2026-12-10T14:40:49-05:00",
  "date": "Thu \u00b7 Dec 10",
  "day": {
   "pills": [
@@ -476,7 +476,8 @@
      "14:15",
      "14:20",
      "14:25",
-     "14:30"
+     "14:30",
+     "14:35"
     ],
     "closes": [
      721.11,
@@ -539,7 +540,8 @@
      705.34,
      706.6,
      706.68,
-     707.47
+     707.47,
+     707.01
     ],
     "box": {
      "hi": 725.58,
@@ -1017,9 +1019,9 @@
       "t": "14:20",
       "o": 705.38,
       "h": 706.63,
-      "l": 705.37,
+      "l": 705.35,
       "c": 706.6,
-      "v": 161215.266646
+      "v": 311975.266646
      },
      {
       "t": "14:25",
@@ -1036,6 +1038,14 @@
       "l": 706.34,
       "c": 707.47,
       "v": 217441.60266
+     },
+     {
+      "t": "14:35",
+      "o": 707.51,
+      "h": 707.57,
+      "l": 706.65,
+      "c": 707.01,
+      "v": 226505.0
      }
     ],
     "opens": [
@@ -1099,7 +1109,8 @@
      705.22,
      705.38,
      706.57,
-     706.63
+     706.63,
+     707.51
     ],
     "highs": [
      722.62,
@@ -1162,7 +1173,8 @@
      705.77,
      706.63,
      707.59,
-     707.74
+     707.74,
+     707.57
     ],
     "lows": [
      717.85,
@@ -1223,9 +1235,10 @@
      705.35,
      705.12,
      704.9,
-     705.37,
+     705.35,
      706.49,
-     706.34
+     706.34,
+     706.65
     ],
     "volumes": [
      1433425.973523,
@@ -1286,9 +1299,10 @@
      391025.0,
      216671.0,
      300711.78489,
-     161215.266646,
+     311975.266646,
      274849.54259,
-     217441.60266
+     217441.60266,
+     226505.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1351,9 +1365,10 @@
      713.0135,
      712.9606,
      712.8873,
-     712.8529,
-     712.8015,
-     712.7632
+     712.8211,
+     712.7701,
+     712.7322,
+     712.6926
     ]
    },
    "levels": [
@@ -1550,7 +1565,8 @@
      "14:15",
      "14:20",
      "14:25",
-     "14:30"
+     "14:30",
+     "14:35"
     ],
     "closes": [
      651.04,
@@ -1613,7 +1629,8 @@
      634.32,
      635.6,
      635.58,
-     636.55
+     636.55,
+     636.2
     ],
     "box": {
      "hi": 657.37,
@@ -2093,7 +2110,7 @@
       "h": 635.67,
       "l": 634.25,
       "c": 635.6,
-      "v": 183121.060179
+      "v": 295290.060179
      },
      {
       "t": "14:25",
@@ -2110,6 +2127,14 @@
       "l": 635.3,
       "c": 636.55,
       "v": 171710.0
+     },
+     {
+      "t": "14:35",
+      "o": 636.55,
+      "h": 636.63,
+      "l": 635.61,
+      "c": 636.2,
+      "v": 169495.502079
      }
     ],
     "opens": [
@@ -2173,7 +2198,8 @@
      634.19,
      634.36,
      635.48,
-     635.6
+     635.6,
+     636.55
     ],
     "highs": [
      652.51,
@@ -2236,7 +2262,8 @@
      634.81,
      635.67,
      636.7,
-     636.84
+     636.84,
+     636.63
     ],
     "lows": [
      646.56,
@@ -2299,7 +2326,8 @@
      633.9,
      634.25,
      635.47,
-     635.3
+     635.3,
+     635.61
     ],
     "volumes": [
      1252253.374787,
@@ -2360,9 +2388,10 @@
      225552.99907,
      201918.0,
      220200.296376,
-     183121.060179,
+     295290.060179,
      199170.165906,
-     171710.0
+     171710.0,
+     169495.502079
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2425,9 +2454,10 @@
      644.4669,
      644.3962,
      644.3191,
-     644.2612,
-     644.2041,
-     644.1573
+     644.2261,
+     644.1694,
+     644.1231,
+     644.0773
     ]
    },
    "levels": [
