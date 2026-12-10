@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-10T09:30:51-05:00",
+  "asof": "2026-12-10T09:35:50-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.06,
+   "price": 22.08,
    "prev": 20.71,
-   "chg_pct": 6.5,
-   "move": "Up 6.5% from yesterday's close of 20.7.",
-   "why": "Up 6.5% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "chg_pct": 6.6,
+   "move": "Up 6.6% from yesterday's close of 20.7.",
+   "why": "Up 6.6% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.75,
+   "price": 82.86,
    "prev": 82.1,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 82.10.",
+   "chg_pct": 0.9,
+   "move": "Up 0.9% from yesterday's close of 82.10.",
    "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Up 0.8% from yesterday's close of 82.10. Reuters: Oil rises as tanker attack worries offset supply pressure",
+   "why": "Up 0.9% from yesterday's close of 82.10. Reuters: Oil rises as tanker attack worries offset supply pressure",
    "headline": {
     "source": "Reuters",
     "title": "Oil rises as tanker attack worries offset supply pressure"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.947,
-   "chg_bps": 1.0,
-   "move": "10-year is 4.95%, up 1.0 bp."
+   "price": 4.951,
+   "chg_bps": 1.4,
+   "move": "10-year is 4.95%, up 1.4 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "9:35 AM",
+ "next_check": "9:40 AM",
  "mode": "paper",
- "updated": "2026-12-10T09:30:49-05:00",
+ "updated": "2026-12-10T09:35:49-05:00",
  "date": "Thu \u00b7 Dec 10",
  "day": {
   "pills": [
@@ -413,7 +413,46 @@
    "result": null,
    "headline": "Sitting out today: CPI/PPI morning.",
    "sub": "Some days the odds are worse than usual. No trade is a position too.",
-   "chart": null,
+   "chart": {
+    "symbol": "SPY",
+    "times": [
+     "9:30"
+    ],
+    "closes": [
+     721.13
+    ],
+    "box": null,
+    "lines": [],
+    "marks": [],
+    "prev_close": 724.64,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 717.98,
+      "h": 722.61,
+      "l": 717.85,
+      "c": 721.13,
+      "v": 554365.973523
+     }
+    ],
+    "opens": [
+     717.98
+    ],
+    "highs": [
+     722.61
+    ],
+    "lows": [
+     717.85
+    ],
+    "volumes": [
+     554365.973523
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     720.53
+    ]
+   },
    "levels": [
     [
      "R1 pivot",
@@ -442,7 +481,7 @@
     ],
     [
      "Pre-market low",
-     716.35,
+     716.32,
      false
     ],
     [
@@ -525,7 +564,46 @@
    "result": null,
    "headline": "Sitting out today: CPI/PPI morning.",
    "sub": "Some days the odds are worse than usual. No trade is a position too.",
-   "chart": null,
+   "chart": {
+    "symbol": "QQQ",
+    "times": [
+     "9:30"
+    ],
+    "closes": [
+     651.04
+    ],
+    "box": null,
+    "lines": [],
+    "marks": [],
+    "prev_close": 653.84,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 646.71,
+      "h": 652.51,
+      "l": 646.56,
+      "c": 651.04,
+      "v": 729039.374787
+     }
+    ],
+    "opens": [
+     646.71
+    ],
+    "highs": [
+     652.51
+    ],
+    "lows": [
+     646.56
+    ],
+    "volumes": [
+     729039.374787
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     650.0367
+    ]
+   },
    "levels": [
     [
      "R1 pivot",
