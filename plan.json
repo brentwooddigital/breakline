@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-09T16:20:43-05:00",
+ "built": "2026-12-10T07:00:43-05:00",
  "for": "2026-12-10",
  "for_label": "Thursday, Dec 10",
- "title": "Tomorrow's plan",
- "phase": "evening",
+ "title": "Today's plan",
+ "phase": "premarket",
  "flags": [
   {
    "tone": "stop",
@@ -16,7 +16,7 @@
   },
   {
    "tone": "info",
-   "text": "SPX gamma (Dec 8): positive, the usual state. Moves tend to be calmer. Context only."
+   "text": "SPX gamma (Dec 9): positive, the usual state. Moves tend to be calmer. Context only."
   }
  ],
  "timeline": [
@@ -39,31 +39,31 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 20.71,
-   "prev": 21.83,
-   "chg_pct": -5.1,
-   "move": "Down 5.1% from yesterday's close of 21.8.",
-   "why": "Down 5.1% from yesterday's close of 21.8. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "price": 21.37,
+   "prev": 20.71,
+   "chg_pct": 3.2,
+   "move": "Up 3.2% from yesterday's close of 20.7.",
+   "why": "Up 3.2% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
    },
-   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 82.19,
-   "prev": 82.47,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 82.47.",
-   "range": "Inside the last month, 79.07 to 91.42.",
-   "why": "Down 0.3% from yesterday's close of 82.47. Reuters: Oil settles $1 lower on hefty US crude stock build",
+   "price": 82.21,
+   "prev": 82.1,
+   "chg_pct": 0.1,
+   "move": "Up 0.1% from yesterday's close of 82.10.",
+   "range": "Inside the last month, 79.07 to 89.64.",
+   "why": "Up 0.1% from yesterday's close of 82.10. MT Newswires: Commerzbank Says Treasuries Rebound, US Equity Futures Lower, Oil Prices Stable",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil settles $1 lower on hefty US crude stock build"
+    "source": "MT Newswires",
+    "title": "Commerzbank Says Treasuries Rebound, US Equity Futures Lower, Oil Prices Stable"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -73,32 +73,32 @@
    "chg_bps": -6.7,
    "move": "10-year is 4.94%, down 6.7 bp."
   },
-  "asof": "2026-12-09T16:20:54-05:00"
+  "asof": "2026-12-10T07:00:44-05:00"
  },
  "market_news": [
   {
-   "title": "Fed hikes interest rates by 25 basis points \u2014 without any dissents",
-   "source": "Yahoo Finance Video",
-   "time": "Wed 2:04 PM",
-   "url": "https://finance.yahoo.com/video/fed-hikes-interest-rates-by-25-basis-points--without-any-dissents-190407969.html"
+   "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "source": "Investor's Business Daily",
+   "time": "Thu 6:39 AM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo"
   },
   {
-   "title": "Fed unanimously raises rates; Treasury yields pull back",
-   "source": "Reuters",
-   "time": "Wed 4:07 PM",
-   "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
-  },
-  {
-   "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
-   "source": "Reuters",
-   "time": "Wed 4:02 PM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-down-105553688.html"
-  },
-  {
-   "title": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
+   "title": "CPI, Fed, Nscale Pressure Wall Street Pre-Bell; Asia Up, Europe Off",
    "source": "MT Newswires",
-   "time": "Wed 3:56 PM",
-   "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-drop-fed-205610573.html"
+   "time": "Thu 6:11 AM",
+   "url": "https://finance.yahoo.com/economy/articles/cpi-fed-nscale-pressure-wall-111110819.html"
+  },
+  {
+   "title": "What the Fed's 25 basis points rate hike means for bonds",
+   "source": "Yahoo Finance Video",
+   "time": "Wed 3:08 PM",
+   "url": "https://finance.yahoo.com/video/what-the-feds-25-basis-points-rate-hike-means-for-bonds-210757887.html"
+  },
+  {
+   "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
+   "source": "The Wall Street Journal",
+   "time": "Thu 5:00 AM",
+   "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment-f81f817b?siteid=yhoof2&yptr=yahoo"
   }
  ],
  "tickers": {
@@ -109,7 +109,7 @@
     "Most puts": 715.0,
     "Busiest strike": 725.0
    },
-   "last": 724.64,
+   "last": 720.64,
    "pc": 724.64,
    "ph": 727.64,
    "pl": 714.55,
@@ -123,13 +123,13 @@
     "R2": 735.37,
     "R3": 743.09
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": -0.55,
+   "pmh": 722.25,
+   "pml": 718.45,
    "typ_box_pct": 0.343,
    "typ_box_usd": 2.49,
-   "trend5": -1.2,
-   "trend_days": 5,
+   "trend5": -1.0,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -137,20 +137,20 @@
     "r": -34.5
    },
    "watch": [
-    "Break up: take 1/3 at R1 730.00, then R2 735.37. Prior-day high 727.64 is in the way.",
-    "Break down: take 1/3 at P 722.28, then S1 716.91.",
-    "Open interest (yesterday's close): most calls at 730, most puts at 715. Most open overall at 730. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Thu Dec 10.)"
+    "Break up: take 1/3 at P 722.28, then R1 730.00. Prior-day high 727.64 is in the way.",
+    "Break down: take 1/3 at S1 716.91, then S2 709.19. Prior-day low 714.55 is in the way.",
+    "Gapping down 0.6%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 730, most puts at 715. Most open overall at 730. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
   "QQQ": {
    "night": null,
    "walls": {
-    "Most calls": 670.0,
-    "Most puts": 645.0,
-    "Most open": 650.0
+    "Most calls": 650.0,
+    "Most puts": 637.0
    },
-   "last": 653.84,
+   "last": 648.55,
    "pc": 653.84,
    "ph": 655.39,
    "pl": 641.4,
@@ -164,13 +164,13 @@
     "R2": 664.2,
     "R3": 673.01
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": -0.81,
+   "pmh": 651.07,
+   "pml": 644.9,
    "typ_box_pct": 0.68,
    "typ_box_usd": 4.45,
-   "trend5": -1.5,
-   "trend_days": 5,
+   "trend5": -0.3,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -178,9 +178,10 @@
     "r": -24.9
    },
    "watch": [
-    "Break up: take 1/3 at R1 659.02, then R2 664.20. Prior-day high 655.39 is in the way.",
-    "Break down: take 1/3 at P 650.21, then S1 645.03.",
-    "Open interest (yesterday's close): most calls at 670, most puts at 645. Most open overall at 650. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Thu Dec 10.)"
+    "Break up: take 1/3 at P 650.21, then R1 659.02. Prior-day high 655.39 is in the way.",
+    "Break down: take 1/3 at S1 645.03, then S2 636.22. Prior-day low 641.40 is in the way.",
+    "Gapping down 0.8%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 650, most puts at 637. Most open overall at 650. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
