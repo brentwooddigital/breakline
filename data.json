@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-10T10:25:50-05:00",
+  "asof": "2026-12-10T10:30:53-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.83,
+   "price": 21.84,
    "prev": 20.71,
-   "chg_pct": 5.4,
-   "move": "Up 5.4% from yesterday's close of 20.7.",
-   "why": "Up 5.4% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
+   "chg_pct": 5.5,
+   "move": "Up 5.5% from yesterday's close of 20.7.",
+   "why": "Up 5.5% from yesterday's close of 20.7. Barrons.com: Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving",
    "headline": {
     "source": "Barrons.com",
     "title": "Panic? Not Exactly. Wall Street's Fear Gauge Is Barely Moving"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 82.43,
+   "price": 82.3,
    "prev": 82.1,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 82.10.",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 82.10.",
    "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Up 0.4% from yesterday's close of 82.10. Associated Press: BC-Crude Oil Futures",
+   "why": "Up 0.2% from yesterday's close of 82.10. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.953,
-   "chg_bps": 1.6,
-   "move": "10-year is 4.95%, up 1.6 bp."
+   "price": 4.951,
+   "chg_bps": 1.4,
+   "move": "10-year is 4.95%, up 1.4 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "10:30 AM",
+ "next_check": "10:35 AM",
  "mode": "paper",
- "updated": "2026-12-10T10:25:49-05:00",
+ "updated": "2026-12-10T10:30:49-05:00",
  "date": "Thu \u00b7 Dec 10",
  "day": {
   "pills": [
@@ -426,7 +426,8 @@
      "10:05",
      "10:10",
      "10:15",
-     "10:20"
+     "10:20",
+     "10:25"
     ],
     "closes": [
      721.11,
@@ -437,9 +438,10 @@
      722.03,
      718.41,
      718.86,
-     717.9,
+     717.94,
      716.13,
-     713.97
+     713.97,
+     714.57
     ],
     "box": {
      "hi": 725.58,
@@ -515,11 +517,11 @@
      },
      {
       "t": "10:10",
-      "o": 718.77,
-      "h": 719.45,
+      "o": 718.85,
+      "h": 719.47,
       "l": 716.77,
-      "c": 717.9,
-      "v": 409696.0
+      "c": 717.94,
+      "v": 730024.0
      },
      {
       "t": "10:15",
@@ -536,6 +538,14 @@
       "l": 713.92,
       "c": 713.97,
       "v": 311895.0
+     },
+     {
+      "t": "10:25",
+      "o": 714.0,
+      "h": 715.34,
+      "l": 713.42,
+      "c": 714.57,
+      "v": 429105.935815
      }
     ],
     "opens": [
@@ -547,9 +557,10 @@
      722.39,
      722.03,
      718.45,
-     718.77,
+     718.85,
      717.94,
-     716.15
+     716.15,
+     714.0
     ],
     "highs": [
      722.62,
@@ -560,9 +571,10 @@
      723.99,
      722.07,
      718.96,
-     719.45,
+     719.47,
      717.94,
-     716.97
+     716.97,
+     715.34
     ],
     "lows": [
      717.85,
@@ -575,7 +587,8 @@
      716.96,
      716.77,
      715.4,
-     713.92
+     713.92,
+     713.42
     ],
     "volumes": [
      1433425.973523,
@@ -586,9 +599,10 @@
      489975.275221,
      801662.0,
      798171.60328,
-     409696.0,
+     730024.0,
      309117.0,
-     311895.0
+     311895.0,
+     429105.935815
     ],
     "shadows": [],
     "strategy_b": [],
@@ -601,9 +615,10 @@
      722.3128,
      721.9417,
      721.5003,
-     721.2997,
-     721.0981,
-     720.8488
+     721.1603,
+     720.9727,
+     720.7383,
+     720.4182
     ]
    },
    "levels": [
@@ -614,7 +629,7 @@
     ],
     [
      "Most calls",
-     730.0,
+     728.0,
      false
     ],
     [
@@ -633,6 +648,11 @@
      false
     ],
     [
+     "Busiest strike",
+     720.0,
+     false
+    ],
+    [
      "Range low",
      717.85,
      true
@@ -648,13 +668,13 @@
      false
     ],
     [
-     "Most puts",
-     715.0,
+     "Prior-day low",
+     714.55,
      false
     ],
     [
-     "Prior-day low",
-     714.55,
+     "Most puts",
+     705.0,
      false
     ]
    ],
@@ -705,24 +725,24 @@
    },
    "walls": {
     "expiration": "2026-12-10",
-    "price": 722.46,
-    "at": "2026-12-10T09:55:51-05:00",
+    "price": 714.57,
+    "at": "2026-12-10T10:30:51-05:00",
     "call_wall": {
-     "strike": 730.0,
-     "oi": 11784
+     "strike": 728.0,
+     "oi": 4731
     },
     "put_wall": {
-     "strike": 715.0,
-     "oi": 16381
+     "strike": 705.0,
+     "oi": 22478
     },
     "magnet": {
-     "strike": 730.0,
-     "oi": 33209,
-     "share": 15
+     "strike": 705.0,
+     "oi": 22572,
+     "share": 12
     },
     "busiest": {
-     "strike": 730.0,
-     "vol": 84634
+     "strike": 720.0,
+     "vol": 166533
     }
    }
   },
@@ -745,7 +765,8 @@
      "10:05",
      "10:10",
      "10:15",
-     "10:20"
+     "10:20",
+     "10:25"
     ],
     "closes": [
      651.04,
@@ -756,9 +777,10 @@
      655.0,
      650.63,
      650.43,
-     648.82,
+     648.85,
      646.07,
-     643.82
+     643.82,
+     644.75
     ],
     "box": {
      "hi": 657.37,
@@ -837,8 +859,8 @@
       "o": 650.37,
       "h": 651.28,
       "l": 647.76,
-      "c": 648.82,
-      "v": 577613.991566
+      "c": 648.85,
+      "v": 1062849.991566
      },
      {
       "t": "10:15",
@@ -855,6 +877,14 @@
       "l": 643.79,
       "c": 643.82,
       "v": 407419.540284
+     },
+     {
+      "t": "10:25",
+      "o": 643.97,
+      "h": 645.69,
+      "l": 643.2,
+      "c": 644.75,
+      "v": 426008.0
      }
     ],
     "opens": [
@@ -868,7 +898,8 @@
      650.67,
      650.37,
      648.87,
-     646.12
+     646.12,
+     643.97
     ],
     "highs": [
      652.51,
@@ -881,7 +912,8 @@
      651.21,
      651.28,
      648.88,
-     647.22
+     647.22,
+     645.69
     ],
     "lows": [
      646.56,
@@ -894,7 +926,8 @@
      648.37,
      647.76,
      645.22,
-     643.79
+     643.79,
+     643.2
     ],
     "volumes": [
      1252253.374787,
@@ -905,9 +938,10 @@
      780664.0,
      948336.264968,
      1038330.341646,
-     577613.991566,
+     1062849.991566,
      427319.0,
-     407419.540284
+     407419.540284,
+     426008.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -920,17 +954,13 @@
      653.8811,
      653.6353,
      653.17,
-     652.9116,
-     652.6213,
-     652.2926
+     652.7209,
+     652.4538,
+     652.1479,
+     651.8373
     ]
    },
    "levels": [
-    [
-     "Most calls",
-     660.0,
-     false
-    ],
     [
      "R1 pivot",
      659.0200000000001,
@@ -947,17 +977,12 @@
      false
     ],
     [
-     "Busiest strike",
-     655.0,
-     false
-    ],
-    [
      "Pre-market high",
      652.37,
      false
     ],
     [
-     "Most puts",
+     "Most calls",
      650.0,
      false
     ],
@@ -979,6 +1004,11 @@
     [
      "Prior-day low",
      641.4,
+     false
+    ],
+    [
+     "Most puts",
+     637.0,
      false
     ]
    ],
@@ -1029,24 +1059,24 @@
    },
    "walls": {
     "expiration": "2026-12-10",
-    "price": 654.87,
-    "at": "2026-12-10T09:55:52-05:00",
+    "price": 644.75,
+    "at": "2026-12-10T10:30:53-05:00",
     "call_wall": {
-     "strike": 660.0,
-     "oi": 8316
+     "strike": 650.0,
+     "oi": 9760
     },
     "put_wall": {
-     "strike": 650.0,
-     "oi": 11666
+     "strike": 637.0,
+     "oi": 11440
     },
     "magnet": {
      "strike": 650.0,
      "oi": 21426,
-     "share": 16
+     "share": 17
     },
     "busiest": {
-     "strike": 655.0,
-     "vol": 56107
+     "strike": 650.0,
+     "vol": 133468
     }
    }
   }
