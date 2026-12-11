@@ -101,7 +101,7 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-11T15:55:37-05:00",
+  "asof": "2026-12-11T16:20:15-05:00",
   "lean": "bullish",
   "label": "Lean up",
   "strategy": "Calls and puts both stay open. Oil is down 3.4% and the 10-year is down 4.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
@@ -116,11 +116,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.6,
+   "price": 23.54,
    "prev": 26.25,
-   "chg_pct": -10.1,
-   "move": "Down 10.1% from yesterday's close of 26.2.",
-   "why": "Down 10.1% from yesterday's close of 26.2. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning",
+   "chg_pct": -10.3,
+   "move": "Down 10.3% from yesterday's close of 26.2.",
+   "why": "Down 10.3% from yesterday's close of 26.2. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning"
@@ -129,15 +129,15 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 77.1,
+   "price": 77.08,
    "prev": 79.81,
    "chg_pct": -3.4,
    "move": "Down 3.4% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 3.4% from yesterday's close of 79.81. Yahoo Finance: Airline stocks surge as oil prices fall to lowest point since August",
+   "why": "Down 3.4% from yesterday's close of 79.81. Reuters: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
    "headline": {
-    "source": "Yahoo Finance",
-    "title": "Airline stocks surge as oil prices fall to lowest point since August"
+    "source": "Reuters",
+    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
@@ -389,10 +389,10 @@
    ]
   }
  ],
- "session": true,
- "next_check": "4:00 PM",
+ "session": false,
+ "next_check": null,
  "mode": "paper",
- "updated": "2026-12-11T15:55:36-05:00",
+ "updated": "2026-12-11T16:20:10-05:00",
  "date": "Fri \u00b7 Dec 11",
  "day": {
   "pills": [
@@ -491,7 +491,8 @@
      "15:35",
      "15:40",
      "15:45",
-     "15:50"
+     "15:50",
+     "15:55"
     ],
     "closes": [
      704.87,
@@ -570,7 +571,8 @@
      706.99,
      707.12,
      706.57,
-     705.74
+     705.73,
+     705.37
     ],
     "box": {
      "hi": 706.19,
@@ -1199,27 +1201,35 @@
      },
      {
       "t": "15:40",
-      "o": 706.96,
+      "o": 706.97,
       "h": 707.35,
-      "l": 706.78,
+      "l": 706.77,
       "c": 707.12,
-      "v": 340971.0
+      "v": 652471.0
      },
      {
       "t": "15:45",
       "o": 707.12,
       "h": 707.14,
-      "l": 706.57,
+      "l": 706.56,
       "c": 706.57,
-      "v": 265288.0
+      "v": 564625.0
      },
      {
       "t": "15:50",
-      "o": 706.62,
+      "o": 706.56,
       "h": 707.01,
       "l": 705.4,
-      "c": 705.74,
-      "v": 583257.22939
+      "c": 705.73,
+      "v": 1145650.22939
+     },
+     {
+      "t": "15:55",
+      "o": 705.72,
+      "h": 706.73,
+      "l": 705.1,
+      "c": 705.37,
+      "v": 3132922.0
      }
     ],
     "opens": [
@@ -1297,9 +1307,10 @@
      705.72,
      705.5,
      706.42,
-     706.96,
+     706.97,
      707.12,
-     706.62
+     706.56,
+     705.72
     ],
     "highs": [
      706.2,
@@ -1378,7 +1389,8 @@
      707.26,
      707.35,
      707.14,
-     707.01
+     707.01,
+     706.73
     ],
     "lows": [
      702.82,
@@ -1455,9 +1467,10 @@
      705.42,
      705.43,
      706.22,
-     706.78,
-     706.57,
-     705.4
+     706.77,
+     706.56,
+     705.4,
+     705.1
     ],
     "volumes": [
      1180633.49905,
@@ -1534,9 +1547,10 @@
      519367.0,
      711715.964997,
      490878.0,
-     340971.0,
-     265288.0,
-     583257.22939
+     652471.0,
+     564625.0,
+     1145650.22939,
+     3132922.0
     ],
     "shadows": [
      {
@@ -1622,9 +1636,10 @@
      707.1373,
      707.1197,
      707.1152,
-     707.1149,
-     707.1121,
-     707.0939
+     707.1146,
+     707.1086,
+     707.0741,
+     706.9648
     ]
    },
    "levels": [
@@ -1634,14 +1649,14 @@
      false
     ],
     [
-     "Most calls",
-     720.0,
-     false
-    ],
-    [
      "R1 pivot",
      718.4166666666667,
      true
+    ],
+    [
+     "Most calls",
+     710.0,
+     false
     ],
     [
      "Busiest strike",
@@ -1760,24 +1775,24 @@
    },
    "walls": {
     "expiration": "2026-12-11",
-    "price": 706.99,
-    "at": "2026-12-11T15:40:38-05:00",
+    "price": 705.37,
+    "at": "2026-12-11T16:20:12-05:00",
     "call_wall": {
-     "strike": 720.0,
-     "oi": 26456
+     "strike": 710.0,
+     "oi": 14887
     },
     "put_wall": {
      "strike": 700.0,
      "oi": 20417
     },
     "magnet": {
-     "strike": 720.0,
-     "oi": 36712,
-     "share": 12
+     "strike": 710.0,
+     "oi": 30362,
+     "share": 11
     },
     "busiest": {
      "strike": 708.0,
-     "vol": 833911
+     "vol": 872300
     }
    },
    "odds": {
@@ -1906,7 +1921,8 @@
      "15:35",
      "15:40",
      "15:45",
-     "15:50"
+     "15:50",
+     "15:55"
     ],
     "closes": [
      634.55,
@@ -1983,9 +1999,10 @@
      639.08,
      640.28,
      640.89,
-     640.85,
-     640.43,
-     639.78
+     640.87,
+     640.4,
+     639.77,
+     640.39
     ],
     "box": {
      "hi": 636.58,
@@ -2614,27 +2631,35 @@
      },
      {
       "t": "15:40",
-      "o": 640.87,
+      "o": 640.88,
       "h": 641.16,
       "l": 640.48,
-      "c": 640.85,
-      "v": 188127.0
+      "c": 640.87,
+      "v": 281373.0
      },
      {
       "t": "15:45",
       "o": 640.88,
       "h": 640.98,
       "l": 640.39,
-      "c": 640.43,
-      "v": 204826.106515
+      "c": 640.4,
+      "v": 315201.106515
      },
      {
       "t": "15:50",
       "o": 640.4,
       "h": 641.22,
       "l": 639.37,
-      "c": 639.78,
-      "v": 433982.82958
+      "c": 639.77,
+      "v": 689101.82958
+     },
+     {
+      "t": "15:55",
+      "o": 639.77,
+      "h": 641.65,
+      "l": 639.77,
+      "c": 640.39,
+      "v": 3097675.90345
      }
     ],
     "opens": [
@@ -2712,9 +2737,10 @@
      639.49,
      639.09,
      640.26,
-     640.87,
      640.88,
-     640.4
+     640.88,
+     640.4,
+     639.77
     ],
     "highs": [
      636.58,
@@ -2793,7 +2819,8 @@
      641.38,
      641.16,
      640.98,
-     641.22
+     641.22,
+     641.65
     ],
     "lows": [
      633.16,
@@ -2872,7 +2899,8 @@
      640.02,
      640.48,
      640.39,
-     639.37
+     639.37,
+     639.77
     ],
     "volumes": [
      1114988.55966,
@@ -2949,9 +2977,10 @@
      282675.779,
      420627.82866,
      368084.905007,
-     188127.0,
-     204826.106515,
-     433982.82958
+     281373.0,
+     315201.106515,
+     689101.82958,
+     3097675.90345
     ],
     "shadows": [
      {
@@ -3037,9 +3066,10 @@
      639.2941,
      639.3062,
      639.3245,
-     639.3342,
-     639.3429,
-     639.3541
+     639.3389,
+     639.3521,
+     639.3695,
+     639.483
     ]
    },
    "levels": [
@@ -3170,8 +3200,8 @@
    },
    "walls": {
     "expiration": "2026-12-11",
-    "price": 640.89,
-    "at": "2026-12-11T15:40:40-05:00",
+    "price": 640.39,
+    "at": "2026-12-11T16:20:14-05:00",
     "call_wall": {
      "strike": 655.0,
      "oi": 9963
@@ -3187,7 +3217,7 @@
     },
     "busiest": {
      "strike": 640.0,
-     "vol": 684614
+     "vol": 756016
     }
    }
   }
