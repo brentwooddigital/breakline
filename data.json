@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-11T09:20:39-05:00",
+  "asof": "2026-12-11T09:30:37-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.0% and the 10-year is down 4.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.3% and the 10-year is down 4.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.0%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.0%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.3%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.3%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 26.25,
+   "price": 26.12,
    "prev": 26.25,
-   "chg_pct": 0.0,
-   "move": "Flat from yesterday's close of 26.2.",
-   "why": "Flat from yesterday's close of 26.2. Barrons.com: Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels",
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 26.2.",
+   "why": "Down 0.5% from yesterday's close of 26.2. Barrons.com: Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 77.42,
+   "price": 77.2,
    "prev": 79.81,
-   "chg_pct": -3.0,
-   "move": "Down 3.0% from yesterday's close of 79.81.",
+   "chg_pct": -3.3,
+   "move": "Down 3.3% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 3.0% from yesterday's close of 79.81. MT Newswires: Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
+   "why": "Down 3.3% from yesterday's close of 79.81. MT Newswires: Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
    "headline": {
     "source": "MT Newswires",
     "title": "Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.889,
-   "chg_bps": -4.0,
-   "move": "10-year is 4.89%, down 4.0 bp."
+   "price": 4.881,
+   "chg_bps": -4.8,
+   "move": "10-year is 4.88%, down 4.8 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "9:25 AM",
+ "next_check": "9:35 AM",
  "mode": "paper",
- "updated": "2026-12-11T09:20:36-05:00",
+ "updated": "2026-12-11T09:30:36-05:00",
  "date": "Fri \u00b7 Dec 11",
  "day": {
   "pills": [
