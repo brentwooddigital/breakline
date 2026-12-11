@@ -101,10 +101,10 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-11T10:30:38-05:00",
+  "asof": "2026-12-11T10:35:37-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 4.4% and the 10-year is down 6.4 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 4.4% and the 10-year is down 7.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -116,11 +116,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 25.46,
+   "price": 25.33,
    "prev": 26.25,
-   "chg_pct": -3.0,
-   "move": "Down 3.0% from yesterday's close of 26.2.",
-   "why": "Down 3.0% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
+   "chg_pct": -3.5,
+   "move": "Down 3.5% from yesterday's close of 26.2.",
+   "why": "Down 3.5% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
    "headline": {
     "source": "Barrons.com",
     "title": "\u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels"
@@ -129,23 +129,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.27,
+   "price": 76.32,
    "prev": 79.81,
    "chg_pct": -4.4,
    "move": "Down 4.4% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 4.4% from yesterday's close of 79.81. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 4.4% from yesterday's close of 79.81. Simply Wall St.: 3 Midstream Stocks That Could Benefit From Tighter Oil Supply",
    "headline": {
-    "source": "Associated Press",
-    "title": "BC-Crude Oil Futures"
+    "source": "Simply Wall St.",
+    "title": "3 Midstream Stocks That Could Benefit From Tighter Oil Supply"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.865,
-   "chg_bps": -6.4,
-   "move": "10-year is 4.87%, down 6.4 bp."
+   "price": 4.859,
+   "chg_bps": -7.0,
+   "move": "10-year is 4.86%, down 7.0 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "10:35 AM",
+ "next_check": "10:40 AM",
  "mode": "paper",
- "updated": "2026-12-11T10:30:37-05:00",
+ "updated": "2026-12-11T10:35:36-05:00",
  "date": "Fri \u00b7 Dec 11",
  "day": {
   "pills": [
@@ -426,7 +426,8 @@
      "10:10",
      "10:15",
      "10:20",
-     "10:25"
+     "10:25",
+     "10:30"
     ],
     "closes": [
      704.87,
@@ -440,7 +441,8 @@
      703.83,
      703.33,
      705.44,
-     705.33
+     705.33,
+     706.76
     ],
     "box": {
      "hi": 706.19,
@@ -539,11 +541,11 @@
      },
      {
       "t": "10:15",
-      "o": 703.87,
-      "h": 703.96,
+      "o": 703.86,
+      "h": 703.97,
       "l": 702.8,
       "c": 703.33,
-      "v": 307353.0
+      "v": 476711.0
      },
      {
       "t": "10:20",
@@ -560,6 +562,14 @@
       "l": 704.73,
       "c": 705.33,
       "v": 328138.0
+     },
+     {
+      "t": "10:30",
+      "o": 705.32,
+      "h": 707.44,
+      "l": 705.25,
+      "c": 706.76,
+      "v": 493629.0
      }
     ],
     "opens": [
@@ -572,9 +582,10 @@
      702.4,
      703.35,
      703.86,
-     703.87,
+     703.86,
      703.27,
-     705.45
+     705.45,
+     705.32
     ],
     "highs": [
      706.2,
@@ -586,9 +597,10 @@
      704.32,
      703.95,
      705.17,
-     703.96,
+     703.97,
      705.73,
-     705.96
+     705.96,
+     707.44
     ],
     "lows": [
      702.82,
@@ -602,7 +614,8 @@
      703.08,
      702.8,
      703.02,
-     704.73
+     704.73,
+     705.25
     ],
     "volumes": [
      1180633.49905,
@@ -614,9 +627,10 @@
      811854.73215,
      475145.0,
      538066.0,
-     307353.0,
+     476711.0,
      342272.173722,
-     328138.0
+     328138.0,
+     493629.0
     ],
     "shadows": [
      {
@@ -637,9 +651,10 @@
      703.7082,
      703.6928,
      703.7191,
-     703.7038,
-     703.7506,
-     703.8173
+     703.6961,
+     703.7423,
+     703.8079,
+     703.9635
     ]
    },
    "levels": [
@@ -841,7 +856,8 @@
      "10:10",
      "10:15",
      "10:20",
-     "10:25"
+     "10:25",
+     "10:30"
     ],
     "closes": [
      634.55,
@@ -855,7 +871,8 @@
      635.09,
      633.79,
      637.22,
-     637.05
+     637.05,
+     638.42
     ],
     "box": {
      "hi": 636.58,
@@ -954,11 +971,11 @@
      },
      {
       "t": "10:15",
-      "o": 635.19,
+      "o": 635.12,
       "h": 635.33,
       "l": 633.2,
       "c": 633.79,
-      "v": 220781.0
+      "v": 417957.0
      },
      {
       "t": "10:20",
@@ -975,6 +992,14 @@
       "l": 636.23,
       "c": 637.05,
       "v": 326240.0
+     },
+     {
+      "t": "10:30",
+      "o": 636.91,
+      "h": 639.55,
+      "l": 636.89,
+      "c": 638.42,
+      "v": 468144.0
      }
     ],
     "opens": [
@@ -987,9 +1012,10 @@
      632.4,
      634.35,
      635.13,
-     635.19,
+     635.12,
      633.7,
-     637.18
+     637.18,
+     636.91
     ],
     "highs": [
      636.58,
@@ -1003,7 +1029,8 @@
      636.83,
      635.33,
      637.77,
-     637.8
+     637.8,
+     639.55
     ],
     "lows": [
      633.16,
@@ -1017,7 +1044,8 @@
      634.4,
      633.2,
      633.48,
-     636.23
+     636.23,
+     636.89
     ],
     "volumes": [
      1114988.55966,
@@ -1029,9 +1057,10 @@
      855041.0,
      535652.176791,
      584813.032813,
-     220781.0,
+     417957.0,
      358016.061754,
-     326240.0
+     326240.0,
+     468144.0
     ],
     "shadows": [
      {
@@ -1052,9 +1081,10 @@
      633.9166,
      633.9791,
      634.0944,
-     634.0947,
-     634.1871,
-     634.2985
+     634.095,
+     634.1852,
+     634.294,
+     634.5021
     ]
    },
    "levels": [
