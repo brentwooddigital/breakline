@@ -101,43 +101,43 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-11T12:05:37-05:00",
+  "asof": "2026-12-11T12:10:40-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.2% and the 10-year is down 5.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.0% and the 10-year is down 5.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.2%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.2%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.0%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.0%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.76,
+   "price": 23.62,
    "prev": 26.25,
-   "chg_pct": -9.5,
-   "move": "Down 9.5% from yesterday's close of 26.2.",
-   "why": "Down 9.5% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
+   "chg_pct": -10.0,
+   "move": "Down 10.0% from yesterday's close of 26.2.",
+   "why": "Down 10.0% from yesterday's close of 26.2. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning",
    "headline": {
-    "source": "Barrons.com",
-    "title": "\u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels"
+    "source": "24/7 Wall St.",
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning"
    },
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.26,
+   "price": 77.38,
    "prev": 79.81,
-   "chg_pct": -3.2,
-   "move": "Down 3.2% from yesterday's close of 79.81.",
+   "chg_pct": -3.0,
+   "move": "Down 3.0% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 3.2% from yesterday's close of 79.81. MT Newswires: European Stocks Close Lower in Friday Trading; UK GDP Stagnates Again; Oil Prices Tumble",
+   "why": "Down 3.0% from yesterday's close of 79.81. MT Newswires: IEA Raises 2027 Oil Demand Forecast, Trims Supply Growth Estimate",
    "headline": {
     "source": "MT Newswires",
-    "title": "European Stocks Close Lower in Friday Trading; UK GDP Stagnates Again; Oil Prices Tumble"
+    "title": "IEA Raises 2027 Oil Demand Forecast, Trims Supply Growth Estimate"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "12:10 PM",
+ "next_check": "12:15 PM",
  "mode": "paper",
- "updated": "2026-12-11T12:05:36-05:00",
+ "updated": "2026-12-11T12:10:36-05:00",
  "date": "Fri \u00b7 Dec 11",
  "day": {
   "pills": [
@@ -445,7 +445,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      704.87,
@@ -478,7 +479,8 @@
      708.76,
      708.97,
      709.31,
-     709.59
+     709.59,
+     710.17
     ],
     "box": {
      "hi": 706.19,
@@ -734,11 +736,11 @@
      },
      {
       "t": "11:50",
-      "o": 708.83,
-      "h": 709.29,
+      "o": 708.82,
+      "h": 709.3,
       "l": 708.16,
       "c": 708.97,
-      "v": 223954.33461
+      "v": 382188.33461
      },
      {
       "t": "11:55",
@@ -755,6 +757,14 @@
       "l": 708.44,
       "c": 709.59,
       "v": 235002.0
+     },
+     {
+      "t": "12:05",
+      "o": 709.6,
+      "h": 710.17,
+      "l": 708.81,
+      "c": 710.17,
+      "v": 226454.279016
      }
     ],
     "opens": [
@@ -786,9 +796,10 @@
      710.86,
      710.08,
      709.6,
-     708.83,
+     708.82,
      708.93,
-     709.31
+     709.31,
+     709.6
     ],
     "highs": [
      706.2,
@@ -819,9 +830,10 @@
      711.0,
      710.1,
      709.71,
-     709.29,
+     709.3,
      709.65,
-     709.68
+     709.68,
+     710.17
     ],
     "lows": [
      702.82,
@@ -854,7 +866,8 @@
      708.36,
      708.16,
      708.86,
-     708.44
+     708.44,
+     708.81
     ],
     "volumes": [
      1180633.49905,
@@ -885,9 +898,10 @@
      581492.781361,
      667092.0,
      407831.0,
-     223954.33461,
+     382188.33461,
      159378.0,
-     235002.0
+     235002.0,
+     226454.279016
     ],
     "shadows": [
      {
@@ -927,9 +941,10 @@
      705.7942,
      705.9518,
      706.0252,
-     706.0621,
-     706.0922,
-     706.135
+     706.0877,
+     706.1173,
+     706.1594,
+     706.2051
     ]
    },
    "levels": [
@@ -1046,7 +1061,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-11",
     "planned_exit": "15:30",
-    "last_c": 709.59
+    "last_c": 710.17
    },
    "action": {
     "word": "NO BUY",
@@ -1065,8 +1080,8 @@
    },
    "walls": {
     "expiration": "2026-12-11",
-    "price": 710.85,
-    "at": "2026-12-11T11:35:38-05:00",
+    "price": 710.17,
+    "at": "2026-12-11T12:10:38-05:00",
     "call_wall": {
      "strike": 720.0,
      "oi": 26456
@@ -1082,7 +1097,7 @@
     },
     "busiest": {
      "strike": 710.0,
-     "vol": 253366
+     "vol": 371182
     }
    },
    "odds": {
@@ -1165,7 +1180,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      634.55,
@@ -1198,7 +1214,8 @@
      641.37,
      642.16,
      642.54,
-     643.14
+     643.14,
+     643.9
     ],
     "box": {
      "hi": 636.58,
@@ -1458,7 +1475,7 @@
       "h": 642.39,
       "l": 640.84,
       "c": 642.16,
-      "v": 290486.892249
+      "v": 450292.892249
      },
      {
       "t": "11:55",
@@ -1475,6 +1492,14 @@
       "l": 641.51,
       "c": 643.14,
       "v": 199919.0
+     },
+     {
+      "t": "12:05",
+      "o": 643.1,
+      "h": 643.9,
+      "l": 642.01,
+      "c": 643.9,
+      "v": 199437.688493
      }
     ],
     "opens": [
@@ -1508,7 +1533,8 @@
      642.51,
      641.38,
      642.16,
-     642.51
+     642.51,
+     643.1
     ],
     "highs": [
      636.58,
@@ -1541,7 +1567,8 @@
      642.63,
      642.39,
      643.05,
-     643.3
+     643.3,
+     643.9
     ],
     "lows": [
      633.16,
@@ -1574,7 +1601,8 @@
      640.86,
      640.84,
      642.03,
-     641.51
+     641.51,
+     642.01
     ],
     "volumes": [
      1114988.55966,
@@ -1605,9 +1633,10 @@
      554985.253667,
      484393.0,
      520648.17788,
-     290486.892249,
+     450292.892249,
      171139.0,
-     199919.0
+     199919.0,
+     199437.688493
     ],
     "shadows": [
      {
@@ -1647,20 +1676,21 @@
      637.343,
      637.4934,
      637.6137,
-     637.6807,
-     637.726,
-     637.7792
+     637.7166,
+     637.7612,
+     637.8136,
+     637.8712
     ]
    },
    "levels": [
     [
-     "Most calls",
-     660.0,
+     "Prior-day high",
+     657.43,
      false
     ],
     [
-     "Prior-day high",
-     657.43,
+     "Most calls",
+     655.0,
      false
     ],
     [
@@ -1761,7 +1791,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-11",
     "planned_exit": "15:30",
-    "last_c": 643.14
+    "last_c": 643.9
    },
    "action": {
     "word": "NO BUY",
@@ -1780,11 +1810,11 @@
    },
    "walls": {
     "expiration": "2026-12-11",
-    "price": 644.48,
-    "at": "2026-12-11T11:35:40-05:00",
+    "price": 643.9,
+    "at": "2026-12-11T12:10:40-05:00",
     "call_wall": {
-     "strike": 660.0,
-     "oi": 13763
+     "strike": 655.0,
+     "oi": 9963
     },
     "put_wall": {
      "strike": 640.0,
@@ -1793,11 +1823,11 @@
     "magnet": {
      "strike": 640.0,
      "oi": 44326,
-     "share": 18
+     "share": 19
     },
     "busiest": {
      "strike": 640.0,
-     "vol": 239554
+     "vol": 298352
     }
    }
   }
