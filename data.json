@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-11T09:50:38-05:00",
+  "asof": "2026-12-11T09:55:39-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.6% and the 10-year is down 4.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 4.2% and the 10-year is down 4.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.6%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.6%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 4.2%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 4.2%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 25.49,
+   "price": 25.9,
    "prev": 26.25,
-   "chg_pct": -2.9,
-   "move": "Down 2.9% from yesterday's close of 26.2.",
-   "why": "Down 2.9% from yesterday's close of 26.2. Barrons.com: Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels",
+   "chg_pct": -1.3,
+   "move": "Down 1.3% from yesterday's close of 26.2.",
+   "why": "Down 1.3% from yesterday's close of 26.2. Barrons.com: Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels",
    "headline": {
     "source": "Barrons.com",
     "title": "Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.97,
+   "price": 76.45,
    "prev": 79.81,
-   "chg_pct": -3.6,
-   "move": "Down 3.6% from yesterday's close of 79.81.",
+   "chg_pct": -4.2,
+   "move": "Down 4.2% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 3.6% from yesterday's close of 79.81. Investing.com: IEA cuts forecast for world oil surplus in 2027 amid Ukraine, Iran conflicts",
+   "why": "Down 4.2% from yesterday's close of 79.81. Investing.com: IEA cuts forecast for world oil surplus in 2027 amid Ukraine, Iran conflicts",
    "headline": {
     "source": "Investing.com",
     "title": "IEA cuts forecast for world oil surplus in 2027 amid Ukraine, Iran conflicts"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.883,
-   "chg_bps": -4.6,
-   "move": "10-year is 4.88%, down 4.6 bp."
+   "price": 4.881,
+   "chg_bps": -4.8,
+   "move": "10-year is 4.88%, down 4.8 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "9:55 AM",
+ "next_check": "10:00 AM",
  "mode": "paper",
- "updated": "2026-12-11T09:50:37-05:00",
+ "updated": "2026-12-11T09:55:36-05:00",
  "date": "Fri \u00b7 Dec 11",
  "day": {
   "pills": [
@@ -418,13 +418,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      704.87,
      703.96,
      703.41,
-     703.36
+     703.36,
+     704.05
     ],
     "box": {
      "hi": 706.19,
@@ -448,7 +450,7 @@
       "h": 705.58,
       "l": 703.04,
       "c": 703.96,
-      "v": 417638.0
+      "v": 735826.0
      },
      {
       "t": "9:40",
@@ -465,39 +467,52 @@
       "l": 702.31,
       "c": 703.36,
       "v": 406411.0
+     },
+     {
+      "t": "9:50",
+      "o": 703.33,
+      "h": 704.58,
+      "l": 703.31,
+      "c": 704.05,
+      "v": 470510.0
      }
     ],
     "opens": [
      702.88,
      704.85,
      704.0,
-     703.37
+     703.37,
+     703.33
     ],
     "highs": [
      706.2,
      705.58,
      704.25,
-     703.55
+     703.55,
+     704.58
     ],
     "lows": [
      702.82,
      703.04,
      702.65,
-     702.31
+     702.31,
+     703.31
     ],
     "volumes": [
      1180633.49905,
-     417638.0,
+     735826.0,
      412310.0,
-     406411.0
+     406411.0,
+     470510.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      704.63,
-     704.5159,
-     704.2946,
-     704.0892
+     704.4623,
+     704.2807,
+     704.1013,
+     704.0835
     ]
    },
    "levels": [
@@ -612,8 +627,8 @@
    },
    "walls": {
     "expiration": "2026-12-11",
-    "price": 703.69,
-    "at": "2026-12-11T09:20:38-05:00",
+    "price": 704.05,
+    "at": "2026-12-11T09:55:37-05:00",
     "call_wall": {
      "strike": 710.0,
      "oi": 14887
@@ -629,15 +644,15 @@
     },
     "busiest": {
      "strike": 704.0,
-     "vol": 5138
+     "vol": 75708
     }
    },
    "odds": {
-    "at": "09:50",
-    "px": 703.36,
+    "at": "09:55",
+    "px": 704.05,
     "h14": 712.54,
-    "e8": 704.12,
-    "e14": 704.54,
+    "e8": 704.11,
+    "e14": 704.48,
     "relvol": 0.9,
     "vix": 26.23,
     "gex_sign": "negative",
@@ -685,13 +700,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      634.55,
      633.19,
      633.07,
-     634.51
+     634.51,
+     635.28
     ],
     "box": {
      "hi": 636.58,
@@ -712,10 +729,10 @@
      {
       "t": "9:35",
       "o": 634.55,
-      "h": 635.23,
+      "h": 635.24,
       "l": 631.8,
       "c": 633.19,
-      "v": 563643.22271
+      "v": 1109717.22271
      },
      {
       "t": "9:40",
@@ -732,39 +749,52 @@
       "l": 632.1,
       "c": 634.51,
       "v": 518640.806277
+     },
+     {
+      "t": "9:50",
+      "o": 634.51,
+      "h": 636.34,
+      "l": 634.42,
+      "c": 635.28,
+      "v": 363542.962959
      }
     ],
     "opens": [
      633.65,
      634.55,
      633.37,
-     632.93
+     632.93,
+     634.51
     ],
     "highs": [
      636.58,
-     635.23,
+     635.24,
      634.04,
-     634.62
+     634.62,
+     636.34
     ],
     "lows": [
      633.16,
      631.8,
      631.78,
-     632.1
+     632.1,
+     634.42
     ],
     "volumes": [
      1114988.55966,
-     563643.22271,
+     1109717.22271,
      439318.665994,
-     518640.806277
+     518640.806277,
+     363542.962959
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      634.7633,
-     634.3078,
-     634.0289,
-     633.9727
+     634.0883,
+     633.9028,
+     633.8768,
+     634.0275
     ]
    },
    "levels": [
@@ -784,11 +814,6 @@
      true
     ],
     [
-     "Busiest strike",
-     646.0,
-     false
-    ],
-    [
      "Most open",
      640.0,
      false
@@ -802,6 +827,11 @@
      "Range high",
      636.58,
      true
+    ],
+    [
+     "Busiest strike",
+     635.0,
+     false
     ],
     [
      "Range low",
@@ -884,8 +914,8 @@
    },
    "walls": {
     "expiration": "2026-12-11",
-    "price": 634.26,
-    "at": "2026-12-11T09:20:39-05:00",
+    "price": 635.28,
+    "at": "2026-12-11T09:55:39-05:00",
     "call_wall": {
      "strike": 650.0,
      "oi": 9515
@@ -900,8 +930,8 @@
      "share": 18
     },
     "busiest": {
-     "strike": 646.0,
-     "vol": 7229
+     "strike": 635.0,
+     "vol": 57856
     }
    }
   }
