@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-11T10:55:37-05:00",
+  "asof": "2026-12-11T11:01:19-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 4.0% and the 10-year is down 6.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.8% and the 10-year is down 5.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 4.0%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 4.0%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.8%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.8%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.34,
+   "price": 24.1,
    "prev": 26.25,
-   "chg_pct": -7.3,
-   "move": "Down 7.3% from yesterday's close of 26.2.",
-   "why": "Down 7.3% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
+   "chg_pct": -8.2,
+   "move": "Down 8.2% from yesterday's close of 26.2.",
+   "why": "Down 8.2% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
    "headline": {
     "source": "Barrons.com",
     "title": "\u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels"
@@ -129,23 +129,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.65,
+   "price": 76.75,
    "prev": 79.81,
-   "chg_pct": -4.0,
-   "move": "Down 4.0% from yesterday's close of 79.81.",
+   "chg_pct": -3.8,
+   "move": "Down 3.8% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 4.0% from yesterday's close of 79.81. Yahoo Finance: Oil prices plunge to four-month lows as investors bet on Iran war deescalation",
+   "why": "Down 3.8% from yesterday's close of 79.81. Investor's Business Daily: Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound",
    "headline": {
-    "source": "Yahoo Finance",
-    "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation"
+    "source": "Investor's Business Daily",
+    "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.861,
-   "chg_bps": -6.8,
-   "move": "10-year is 4.86%, down 6.8 bp."
+   "price": 4.871,
+   "chg_bps": -5.8,
+   "move": "10-year is 4.87%, down 5.8 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:00 AM",
+ "next_check": "11:05 AM",
  "mode": "paper",
- "updated": "2026-12-11T10:55:36-05:00",
+ "updated": "2026-12-11T11:00:49-05:00",
  "date": "Fri \u00b7 Dec 11",
  "day": {
   "pills": [
@@ -431,7 +431,8 @@
      "10:35",
      "10:40",
      "10:45",
-     "10:50"
+     "10:50",
+     "10:55"
     ],
     "closes": [
      704.87,
@@ -448,9 +449,10 @@
      705.33,
      706.76,
      706.48,
-     706.48,
+     706.49,
      706.79,
-     707.75
+     707.75,
+     707.96
     ],
     "box": {
      "hi": 706.19,
@@ -471,6 +473,11 @@
       "i": 5,
       "label": "passed",
       "kind": "skip"
+     },
+     {
+      "i": 17,
+      "kind": "move",
+      "label": "MOVE \u2191"
      }
     ],
     "prev_close": 703.42,
@@ -590,10 +597,10 @@
      {
       "t": "10:40",
       "o": 706.44,
-      "h": 707.5,
-      "l": 705.95,
-      "c": 706.48,
-      "v": 283259.150069
+      "h": 707.51,
+      "l": 705.77,
+      "c": 706.49,
+      "v": 468877.150069
      },
      {
       "t": "10:45",
@@ -610,6 +617,14 @@
       "l": 706.37,
       "c": 707.75,
       "v": 211369.767
+     },
+     {
+      "t": "10:55",
+      "o": 707.78,
+      "h": 708.43,
+      "l": 707.27,
+      "c": 707.96,
+      "v": 274941.097696
      }
     ],
     "opens": [
@@ -629,7 +644,8 @@
      706.79,
      706.44,
      706.55,
-     706.8
+     706.8,
+     707.78
     ],
     "highs": [
      706.2,
@@ -646,9 +662,10 @@
      705.96,
      707.44,
      706.94,
-     707.5,
+     707.51,
      707.24,
-     707.83
+     707.83,
+     708.43
     ],
     "lows": [
      702.82,
@@ -665,9 +682,10 @@
      704.72,
      705.25,
      705.52,
-     705.95,
+     705.77,
      706.38,
-     706.37
+     706.37,
+     707.27
     ],
     "volumes": [
      1180633.49905,
@@ -684,9 +702,10 @@
      531080.0,
      835687.0,
      551252.0,
-     283259.150069,
+     468877.150069,
      216332.261202,
-     211369.767
+     211369.767,
+     274941.097696
     ],
     "shadows": [
      {
@@ -712,9 +731,10 @@
      703.8696,
      704.1055,
      704.2295,
-     704.2973,
-     704.3498,
-     704.4094
+     704.3372,
+     704.388,
+     704.4458,
+     704.532
     ]
    },
    "levels": [
@@ -724,14 +744,14 @@
      false
     ],
     [
+     "Most calls",
+     720.0,
+     false
+    ],
+    [
      "R1 pivot",
      718.4166666666667,
      true
-    ],
-    [
-     "Most calls",
-     710.0,
-     false
     ],
     [
      "Pre-market high",
@@ -745,7 +765,7 @@
     ],
     [
      "Busiest strike",
-     703.0,
+     705.0,
      false
     ],
     [
@@ -817,7 +837,22 @@
      "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
-   "late": null,
+   "late": {
+    "signal_time": "11:00",
+    "side": 1,
+    "level": 707.83,
+    "entry": 707.96,
+    "stop": 706.06,
+    "status": "open",
+    "exit_time": null,
+    "exit": null,
+    "result": null,
+    "reason": null,
+    "option": "calls, paper context only",
+    "date": "2026-12-11",
+    "planned_exit": "15:30",
+    "last_c": 707.96
+   },
    "action": {
     "word": "NO BUY",
     "tone": "none",
@@ -835,24 +870,24 @@
    },
    "walls": {
     "expiration": "2026-12-11",
-    "price": 705.44,
-    "at": "2026-12-11T10:25:40-05:00",
+    "price": 707.96,
+    "at": "2026-12-11T11:00:54-05:00",
     "call_wall": {
-     "strike": 710.0,
-     "oi": 14887
+     "strike": 720.0,
+     "oi": 26456
     },
     "put_wall": {
      "strike": 700.0,
      "oi": 20417
     },
     "magnet": {
-     "strike": 710.0,
-     "oi": 30362,
-     "share": 11
+     "strike": 720.0,
+     "oi": 36712,
+     "share": 12
     },
     "busiest": {
-     "strike": 703.0,
-     "vol": 162417
+     "strike": 705.0,
+     "vol": 206902
     }
    },
    "odds": {
@@ -921,7 +956,8 @@
      "10:35",
      "10:40",
      "10:45",
-     "10:50"
+     "10:50",
+     "10:55"
     ],
     "closes": [
      634.55,
@@ -938,9 +974,10 @@
      637.05,
      638.45,
      637.99,
-     637.8,
+     637.88,
      638.59,
-     639.81
+     639.81,
+     640.21
     ],
     "box": {
      "hi": 636.58,
@@ -961,6 +998,11 @@
       "i": 10,
       "label": "passed",
       "kind": "skip"
+     },
+     {
+      "i": 17,
+      "kind": "move",
+      "label": "MOVE \u2191"
      }
     ],
     "prev_close": 632.42,
@@ -1080,10 +1122,10 @@
      {
       "t": "10:40",
       "o": 637.89,
-      "h": 638.97,
-      "l": 637.21,
-      "c": 637.8,
-      "v": 278556.026006
+      "h": 638.98,
+      "l": 636.97,
+      "c": 637.88,
+      "v": 428584.026006
      },
      {
       "t": "10:45",
@@ -1100,6 +1142,14 @@
       "l": 638.03,
       "c": 639.81,
       "v": 231110.957
+     },
+     {
+      "t": "10:55",
+      "o": 639.83,
+      "h": 640.69,
+      "l": 639.22,
+      "c": 640.21,
+      "v": 462203.795542
      }
     ],
     "opens": [
@@ -1119,7 +1169,8 @@
      638.46,
      637.89,
      637.86,
-     638.49
+     638.49,
+     639.83
     ],
     "highs": [
      636.58,
@@ -1136,9 +1187,10 @@
      637.8,
      639.56,
      638.65,
-     638.97,
+     638.98,
      638.91,
-     639.97
+     639.97,
+     640.69
     ],
     "lows": [
      633.16,
@@ -1155,9 +1207,10 @@
      636.23,
      636.89,
      636.99,
-     637.21,
+     636.97,
      637.86,
-     638.03
+     638.03,
+     639.22
     ],
     "volumes": [
      1114988.55966,
@@ -1174,9 +1227,10 @@
      630247.0,
      754757.0,
      528091.64179,
-     278556.026006,
+     428584.026006,
      212506.879253,
-     231110.957
+     231110.957,
+     462203.795542
     ],
     "shadows": [
      {
@@ -1202,9 +1256,10 @@
      634.4409,
      634.7368,
      634.8966,
-     634.9776,
-     635.0456,
-     635.1336
+     635.0175,
+     635.0838,
+     635.1699,
+     635.3622
     ]
    },
    "levels": [
@@ -1215,7 +1270,7 @@
     ],
     [
      "Most calls",
-     650.0,
+     655.0,
      false
     ],
     [
@@ -1224,7 +1279,7 @@
      true
     ],
     [
-     "Most open",
+     "Most puts",
      640.0,
      false
     ],
@@ -1251,11 +1306,6 @@
     [
      "Prior-day low",
      631.66,
-     false
-    ],
-    [
-     "Most puts",
-     627.0,
      false
     ],
     [
@@ -1312,7 +1362,22 @@
      "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
-   "late": null,
+   "late": {
+    "signal_time": "11:00",
+    "side": 1,
+    "level": 639.97,
+    "entry": 640.21,
+    "stop": 637.57,
+    "status": "open",
+    "exit_time": null,
+    "exit": null,
+    "result": null,
+    "reason": null,
+    "option": "calls, paper context only",
+    "date": "2026-12-11",
+    "planned_exit": "15:30",
+    "last_c": 640.21
+   },
    "action": {
     "word": "NO BUY",
     "tone": "none",
@@ -1330,24 +1395,24 @@
    },
    "walls": {
     "expiration": "2026-12-11",
-    "price": 637.22,
-    "at": "2026-12-11T10:25:42-05:00",
+    "price": 640.21,
+    "at": "2026-12-11T11:01:19-05:00",
     "call_wall": {
-     "strike": 650.0,
-     "oi": 9515
+     "strike": 655.0,
+     "oi": 9963
     },
     "put_wall": {
-     "strike": 627.0,
-     "oi": 12949
+     "strike": 640.0,
+     "oi": 37718
     },
     "magnet": {
      "strike": 640.0,
      "oi": 44326,
-     "share": 20
+     "share": 18
     },
     "busiest": {
      "strike": 635.0,
-     "vol": 130182
+     "vol": 176865
     }
    }
   }
