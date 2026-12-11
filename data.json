@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-11T10:45:37-05:00",
+  "asof": "2026-12-11T10:50:37-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 4.3% and the 10-year is down 6.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 4.2% and the 10-year is down 7.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 4.3%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 4.3%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 4.2%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 4.2%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.72,
+   "price": 24.39,
    "prev": 26.25,
-   "chg_pct": -5.8,
-   "move": "Down 5.8% from yesterday's close of 26.2.",
-   "why": "Down 5.8% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
+   "chg_pct": -7.1,
+   "move": "Down 7.1% from yesterday's close of 26.2.",
+   "why": "Down 7.1% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
    "headline": {
     "source": "Barrons.com",
     "title": "\u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels"
@@ -129,12 +129,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.38,
+   "price": 76.45,
    "prev": 79.81,
-   "chg_pct": -4.3,
-   "move": "Down 4.3% from yesterday's close of 79.81.",
+   "chg_pct": -4.2,
+   "move": "Down 4.2% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 4.3% from yesterday's close of 79.81. Yahoo Finance: Oil prices plunge to four-month lows as investors bet on Iran war deescalation",
+   "why": "Down 4.2% from yesterday's close of 79.81. Yahoo Finance: Oil prices plunge to four-month lows as investors bet on Iran war deescalation",
    "headline": {
     "source": "Yahoo Finance",
     "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation"
@@ -143,9 +143,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.863,
-   "chg_bps": -6.6,
-   "move": "10-year is 4.86%, down 6.6 bp."
+   "price": 4.859,
+   "chg_bps": -7.0,
+   "move": "10-year is 4.86%, down 7.0 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "10:50 AM",
+ "next_check": "10:55 AM",
  "mode": "paper",
- "updated": "2026-12-11T10:45:36-05:00",
+ "updated": "2026-12-11T10:50:37-05:00",
  "date": "Fri \u00b7 Dec 11",
  "day": {
   "pills": [
@@ -429,7 +429,8 @@
      "10:25",
      "10:30",
      "10:35",
-     "10:40"
+     "10:40",
+     "10:45"
     ],
     "closes": [
      704.87,
@@ -446,7 +447,8 @@
      705.33,
      706.76,
      706.48,
-     706.48
+     706.48,
+     706.79
     ],
     "box": {
      "hi": 706.19,
@@ -573,7 +575,7 @@
       "h": 707.44,
       "l": 705.25,
       "c": 706.76,
-      "v": 493629.0
+      "v": 835687.0
      },
      {
       "t": "10:35",
@@ -590,6 +592,14 @@
       "l": 705.95,
       "c": 706.48,
       "v": 283259.150069
+     },
+     {
+      "t": "10:45",
+      "o": 706.55,
+      "h": 707.24,
+      "l": 706.38,
+      "c": 706.79,
+      "v": 216332.261202
      }
     ],
     "opens": [
@@ -607,7 +617,8 @@
      705.45,
      705.32,
      706.79,
-     706.44
+     706.44,
+     706.55
     ],
     "highs": [
      706.2,
@@ -624,7 +635,8 @@
      705.96,
      707.44,
      706.93,
-     707.5
+     707.5,
+     707.24
     ],
     "lows": [
      702.82,
@@ -641,7 +653,8 @@
      704.72,
      705.25,
      705.53,
-     705.95
+     705.95,
+     706.38
     ],
     "volumes": [
      1180633.49905,
@@ -656,9 +669,10 @@
      476711.0,
      572917.173722,
      531080.0,
-     493629.0,
+     835687.0,
      302099.0,
-     283259.150069
+     283259.150069,
+     216332.261202
     ],
     "shadows": [
      {
@@ -682,9 +696,10 @@
      703.6961,
      703.7709,
      703.8696,
-     704.0143,
-     704.0896,
-     704.1657
+     704.1055,
+     704.1752,
+     704.2462,
+     704.3012
     ]
    },
    "levels": [
@@ -889,7 +904,8 @@
      "10:25",
      "10:30",
      "10:35",
-     "10:40"
+     "10:40",
+     "10:45"
     ],
     "closes": [
      634.55,
@@ -904,9 +920,10 @@
      633.79,
      637.22,
      637.05,
-     638.42,
+     638.45,
      637.99,
-     637.8
+     637.8,
+     638.59
     ],
     "box": {
      "hi": 636.58,
@@ -1029,11 +1046,11 @@
      },
      {
       "t": "10:30",
-      "o": 636.91,
-      "h": 639.55,
+      "o": 637.0,
+      "h": 639.56,
       "l": 636.89,
-      "c": 638.42,
-      "v": 468144.0
+      "c": 638.45,
+      "v": 754757.0
      },
      {
       "t": "10:35",
@@ -1050,6 +1067,14 @@
       "l": 637.21,
       "c": 637.8,
       "v": 278556.026006
+     },
+     {
+      "t": "10:45",
+      "o": 637.86,
+      "h": 638.91,
+      "l": 637.86,
+      "c": 638.59,
+      "v": 212506.879253
      }
     ],
     "opens": [
@@ -1065,9 +1090,10 @@
      635.12,
      633.73,
      637.18,
-     636.91,
+     637.0,
      638.46,
-     637.89
+     637.89,
+     637.86
     ],
     "highs": [
      636.58,
@@ -1082,9 +1108,10 @@
      635.33,
      637.77,
      637.8,
-     639.55,
+     639.56,
      638.65,
-     638.97
+     638.97,
+     638.91
     ],
     "lows": [
      633.16,
@@ -1101,7 +1128,8 @@
      636.23,
      636.89,
      636.99,
-     637.21
+     637.21,
+     637.86
     ],
     "volumes": [
      1114988.55966,
@@ -1116,9 +1144,10 @@
      417957.0,
      628453.061754,
      630247.0,
-     468144.0,
+     754757.0,
      293984.64179,
-     278556.026006
+     278556.026006,
+     212506.879253
     ],
     "shadows": [
      {
@@ -1142,9 +1171,10 @@
      634.095,
      634.2482,
      634.4409,
-     634.6292,
-     634.7262,
-     634.816
+     634.7368,
+     634.8278,
+     634.9125,
+     634.9833
     ]
    },
    "levels": [
