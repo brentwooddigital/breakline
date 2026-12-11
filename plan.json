@@ -1,15 +1,11 @@
 {
  "v": 1,
- "built": "2026-12-11T09:15:10-05:00",
- "for": "2026-12-11",
- "for_label": "Friday, Dec 11",
- "title": "Today's plan",
- "phase": "premarket",
+ "built": "2026-12-11T16:20:10-05:00",
+ "for": "2026-12-14",
+ "for_label": "Monday, Dec 14",
+ "title": "Plan for Monday",
+ "phase": "evening",
  "flags": [
-  {
-   "tone": "warn",
-   "text": "Friday: small lotto size only."
-  },
   {
    "tone": "warn",
    "text": "3 paper losses in a row. With real money this is a sit-out day."
@@ -17,6 +13,10 @@
   {
    "tone": "warn",
    "text": "SPX gamma (Dec 10): negative. Breaks have tended to run further, in both directions. Context only, not a rule."
+  },
+  {
+   "tone": "info",
+   "text": "VIX down 10% to 23.5. Calmer tape, cheaper options."
   }
  ],
  "timeline": [
@@ -39,43 +39,49 @@
  ],
  "tape": {
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.8% and the 10-year is down 3.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.4% and the 10-year is down 4.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 26.11,
+   "price": 23.54,
    "prev": 26.25,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 26.2.",
-   "why": "Down 0.5% from yesterday's close of 26.2. Barrons.com: Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels",
+   "chg_pct": -10.3,
+   "move": "Down 10.3% from yesterday's close of 26.2.",
+   "why": "Down 10.3% from yesterday's close of 26.2. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning",
    "headline": {
-    "source": "Barrons.com",
-    "title": "Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels"
+    "source": "24/7 Wall St.",
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors This Morning"
    },
-   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
+   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.59,
+   "price": 77.08,
    "prev": 79.81,
-   "chg_pct": -2.8,
-   "move": "Down 2.8% from yesterday's close of 79.81.",
+   "chg_pct": -3.4,
+   "move": "Down 3.4% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 2.8% from yesterday's close of 79.81. Investor's Business Daily: Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)",
+   "why": "Down 3.4% from yesterday's close of 79.81. Reuters: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
    "headline": {
-    "source": "Investor's Business Daily",
-    "title": "Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)"
+    "source": "Reuters",
+    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.893,
-   "chg_bps": -3.6,
-   "move": "10-year is 4.89%, down 3.6 bp."
+   "price": 4.883,
+   "chg_bps": -4.6,
+   "move": "10-year is 4.88%, down 4.6 bp."
   },
-  "asof": "2026-12-11T09:15:11-05:00"
+  "asof": "2026-12-11T16:20:20-05:00"
  },
  "market_news": [
+  {
+   "title": "Future Fed rate hike fears hit Dow, S&P 500, and Nasdaq",
+   "source": "Yahoo Finance Video",
+   "time": "Fri 10:13 AM",
+   "url": "https://finance.yahoo.com/video/future-fed-rate-hike-fears-hit-dow-sp-500-and-nasdaq-151338825.html"
+  },
   {
    "title": "Fed, inflation uncertainties persist after brutal sell-off",
    "source": "Yahoo Finance Video",
@@ -83,53 +89,47 @@
    "url": "https://finance.yahoo.com/video/fed-inflation-uncertainties-persist-after-brutal-sell-off-135423344.html"
   },
   {
-   "title": "The Fed just hiked into stocks' worst December start since 1980: Chart of the Day",
-   "source": "Yahoo Finance",
-   "time": "Fri 6:00 AM",
-   "url": "https://finance.yahoo.com/markets/article/the-fed-just-hiked-into-stocks-worst-december-start-since-1980-chart-of-the-day-110000180.html"
-  },
-  {
-   "title": "Piper Sandler shuffles internet stocks after tough year, names 2027 picks",
+   "title": "Energy selloff: tactical bounce setup or continued slide?",
    "source": "Investing.com",
-   "time": "Fri 9:00 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-shuffles-internet-stocks-140018633.html"
+   "time": "Fri 4:11 PM",
+   "url": "https://finance.yahoo.com/energy/articles/energy-selloff-tactical-bounce-setup-211111496.html"
   },
   {
-   "title": "Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)",
-   "source": "Investor's Business Daily",
-   "time": "Fri 8:57 AM",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/?src=A00220&yptr=yahoo"
+   "title": "Tech Attempted a Recover After Thursday's Brutal Selloff. Stocks Mostly Climbed.",
+   "source": "International Business Times",
+   "time": "Fri 4:02 PM",
+   "url": "https://www.ibtimes.com/stocks-tech-rebound-oil-prices-plunge-inflation-concerns-3810808"
   }
  ],
  "tickers": {
   "SPY": {
    "night": null,
    "walls": {
-    "Most calls": 710.0,
+    "Most calls": 718.0,
     "Most puts": 700.0,
-    "Busiest strike": 704.0
+    "Busiest strike": 710.0
    },
-   "last": 703.41,
-   "pc": 703.42,
-   "ph": 725.58,
-   "pl": 702.75,
-   "prior_day": "2026-12-10",
+   "last": 705.37,
+   "pc": 705.37,
+   "ph": 711.43,
+   "pl": 701.79,
+   "prior_day": "2026-12-11",
    "piv": {
-    "S3": 672.76,
-    "S2": 687.75,
-    "S1": 695.59,
-    "P": 710.58,
-    "R1": 718.42,
-    "R2": 733.41,
-    "R3": 741.25
+    "S3": 691.32,
+    "S2": 696.56,
+    "S1": 700.96,
+    "P": 706.2,
+    "R1": 710.6,
+    "R2": 715.84,
+    "R3": 720.24
    },
-   "gap_pct": -0.0,
-   "pmh": 706.84,
-   "pml": 697.95,
-   "typ_box_pct": 0.343,
-   "typ_box_usd": 2.41,
-   "trend5": -3.9,
-   "trend_days": 9,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
+   "typ_box_pct": 0.352,
+   "typ_box_usd": 2.48,
+   "trend5": -2.7,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -137,9 +137,9 @@
     "r": -34.5
    },
    "watch": [
-    "Break up: take 1/3 at P 710.58, then R1 718.42.",
-    "Break down: take 1/3 at S1 695.59, then S2 687.75. Prior-day low 702.75 is in the way.",
-    "Open interest (yesterday's close): most calls at 710, most puts at 700. Most open overall at 710. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at P 706.20, then R1 710.60.",
+    "Break down: take 1/3 at S1 700.96, then S2 696.56. Prior-day low 701.79 is in the way.",
+    "Open interest (yesterday's close): most calls at 718, most puts at 700. Most open overall at 700. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Mon Dec 14.)"
    ],
    "news": []
   },
@@ -147,31 +147,29 @@
    "night": null,
    "walls": {
     "Most calls": 650.0,
-    "Most puts": 620.0,
-    "Most open": 640.0,
-    "Busiest strike": 647.0
+    "Most puts": 640.0
    },
-   "last": 633.88,
-   "pc": 632.42,
-   "ph": 657.43,
-   "pl": 631.66,
-   "prior_day": "2026-12-10",
+   "last": 640.39,
+   "pc": 640.39,
+   "ph": 645.28,
+   "pl": 631.67,
+   "prior_day": "2026-12-11",
    "piv": {
-    "S3": 597.81,
-    "S2": 614.73,
-    "S1": 623.58,
-    "P": 640.5,
-    "R1": 649.35,
-    "R2": 666.27,
-    "R3": 675.12
+    "S3": 619.34,
+    "S2": 625.5,
+    "S1": 632.95,
+    "P": 639.11,
+    "R1": 646.56,
+    "R2": 652.72,
+    "R3": 660.17
    },
-   "gap_pct": 0.23,
-   "pmh": 637.39,
-   "pml": 624.72,
-   "typ_box_pct": 0.685,
-   "typ_box_usd": 4.33,
-   "trend5": -3.6,
-   "trend_days": 9,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
+   "typ_box_pct": 0.712,
+   "typ_box_usd": 4.56,
+   "trend5": -1.0,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -179,9 +177,9 @@
     "r": -24.9
    },
    "watch": [
-    "Break up: take 1/3 at P 640.50, then R1 649.35.",
-    "Break down: take 1/3 at S1 623.58, then S2 614.73. Prior-day low 631.66 is in the way.",
-    "Open interest (yesterday's close): most calls at 650, most puts at 620. Most open overall at 640. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at R1 646.56, then R2 652.72. Prior-day high 645.28 is in the way.",
+    "Break down: take 1/3 at P 639.11, then S1 632.95.",
+    "Open interest (yesterday's close): most calls at 650, most puts at 640. Most open overall at 650. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Mon Dec 14.)"
    ],
    "news": []
   }
