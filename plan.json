@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-10T16:20:43-05:00",
+ "built": "2026-12-11T07:00:43-05:00",
  "for": "2026-12-11",
  "for_label": "Friday, Dec 11",
- "title": "Tomorrow's plan",
- "phase": "evening",
+ "title": "Today's plan",
+ "phase": "premarket",
  "flags": [
   {
    "tone": "warn",
@@ -15,12 +15,8 @@
    "text": "3 paper losses in a row. With real money this is a sit-out day."
   },
   {
-   "tone": "info",
-   "text": "SPX gamma (Dec 9): positive, the usual state. Moves tend to be calmer. Context only."
-  },
-  {
    "tone": "warn",
-   "text": "VIX up 27% to 26.4. Bigger swings and pricier options today."
+   "text": "SPX gamma (Dec 10): negative. Breaks have tended to run further, in both directions. Context only, not a rule."
   }
  ],
  "timeline": [
@@ -42,34 +38,34 @@
   ]
  ],
  "tape": {
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "label": "Lean up",
+  "strategy": "Calls and puts both stay open. Oil is down 3.1% and the 10-year is down 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 26.35,
-   "prev": 20.71,
-   "chg_pct": 27.2,
-   "move": "Up 27.2% from yesterday's close of 20.7.",
-   "why": "Up 27.2% from yesterday's close of 20.7. Investing.com: Long V2X vs. short VIX: UBS\u2019s 2027 French election volatility trade",
+   "price": 25.33,
+   "prev": 26.25,
+   "chg_pct": -3.5,
+   "move": "Down 3.5% from yesterday's close of 26.2.",
+   "why": "Down 3.5% from yesterday's close of 26.2. Barrons.com: Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels",
    "headline": {
-    "source": "Investing.com",
-    "title": "Long V2X vs. short VIX: UBS\u2019s 2027 French election volatility trade"
+    "source": "Barrons.com",
+    "title": "Wall Street Selloff Stokes \u2018Fear Gauge\u2019 Spike as Markets Test Correction Levels"
    },
-   "means": "Fear picked up and VIX is still under 35, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.38,
-   "prev": 82.1,
-   "chg_pct": -0.9,
-   "move": "Down 0.9% from yesterday's close of 82.10.",
-   "range": "Inside the last month, 79.07 to 89.64.",
-   "why": "Down 0.9% from yesterday's close of 82.10. Reuters: Oil\u00a0settles\u00a0higher as tanker attacks outweigh oversupply concerns",
+   "price": 77.3,
+   "prev": 79.81,
+   "chg_pct": -3.1,
+   "move": "Down 3.1% from yesterday's close of 79.81.",
+   "range": "Under the last month's low of 79.07.",
+   "why": "Down 3.1% from yesterday's close of 79.81. Investor's Business Daily: Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil\u00a0settles\u00a0higher as tanker attacks outweigh oversupply concerns"
+    "source": "Investor's Business Daily",
+    "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
@@ -77,42 +73,43 @@
    "chg_bps": -0.8,
    "move": "10-year is 4.93%, down 0.8 bp."
   },
-  "asof": "2026-12-10T16:20:52-05:00"
+  "asof": "2026-12-11T07:00:45-05:00"
  },
  "market_news": [
   {
-   "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+   "title": "The Fed just hiked into stocks' worst December start since 1980: Chart of the Day",
+   "source": "Yahoo Finance",
+   "time": "Fri 6:00 AM",
+   "url": "https://finance.yahoo.com/markets/article/the-fed-just-hiked-into-stocks-worst-december-start-since-1980-chart-of-the-day-110000180.html"
+  },
+  {
+   "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
    "source": "Yahoo Finance",
    "time": "Thu 12:52 PM",
    "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
   },
   {
-   "title": "Sticky Inflation and AI Buildout Fears Dominate the Market. Stocks Plunged.",
-   "source": "International Business Times",
-   "time": "Thu 4:03 PM",
-   "url": "https://www.ibtimes.com/stocks-plunge-inflation-ai-investment-concerns-3810759"
-  },
-  {
-   "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
    "source": "Yahoo Finance",
-   "time": "Thu 7:45 AM",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+   "time": "Fri 4:18 AM",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
   },
   {
-   "title": "Wall St tumbles as AI fears jolt tech, more rate hikes seen",
-   "source": "Reuters",
-   "time": "Thu 4:00 PM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+   "title": "Stock Market Selloff Seems Set to Continue",
+   "source": "The Wall Street Journal",
+   "time": "Fri 6:51 AM",
+   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?siteid=yhoof2&yptr=yahoo"
   }
  ],
  "tickers": {
   "SPY": {
    "night": null,
    "walls": {
-    "Most calls": 710.0,
-    "Most puts": 700.0
+    "Most calls": 720.0,
+    "Most puts": 700.0,
+    "Busiest strike": 710.0
    },
-   "last": 703.42,
+   "last": 706.54,
    "pc": 703.42,
    "ph": 725.58,
    "pl": 702.75,
@@ -126,13 +123,13 @@
     "R2": 733.41,
     "R3": 741.25
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 0.44,
+   "pmh": 706.84,
+   "pml": 697.95,
    "typ_box_pct": 0.343,
    "typ_box_usd": 2.41,
-   "trend5": -4.2,
-   "trend_days": 5,
+   "trend5": -3.9,
+   "trend_days": 9,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -142,18 +139,18 @@
    "watch": [
     "Break up: take 1/3 at P 710.58, then R1 718.42.",
     "Break down: take 1/3 at S1 695.59, then S2 687.75. Prior-day low 702.75 is in the way.",
-    "Open interest (yesterday's close): most calls at 710, most puts at 700. Most open overall at 700. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Fri Dec 11.)"
+    "Open interest (yesterday's close): most calls at 720, most puts at 700. Most open overall at 720. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
   "QQQ": {
    "night": null,
    "walls": {
-    "Most calls": 645.0,
-    "Most puts": 620.0,
+    "Most calls": 650.0,
+    "Most puts": 627.0,
     "Most open": 640.0
    },
-   "last": 632.42,
+   "last": 636.96,
    "pc": 632.42,
    "ph": 657.43,
    "pl": 631.66,
@@ -167,13 +164,13 @@
     "R2": 666.27,
     "R3": 675.12
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 0.72,
+   "pmh": 637.37,
+   "pml": 624.72,
    "typ_box_pct": 0.685,
    "typ_box_usd": 4.33,
-   "trend5": -4.3,
-   "trend_days": 5,
+   "trend5": -3.6,
+   "trend_days": 9,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -183,7 +180,8 @@
    "watch": [
     "Break up: take 1/3 at P 640.50, then R1 649.35.",
     "Break down: take 1/3 at S1 623.58, then S2 614.73. Prior-day low 631.66 is in the way.",
-    "Open interest (yesterday's close): most calls at 645, most puts at 620. Most open overall at 640. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Fri Dec 11.)"
+    "Gapping up 0.7%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 650, most puts at 627. Most open overall at 640. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
