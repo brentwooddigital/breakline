@@ -101,26 +101,26 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-11T11:35:40-05:00",
+  "asof": "2026-12-11T11:40:37-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.8% and the 10-year is down 5.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.7% and the 10-year is down 5.4 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.8%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.8%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.7%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.7%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.6,
+   "price": 23.34,
    "prev": 26.25,
-   "chg_pct": -10.1,
-   "move": "Down 10.1% from yesterday's close of 26.2.",
-   "why": "Down 10.1% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
+   "chg_pct": -11.1,
+   "move": "Down 11.1% from yesterday's close of 26.2.",
+   "why": "Down 11.1% from yesterday's close of 26.2. Barrons.com: \u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels",
    "headline": {
     "source": "Barrons.com",
     "title": "\u2018Fear Gauge\u2019 Spikes as Markets Test Correction Levels"
@@ -129,23 +129,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.77,
+   "price": 76.85,
    "prev": 79.81,
-   "chg_pct": -3.8,
-   "move": "Down 3.8% from yesterday's close of 79.81.",
+   "chg_pct": -3.7,
+   "move": "Down 3.7% from yesterday's close of 79.81.",
    "range": "Under the last month's low of 79.07.",
-   "why": "Down 3.8% from yesterday's close of 79.81. MT Newswires: ConocoPhillips, Exxon Mobil Among Energy Stocks Favored as Oil Momentum Cools, Morgan Stanley Says",
+   "why": "Down 3.7% from yesterday's close of 79.81. MT Newswires: Oil Stocks Likely to Lose Momentum in 2027 as Natural Gas Outlook Improves, Morgan Stanley Says",
    "headline": {
     "source": "MT Newswires",
-    "title": "ConocoPhillips, Exxon Mobil Among Energy Stocks Favored as Oil Momentum Cools, Morgan Stanley Says"
+    "title": "Oil Stocks Likely to Lose Momentum in 2027 as Natural Gas Outlook Improves, Morgan Stanley Says"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.871,
-   "chg_bps": -5.8,
-   "move": "10-year is 4.87%, down 5.8 bp."
+   "price": 4.875,
+   "chg_bps": -5.4,
+   "move": "10-year is 4.88%, down 5.4 bp."
   }
  },
  "curve": [
@@ -390,9 +390,9 @@
   }
  ],
  "session": true,
- "next_check": "11:40 AM",
+ "next_check": "11:45 AM",
  "mode": "paper",
- "updated": "2026-12-11T11:35:36-05:00",
+ "updated": "2026-12-11T11:40:36-05:00",
  "date": "Fri \u00b7 Dec 11",
  "day": {
   "pills": [
@@ -439,7 +439,8 @@
      "11:15",
      "11:20",
      "11:25",
-     "11:30"
+     "11:30",
+     "11:35"
     ],
     "closes": [
      704.87,
@@ -466,7 +467,8 @@
      708.74,
      709.73,
      709.99,
-     710.85
+     710.85,
+     710.08
     ],
     "box": {
      "hi": 706.19,
@@ -678,7 +680,7 @@
       "h": 710.2,
       "l": 708.61,
       "c": 709.73,
-      "v": 254474.574
+      "v": 471165.574
      },
      {
       "t": "11:25",
@@ -695,6 +697,14 @@
       "l": 709.85,
       "c": 710.85,
       "v": 301914.211689
+     },
+     {
+      "t": "11:35",
+      "o": 710.86,
+      "h": 711.0,
+      "l": 710.08,
+      "c": 710.08,
+      "v": 347697.781361
      }
     ],
     "opens": [
@@ -722,7 +732,8 @@
      707.63,
      708.73,
      709.72,
-     709.99
+     709.99,
+     710.86
     ],
     "highs": [
      706.2,
@@ -749,7 +760,8 @@
      709.04,
      710.2,
      710.33,
-     711.43
+     711.43,
+     711.0
     ],
     "lows": [
      702.82,
@@ -776,7 +788,8 @@
      707.54,
      708.61,
      709.64,
-     709.85
+     709.85,
+     710.08
     ],
     "volumes": [
      1180633.49905,
@@ -801,9 +814,10 @@
      422243.0,
      595296.79726,
      344205.666443,
-     254474.574,
+     471165.574,
      213254.0,
-     301914.211689
+     301914.211689,
+     347697.781361
     ],
     "shadows": [
      {
@@ -837,9 +851,10 @@
      704.9023,
      705.0372,
      705.1239,
-     705.2051,
-     705.2781,
-     705.3931
+     705.272,
+     705.3428,
+     705.4547,
+     705.5703
     ]
    },
    "levels": [
@@ -956,7 +971,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-11",
     "planned_exit": "15:30",
-    "last_c": 710.85
+    "last_c": 710.08
    },
    "action": {
     "word": "NO BUY",
@@ -1069,7 +1084,8 @@
      "11:15",
      "11:20",
      "11:25",
-     "11:30"
+     "11:30",
+     "11:35"
     ],
     "closes": [
      634.55,
@@ -1096,7 +1112,8 @@
      641.47,
      642.97,
      643.54,
-     644.48
+     644.48,
+     643.44
     ],
     "box": {
      "hi": 636.58,
@@ -1308,7 +1325,7 @@
       "h": 643.53,
       "l": 641.23,
       "c": 642.97,
-      "v": 428314.419894
+      "v": 681435.419894
      },
      {
       "t": "11:25",
@@ -1325,6 +1342,14 @@
       "l": 643.35,
       "c": 644.48,
       "v": 602291.0
+     },
+     {
+      "t": "11:35",
+      "o": 644.5,
+      "h": 644.64,
+      "l": 643.43,
+      "c": 643.44,
+      "v": 358922.253667
      }
     ],
     "opens": [
@@ -1352,7 +1377,8 @@
      640.04,
      641.44,
      642.98,
-     643.52
+     643.52,
+     644.5
     ],
     "highs": [
      636.58,
@@ -1379,7 +1405,8 @@
      641.77,
      643.53,
      643.95,
-     645.28
+     645.28,
+     644.64
     ],
     "lows": [
      633.16,
@@ -1406,7 +1433,8 @@
      639.93,
      641.23,
      642.8,
-     643.35
+     643.35,
+     643.43
     ],
     "volumes": [
      1114988.55966,
@@ -1431,9 +1459,10 @@
      382974.523053,
      359495.0,
      453384.67942,
-     428314.419894,
+     681435.419894,
      302626.91627,
-     602291.0
+     602291.0,
+     358922.253667
     ],
     "shadows": [
      {
@@ -1467,9 +1496,10 @@
      635.9133,
      636.0285,
      636.1886,
-     636.3753,
-     636.5179,
-     636.8218
+     636.4805,
+     636.6187,
+     636.9139,
+     637.0675
     ]
    },
    "levels": [
@@ -1581,7 +1611,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-11",
     "planned_exit": "15:30",
-    "last_c": 644.48
+    "last_c": 643.44
    },
    "action": {
     "word": "NO BUY",
