@@ -101,7 +101,7 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T07:00:43-05:00",
+  "asof": "2026-12-14T09:20:36-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
@@ -116,33 +116,33 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.26,
+   "price": 23.38,
    "prev": 23.25,
-   "chg_pct": 0.0,
-   "move": "Flat from yesterday's close of 23.2.",
-   "why": "Flat from yesterday's close of 23.2.",
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 23.2.",
+   "why": "Up 0.6% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 78.1,
+   "price": 78.08,
    "prev": 77.96,
    "chg_pct": 0.2,
    "move": "Up 0.2% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Up 0.2% from yesterday's close of 77.96. Trefis: Can The Russia-Ukraine War End In 2027? Watch Oil At $101, Not The Talks",
+   "why": "Up 0.2% from yesterday's close of 77.96. Investor's Business Daily: Copa Holdings In Buy Zone After Airline Stocks Surge On Oil Prices",
    "headline": {
-    "source": "Trefis",
-    "title": "Can The Russia-Ukraine War End In 2027? Watch Oil At $101, Not The Talks"
+    "source": "Investor's Business Daily",
+    "title": "Copa Holdings In Buy Zone After Airline Stocks Surge On Oil Prices"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.883,
-   "chg_bps": -4.6,
-   "move": "10-year is 4.88%, down 4.6 bp."
+   "price": 4.871,
+   "chg_bps": -1.2,
+   "move": "10-year is 4.87%, down 1.2 bp."
   }
  },
  "curve": [
@@ -386,18 +386,17 @@
    ]
   }
  ],
- "session": false,
- "next_check": null,
+ "session": true,
+ "next_check": "9:25 AM",
  "mode": "paper",
- "updated": "2026-12-14T07:00:43-05:00",
+ "updated": "2026-12-14T09:20:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
-   "Paper",
-   "New day"
+   "Paper"
   ],
   "headline": "No trades yet. The box forms 9:30\u20139:45.",
-  "sub": "Levels and targets are on the Plan tab. Buy alerts can start at 9:45."
+  "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
   "SPY",
@@ -408,12 +407,68 @@
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     720.0,
+     false
+    ],
+    [
+     "Prior-day high",
+     711.43,
+     false
+    ],
+    [
+     "R1 pivot",
+     710.6033333333332,
+     true
+    ],
+    [
+     "Pre-market high",
+     710.38,
+     false
+    ],
+    [
+     "Busiest strike",
+     707.0,
+     false
+    ],
+    [
+     "Pre-market low",
+     706.08,
+     false
+    ],
+    [
+     "Prior-day low",
+     701.79,
+     false
+    ],
+    [
+     "S1 pivot",
+     700.9633333333333,
+     true
+    ],
+    [
+     "Most puts",
+     700.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.35%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "28%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "7 trades",
@@ -438,21 +493,99 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-14",
+    "price": 707.53,
+    "at": "2026-12-14T09:20:35-05:00",
+    "call_wall": {
+     "strike": 720.0,
+     "oi": 12178
+    },
+    "put_wall": {
+     "strike": 700.0,
+     "oi": 9953
+    },
+    "magnet": {
+     "strike": 720.0,
+     "oi": 14085,
+     "share": 8
+    },
+    "busiest": {
+     "strike": 707.0,
+     "vol": 4085
+    }
    }
   },
   "QQQ": {
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     650.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     646.5566666666665,
+     true
+    ],
+    [
+     "Prior-day high",
+     645.28,
+     false
+    ],
+    [
+     "Pre-market high",
+     644.3,
+     false
+    ],
+    [
+     "Busiest strike",
+     644.0,
+     false
+    ],
+    [
+     "Pre-market low",
+     638.76,
+     false
+    ],
+    [
+     "Most puts",
+     635.0,
+     false
+    ],
+    [
+     "S1 pivot",
+     632.9466666666665,
+     true
+    ],
+    [
+     "Prior-day low",
+     631.67,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.71%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "42%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "6 trades",
@@ -477,9 +610,31 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-14",
+    "price": 641.71,
+    "at": "2026-12-14T09:20:36-05:00",
+    "call_wall": {
+     "strike": 650.0,
+     "oi": 9698
+    },
+    "put_wall": {
+     "strike": 635.0,
+     "oi": 5368
+    },
+    "magnet": {
+     "strike": 650.0,
+     "oi": 11400,
+     "share": 10
+    },
+    "busiest": {
+     "strike": 644.0,
+     "vol": 2868
+    }
    }
   }
  },
