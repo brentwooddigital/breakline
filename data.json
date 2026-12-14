@@ -335,7 +335,7 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T15:25:33-05:00",
+  "asof": "2026-12-14T15:30:34-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
@@ -350,11 +350,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.77,
+   "price": 24.12,
    "prev": 23.25,
-   "chg_pct": 2.2,
-   "move": "Up 2.2% from yesterday's close of 23.2.",
-   "why": "Up 2.2% from yesterday's close of 23.2.",
+   "chg_pct": 3.7,
+   "move": "Up 3.7% from yesterday's close of 23.2.",
+   "why": "Up 3.7% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
@@ -365,10 +365,10 @@
    "chg_pct": -0.3,
    "move": "Down 0.3% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.3% from yesterday's close of 77.96. Associated Press: BC-OILS",
+   "why": "Down 0.3% from yesterday's close of 77.96. Reuters: Oil steady, near 4-month lows on forecasts of oil surplus",
    "headline": {
-    "source": "Associated Press",
-    "title": "BC-OILS"
+    "source": "Reuters",
+    "title": "Oil steady, near 4-month lows on forecasts of oil surplus"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -621,9 +621,9 @@
   }
  ],
  "session": true,
- "next_check": "3:30 PM",
+ "next_check": "3:35 PM",
  "mode": "paper",
- "updated": "2026-12-14T15:25:33-05:00",
+ "updated": "2026-12-14T15:30:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -716,7 +716,8 @@
      "15:05",
      "15:10",
      "15:15",
-     "15:20"
+     "15:20",
+     "15:25"
     ],
     "closes": [
      708.74,
@@ -789,7 +790,8 @@
      701.25,
      700.39,
      700.72,
-     700.21
+     700.21,
+     700.77
     ],
     "box": {
      "hi": 710.93,
@@ -815,6 +817,11 @@
       "i": 24,
       "kind": "move",
       "label": "MOVE \u2193"
+     },
+     {
+      "i": 71,
+      "kind": "moveexit",
+      "label": "+0.75%"
      }
     ],
     "prev_close": 705.37,
@@ -1365,11 +1372,11 @@
      },
      {
       "t": "15:10",
-      "o": 701.26,
+      "o": 701.28,
       "h": 701.33,
       "l": 700.35,
       "c": 700.39,
-      "v": 158100.0
+      "v": 309322.0
      },
      {
       "t": "15:15",
@@ -1386,6 +1393,14 @@
       "l": 700.08,
       "c": 700.21,
       "v": 171036.0
+     },
+     {
+      "t": "15:25",
+      "o": 700.2,
+      "h": 700.79,
+      "l": 699.97,
+      "c": 700.77,
+      "v": 253281.0
      }
     ],
     "opens": [
@@ -1457,9 +1472,10 @@
      701.88,
      702.11,
      701.81,
-     701.26,
+     701.28,
      700.4,
-     700.73
+     700.73,
+     700.2
     ],
     "highs": [
      709.11,
@@ -1532,7 +1548,8 @@
      701.83,
      701.33,
      701.01,
-     700.84
+     700.84,
+     700.79
     ],
     "lows": [
      706.74,
@@ -1605,7 +1622,8 @@
      701.17,
      700.35,
      700.35,
-     700.08
+     700.08,
+     699.97
     ],
     "volumes": [
      863735.39577,
@@ -1676,9 +1694,10 @@
      225528.0,
      314163.0,
      263435.0,
-     158100.0,
+     309322.0,
      179785.0,
-     171036.0
+     171036.0,
+     253281.0
     ],
     "shadows": [
      {
@@ -1758,9 +1777,10 @@
      705.3709,
      705.3232,
      705.2771,
-     705.2447,
-     705.2086,
-     705.1723
+     705.2143,
+     705.1786,
+     705.1428,
+     705.0922
     ]
    },
    "levels": [
@@ -1869,15 +1889,15 @@
     "level": 706.74,
     "entry": 706.23,
     "stop": 708.84,
-    "status": "open",
-    "exit_time": null,
-    "exit": null,
-    "result": null,
-    "reason": null,
+    "status": "closed",
+    "exit_time": "15:30",
+    "exit": 700.77,
+    "result": 0.75,
+    "reason": "time",
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 700.21
+    "last_c": 700.77
    },
    "action": {
     "word": "NO BUY",
@@ -2036,7 +2056,8 @@
      "15:05",
      "15:10",
      "15:15",
-     "15:20"
+     "15:20",
+     "15:25"
     ],
     "closes": [
      645.15,
@@ -2107,9 +2128,10 @@
      637.45,
      637.12,
      636.52,
-     635.63,
+     635.64,
      635.97,
-     635.53
+     635.53,
+     636.35
     ],
     "box": {
      "hi": 649.45,
@@ -2121,6 +2143,11 @@
       "i": 27,
       "kind": "move",
       "label": "MOVE \u2193"
+     },
+     {
+      "i": 71,
+      "kind": "moveexit",
+      "label": "+0.45%"
      }
     ],
     "prev_close": 640.39,
@@ -2673,9 +2700,9 @@
       "t": "15:10",
       "o": 636.53,
       "h": 636.56,
-      "l": 635.59,
-      "c": 635.63,
-      "v": 101893.0
+      "l": 635.58,
+      "c": 635.64,
+      "v": 176106.0
      },
      {
       "t": "15:15",
@@ -2692,6 +2719,14 @@
       "l": 635.3,
       "c": 635.53,
       "v": 115072.0
+     },
+     {
+      "t": "15:25",
+      "o": 635.53,
+      "h": 636.36,
+      "l": 635.18,
+      "c": 636.35,
+      "v": 115445.0
      }
     ],
     "opens": [
@@ -2765,7 +2800,8 @@
      637.12,
      636.53,
      635.65,
-     636.0
+     636.0,
+     635.53
     ],
     "highs": [
      645.77,
@@ -2838,7 +2874,8 @@
      637.15,
      636.56,
      636.26,
-     636.05
+     636.05,
+     636.36
     ],
     "lows": [
      641.01,
@@ -2909,9 +2946,10 @@
      637.22,
      637.04,
      636.48,
-     635.59,
      635.58,
-     635.3
+     635.58,
+     635.3,
+     635.18
     ],
     "volumes": [
      865797.451627,
@@ -2982,9 +3020,10 @@
      112035.0,
      127277.0,
      151062.0,
-     101893.0,
+     176106.0,
      138543.0,
-     115072.0
+     115072.0,
+     115445.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -3057,9 +3096,10 @@
      642.2985,
      642.2678,
      642.2268,
-     642.1956,
-     642.1538,
-     642.1177
+     642.1731,
+     642.1315,
+     642.0957,
+     642.062
     ]
    },
    "levels": [
@@ -3158,15 +3198,15 @@
     "level": 641.01,
     "entry": 639.35,
     "stop": 645.23,
-    "status": "open",
-    "exit_time": null,
-    "exit": null,
-    "result": null,
-    "reason": null,
+    "status": "closed",
+    "exit_time": "15:30",
+    "exit": 636.35,
+    "result": 0.45,
+    "reason": "time",
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 635.53
+    "last_c": 636.35
    },
    "action": {
     "word": "NO TRADE",
