@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T10:05:34-05:00",
+  "asof": "2026-12-14T10:10:34-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.51,
+   "price": 22.49,
    "prev": 23.25,
-   "chg_pct": -3.2,
-   "move": "Down 3.2% from yesterday's close of 23.2.",
-   "why": "Down 3.2% from yesterday's close of 23.2.",
+   "chg_pct": -3.3,
+   "move": "Down 3.3% from yesterday's close of 23.2.",
+   "why": "Down 3.3% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 78.08,
+   "price": 78.04,
    "prev": 77.96,
-   "chg_pct": 0.2,
-   "move": "Up 0.2% from yesterday's close of 77.96.",
+   "chg_pct": 0.1,
+   "move": "Up 0.1% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Up 0.2% from yesterday's close of 77.96. Reuters: Oil rebounds from 4-month lows on continued attacks in Middle East",
+   "why": "Up 0.1% from yesterday's close of 77.96. Reuters: Oil rebounds from 4-month lows on continued attacks in Middle East",
    "headline": {
     "source": "Reuters",
     "title": "Oil rebounds from 4-month lows on continued attacks in Middle East"
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:10 AM",
+ "next_check": "10:15 AM",
  "mode": "paper",
- "updated": "2026-12-14T10:05:33-05:00",
+ "updated": "2026-12-14T10:10:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -418,16 +418,18 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      708.74,
      710.51,
      710.38,
      711.14,
-     710.32,
+     710.33,
      709.3,
-     710.39
+     710.39,
+     709.97
     ],
     "box": {
      "hi": 710.93,
@@ -489,8 +491,8 @@
       "o": 711.14,
       "h": 711.4,
       "l": 710.11,
-      "c": 710.32,
-      "v": 188563.0
+      "c": 710.33,
+      "v": 381463.0
      },
      {
       "t": "9:55",
@@ -507,6 +509,14 @@
       "l": 708.91,
       "c": 710.39,
       "v": 271507.0
+     },
+     {
+      "t": "10:05",
+      "o": 710.44,
+      "h": 710.71,
+      "l": 709.8,
+      "c": 709.97,
+      "v": 191037.0
      }
     ],
     "opens": [
@@ -516,7 +526,8 @@
      710.39,
      711.14,
      710.34,
-     709.33
+     709.33,
+     710.44
     ],
     "highs": [
      709.11,
@@ -525,7 +536,8 @@
      711.64,
      711.4,
      710.75,
-     710.99
+     710.99,
+     710.71
     ],
     "lows": [
      706.74,
@@ -534,16 +546,18 @@
      710.39,
      710.11,
      708.87,
-     708.91
+     708.91,
+     709.8
     ],
     "volumes": [
      863735.39577,
      554638.030037,
      428896.130243,
      507087.0,
-     188563.0,
+     381463.0,
      308242.0,
-     271507.0
+     271507.0,
+     191037.0
     ],
     "shadows": [
      {
@@ -559,9 +573,10 @@
      708.9084,
      709.2253,
      709.6197,
-     709.6932,
-     709.6874,
-     709.723
+     709.7583,
+     709.7463,
+     709.775,
+     709.796
     ]
    },
    "levels": [
@@ -758,7 +773,8 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      645.15,
@@ -767,7 +783,8 @@
      649.43,
      648.42,
      647.01,
-     648.87
+     648.87,
+     647.76
     ],
     "box": {
      "hi": 649.45,
@@ -811,11 +828,11 @@
      },
      {
       "t": "9:50",
-      "o": 649.48,
-      "h": 649.75,
+      "o": 649.46,
+      "h": 649.78,
       "l": 648.1,
       "c": 648.42,
-      "v": 281197.0
+      "v": 474577.0
      },
      {
       "t": "9:55",
@@ -832,6 +849,14 @@
       "l": 646.77,
       "c": 648.87,
       "v": 339420.09052
+     },
+     {
+      "t": "10:05",
+      "o": 648.89,
+      "h": 649.08,
+      "l": 647.49,
+      "c": 647.76,
+      "v": 199919.135283
      }
     ],
     "opens": [
@@ -839,18 +864,20 @@
      645.18,
      648.58,
      648.52,
-     649.48,
+     649.46,
      648.42,
-     647.0
+     647.0,
+     648.89
     ],
     "highs": [
      645.77,
      648.67,
      649.45,
      650.16,
-     649.75,
+     649.78,
      648.9,
-     649.6
+     649.6,
+     649.08
     ],
     "lows": [
      641.01,
@@ -859,16 +886,18 @@
      648.52,
      648.1,
      646.42,
-     646.77
+     646.77,
+     647.49
     ],
     "volumes": [
      865797.451627,
      737917.17762,
      791760.0,
      659771.029848,
-     281197.0,
+     474577.0,
      302494.685829,
-     339420.09052
+     339420.09052,
+     199919.135283
     ],
     "shadows": [],
     "strategy_b": [],
@@ -877,9 +906,10 @@
      645.5472,
      646.5034,
      647.1224,
-     647.2601,
-     647.2754,
-     647.3725
+     647.3435,
+     647.3514,
+     647.4378,
+     647.4685
     ]
    },
    "levels": [
