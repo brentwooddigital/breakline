@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T12:20:34-05:00",
+  "asof": "2026-12-14T12:25:33-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.49,
+   "price": 23.72,
    "prev": 23.25,
-   "chg_pct": 1.0,
-   "move": "Up 1.0% from yesterday's close of 23.2.",
-   "why": "Up 1.0% from yesterday's close of 23.2.",
+   "chg_pct": 2.0,
+   "move": "Up 2.0% from yesterday's close of 23.2.",
+   "why": "Up 2.0% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.67,
+   "price": 77.77,
    "prev": 77.96,
-   "chg_pct": -0.4,
-   "move": "Down 0.4% from yesterday's close of 77.96.",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.4% from yesterday's close of 77.96. Oilprice.com: OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
+   "why": "Down 0.2% from yesterday's close of 77.96. Oilprice.com: OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
    "headline": {
     "source": "Oilprice.com",
     "title": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls"
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.849,
-   "chg_bps": -3.4,
-   "move": "10-year is 4.85%, down 3.4 bp."
+   "price": 4.845,
+   "chg_bps": -3.8,
+   "move": "10-year is 4.85%, down 3.8 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "12:25 PM",
+ "next_check": "12:30 PM",
  "mode": "paper",
- "updated": "2026-12-14T12:20:33-05:00",
+ "updated": "2026-12-14T12:25:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -445,7 +445,8 @@
      "12:00",
      "12:05",
      "12:10",
-     "12:15"
+     "12:15",
+     "12:20"
     ],
     "closes": [
      708.74,
@@ -479,9 +480,10 @@
      703.42,
      703.44,
      703.85,
-     703.05,
+     703.01,
      702.75,
-     701.23
+     701.23,
+     701.58
     ],
     "box": {
      "hi": 710.93,
@@ -761,11 +763,11 @@
      },
      {
       "t": "12:05",
-      "o": 703.9,
+      "o": 703.84,
       "h": 704.07,
-      "l": 703.02,
-      "c": 703.05,
-      "v": 113211.0
+      "l": 703.01,
+      "c": 703.01,
+      "v": 226597.0
      },
      {
       "t": "12:10",
@@ -782,6 +784,14 @@
       "l": 700.23,
       "c": 701.23,
       "v": 370056.0
+     },
+     {
+      "t": "12:20",
+      "o": 701.25,
+      "h": 701.95,
+      "l": 701.11,
+      "c": 701.58,
+      "v": 155313.0
      }
     ],
     "opens": [
@@ -816,9 +826,10 @@
      703.17,
      703.4,
      703.45,
-     703.9,
+     703.84,
      703.08,
-     702.76
+     702.76,
+     701.25
     ],
     "highs": [
      709.11,
@@ -854,7 +865,8 @@
      704.28,
      704.07,
      703.31,
-     703.06
+     703.06,
+     701.95
     ],
     "lows": [
      706.74,
@@ -888,9 +900,10 @@
      702.43,
      702.9,
      703.24,
-     703.02,
+     703.01,
      702.69,
-     700.23
+     700.23,
+     701.11
     ],
     "volumes": [
      863735.39577,
@@ -924,9 +937,10 @@
      543963.0,
      326870.0,
      247108.47346,
-     113211.0,
+     226597.0,
      157933.092455,
-     370056.0
+     370056.0,
+     155313.0
     ],
     "shadows": [
      {
@@ -969,9 +983,10 @@
      708.3207,
      708.1861,
      708.0972,
-     708.0538,
-     707.9888,
-     707.8022
+     708.0109,
+     707.947,
+     707.7632,
+     707.6896
     ]
    },
    "levels": [
@@ -1083,7 +1098,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 701.23
+    "last_c": 701.58
    },
    "action": {
     "word": "NO BUY",
@@ -1205,7 +1220,8 @@
      "12:00",
      "12:05",
      "12:10",
-     "12:15"
+     "12:15",
+     "12:20"
     ],
     "closes": [
      645.15,
@@ -1241,7 +1257,8 @@
      639.95,
      638.89,
      638.41,
-     636.84
+     636.84,
+     637.05
     ],
     "box": {
      "hi": 649.45,
@@ -1511,7 +1528,7 @@
       "h": 640.17,
       "l": 638.89,
       "c": 638.89,
-      "v": 140641.737404
+      "v": 231038.737404
      },
      {
       "t": "12:10",
@@ -1528,6 +1545,14 @@
       "l": 635.78,
       "c": 636.84,
       "v": 291114.33609
+     },
+     {
+      "t": "12:20",
+      "o": 636.85,
+      "h": 637.38,
+      "l": 636.53,
+      "c": 637.05,
+      "v": 292351.0
      }
     ],
     "opens": [
@@ -1564,7 +1589,8 @@
      639.74,
      639.96,
      638.87,
-     638.38
+     638.38,
+     636.85
     ],
     "highs": [
      645.77,
@@ -1600,7 +1626,8 @@
      640.55,
      640.17,
      639.13,
-     638.8
+     638.8,
+     637.38
     ],
     "lows": [
      641.01,
@@ -1636,7 +1663,8 @@
      639.5,
      638.89,
      638.35,
-     635.78
+     635.78,
+     636.53
     ],
     "volumes": [
      865797.451627,
@@ -1670,9 +1698,10 @@
      540386.257058,
      339695.0,
      231234.0,
-     140641.737404,
+     231038.737404,
      188473.257058,
-     291114.33609
+     291114.33609,
+     292351.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1708,9 +1737,10 @@
      645.9523,
      645.7716,
      645.6606,
-     645.5873,
-     645.4812,
-     645.2892
+     645.5411,
+     645.4364,
+     645.2468,
+     645.0615
     ]
    },
    "levels": [
@@ -1817,7 +1847,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 636.84
+    "last_c": 637.05
    },
    "action": {
     "word": "NO TRADE",
