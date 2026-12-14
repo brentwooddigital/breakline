@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T12:40:34-05:00",
+  "asof": "2026-12-14T12:45:36-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.0%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.04,
+   "price": 24.56,
    "prev": 23.25,
-   "chg_pct": 3.4,
-   "move": "Up 3.4% from yesterday's close of 23.2.",
-   "why": "Up 3.4% from yesterday's close of 23.2.",
+   "chg_pct": 5.6,
+   "move": "Up 5.6% from yesterday's close of 23.2.",
+   "why": "Up 5.6% from yesterday's close of 23.2.",
    "headline": null,
-   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
+   "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.97,
+   "price": 78.08,
    "prev": 77.96,
-   "chg_pct": 0.0,
-   "move": "Flat from yesterday's close of 77.96.",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Flat from yesterday's close of 77.96. Reuters: Oil edges higher from 4-month lows on worries about Middle East supply",
+   "why": "Up 0.2% from yesterday's close of 77.96. Reuters: Oil edges higher from 4-month lows on worries about Middle East supply",
    "headline": {
     "source": "Reuters",
     "title": "Oil edges higher from 4-month lows on worries about Middle East supply"
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "12:45 PM",
+ "next_check": "12:50 PM",
  "mode": "paper",
- "updated": "2026-12-14T12:40:33-05:00",
+ "updated": "2026-12-14T12:45:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -449,7 +449,8 @@
      "12:20",
      "12:25",
      "12:30",
-     "12:35"
+     "12:35",
+     "12:40"
     ],
     "closes": [
      708.74,
@@ -487,9 +488,10 @@
      702.75,
      701.23,
      701.58,
-     700.0,
+     699.93,
      701.28,
-     701.52
+     701.52,
+     701.31
     ],
     "box": {
      "hi": 710.93,
@@ -801,11 +803,11 @@
      },
      {
       "t": "12:25",
-      "o": 701.57,
-      "h": 701.66,
+      "o": 701.56,
+      "h": 701.67,
       "l": 699.49,
-      "c": 700.0,
-      "v": 311294.0
+      "c": 699.93,
+      "v": 608723.0
      },
      {
       "t": "12:30",
@@ -822,6 +824,14 @@
       "l": 699.8,
       "c": 701.52,
       "v": 239245.984745
+     },
+     {
+      "t": "12:40",
+      "o": 701.56,
+      "h": 701.65,
+      "l": 700.88,
+      "c": 701.31,
+      "v": 183555.0
      }
     ],
     "opens": [
@@ -860,9 +870,10 @@
      703.02,
      702.76,
      701.25,
-     701.57,
+     701.56,
      699.85,
-     701.27
+     701.27,
+     701.56
     ],
     "highs": [
      709.11,
@@ -900,9 +911,10 @@
      703.32,
      703.06,
      701.95,
-     701.66,
+     701.67,
      701.28,
-     701.79
+     701.79,
+     701.65
     ],
     "lows": [
      706.74,
@@ -942,7 +954,8 @@
      701.11,
      699.49,
      699.22,
-     699.8
+     699.8,
+     700.88
     ],
     "volumes": [
      863735.39577,
@@ -980,9 +993,10 @@
      289048.092455,
      614328.0,
      306153.0,
-     311294.0,
+     608723.0,
      239107.0,
-     239245.984745
+     239245.984745,
+     183555.0
     ],
     "shadows": [
      {
@@ -1029,9 +1043,10 @@
      707.8953,
      707.6008,
      707.465,
-     707.307,
-     707.194,
-     707.0919
+     707.1617,
+     707.0534,
+     706.9557,
+     706.8858
     ]
    },
    "levels": [
@@ -1143,7 +1158,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 701.52
+    "last_c": 701.31
    },
    "action": {
     "word": "NO BUY",
@@ -1162,8 +1177,8 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 703.05,
-    "at": "2026-12-14T12:10:35-05:00",
+    "price": 701.31,
+    "at": "2026-12-14T12:45:35-05:00",
     "call_wall": {
      "strike": 710.0,
      "oi": 8095
@@ -1179,7 +1194,7 @@
     },
     "busiest": {
      "strike": 710.0,
-     "vol": 459190
+     "vol": 479464
     }
    },
    "odds": {
@@ -1269,7 +1284,8 @@
      "12:20",
      "12:25",
      "12:30",
-     "12:35"
+     "12:35",
+     "12:40"
     ],
     "closes": [
      645.15,
@@ -1309,7 +1325,8 @@
      637.05,
      635.19,
      637.04,
-     637.65
+     637.65,
+     637.16
     ],
     "box": {
      "hi": 649.45,
@@ -1608,10 +1625,10 @@
      {
       "t": "12:25",
       "o": 637.05,
-      "h": 637.17,
+      "h": 637.19,
       "l": 634.64,
       "c": 635.19,
-      "v": 408987.238887
+      "v": 744192.238887
      },
      {
       "t": "12:30",
@@ -1628,6 +1645,14 @@
       "l": 635.46,
       "c": 637.65,
       "v": 226238.0
+     },
+     {
+      "t": "12:40",
+      "o": 637.63,
+      "h": 637.79,
+      "l": 636.83,
+      "c": 637.16,
+      "v": 148027.332632
      }
     ],
     "opens": [
@@ -1668,7 +1693,8 @@
      636.85,
      637.05,
      635.18,
-     637.04
+     637.04,
+     637.63
     ],
     "highs": [
      645.77,
@@ -1706,9 +1732,10 @@
      639.13,
      638.8,
      637.38,
-     637.17,
+     637.19,
      637.05,
-     637.98
+     637.98,
+     637.79
     ],
     "lows": [
      641.01,
@@ -1748,7 +1775,8 @@
      636.53,
      634.64,
      634.33,
-     635.46
+     635.46,
+     636.83
     ],
     "volumes": [
      865797.451627,
@@ -1786,9 +1814,10 @@
      302871.257058,
      475050.33609,
      495153.0,
-     408987.238887,
+     744192.238887,
      321991.228171,
-     226238.0
+     226238.0,
+     148027.332632
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1828,9 +1857,10 @@
      645.3744,
      645.0743,
      644.7783,
-     644.511,
-     644.322,
-     644.2082
+     644.3037,
+     644.1236,
+     644.0153,
+     643.9486
     ]
    },
    "levels": [
@@ -1937,7 +1967,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 637.65
+    "last_c": 637.16
    },
    "action": {
     "word": "NO TRADE",
@@ -1952,8 +1982,8 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 638.89,
-    "at": "2026-12-14T12:10:36-05:00",
+    "price": 637.16,
+    "at": "2026-12-14T12:45:36-05:00",
     "call_wall": {
      "strike": 650.0,
      "oi": 9698
@@ -1969,7 +1999,7 @@
     },
     "busiest": {
      "strike": 645.0,
-     "vol": 286737
+     "vol": 304346
     }
    }
   }
