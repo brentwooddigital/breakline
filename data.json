@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T09:50:39-05:00",
+  "asof": "2026-12-14T09:54:29-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.77,
+   "price": 22.4,
    "prev": 23.25,
-   "chg_pct": -2.1,
-   "move": "Down 2.1% from yesterday's close of 23.2.",
-   "why": "Down 2.1% from yesterday's close of 23.2.",
+   "chg_pct": -3.7,
+   "move": "Down 3.7% from yesterday's close of 23.2.",
+   "why": "Down 3.7% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 78.22,
+   "price": 78.25,
    "prev": 77.96,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 77.96.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Up 0.3% from yesterday's close of 77.96. Yahoo Finance Video: Oil prices rise as Iran conflict heats up, Trump considers vetoing defense spending bill",
+   "why": "Up 0.4% from yesterday's close of 77.96. Yahoo Finance Video: Oil prices rise as Iran conflict heats up, Trump considers vetoing defense spending bill",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "Oil prices rise as Iran conflict heats up, Trump considers vetoing defense spending bill"
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.877,
-   "chg_bps": -0.6,
-   "move": "10-year is 4.88%, down 0.6 bp."
+   "price": 4.887,
+   "chg_bps": 0.4,
+   "move": "10-year is 4.89%, flat."
   }
  },
  "curve": [
@@ -389,7 +389,7 @@
  "session": true,
  "next_check": "9:55 AM",
  "mode": "paper",
- "updated": "2026-12-14T09:50:35-05:00",
+ "updated": "2026-12-14T09:54:28-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -610,7 +610,7 @@
     ],
     [
      "Skipped breaks",
-     "5",
+     "6",
      "would have averaged -19%"
     ],
     [
