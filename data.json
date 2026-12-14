@@ -101,48 +101,48 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T12:25:33-05:00",
+  "asof": "2026-12-14T12:30:33-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.72,
+   "price": 23.69,
    "prev": 23.25,
-   "chg_pct": 2.0,
-   "move": "Up 2.0% from yesterday's close of 23.2.",
-   "why": "Up 2.0% from yesterday's close of 23.2.",
+   "chg_pct": 1.9,
+   "move": "Up 1.9% from yesterday's close of 23.2.",
+   "why": "Up 1.9% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.77,
+   "price": 77.88,
    "prev": 77.96,
-   "chg_pct": -0.2,
-   "move": "Down 0.2% from yesterday's close of 77.96.",
+   "chg_pct": -0.1,
+   "move": "Down 0.1% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.2% from yesterday's close of 77.96. Oilprice.com: OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
+   "why": "Down 0.1% from yesterday's close of 77.96. Bloomberg: Trump Says US Working on Deal to Send Oil to China for Refining",
    "headline": {
-    "source": "Oilprice.com",
-    "title": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls"
+    "source": "Bloomberg",
+    "title": "Trump Says US Working on Deal to Send Oil to China for Refining"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.845,
-   "chg_bps": -3.8,
-   "move": "10-year is 4.85%, down 3.8 bp."
+   "price": 4.847,
+   "chg_bps": -3.6,
+   "move": "10-year is 4.85%, down 3.6 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "12:30 PM",
+ "next_check": "12:35 PM",
  "mode": "paper",
- "updated": "2026-12-14T12:25:33-05:00",
+ "updated": "2026-12-14T12:30:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -446,7 +446,8 @@
      "12:05",
      "12:10",
      "12:15",
-     "12:20"
+     "12:20",
+     "12:25"
     ],
     "closes": [
      708.74,
@@ -483,7 +484,8 @@
      703.01,
      702.75,
      701.23,
-     701.58
+     701.58,
+     700.0
     ],
     "box": {
      "hi": 710.93,
@@ -771,11 +773,11 @@
      },
      {
       "t": "12:10",
-      "o": 703.08,
-      "h": 703.31,
+      "o": 703.02,
+      "h": 703.32,
       "l": 702.69,
       "c": 702.75,
-      "v": 157933.092455
+      "v": 289048.092455
      },
      {
       "t": "12:15",
@@ -792,6 +794,14 @@
       "l": 701.11,
       "c": 701.58,
       "v": 155313.0
+     },
+     {
+      "t": "12:25",
+      "o": 701.57,
+      "h": 701.66,
+      "l": 699.49,
+      "c": 700.0,
+      "v": 311294.0
      }
     ],
     "opens": [
@@ -827,9 +837,10 @@
      703.4,
      703.45,
      703.84,
-     703.08,
+     703.02,
      702.76,
-     701.25
+     701.25,
+     701.57
     ],
     "highs": [
      709.11,
@@ -864,9 +875,10 @@
      703.84,
      704.28,
      704.07,
-     703.31,
+     703.32,
      703.06,
-     701.95
+     701.95,
+     701.66
     ],
     "lows": [
      706.74,
@@ -903,7 +915,8 @@
      703.01,
      702.69,
      700.23,
-     701.11
+     701.11,
+     699.49
     ],
     "volumes": [
      863735.39577,
@@ -938,9 +951,10 @@
      326870.0,
      247108.47346,
      226597.0,
-     157933.092455,
+     289048.092455,
      370056.0,
-     155313.0
+     155313.0,
+     311294.0
     ],
     "shadows": [
      {
@@ -984,9 +998,10 @@
      708.1861,
      708.0972,
      708.0109,
-     707.947,
-     707.7632,
-     707.6896
+     707.8953,
+     707.7148,
+     707.6425,
+     707.4759
     ]
    },
    "levels": [
@@ -1098,7 +1113,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 701.58
+    "last_c": 700.0
    },
    "action": {
     "word": "NO BUY",
@@ -1221,7 +1236,8 @@
      "12:05",
      "12:10",
      "12:15",
-     "12:20"
+     "12:20",
+     "12:25"
     ],
     "closes": [
      645.15,
@@ -1258,7 +1274,8 @@
      638.89,
      638.41,
      636.84,
-     637.05
+     637.05,
+     635.19
     ],
     "box": {
      "hi": 649.45,
@@ -1532,11 +1549,11 @@
      },
      {
       "t": "12:10",
-      "o": 638.87,
+      "o": 638.91,
       "h": 639.13,
       "l": 638.35,
       "c": 638.41,
-      "v": 188473.257058
+      "v": 302871.257058
      },
      {
       "t": "12:15",
@@ -1553,6 +1570,14 @@
       "l": 636.53,
       "c": 637.05,
       "v": 292351.0
+     },
+     {
+      "t": "12:25",
+      "o": 637.05,
+      "h": 637.17,
+      "l": 634.64,
+      "c": 635.19,
+      "v": 408987.238887
      }
     ],
     "opens": [
@@ -1588,9 +1613,10 @@
      639.69,
      639.74,
      639.96,
-     638.87,
+     638.91,
      638.38,
-     636.85
+     636.85,
+     637.05
     ],
     "highs": [
      645.77,
@@ -1627,7 +1653,8 @@
      640.17,
      639.13,
      638.8,
-     637.38
+     637.38,
+     637.17
     ],
     "lows": [
      641.01,
@@ -1664,7 +1691,8 @@
      638.89,
      638.35,
      635.78,
-     636.53
+     636.53,
+     634.64
     ],
     "volumes": [
      865797.451627,
@@ -1699,9 +1727,10 @@
      339695.0,
      231234.0,
      231038.737404,
-     188473.257058,
+     302871.257058,
      291114.33609,
-     292351.0
+     292351.0,
+     408987.238887
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1738,9 +1767,10 @@
      645.7716,
      645.6606,
      645.5411,
-     645.4364,
-     645.2468,
-     645.0615
+     645.3744,
+     645.1879,
+     645.0055,
+     644.7237
     ]
    },
    "levels": [
@@ -1847,7 +1877,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 637.05
+    "last_c": 635.19
    },
    "action": {
     "word": "NO TRADE",
