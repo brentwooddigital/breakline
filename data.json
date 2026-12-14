@@ -101,48 +101,48 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T10:00:35-05:00",
+  "asof": "2026-12-14T10:05:34-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.43,
+   "price": 22.51,
    "prev": 23.25,
-   "chg_pct": -3.5,
-   "move": "Down 3.5% from yesterday's close of 23.2.",
-   "why": "Down 3.5% from yesterday's close of 23.2.",
+   "chg_pct": -3.2,
+   "move": "Down 3.2% from yesterday's close of 23.2.",
+   "why": "Down 3.2% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 78.33,
+   "price": 78.08,
    "prev": 77.96,
-   "chg_pct": 0.5,
-   "move": "Up 0.5% from yesterday's close of 77.96.",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Up 0.5% from yesterday's close of 77.96. Yahoo Finance Video: Oil prices rise as Iran conflict heats up, Trump considers vetoing defense spending bill",
+   "why": "Up 0.2% from yesterday's close of 77.96. Reuters: Oil rebounds from 4-month lows on continued attacks in Middle East",
    "headline": {
-    "source": "Yahoo Finance Video",
-    "title": "Oil prices rise as Iran conflict heats up, Trump considers vetoing defense spending bill"
+    "source": "Reuters",
+    "title": "Oil rebounds from 4-month lows on continued attacks in Middle East"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.891,
-   "chg_bps": 0.8,
-   "move": "10-year is 4.89%, up 0.8 bp."
+   "price": 4.895,
+   "chg_bps": 1.2,
+   "move": "10-year is 4.89%, up 1.2 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "10:05 AM",
+ "next_check": "10:10 AM",
  "mode": "paper",
- "updated": "2026-12-14T10:00:34-05:00",
+ "updated": "2026-12-14T10:05:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -417,7 +417,8 @@
      "9:40",
      "9:45",
      "9:50",
-     "9:55"
+     "9:55",
+     "10:00"
     ],
     "closes": [
      708.74,
@@ -425,7 +426,8 @@
      710.38,
      711.14,
      710.32,
-     709.3
+     709.3,
+     710.39
     ],
     "box": {
      "hi": 710.93,
@@ -480,7 +482,7 @@
       "h": 711.64,
       "l": 710.39,
       "c": 711.14,
-      "v": 261513.0
+      "v": 507087.0
      },
      {
       "t": "9:50",
@@ -497,6 +499,14 @@
       "l": 708.87,
       "c": 709.3,
       "v": 308242.0
+     },
+     {
+      "t": "10:00",
+      "o": 709.33,
+      "h": 710.99,
+      "l": 708.91,
+      "c": 710.39,
+      "v": 271507.0
      }
     ],
     "opens": [
@@ -505,7 +515,8 @@
      710.51,
      710.39,
      711.14,
-     710.34
+     710.34,
+     709.33
     ],
     "highs": [
      709.11,
@@ -513,7 +524,8 @@
      710.81,
      711.64,
      711.4,
-     710.75
+     710.75,
+     710.99
     ],
     "lows": [
      706.74,
@@ -521,15 +533,17 @@
      709.63,
      710.39,
      710.11,
-     708.87
+     708.87,
+     708.91
     ],
     "volumes": [
      863735.39577,
      554638.030037,
      428896.130243,
-     261513.0,
+     507087.0,
      188563.0,
-     308242.0
+     308242.0,
+     271507.0
     ],
     "shadows": [
      {
@@ -544,9 +558,10 @@
      708.1967,
      708.9084,
      709.2253,
-     709.4524,
-     709.5474,
-     709.5584
+     709.6197,
+     709.6932,
+     709.6874,
+     709.723
     ]
    },
    "levels": [
@@ -742,7 +757,8 @@
      "9:40",
      "9:45",
      "9:50",
-     "9:55"
+     "9:55",
+     "10:00"
     ],
     "closes": [
      645.15,
@@ -750,7 +766,8 @@
      648.49,
      649.43,
      648.42,
-     647.01
+     647.01,
+     648.87
     ],
     "box": {
      "hi": 649.45,
@@ -787,10 +804,10 @@
      {
       "t": "9:45",
       "o": 648.52,
-      "h": 650.15,
+      "h": 650.16,
       "l": 648.52,
       "c": 649.43,
-      "v": 355573.029848
+      "v": 659771.029848
      },
      {
       "t": "9:50",
@@ -807,6 +824,14 @@
       "l": 646.42,
       "c": 647.01,
       "v": 302494.685829
+     },
+     {
+      "t": "10:00",
+      "o": 647.0,
+      "h": 649.6,
+      "l": 646.77,
+      "c": 648.87,
+      "v": 339420.09052
      }
     ],
     "opens": [
@@ -815,15 +840,17 @@
      648.58,
      648.52,
      649.48,
-     648.42
+     648.42,
+     647.0
     ],
     "highs": [
      645.77,
      648.67,
      649.45,
-     650.15,
+     650.16,
      649.75,
-     648.9
+     648.9,
+     649.6
     ],
     "lows": [
      641.01,
@@ -831,15 +858,17 @@
      647.38,
      648.52,
      648.1,
-     646.42
+     646.42,
+     646.77
     ],
     "volumes": [
      865797.451627,
      737917.17762,
      791760.0,
-     355573.029848,
+     659771.029848,
      281197.0,
-     302494.685829
+     302494.685829,
+     339420.09052
     ],
     "shadows": [],
     "strategy_b": [],
@@ -847,9 +876,10 @@
      643.9767,
      645.5472,
      646.5034,
-     646.8734,
-     647.0481,
-     647.0839
+     647.1224,
+     647.2601,
+     647.2754,
+     647.3725
     ]
    },
    "levels": [
