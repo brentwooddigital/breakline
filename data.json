@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T12:05:34-05:00",
+  "asof": "2026-12-14T12:10:36-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.94,
+   "price": 23.9,
    "prev": 23.25,
-   "chg_pct": 3.0,
-   "move": "Up 3.0% from yesterday's close of 23.2.",
-   "why": "Up 3.0% from yesterday's close of 23.2.",
+   "chg_pct": 2.8,
+   "move": "Up 2.8% from yesterday's close of 23.2.",
+   "why": "Up 2.8% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.57,
+   "price": 77.67,
    "prev": 77.96,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 77.96.",
+   "chg_pct": -0.4,
+   "move": "Down 0.4% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.5% from yesterday's close of 77.96. Oilprice.com: OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
+   "why": "Down 0.4% from yesterday's close of 77.96. Oilprice.com: OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
    "headline": {
     "source": "Oilprice.com",
     "title": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls"
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "12:10 PM",
+ "next_check": "12:15 PM",
  "mode": "paper",
- "updated": "2026-12-14T12:05:33-05:00",
+ "updated": "2026-12-14T12:10:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -442,7 +442,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      708.74,
@@ -473,9 +474,10 @@
      706.7,
      705.54,
      703.26,
-     703.46,
+     703.42,
      703.44,
-     703.87
+     703.87,
+     703.05
     ],
     "box": {
      "hi": 710.93,
@@ -732,10 +734,10 @@
      {
       "t": "11:50",
       "o": 703.17,
-      "h": 703.58,
+      "h": 703.59,
       "l": 702.43,
-      "c": 703.46,
-      "v": 305989.0
+      "c": 703.42,
+      "v": 543963.0
      },
      {
       "t": "11:55",
@@ -752,6 +754,14 @@
       "l": 703.24,
       "c": 703.87,
       "v": 123064.47346
+     },
+     {
+      "t": "12:05",
+      "o": 703.9,
+      "h": 704.07,
+      "l": 703.02,
+      "c": 703.05,
+      "v": 113211.0
      }
     ],
     "opens": [
@@ -785,7 +795,8 @@
      705.55,
      703.17,
      703.4,
-     703.44
+     703.44,
+     703.9
     ],
     "highs": [
      709.11,
@@ -816,9 +827,10 @@
      706.73,
      706.76,
      705.55,
-     703.58,
+     703.59,
      703.84,
-     704.28
+     704.28,
+     704.07
     ],
     "lows": [
      706.74,
@@ -851,7 +863,8 @@
      703.03,
      702.43,
      702.91,
-     703.24
+     703.24,
+     703.02
     ],
     "volumes": [
      863735.39577,
@@ -882,9 +895,10 @@
      396389.7881,
      246176.51221,
      991164.56701,
-     305989.0,
+     543963.0,
      176341.0,
-     123064.47346
+     123064.47346,
+     113211.0
     ],
     "shadows": [
      {
@@ -924,17 +938,13 @@
      709.1083,
      709.0285,
      708.5745,
-     708.429,
-     708.3524,
-     708.3044
+     708.3207,
+     708.2472,
+     708.2014,
+     708.1561
     ]
    },
    "levels": [
-    [
-     "Most calls",
-     720.0,
-     false
-    ],
     [
      "Prior-day high",
      711.43,
@@ -956,7 +966,7 @@
      false
     ],
     [
-     "Busiest strike",
+     "Most calls",
      710.0,
      false
     ],
@@ -982,7 +992,7 @@
     ],
     [
      "Most puts",
-     700.0,
+     690.0,
      false
     ]
    ],
@@ -1043,7 +1053,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 703.87
+    "last_c": 703.05
    },
    "action": {
     "word": "NO BUY",
@@ -1062,24 +1072,24 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 706.23,
-    "at": "2026-12-14T11:35:34-05:00",
+    "price": 703.05,
+    "at": "2026-12-14T12:10:35-05:00",
     "call_wall": {
-     "strike": 720.0,
-     "oi": 12178
+     "strike": 710.0,
+     "oi": 8095
     },
     "put_wall": {
-     "strike": 700.0,
-     "oi": 9953
+     "strike": 690.0,
+     "oi": 11189
     },
     "magnet": {
-     "strike": 720.0,
-     "oi": 14085,
-     "share": 9
+     "strike": 710.0,
+     "oi": 11660,
+     "share": 8
     },
     "busiest": {
      "strike": 710.0,
-     "vol": 417708
+     "vol": 459190
     }
    },
    "odds": {
@@ -1162,7 +1172,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      645.15,
@@ -1195,7 +1206,8 @@
      639.37,
      639.72,
      639.69,
-     639.95
+     639.95,
+     638.89
     ],
     "box": {
      "hi": 649.45,
@@ -1439,9 +1451,9 @@
       "t": "11:50",
       "o": 639.37,
       "h": 639.91,
-      "l": 638.46,
+      "l": 638.45,
       "c": 639.72,
-      "v": 379903.257058
+      "v": 540386.257058
      },
      {
       "t": "11:55",
@@ -1458,6 +1470,14 @@
       "l": 639.5,
       "c": 639.95,
       "v": 125172.0
+     },
+     {
+      "t": "12:05",
+      "o": 639.96,
+      "h": 640.17,
+      "l": 638.89,
+      "c": 638.89,
+      "v": 140641.737404
      }
     ],
     "opens": [
@@ -1491,7 +1511,8 @@
      642.07,
      639.37,
      639.69,
-     639.68
+     639.68,
+     639.96
     ],
     "highs": [
      645.77,
@@ -1524,7 +1545,8 @@
      642.09,
      639.91,
      640.23,
-     640.55
+     640.55,
+     640.17
     ],
     "lows": [
      641.01,
@@ -1555,9 +1577,10 @@
      642.3,
      641.72,
      639.28,
-     638.46,
+     638.45,
      639.11,
-     639.5
+     639.5,
+     638.89
     ],
     "volumes": [
      865797.451627,
@@ -1588,9 +1611,10 @@
      356204.0,
      308550.417614,
      545189.179269,
-     379903.257058,
+     540386.257058,
      197705.0,
-     125172.0
+     125172.0,
+     140641.737404
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1623,9 +1647,10 @@
      646.7244,
      646.5957,
      646.2787,
-     646.0461,
-     645.9365,
-     645.8726
+     645.9523,
+     645.8459,
+     645.7837,
+     645.7074
     ]
    },
    "levels": [
@@ -1732,7 +1757,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 639.95
+    "last_c": 638.89
    },
    "action": {
     "word": "NO TRADE",
@@ -1747,8 +1772,8 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 642.62,
-    "at": "2026-12-14T11:35:36-05:00",
+    "price": 638.89,
+    "at": "2026-12-14T12:10:36-05:00",
     "call_wall": {
      "strike": 650.0,
      "oi": 9698
@@ -1760,11 +1785,11 @@
     "magnet": {
      "strike": 650.0,
      "oi": 11400,
-     "share": 10
+     "share": 11
     },
     "busiest": {
      "strike": 645.0,
-     "vol": 243193
+     "vol": 286737
     }
    }
   }
