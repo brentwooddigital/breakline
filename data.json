@@ -335,37 +335,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T15:30:34-05:00",
+  "asof": "2026-12-14T15:35:36-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.12,
+   "price": 23.97,
    "prev": 23.25,
-   "chg_pct": 3.7,
-   "move": "Up 3.7% from yesterday's close of 23.2.",
-   "why": "Up 3.7% from yesterday's close of 23.2.",
+   "chg_pct": 3.1,
+   "move": "Up 3.1% from yesterday's close of 23.2.",
+   "why": "Up 3.1% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.72,
+   "price": 77.66,
    "prev": 77.96,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 77.96.",
+   "chg_pct": -0.4,
+   "move": "Down 0.4% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.3% from yesterday's close of 77.96. Reuters: Oil steady, near 4-month lows on forecasts of oil surplus",
+   "why": "Down 0.4% from yesterday's close of 77.96. Reuters: Oil steady, near 4-month lows on forecasts of oil surplus",
    "headline": {
     "source": "Reuters",
     "title": "Oil steady, near 4-month lows on forecasts of oil surplus"
@@ -621,9 +621,9 @@
   }
  ],
  "session": true,
- "next_check": "3:35 PM",
+ "next_check": "3:40 PM",
  "mode": "paper",
- "updated": "2026-12-14T15:30:33-05:00",
+ "updated": "2026-12-14T15:35:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -717,7 +717,8 @@
      "15:10",
      "15:15",
      "15:20",
-     "15:25"
+     "15:25",
+     "15:30"
     ],
     "closes": [
      708.74,
@@ -791,7 +792,8 @@
      700.39,
      700.72,
      700.21,
-     700.77
+     700.77,
+     699.97
     ],
     "box": {
      "hi": 710.93,
@@ -1384,7 +1386,7 @@
       "h": 701.01,
       "l": 700.35,
       "c": 700.72,
-      "v": 179785.0
+      "v": 371735.0
      },
      {
       "t": "15:20",
@@ -1401,6 +1403,14 @@
       "l": 699.97,
       "c": 700.77,
       "v": 253281.0
+     },
+     {
+      "t": "15:30",
+      "o": 700.78,
+      "h": 700.85,
+      "l": 699.94,
+      "c": 699.97,
+      "v": 178809.537531
      }
     ],
     "opens": [
@@ -1475,7 +1485,8 @@
      701.28,
      700.4,
      700.73,
-     700.2
+     700.2,
+     700.78
     ],
     "highs": [
      709.11,
@@ -1549,7 +1560,8 @@
      701.33,
      701.01,
      700.84,
-     700.79
+     700.79,
+     700.85
     ],
     "lows": [
      706.74,
@@ -1623,7 +1635,8 @@
      700.35,
      700.35,
      700.08,
-     699.97
+     699.97,
+     699.94
     ],
     "volumes": [
      863735.39577,
@@ -1695,9 +1708,10 @@
      314163.0,
      263435.0,
      309322.0,
-     179785.0,
+     371735.0,
      171036.0,
-     253281.0
+     253281.0,
+     178809.537531
     ],
     "shadows": [
      {
@@ -1778,9 +1792,10 @@
      705.3232,
      705.2771,
      705.2143,
-     705.1786,
-     705.1428,
-     705.0922
+     705.1411,
+     705.1059,
+     705.0561,
+     705.0197
     ]
    },
    "levels": [
@@ -1916,8 +1931,8 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 702.11,
-    "at": "2026-12-14T15:00:36-05:00",
+    "price": 699.97,
+    "at": "2026-12-14T15:35:34-05:00",
     "call_wall": {
      "strike": 710.0,
      "oi": 8095
@@ -1929,11 +1944,11 @@
     "magnet": {
      "strike": 710.0,
      "oi": 11660,
-     "share": 8
+     "share": 9
     },
     "busiest": {
      "strike": 700.0,
-     "vol": 573876
+     "vol": 756624
     }
    },
    "odds": {
@@ -2057,7 +2072,8 @@
      "15:10",
      "15:15",
      "15:20",
-     "15:25"
+     "15:25",
+     "15:30"
     ],
     "closes": [
      645.15,
@@ -2131,7 +2147,8 @@
      635.64,
      635.97,
      635.53,
-     636.35
+     636.35,
+     635.28
     ],
     "box": {
      "hi": 649.45,
@@ -2710,7 +2727,7 @@
       "h": 636.26,
       "l": 635.58,
       "c": 635.97,
-      "v": 138543.0
+      "v": 208844.0
      },
      {
       "t": "15:20",
@@ -2727,6 +2744,14 @@
       "l": 635.18,
       "c": 636.35,
       "v": 115445.0
+     },
+     {
+      "t": "15:30",
+      "o": 636.33,
+      "h": 636.42,
+      "l": 635.27,
+      "c": 635.28,
+      "v": 147452.672
      }
     ],
     "opens": [
@@ -2801,7 +2826,8 @@
      636.53,
      635.65,
      636.0,
-     635.53
+     635.53,
+     636.33
     ],
     "highs": [
      645.77,
@@ -2875,7 +2901,8 @@
      636.56,
      636.26,
      636.05,
-     636.36
+     636.36,
+     636.42
     ],
     "lows": [
      641.01,
@@ -2949,7 +2976,8 @@
      635.58,
      635.58,
      635.3,
-     635.18
+     635.18,
+     635.27
     ],
     "volumes": [
      865797.451627,
@@ -3021,9 +3049,10 @@
      127277.0,
      151062.0,
      176106.0,
-     138543.0,
+     208844.0,
      115072.0,
-     115445.0
+     115445.0,
+     147452.672
     ],
     "shadows": [],
     "strategy_b": [],
@@ -3097,9 +3126,10 @@
      642.2678,
      642.2268,
      642.1731,
-     642.1315,
-     642.0957,
-     642.062
+     642.1106,
+     642.0751,
+     642.0416,
+     641.9973
     ]
    },
    "levels": [
@@ -3144,11 +3174,6 @@
      false
     ],
     [
-     "Most puts",
-     635.0,
-     false
-    ],
-    [
      "S1 pivot",
      632.9466666666665,
      true
@@ -3156,6 +3181,11 @@
     [
      "Prior-day low",
      631.67,
+     false
+    ],
+    [
+     "Most puts",
+     620.0,
      false
     ]
    ],
@@ -3221,15 +3251,15 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 637.41,
-    "at": "2026-12-14T15:00:38-05:00",
+    "price": 635.28,
+    "at": "2026-12-14T15:35:36-05:00",
     "call_wall": {
      "strike": 650.0,
      "oi": 9698
     },
     "put_wall": {
-     "strike": 635.0,
-     "oi": 5368
+     "strike": 620.0,
+     "oi": 6654
     },
     "magnet": {
      "strike": 650.0,
@@ -3238,12 +3268,20 @@
     },
     "busiest": {
      "strike": 640.0,
-     "vol": 477199
+     "vol": 495708
     }
    }
   }
  },
  "record": [
+  {
+   "date": "2026-12-14",
+   "symbol": "",
+   "call": "none",
+   "result": null,
+   "note": "No trade taken.",
+   "tag": ""
+  },
   {
    "date": "2026-12-11",
    "symbol": "",
