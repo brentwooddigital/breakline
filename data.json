@@ -101,18 +101,18 @@
  ],
  "review": {
   "date": "2026-12-14",
-  "built_at": "2026-12-14T14:48:01-05:00",
+  "built_at": "2026-12-14T16:05:27-05:00",
   "symbols": {
    "SPY": {
     "box": [
      710.93,
      706.74
     ],
-    "recorded_through": "13:02",
-    "eod_recorded": false,
+    "recorded_through": "16:02",
+    "eod_recorded": true,
     "day_high": 711.64,
-    "day_low": 699.21,
-    "last_close": 700.88,
+    "day_low": 698.59,
+    "last_close": 698.73,
     "events": [
      {
       "kind": "morning_break",
@@ -146,18 +146,18 @@
       },
       "outcome": {
        "m30": -0.13218213010095514,
-       "eod": null,
-       "last": -1.4427538881232937,
-       "through": "13:02",
+       "eod": -1.4582220097308585,
+       "last": -1.7450853559074164,
+       "through": "16:02",
        "option": {
         "osi": "SPY261214C00711000",
         "strike": 711.0,
         "entry": 2.07,
         "entry_bar": "09:50",
-        "last": 0.03,
-        "last_pct": -98.55072463768117,
+        "last": 0.01,
+        "last_pct": -99.51690821256038,
         "peak_pct": 5.797101449275366,
-        "through": "13:02"
+        "through": "16:02"
        }
       },
       "walls": {
@@ -176,7 +176,7 @@
        "Known at the time: candle: green candle; volume 0.8x prior-hour average; odds relvol 0.59, signs 4 for / 2 against; box 706.74\u2013710.93.",
        "walls at 09:50: put wall 700 (9953 OI), call wall 720 (12178 OI), busiest strike 710.",
        "Outcome: stock -0.13% 30 min after the break (against the break).",
-       "Recorded option replay (SPY261214C00711000, entered 2.07 at the 09:50 bar): -99% by 13:02, peak +6%. (provisional: recorder day not complete)"
+       "Recorded option replay (SPY261214C00711000, entered 2.07 at the 09:50 bar): -100% by 16:02, peak +6%."
       ]
      },
      {
@@ -212,20 +212,20 @@
       },
       "outcome": {
        "m30": 0.32853278955491394,
-       "eod": null,
-       "last": 0.74911140376962,
-       "through": "13:02",
+       "eod": 0.7646883894812828,
+       "last": 1.0535706699519864,
+       "through": "16:02",
        "option": {
         "osi": "SPY261214P00707000",
         "strike": 707.0,
         "entry": 1.92,
         "entry_bar": "11:35",
-        "last": 6.23,
-        "last_pct": 224.47916666666669,
-        "peak_pct": 310.4166666666667,
-        "through": "13:02"
+        "last": 8.33,
+        "last_pct": 333.8541666666667,
+        "peak_pct": 333.8541666666667,
+        "through": "16:02"
        },
-       "booked_result_pct": null
+       "booked_result_pct": 0.75
       },
       "walls": {
        "at": "11:35",
@@ -243,8 +243,9 @@
        "Known at the time: candle: red candle; volume 2.0x prior-hour average; box 706.74\u2013710.93.",
        "walls at 11:35: put wall 700 (9953 OI), call wall 720 (12178 OI), busiest strike 710.",
        "Confirmation after: 11:50 bar volume 3.6x base (Strong sellers).",
-       "Outcome so far: stock +0.75% from signal close (through 13:02; 15:30 not recorded yet).",
-       "Recorded option replay (SPY261214P00707000, entered 1.92 at the 11:35 bar): +224% by 13:02, peak +310%. (provisional)"
+       "Outcome: stock +0.76% from signal close to the 15:30 bar.",
+       "Recorded option replay (SPY261214P00707000, entered 1.92 at the 11:35 bar): +334% by 16:02, peak +334%.",
+       "Booked late-watch result: +0.75% on the stock (time)."
       ]
      }
     ]
@@ -254,11 +255,11 @@
      649.45,
      641.01
     ],
-    "recorded_through": "13:03",
-    "eod_recorded": false,
+    "recorded_through": "16:03",
+    "eod_recorded": true,
     "day_high": 650.16,
-    "day_low": 634.33,
-    "last_close": 636.24,
+    "day_low": 632.85,
+    "last_close": 632.85,
     "events": [
      {
       "kind": "late_move",
@@ -293,20 +294,20 @@
       },
       "outcome": {
        "m30": 0.39570201917512593,
-       "eod": null,
-       "last": 0.48954439526408544,
-       "through": "13:03",
+       "eod": 0.47233995964777176,
+       "last": 1.0197538201667244,
+       "through": "16:03",
        "option": {
-        "osi": "QQQ261214P00639000",
-        "strike": 639.0,
-        "entry": 2.2,
+        "osi": "QQQ261214P00637000",
+        "strike": 637.0,
+        "entry": 1.47,
         "entry_bar": "11:50",
-        "last": 3.64,
-        "last_pct": 65.45454545454545,
-        "peak_pct": 140.90909090909088,
-        "through": "13:03"
+        "last": 4.34,
+        "last_pct": 195.23809523809524,
+        "peak_pct": 195.23809523809524,
+        "through": "16:03"
        },
-       "booked_result_pct": null
+       "booked_result_pct": 0.45
       },
       "walls": {
        "at": "11:35",
@@ -324,8 +325,9 @@
        "Known at the time: candle: Strong sellers; volume 1.9x prior-hour average; box 641.01\u2013649.45.",
        "walls at 11:35: put wall 635 (5368 OI), call wall 650 (9698 OI), busiest strike 645.",
        "Confirmation after: 11:55 bar volume 1.9x base (Hammer).",
-       "Outcome so far: stock +0.49% from signal close (through 13:03; 15:30 not recorded yet).",
-       "Recorded option replay (QQQ261214P00639000, entered 2.20 at the 11:50 bar): +65% by 13:03, peak +141%. (provisional)"
+       "Outcome: stock +0.47% from signal close to the 15:30 bar.",
+       "Recorded option replay (QQQ261214P00637000, entered 1.47 at the 11:50 bar): +195% by 16:03, peak +195%.",
+       "Booked late-watch result: +0.45% on the stock (time)."
       ]
      }
     ]
@@ -335,37 +337,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T15:55:34-05:00",
+  "asof": "2026-12-14T16:20:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.17,
+   "price": 24.83,
    "prev": 23.25,
-   "chg_pct": 4.0,
-   "move": "Up 4.0% from yesterday's close of 23.2.",
-   "why": "Up 4.0% from yesterday's close of 23.2.",
+   "chg_pct": 6.8,
+   "move": "Up 6.8% from yesterday's close of 23.2.",
+   "why": "Up 6.8% from yesterday's close of 23.2.",
    "headline": null,
-   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
+   "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.49,
+   "price": 77.62,
    "prev": 77.96,
-   "chg_pct": -0.6,
-   "move": "Down 0.6% from yesterday's close of 77.96.",
+   "chg_pct": -0.4,
+   "move": "Down 0.4% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.6% from yesterday's close of 77.96. Reuters: Oil steady, near 4-month lows on forecasts of oil surplus",
+   "why": "Down 0.4% from yesterday's close of 77.96. Reuters: Oil steady, near 4-month lows on forecasts of oil surplus",
    "headline": {
     "source": "Reuters",
     "title": "Oil steady, near 4-month lows on forecasts of oil surplus"
@@ -620,10 +622,10 @@
    ]
   }
  ],
- "session": true,
- "next_check": "4:00 PM",
+ "session": false,
+ "next_check": null,
  "mode": "paper",
- "updated": "2026-12-14T15:55:33-05:00",
+ "updated": "2026-12-14T16:20:27-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -722,7 +724,8 @@
      "15:35",
      "15:40",
      "15:45",
-     "15:50"
+     "15:50",
+     "15:55"
     ],
     "closes": [
      708.74,
@@ -799,9 +802,10 @@
      700.77,
      699.97,
      700.29,
-     700.12,
+     700.13,
      700.16,
-     699.79
+     699.79,
+     697.44
     ],
     "box": {
      "hi": 710.93,
@@ -1433,8 +1437,8 @@
       "o": 700.3,
       "h": 700.36,
       "l": 699.95,
-      "c": 700.12,
-      "v": 241905.0
+      "c": 700.13,
+      "v": 488373.0
      },
      {
       "t": "15:45",
@@ -1442,7 +1446,7 @@
       "h": 700.68,
       "l": 700.04,
       "c": 700.16,
-      "v": 410048.79773
+      "v": 815660.79773
      },
      {
       "t": "15:50",
@@ -1450,7 +1454,15 @@
       "h": 700.69,
       "l": 699.56,
       "c": 699.79,
-      "v": 837351.7998
+      "v": 1685060.7998
+     },
+     {
+      "t": "15:55",
+      "o": 699.78,
+      "h": 699.79,
+      "l": 697.35,
+      "c": 697.44,
+      "v": 3522998.78426
      }
     ],
     "opens": [
@@ -1530,7 +1542,8 @@
      699.97,
      700.3,
      700.1,
-     700.16
+     700.16,
+     699.78
     ],
     "highs": [
      709.11,
@@ -1609,7 +1622,8 @@
      700.33,
      700.36,
      700.68,
-     700.69
+     700.69,
+     699.79
     ],
     "lows": [
      706.74,
@@ -1688,7 +1702,8 @@
      699.89,
      699.95,
      700.04,
-     699.56
+     699.56,
+     697.35
     ],
     "volumes": [
      863735.39577,
@@ -1765,9 +1780,10 @@
      433253.0,
      344335.537531,
      436186.644415,
-     241905.0,
-     410048.79773,
-     837351.7998
+     488373.0,
+     815660.79773,
+     1685060.7998,
+     3522998.78426
     ],
     "shadows": [
      {
@@ -1853,9 +1869,10 @@
      704.9893,
      704.9216,
      704.8371,
-     704.7912,
-     704.7179,
-     704.5664
+     704.7455,
+     704.6048,
+     704.3235,
+     703.6275
     ]
    },
    "levels": [
@@ -1911,7 +1928,7 @@
     ],
     [
      "Most puts",
-     690.0,
+     685.0,
      false
     ]
    ],
@@ -1991,24 +2008,24 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 699.97,
-    "at": "2026-12-14T15:35:34-05:00",
+    "price": 697.44,
+    "at": "2026-12-14T16:20:30-05:00",
     "call_wall": {
      "strike": 710.0,
      "oi": 8095
     },
     "put_wall": {
-     "strike": 690.0,
-     "oi": 11189
+     "strike": 685.0,
+     "oi": 30231
     },
     "magnet": {
-     "strike": 710.0,
-     "oi": 11660,
-     "share": 9
+     "strike": 685.0,
+     "oi": 30310,
+     "share": 20
     },
     "busiest": {
      "strike": 700.0,
-     "vol": 756624
+     "vol": 847537
     }
    },
    "odds": {
@@ -2137,7 +2154,8 @@
      "15:35",
      "15:40",
      "15:45",
-     "15:50"
+     "15:50",
+     "15:55"
     ],
     "closes": [
      645.15,
@@ -2216,7 +2234,8 @@
      635.71,
      635.52,
      635.57,
-     634.97
+     634.97,
+     631.8
     ],
     "box": {
      "hi": 649.45,
@@ -2832,26 +2851,34 @@
      {
       "t": "15:40",
       "o": 635.75,
-      "h": 635.79,
+      "h": 635.81,
       "l": 635.26,
       "c": 635.52,
-      "v": 144306.0
+      "v": 220305.0
      },
      {
       "t": "15:45",
-      "o": 635.51,
+      "o": 635.52,
       "h": 635.94,
       "l": 635.34,
       "c": 635.57,
-      "v": 167445.801414
+      "v": 285811.801414
      },
      {
       "t": "15:50",
-      "o": 635.65,
+      "o": 635.59,
       "h": 636.28,
       "l": 634.77,
       "c": 634.97,
-      "v": 388434.34178
+      "v": 712562.34178
+     },
+     {
+      "t": "15:55",
+      "o": 634.96,
+      "h": 634.96,
+      "l": 631.76,
+      "c": 631.8,
+      "v": 2036316.53018
      }
     ],
     "opens": [
@@ -2930,8 +2957,9 @@
      636.33,
      635.28,
      635.75,
-     635.51,
-     635.65
+     635.52,
+     635.59,
+     634.96
     ],
     "highs": [
      645.77,
@@ -3008,9 +3036,10 @@
      636.36,
      636.42,
      635.84,
-     635.79,
+     635.81,
      635.94,
-     636.28
+     636.28,
+     634.96
     ],
     "lows": [
      641.01,
@@ -3089,7 +3118,8 @@
      635.21,
      635.26,
      635.34,
-     634.77
+     634.77,
+     631.76
     ],
     "volumes": [
      865797.451627,
@@ -3166,9 +3196,10 @@
      185729.0,
      230104.672,
      180028.0,
-     144306.0,
-     167445.801414,
-     388434.34178
+     220305.0,
+     285811.801414,
+     712562.34178,
+     2036316.53018
     ],
     "shadows": [],
     "strategy_b": [],
@@ -3247,21 +3278,22 @@
      642.0011,
      641.9331,
      641.8803,
-     641.8382,
-     641.7907,
-     641.6785
+     641.8163,
+     641.7363,
+     641.5368,
+     640.8253
     ]
    },
    "levels": [
     [
-     "Most calls",
-     650.0,
-     false
-    ],
-    [
      "Range high",
      649.45,
      true
+    ],
+    [
+     "Most calls",
+     647.0,
+     false
     ],
     [
      "R1 pivot",
@@ -3371,24 +3403,24 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 635.28,
-    "at": "2026-12-14T15:35:36-05:00",
+    "price": 631.8,
+    "at": "2026-12-14T16:20:31-05:00",
     "call_wall": {
-     "strike": 650.0,
-     "oi": 9698
+     "strike": 647.0,
+     "oi": 4956
     },
     "put_wall": {
      "strike": 620.0,
      "oi": 6654
     },
     "magnet": {
-     "strike": 650.0,
-     "oi": 11400,
-     "share": 11
+     "strike": 620.0,
+     "oi": 7093,
+     "share": 8
     },
     "busiest": {
      "strike": 640.0,
-     "vol": 495708
+     "vol": 511457
     }
    }
   }
