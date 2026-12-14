@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T13:50:34-05:00",
+  "asof": "2026-12-14T13:55:36-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.65,
+   "price": 23.51,
    "prev": 23.25,
-   "chg_pct": 1.7,
-   "move": "Up 1.7% from yesterday's close of 23.2.",
-   "why": "Up 1.7% from yesterday's close of 23.2.",
+   "chg_pct": 1.1,
+   "move": "Up 1.1% from yesterday's close of 23.2.",
+   "why": "Up 1.1% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 78.09,
+   "price": 78.29,
    "prev": 77.96,
-   "chg_pct": 0.2,
-   "move": "Up 0.2% from yesterday's close of 77.96.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Up 0.2% from yesterday's close of 77.96. Motley Fool: Oil Swung Wildly in 2026. Why This 6%-Yielding Pipeline Giant Could Be the Calmest Energy Dividend for 2027.",
+   "why": "Up 0.4% from yesterday's close of 77.96. Motley Fool: Oil Swung Wildly in 2026. Why This 6%-Yielding Pipeline Giant Could Be the Calmest Energy Dividend for 2027.",
    "headline": {
     "source": "Motley Fool",
     "title": "Oil Swung Wildly in 2026. Why This 6%-Yielding Pipeline Giant Could Be the Calmest Energy Dividend for 2027."
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.851,
-   "chg_bps": -3.2,
-   "move": "10-year is 4.85%, down 3.2 bp."
+   "price": 4.853,
+   "chg_bps": -3.0,
+   "move": "10-year is 4.85%, down 3.0 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "1:55 PM",
+ "next_check": "2:00 PM",
  "mode": "paper",
- "updated": "2026-12-14T13:50:33-05:00",
+ "updated": "2026-12-14T13:55:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -463,7 +463,8 @@
      "13:30",
      "13:35",
      "13:40",
-     "13:45"
+     "13:45",
+     "13:50"
     ],
     "closes": [
      708.74,
@@ -517,7 +518,8 @@
      702.86,
      703.19,
      703.79,
-     703.58
+     703.58,
+     703.36
     ],
     "box": {
      "hi": 710.93,
@@ -945,7 +947,7 @@
       "h": 703.38,
       "l": 702.71,
       "c": 703.19,
-      "v": 185778.884439
+      "v": 318353.884439
      },
      {
       "t": "13:40",
@@ -962,6 +964,14 @@
       "l": 703.31,
       "c": 703.58,
       "v": 97696.0
+     },
+     {
+      "t": "13:50",
+      "o": 703.56,
+      "h": 703.66,
+      "l": 703.17,
+      "c": 703.36,
+      "v": 92489.0
      }
     ],
     "opens": [
@@ -1016,7 +1026,8 @@
      701.91,
      702.86,
      703.19,
-     703.87
+     703.87,
+     703.56
     ],
     "highs": [
      709.11,
@@ -1070,7 +1081,8 @@
      702.88,
      703.38,
      703.95,
-     703.93
+     703.93,
+     703.66
     ],
     "lows": [
      706.74,
@@ -1124,7 +1136,8 @@
      701.87,
      702.71,
      703.0,
-     703.31
+     703.31,
+     703.17
     ],
     "volumes": [
      863735.39577,
@@ -1176,9 +1189,10 @@
      237250.0,
      191485.0,
      388521.19565,
-     185778.884439,
+     318353.884439,
      114503.40357,
-     97696.0
+     97696.0,
+     92489.0
     ],
     "shadows": [
      {
@@ -1239,9 +1253,10 @@
      706.1151,
      706.0664,
      705.9892,
-     705.9592,
-     705.9441,
-     705.9316
+     705.9382,
+     705.9234,
+     705.911,
+     705.8984
     ]
    },
    "levels": [
@@ -1353,7 +1368,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 703.58
+    "last_c": 703.36
    },
    "action": {
     "word": "NO BUY",
@@ -1372,8 +1387,8 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 700.89,
-    "at": "2026-12-14T13:20:34-05:00",
+    "price": 703.36,
+    "at": "2026-12-14T13:55:35-05:00",
     "call_wall": {
      "strike": 710.0,
      "oi": 8095
@@ -1385,11 +1400,11 @@
     "magnet": {
      "strike": 710.0,
      "oi": 11660,
-     "share": 9
+     "share": 8
     },
     "busiest": {
      "strike": 710.0,
-     "vol": 489683
+     "vol": 505812
     }
    },
    "odds": {
@@ -1493,7 +1508,8 @@
      "13:30",
      "13:35",
      "13:40",
-     "13:45"
+     "13:45",
+     "13:50"
     ],
     "closes": [
      645.15,
@@ -1545,9 +1561,10 @@
      636.86,
      637.49,
      638.42,
-     638.88,
+     638.92,
      639.58,
-     639.42
+     639.42,
+     639.14
     ],
     "box": {
      "hi": 649.45,
@@ -1957,11 +1974,11 @@
      },
      {
       "t": "13:35",
-      "o": 638.41,
-      "h": 639.1,
+      "o": 638.42,
+      "h": 639.11,
       "l": 638.26,
-      "c": 638.88,
-      "v": 130530.0
+      "c": 638.92,
+      "v": 237933.0
      },
      {
       "t": "13:40",
@@ -1978,6 +1995,14 @@
       "l": 639.03,
       "c": 639.42,
       "v": 92729.409182
+     },
+     {
+      "t": "13:50",
+      "o": 639.4,
+      "h": 639.58,
+      "l": 639.01,
+      "c": 639.14,
+      "v": 111716.0
      }
     ],
     "opens": [
@@ -2030,9 +2055,10 @@
      636.23,
      636.89,
      637.49,
-     638.41,
+     638.42,
      638.93,
-     639.59
+     639.59,
+     639.4
     ],
     "highs": [
      645.77,
@@ -2084,9 +2110,10 @@
      637.44,
      637.6,
      638.49,
-     639.1,
+     639.11,
      639.69,
-     639.68
+     639.68,
+     639.58
     ],
     "lows": [
      641.01,
@@ -2140,7 +2167,8 @@
      637.46,
      638.26,
      638.65,
-     639.03
+     639.03,
+     639.01
     ],
     "volumes": [
      865797.451627,
@@ -2192,9 +2220,10 @@
      192856.0,
      215201.0,
      281201.0,
-     130530.0,
+     237933.0,
      131601.0,
-     92729.409182
+     92729.409182,
+     111716.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2248,9 +2277,10 @@
      643.0857,
      643.0129,
      642.9342,
-     642.9031,
-     642.8764,
-     642.8582
+     642.8781,
+     642.8517,
+     642.8337,
+     642.8115
     ]
    },
    "levels": [
@@ -2275,11 +2305,6 @@
      false
     ],
     [
-     "Busiest strike",
-     645.0,
-     false
-    ],
-    [
      "Pre-market high",
      644.3,
      false
@@ -2288,6 +2313,11 @@
      "Range low",
      641.01,
      true
+    ],
+    [
+     "Busiest strike",
+     640.0,
+     false
     ],
     [
      "Pre-market low",
@@ -2357,7 +2387,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 639.42
+    "last_c": 639.14
    },
    "action": {
     "word": "NO TRADE",
@@ -2372,8 +2402,8 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 636.28,
-    "at": "2026-12-14T13:20:36-05:00",
+    "price": 639.14,
+    "at": "2026-12-14T13:55:36-05:00",
     "call_wall": {
      "strike": 650.0,
      "oi": 9698
@@ -2385,11 +2415,11 @@
     "magnet": {
      "strike": 650.0,
      "oi": 11400,
-     "share": 11
+     "share": 10
     },
     "busiest": {
-     "strike": 645.0,
-     "vol": 312134
+     "strike": 640.0,
+     "vol": 383187
     }
    }
   }
