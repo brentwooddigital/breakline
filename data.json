@@ -99,39 +99,273 @@
    "bets": 0
   }
  ],
+ "review": {
+  "date": "2026-12-14",
+  "built_at": "2026-12-14T14:47:35-05:00",
+  "symbols": {
+   "SPY": {
+    "box": [
+     710.93,
+     706.74
+    ],
+    "recorded_through": "13:02",
+    "eod_recorded": false,
+    "day_high": 711.64,
+    "day_low": 699.21,
+    "last_close": 700.88,
+    "events": [
+     {
+      "kind": "morning_break",
+      "symbol": "SPY",
+      "time": "09:50",
+      "side": 1,
+      "dir": "calls",
+      "taken": false,
+      "skip_reason": "no fair value gap on the breakout candle",
+      "box": [
+       710.93,
+       706.74
+      ],
+      "stock_entry": 711.14,
+      "features": {
+       "vol_ratio60": 0.82,
+       "candle": "green candle",
+       "next_candle": "Bearish engulfing",
+       "relvol_odds": 0.59,
+       "odds_for": 4,
+       "odds_against": 2,
+       "vwap_dist_pct": -0.16,
+       "pmhi_dist_pct": -0.11,
+       "pmlo_dist_pct": -0.71,
+       "r1_dist_pct": -0.08,
+       "s1_dist_pct": -1.43,
+       "prevhi_dist_pct": 0.04,
+       "prevlo_dist_pct": -1.31,
+       "putwall_dist_pct": -1.57,
+       "callwall_dist_pct": 1.25
+      },
+      "outcome": {
+       "m30": -0.13218213010095514,
+       "eod": null,
+       "last": -1.4427538881232937,
+       "through": "13:02",
+       "option": {
+        "osi": "SPY261214C00711000",
+        "strike": 711.0,
+        "entry": 2.07,
+        "entry_bar": "09:50",
+        "last": 0.03,
+        "last_pct": -98.55072463768117,
+        "peak_pct": 5.797101449275366,
+        "through": "13:02"
+       }
+      },
+      "walls": {
+       "at": "09:50",
+       "price": 711.14,
+       "call_wall": 720.0,
+       "call_oi": 12178.0,
+       "put_wall": 700.0,
+       "put_oi": 9953.0,
+       "magnet": 720.0,
+       "busiest": 710.0,
+       "busiest_vol": 73691.0
+      },
+      "lines": [
+       "SPY 09:50 call break (close 711.14): SKIPPED (no fair value gap on the breakout candle).",
+       "Known at the time: candle: green candle; volume 0.8x prior-hour average; odds relvol 0.59, signs 4 for / 2 against; box 706.74\u2013710.93.",
+       "walls at 09:50: put wall 700 (9953 OI), call wall 720 (12178 OI), busiest strike 710.",
+       "Outcome: stock -0.13% 30 min after the break (against the break).",
+       "Recorded option replay (SPY261214C00711000, entered 2.07 at the 09:50 bar): -99% by 13:02, peak +6%. (provisional: recorder day not complete)"
+      ]
+     },
+     {
+      "kind": "late_move",
+      "symbol": "SPY",
+      "time": "11:35",
+      "side": -1,
+      "dir": "puts",
+      "taken": false,
+      "box": [
+       710.93,
+       706.74
+      ],
+      "stock_entry": 706.23,
+      "features": {
+       "vol_ratio60": 2.03,
+       "candle": "red candle",
+       "next_candle": "Strong sellers",
+       "relvol_odds": null,
+       "odds_for": null,
+       "odds_against": null,
+       "vol_ratio_confirm": 3.57,
+       "confirm_time": "11:50",
+       "vwap_dist_pct": 0.43,
+       "pmhi_dist_pct": 0.59,
+       "pmlo_dist_pct": -0.02,
+       "r1_dist_pct": 0.62,
+       "s1_dist_pct": -0.75,
+       "prevhi_dist_pct": 0.74,
+       "prevlo_dist_pct": -0.63,
+       "putwall_dist_pct": -0.88,
+       "callwall_dist_pct": 1.95
+      },
+      "outcome": {
+       "m30": 0.32853278955491394,
+       "eod": null,
+       "last": 0.74911140376962,
+       "through": "13:02",
+       "option": {
+        "osi": "SPY261214P00707000",
+        "strike": 707.0,
+        "entry": 1.92,
+        "entry_bar": "11:35",
+        "last": 6.23,
+        "last_pct": 224.47916666666669,
+        "peak_pct": 310.4166666666667,
+        "through": "13:02"
+       },
+       "booked_result_pct": null
+      },
+      "walls": {
+       "at": "11:35",
+       "price": 706.23,
+       "call_wall": 720.0,
+       "call_oi": 12178.0,
+       "put_wall": 700.0,
+       "put_oi": 9953.0,
+       "magnet": 720.0,
+       "busiest": 710.0,
+       "busiest_vol": 417708.0
+      },
+      "lines": [
+       "SPY 11:35 after-11 potential sell: new low signal (close 706.17 vs level 706.74, paper entry 706.23, stop 708.84).",
+       "Known at the time: candle: red candle; volume 2.0x prior-hour average; box 706.74\u2013710.93.",
+       "walls at 11:35: put wall 700 (9953 OI), call wall 720 (12178 OI), busiest strike 710.",
+       "Confirmation after: 11:50 bar volume 3.6x base (Strong sellers).",
+       "Outcome so far: stock +0.75% from signal close (through 13:02; 15:30 not recorded yet).",
+       "Recorded option replay (SPY261214P00707000, entered 1.92 at the 11:35 bar): +224% by 13:02, peak +310%. (provisional)"
+      ]
+     }
+    ]
+   },
+   "QQQ": {
+    "box": [
+     649.45,
+     641.01
+    ],
+    "recorded_through": "13:03",
+    "eod_recorded": false,
+    "day_high": 650.16,
+    "day_low": 634.33,
+    "last_close": 636.24,
+    "events": [
+     {
+      "kind": "late_move",
+      "symbol": "QQQ",
+      "time": "11:50",
+      "side": -1,
+      "dir": "puts",
+      "taken": false,
+      "box": [
+       649.45,
+       641.01
+      ],
+      "stock_entry": 639.35,
+      "features": {
+       "vol_ratio60": 1.9,
+       "candle": "Strong sellers",
+       "next_candle": "Hammer",
+       "relvol_odds": null,
+       "odds_for": null,
+       "odds_against": null,
+       "vol_ratio_confirm": 1.88,
+       "confirm_time": "11:55",
+       "vwap_dist_pct": 1.09,
+       "pmhi_dist_pct": 0.77,
+       "pmlo_dist_pct": -0.09,
+       "r1_dist_pct": 1.13,
+       "s1_dist_pct": -1.0,
+       "prevhi_dist_pct": 0.93,
+       "prevlo_dist_pct": -1.2,
+       "putwall_dist_pct": -0.68,
+       "callwall_dist_pct": 1.67
+      },
+      "outcome": {
+       "m30": 0.39570201917512593,
+       "eod": null,
+       "last": 0.48954439526408544,
+       "through": "13:03",
+       "option": {
+        "osi": "QQQ261214P00639000",
+        "strike": 639.0,
+        "entry": 2.2,
+        "entry_bar": "11:50",
+        "last": 3.64,
+        "last_pct": 65.45454545454545,
+        "peak_pct": 140.90909090909088,
+        "through": "13:03"
+       },
+       "booked_result_pct": null
+      },
+      "walls": {
+       "at": "11:35",
+       "price": 642.62,
+       "call_wall": 650.0,
+       "call_oi": 9698.0,
+       "put_wall": 635.0,
+       "put_oi": 5368.0,
+       "magnet": 650.0,
+       "busiest": 645.0,
+       "busiest_vol": 243193.0
+      },
+      "lines": [
+       "QQQ 11:50 after-11 potential sell: new low signal (close 639.37 vs level 641.01, paper entry 639.35, stop 645.23).",
+       "Known at the time: candle: Strong sellers; volume 1.9x prior-hour average; box 641.01\u2013649.45.",
+       "walls at 11:35: put wall 635 (5368 OI), call wall 650 (9698 OI), busiest strike 645.",
+       "Confirmation after: 11:55 bar volume 1.9x base (Hammer).",
+       "Outcome so far: stock +0.49% from signal close (through 13:03; 15:30 not recorded yet).",
+       "Recorded option replay (QQQ261214P00639000, entered 2.20 at the 11:50 bar): +65% by 13:03, peak +141%. (provisional)"
+      ]
+     }
+    ]
+   }
+  },
+  "caveat": "Features frozen at signal time (walls from walls_log snapshots, candle labels from the site tape definitions); outcomes joined after the close from recorded bars. Option replay = recorded trades, entered at the next bar's open \u2014 not a fill guarantee. One day is a hypothesis, not a rule."
+ },
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T14:45:33-05:00",
+  "asof": "2026-12-14T14:47:39-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.8,
+   "price": 23.72,
    "prev": 23.25,
-   "chg_pct": 2.4,
-   "move": "Up 2.4% from yesterday's close of 23.2.",
-   "why": "Up 2.4% from yesterday's close of 23.2.",
+   "chg_pct": 2.0,
+   "move": "Up 2.0% from yesterday's close of 23.2.",
+   "why": "Up 2.0% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.58,
+   "price": 77.63,
    "prev": 77.96,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 77.96.",
+   "chg_pct": -0.4,
+   "move": "Down 0.4% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.5% from yesterday's close of 77.96. Motley Fool: Oil Swung Wildly in 2026. Why This 6%-Yielding Pipeline Giant Could Be the Calmest Energy Dividend for 2027.",
+   "why": "Down 0.4% from yesterday's close of 77.96. Motley Fool: Oil Swung Wildly in 2026. Why This 6%-Yielding Pipeline Giant Could Be the Calmest Energy Dividend for 2027.",
    "headline": {
     "source": "Motley Fool",
     "title": "Oil Swung Wildly in 2026. Why This 6%-Yielding Pipeline Giant Could Be the Calmest Energy Dividend for 2027."
@@ -140,9 +374,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.853,
-   "chg_bps": -3.0,
-   "move": "10-year is 4.85%, down 3.0 bp."
+   "price": 4.855,
+   "chg_bps": -2.8,
+   "move": "10-year is 4.86%, down 2.8 bp."
   }
  },
  "curve": [
@@ -389,7 +623,7 @@
  "session": true,
  "next_check": "2:50 PM",
  "mode": "paper",
- "updated": "2026-12-14T14:45:33-05:00",
+ "updated": "2026-12-14T14:47:38-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
