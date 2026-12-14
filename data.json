@@ -101,37 +101,37 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T11:30:33-05:00",
+  "asof": "2026-12-14T11:35:36-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.18,
+   "price": 22.0,
    "prev": 23.25,
-   "chg_pct": -4.6,
-   "move": "Down 4.6% from yesterday's close of 23.2.",
-   "why": "Down 4.6% from yesterday's close of 23.2.",
+   "chg_pct": -5.4,
+   "move": "Down 5.4% from yesterday's close of 23.2.",
+   "why": "Down 5.4% from yesterday's close of 23.2.",
    "headline": null,
-   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
+   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.88,
+   "price": 77.74,
    "prev": 77.96,
-   "chg_pct": -0.1,
-   "move": "Down 0.1% from yesterday's close of 77.96.",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.1% from yesterday's close of 77.96. Investing.com: Energy stocks 2027 outlook: Weighing oil surplus risks against supply shocks",
+   "why": "Down 0.3% from yesterday's close of 77.96. Investing.com: Energy stocks 2027 outlook: Weighing oil surplus risks against supply shocks",
    "headline": {
     "source": "Investing.com",
     "title": "Energy stocks 2027 outlook: Weighing oil surplus risks against supply shocks"
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "11:35 AM",
+ "next_check": "11:40 AM",
  "mode": "paper",
- "updated": "2026-12-14T11:30:33-05:00",
+ "updated": "2026-12-14T11:35:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -435,7 +435,8 @@
      "11:10",
      "11:15",
      "11:20",
-     "11:25"
+     "11:25",
+     "11:30"
     ],
     "closes": [
      708.74,
@@ -461,7 +462,8 @@
      708.55,
      708.93,
      708.07,
-     707.45
+     707.45,
+     706.23
     ],
     "box": {
      "hi": 710.93,
@@ -482,6 +484,11 @@
       "i": 3,
       "label": "passed",
       "kind": "skip"
+     },
+     {
+      "i": 24,
+      "kind": "move",
+      "label": "MOVE \u2193"
      }
     ],
     "prev_close": 705.37,
@@ -660,7 +667,7 @@
       "h": 709.17,
       "l": 708.42,
       "c": 708.93,
-      "v": 122700.7559
+      "v": 257244.7559
      },
      {
       "t": "11:20",
@@ -677,6 +684,14 @@
       "l": 707.39,
       "c": 707.45,
       "v": 261113.0
+     },
+     {
+      "t": "11:30",
+      "o": 707.45,
+      "h": 707.64,
+      "l": 705.93,
+      "c": 706.23,
+      "v": 284951.0
      }
     ],
     "opens": [
@@ -703,7 +718,8 @@
      708.25,
      708.57,
      708.91,
-     708.14
+     708.14,
+     707.45
     ],
     "highs": [
      709.11,
@@ -729,7 +745,8 @@
      708.71,
      709.17,
      709.05,
-     708.37
+     708.37,
+     707.64
     ],
     "lows": [
      706.74,
@@ -755,7 +772,8 @@
      708.06,
      708.42,
      708.01,
-     707.39
+     707.39,
+     705.93
     ],
     "volumes": [
      863735.39577,
@@ -779,9 +797,10 @@
      261070.0,
      200594.0,
      199943.0,
-     122700.7559,
+     257244.7559,
      98750.0,
-     261113.0
+     261113.0,
+     284951.0
     ],
     "shadows": [
      {
@@ -814,9 +833,10 @@
      709.5825,
      709.553,
      709.5252,
-     709.5148,
-     709.5011,
-     709.4467
+     709.5038,
+     709.4904,
+     709.4372,
+     709.3462
     ]
    },
    "levels": [
@@ -919,7 +939,22 @@
      "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
-   "late": null,
+   "late": {
+    "signal_time": "11:35",
+    "side": -1,
+    "level": 706.74,
+    "entry": 706.23,
+    "stop": 708.84,
+    "status": "open",
+    "exit_time": null,
+    "exit": null,
+    "result": null,
+    "reason": null,
+    "option": "puts, paper context only",
+    "date": "2026-12-14",
+    "planned_exit": "15:30",
+    "last_c": 706.23
+   },
    "action": {
     "word": "NO BUY",
     "tone": "none",
@@ -937,8 +972,8 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 708.27,
-    "at": "2026-12-14T11:00:35-05:00",
+    "price": 706.23,
+    "at": "2026-12-14T11:35:34-05:00",
     "call_wall": {
      "strike": 720.0,
      "oi": 12178
@@ -950,11 +985,11 @@
     "magnet": {
      "strike": 720.0,
      "oi": 14085,
-     "share": 8
+     "share": 9
     },
     "busiest": {
      "strike": 710.0,
-     "vol": 344183
+     "vol": 417708
     }
    },
    "odds": {
@@ -1030,7 +1065,8 @@
      "11:10",
      "11:15",
      "11:20",
-     "11:25"
+     "11:25",
+     "11:30"
     ],
     "closes": [
      645.15,
@@ -1056,7 +1092,8 @@
      645.37,
      646.16,
      644.84,
-     644.52
+     644.52,
+     642.62
     ],
     "box": {
      "hi": 649.45,
@@ -1237,10 +1274,10 @@
      {
       "t": "11:15",
       "o": 645.35,
-      "h": 646.42,
+      "h": 646.43,
       "l": 645.2,
       "c": 646.16,
-      "v": 150159.345478
+      "v": 245808.345478
      },
      {
       "t": "11:20",
@@ -1257,6 +1294,14 @@
       "l": 644.26,
       "c": 644.52,
       "v": 171404.348
+     },
+     {
+      "t": "11:30",
+      "o": 644.55,
+      "h": 644.77,
+      "l": 642.43,
+      "c": 642.62,
+      "v": 250449.0
      }
     ],
     "opens": [
@@ -1283,7 +1328,8 @@
      645.43,
      645.35,
      646.13,
-     644.88
+     644.88,
+     644.55
     ],
     "highs": [
      645.77,
@@ -1307,9 +1353,10 @@
      645.94,
      646.26,
      645.82,
-     646.42,
+     646.43,
      646.32,
-     645.24
+     645.24,
+     644.77
     ],
     "lows": [
      641.01,
@@ -1335,7 +1382,8 @@
      644.96,
      645.2,
      644.74,
-     644.26
+     644.26,
+     642.43
     ],
     "volumes": [
      865797.451627,
@@ -1359,9 +1407,10 @@
      357077.9907,
      233506.0,
      193395.0,
-     150159.345478,
+     245808.345478,
      158769.0,
-     171404.348
+     171404.348,
+     250449.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1387,9 +1436,10 @@
      647.261,
      647.2167,
      647.1751,
-     647.1535,
-     647.1201,
-     647.0735
+     647.1402,
+     647.1074,
+     647.0615,
+     646.96
     ]
    },
    "levels": [
@@ -1404,11 +1454,6 @@
      true
     ],
     [
-     "Busiest strike",
-     648.0,
-     false
-    ],
-    [
      "R1 pivot",
      646.5566666666665,
      true
@@ -1416,6 +1461,11 @@
     [
      "Prior-day high",
      645.28,
+     false
+    ],
+    [
+     "Busiest strike",
+     645.0,
      false
     ],
     [
@@ -1496,8 +1546,8 @@
    },
    "walls": {
     "expiration": "2026-12-14",
-    "price": 645.49,
-    "at": "2026-12-14T11:00:37-05:00",
+    "price": 642.62,
+    "at": "2026-12-14T11:35:36-05:00",
     "call_wall": {
      "strike": 650.0,
      "oi": 9698
@@ -1512,8 +1562,8 @@
      "share": 10
     },
     "busiest": {
-     "strike": 648.0,
-     "vol": 196557
+     "strike": 645.0,
+     "vol": 243193
     }
    }
   }
