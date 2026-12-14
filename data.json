@@ -101,48 +101,48 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T13:35:34-05:00",
+  "asof": "2026-12-14T13:40:34-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.0%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.0%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.0%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.17,
+   "price": 24.0,
    "prev": 23.25,
-   "chg_pct": 4.0,
-   "move": "Up 4.0% from yesterday's close of 23.2.",
-   "why": "Up 4.0% from yesterday's close of 23.2.",
+   "chg_pct": 3.2,
+   "move": "Up 3.2% from yesterday's close of 23.2.",
+   "why": "Up 3.2% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.91,
+   "price": 77.96,
    "prev": 77.96,
-   "chg_pct": -0.1,
-   "move": "Down 0.1% from yesterday's close of 77.96.",
+   "chg_pct": 0.0,
+   "move": "Flat from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.1% from yesterday's close of 77.96. IntelliNews: Chad\u2019s cabinet adopts bills on oil contracts with Perenco unit and CANCOCO Energy",
+   "why": "Flat from yesterday's close of 77.96. Motley Fool: Oil Swung Wildly in 2026. Why This 6%-Yielding Pipeline Giant Could Be the Calmest Energy Dividend for 2027.",
    "headline": {
-    "source": "IntelliNews",
-    "title": "Chad\u2019s cabinet adopts bills on oil contracts with Perenco unit and CANCOCO Energy"
+    "source": "Motley Fool",
+    "title": "Oil Swung Wildly in 2026. Why This 6%-Yielding Pipeline Giant Could Be the Calmest Energy Dividend for 2027."
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.845,
-   "chg_bps": -3.8,
-   "move": "10-year is 4.85%, down 3.8 bp."
+   "price": 4.847,
+   "chg_bps": -3.6,
+   "move": "10-year is 4.85%, down 3.6 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "1:40 PM",
+ "next_check": "1:45 PM",
  "mode": "paper",
- "updated": "2026-12-14T13:35:33-05:00",
+ "updated": "2026-12-14T13:40:34-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -460,7 +460,8 @@
      "13:15",
      "13:20",
      "13:25",
-     "13:30"
+     "13:30",
+     "13:35"
     ],
     "closes": [
      708.74,
@@ -511,7 +512,8 @@
      700.87,
      701.25,
      701.93,
-     702.85
+     702.85,
+     703.19
     ],
     "box": {
      "hi": 710.93,
@@ -911,11 +913,11 @@
      },
      {
       "t": "13:20",
-      "o": 700.81,
-      "h": 701.85,
+      "o": 700.85,
+      "h": 701.86,
       "l": 700.42,
       "c": 701.25,
-      "v": 117071.0
+      "v": 237250.0
      },
      {
       "t": "13:25",
@@ -932,6 +934,14 @@
       "l": 701.87,
       "c": 702.85,
       "v": 227922.19565
+     },
+     {
+      "t": "13:35",
+      "o": 702.86,
+      "h": 703.38,
+      "l": 702.71,
+      "c": 703.19,
+      "v": 185778.884439
      }
     ],
     "opens": [
@@ -981,9 +991,10 @@
      700.25,
      701.34,
      701.57,
-     700.81,
+     700.85,
      701.27,
-     701.91
+     701.91,
+     702.86
     ],
     "highs": [
      709.11,
@@ -1032,9 +1043,10 @@
      701.49,
      701.96,
      701.6,
-     701.85,
+     701.86,
      701.95,
-     702.88
+     702.88,
+     703.38
     ],
     "lows": [
      706.74,
@@ -1085,7 +1097,8 @@
      700.75,
      700.42,
      701.21,
-     701.87
+     701.87,
+     702.71
     ],
     "volumes": [
      863735.39577,
@@ -1134,9 +1147,10 @@
      249634.0,
      309498.0,
      186879.0,
-     117071.0,
+     237250.0,
      96819.0,
-     227922.19565
+     227922.19565,
+     185778.884439
     ],
     "shadows": [
      {
@@ -1194,9 +1208,10 @@
      706.3326,
      706.2412,
      706.1842,
-     706.1498,
-     706.1247,
-     706.0776
+     706.1151,
+     706.0903,
+     706.044,
+     706.0131
     ]
    },
    "levels": [
@@ -1308,7 +1323,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 702.85
+    "last_c": 703.19
    },
    "action": {
     "word": "NO BUY",
@@ -1445,7 +1460,8 @@
      "13:15",
      "13:20",
      "13:25",
-     "13:30"
+     "13:30",
+     "13:35"
     ],
     "closes": [
      645.15,
@@ -1496,7 +1512,8 @@
      636.27,
      636.86,
      637.49,
-     638.39
+     638.39,
+     638.88
     ],
     "box": {
      "hi": 649.45,
@@ -1882,11 +1899,11 @@
      },
      {
       "t": "13:20",
-      "o": 636.21,
+      "o": 636.23,
       "h": 637.44,
       "l": 635.75,
       "c": 636.86,
-      "v": 116323.0
+      "v": 192856.0
      },
      {
       "t": "13:25",
@@ -1903,6 +1920,14 @@
       "l": 637.47,
       "c": 638.39,
       "v": 162213.0
+     },
+     {
+      "t": "13:35",
+      "o": 638.41,
+      "h": 639.1,
+      "l": 638.26,
+      "c": 638.88,
+      "v": 130530.0
      }
     ],
     "opens": [
@@ -1952,9 +1977,10 @@
      635.78,
      636.82,
      637.03,
-     636.21,
+     636.23,
      636.89,
-     637.47
+     637.47,
+     638.41
     ],
     "highs": [
      645.77,
@@ -2005,7 +2031,8 @@
      637.1,
      637.44,
      637.59,
-     638.48
+     638.48,
+     639.1
     ],
     "lows": [
      641.01,
@@ -2056,7 +2083,8 @@
      636.09,
      635.75,
      636.76,
-     637.47
+     637.47,
+     638.26
     ],
     "volumes": [
      865797.451627,
@@ -2105,9 +2133,10 @@
      173957.0,
      259991.0,
      127731.0,
-     116323.0,
+     192856.0,
      99131.0,
-     162213.0
+     162213.0,
+     130530.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2158,9 +2187,10 @@
      643.3126,
      643.2105,
      643.1593,
-     643.1147,
-     643.0806,
-     643.0336
+     643.0857,
+     643.0519,
+     643.0054,
+     642.9734
     ]
    },
    "levels": [
@@ -2267,7 +2297,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 638.39
+    "last_c": 638.88
    },
    "action": {
     "word": "NO TRADE",
