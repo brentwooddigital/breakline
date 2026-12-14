@@ -101,7 +101,7 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T11:00:37-05:00",
+  "asof": "2026-12-14T11:05:33-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
@@ -116,17 +116,17 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.24,
+   "price": 22.43,
    "prev": 23.25,
-   "chg_pct": -4.3,
-   "move": "Down 4.3% from yesterday's close of 23.2.",
-   "why": "Down 4.3% from yesterday's close of 23.2.",
+   "chg_pct": -3.5,
+   "move": "Down 3.5% from yesterday's close of 23.2.",
+   "why": "Down 3.5% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 78.3,
+   "price": 78.25,
    "prev": 77.96,
    "chg_pct": 0.4,
    "move": "Up 0.4% from yesterday's close of 77.96.",
@@ -140,9 +140,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.895,
-   "chg_bps": 1.2,
-   "move": "10-year is 4.89%, up 1.2 bp."
+   "price": 4.893,
+   "chg_bps": 1.0,
+   "move": "10-year is 4.89%, up 1.0 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "11:05 AM",
+ "next_check": "11:10 AM",
  "mode": "paper",
- "updated": "2026-12-14T11:00:33-05:00",
+ "updated": "2026-12-14T11:05:32-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -429,7 +429,8 @@
      "10:40",
      "10:45",
      "10:50",
-     "10:55"
+     "10:55",
+     "11:00"
     ],
     "closes": [
      708.74,
@@ -449,7 +450,8 @@
      709.47,
      708.48,
      708.11,
-     708.27
+     708.27,
+     708.5
     ],
     "box": {
      "hi": 710.93,
@@ -597,10 +599,10 @@
      {
       "t": "10:45",
       "o": 709.46,
-      "h": 709.7,
-      "l": 708.48,
+      "h": 709.71,
+      "l": 708.47,
       "c": 708.48,
-      "v": 130729.0
+      "v": 243183.0
      },
      {
       "t": "10:50",
@@ -617,6 +619,14 @@
       "l": 707.71,
       "c": 708.27,
       "v": 202128.603
+     },
+     {
+      "t": "11:00",
+      "o": 708.28,
+      "h": 708.5,
+      "l": 707.55,
+      "c": 708.5,
+      "v": 148855.0
      }
     ],
     "opens": [
@@ -637,7 +647,8 @@
      709.35,
      709.46,
      708.5,
-     708.15
+     708.15,
+     708.28
     ],
     "highs": [
      709.11,
@@ -655,9 +666,10 @@
      710.48,
      709.91,
      709.8,
-     709.7,
+     709.71,
      708.73,
-     708.48
+     708.48,
+     708.5
     ],
     "lows": [
      706.74,
@@ -675,9 +687,10 @@
      709.39,
      709.07,
      708.9,
-     708.48,
+     708.47,
      707.89,
-     707.71
+     707.71,
+     707.55
     ],
     "volumes": [
      863735.39577,
@@ -695,9 +708,10 @@
      280834.0,
      238369.288,
      248910.95309,
-     130729.0,
+     243183.0,
      220859.0,
-     202128.603
+     202128.603,
+     148855.0
     ],
     "shadows": [
      {
@@ -724,9 +738,10 @@
      709.8658,
      709.8491,
      709.831,
-     709.8119,
-     709.7601,
-     709.7129
+     709.7961,
+     709.7456,
+     709.6996,
+     709.668
     ]
    },
    "levels": [
@@ -909,11 +924,11 @@
    }
   },
   "QQQ": {
-   "status": "waiting",
-   "label": "Wait for a break",
+   "status": "none",
+   "label": "No trade",
    "result": null,
-   "headline": "Waiting for a 5-minute close outside the QQQ box.",
-   "sub": "Box $641.01 to $649.45. Entries allowed until 11:00.",
+   "headline": "QQQ stayed inside the box. No trade.",
+   "sub": "No 5-minute close outside the box by 11:00. Waiting is part of the plan.",
    "chart": {
     "symbol": "QQQ",
     "times": [
@@ -934,7 +949,8 @@
      "10:40",
      "10:45",
      "10:50",
-     "10:55"
+     "10:55",
+     "11:00"
     ],
     "closes": [
      645.15,
@@ -954,7 +970,8 @@
      647.12,
      645.94,
      645.41,
-     645.49
+     645.49,
+     645.94
     ],
     "box": {
      "hi": 649.45,
@@ -1090,7 +1107,7 @@
       "h": 647.51,
       "l": 645.9,
       "c": 645.94,
-      "v": 148224.0
+      "v": 230225.0
      },
      {
       "t": "10:50",
@@ -1107,6 +1124,14 @@
       "l": 645.0,
       "c": 645.49,
       "v": 173778.0
+     },
+     {
+      "t": "11:00",
+      "o": 645.5,
+      "h": 645.94,
+      "l": 644.54,
+      "c": 645.94,
+      "v": 234747.9907
      }
     ],
     "opens": [
@@ -1127,7 +1152,8 @@
      646.91,
      647.07,
      645.97,
-     645.45
+     645.45,
+     645.5
     ],
     "highs": [
      645.77,
@@ -1147,7 +1173,8 @@
      647.44,
      647.51,
      646.39,
-     645.83
+     645.83,
+     645.94
     ],
     "lows": [
      641.01,
@@ -1167,7 +1194,8 @@
      646.32,
      645.9,
      645.14,
-     645.0
+     645.0,
+     644.54
     ],
     "volumes": [
      865797.451627,
@@ -1185,9 +1213,10 @@
      275693.50219,
      340426.64316,
      250428.496275,
-     148224.0,
+     230225.0,
      201772.9527,
-     173778.0
+     173778.0,
+     234747.9907
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1207,9 +1236,10 @@
      647.573,
      647.5463,
      647.5251,
-     647.5026,
-     647.4511,
-     647.4041
+     647.4905,
+     647.4399,
+     647.3937,
+     647.3356
     ]
    },
    "levels": [
@@ -1304,21 +1334,13 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait for a break",
+    "word": "NO TRADE",
+    "tone": "none",
+    "tile": "No trade",
     "lines": [
      [
-      "Buy calls if",
-      "a 5-minute candle closes above 649.45"
-     ],
-     [
-      "Buy puts if",
-      "a 5-minute candle closes below 641.01"
-     ],
-     [
-      "Until",
-      "11:00. No break by then means no trade today."
+      "Why",
+      "It stayed inside its range (641.01 to 649.45) all morning."
      ]
     ]
    },
