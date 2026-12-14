@@ -335,37 +335,37 @@
  },
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T15:40:34-05:00",
+  "asof": "2026-12-14T15:45:34-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.22,
+   "price": 24.07,
    "prev": 23.25,
-   "chg_pct": 4.2,
-   "move": "Up 4.2% from yesterday's close of 23.2.",
-   "why": "Up 4.2% from yesterday's close of 23.2.",
+   "chg_pct": 3.5,
+   "move": "Up 3.5% from yesterday's close of 23.2.",
+   "why": "Up 3.5% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.66,
+   "price": 77.6,
    "prev": 77.96,
-   "chg_pct": -0.4,
-   "move": "Down 0.4% from yesterday's close of 77.96.",
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.4% from yesterday's close of 77.96. Reuters: Oil steady, near 4-month lows on forecasts of oil surplus",
+   "why": "Down 0.5% from yesterday's close of 77.96. Reuters: Oil steady, near 4-month lows on forecasts of oil surplus",
    "headline": {
     "source": "Reuters",
     "title": "Oil steady, near 4-month lows on forecasts of oil surplus"
@@ -621,9 +621,9 @@
   }
  ],
  "session": true,
- "next_check": "3:45 PM",
+ "next_check": "3:50 PM",
  "mode": "paper",
- "updated": "2026-12-14T15:40:33-05:00",
+ "updated": "2026-12-14T15:45:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -719,7 +719,8 @@
      "15:20",
      "15:25",
      "15:30",
-     "15:35"
+     "15:35",
+     "15:40"
     ],
     "closes": [
      708.74,
@@ -795,7 +796,8 @@
      700.22,
      700.77,
      699.97,
-     700.29
+     700.29,
+     700.12
     ],
     "box": {
      "hi": 710.93,
@@ -1400,11 +1402,11 @@
      },
      {
       "t": "15:25",
-      "o": 700.2,
-      "h": 700.79,
+      "o": 700.22,
+      "h": 700.81,
       "l": 699.97,
       "c": 700.77,
-      "v": 253281.0
+      "v": 433253.0
      },
      {
       "t": "15:30",
@@ -1421,6 +1423,14 @@
       "l": 699.89,
       "c": 700.29,
       "v": 236354.644415
+     },
+     {
+      "t": "15:40",
+      "o": 700.3,
+      "h": 700.36,
+      "l": 699.95,
+      "c": 700.12,
+      "v": 241905.0
      }
     ],
     "opens": [
@@ -1495,9 +1505,10 @@
      701.28,
      700.4,
      700.73,
-     700.2,
+     700.22,
      700.78,
-     699.97
+     699.97,
+     700.3
     ],
     "highs": [
      709.11,
@@ -1571,9 +1582,10 @@
      701.33,
      701.01,
      700.84,
-     700.79,
+     700.81,
      700.85,
-     700.33
+     700.33,
+     700.36
     ],
     "lows": [
      706.74,
@@ -1649,7 +1661,8 @@
      700.08,
      699.97,
      699.94,
-     699.89
+     699.89,
+     699.95
     ],
     "volumes": [
      863735.39577,
@@ -1723,9 +1736,10 @@
      309322.0,
      371735.0,
      336074.0,
-     253281.0,
+     433253.0,
      178809.537531,
-     236354.644415
+     236354.644415,
+     241905.0
     ],
     "shadows": [
      {
@@ -1808,9 +1822,10 @@
      705.2143,
      705.1411,
      705.0724,
-     705.0234,
-     704.9874,
-     704.9399
+     704.9893,
+     704.9539,
+     704.907,
+     704.8598
     ]
    },
    "levels": [
@@ -2089,7 +2104,8 @@
      "15:20",
      "15:25",
      "15:30",
-     "15:35"
+     "15:35",
+     "15:40"
     ],
     "closes": [
      645.15,
@@ -2165,7 +2181,8 @@
      635.53,
      636.35,
      635.28,
-     635.71
+     635.71,
+     635.52
     ],
     "box": {
      "hi": 649.45,
@@ -2760,7 +2777,7 @@
       "h": 636.36,
       "l": 635.18,
       "c": 636.35,
-      "v": 115445.0
+      "v": 185729.0
      },
      {
       "t": "15:30",
@@ -2777,6 +2794,14 @@
       "l": 635.21,
       "c": 635.71,
       "v": 113155.0
+     },
+     {
+      "t": "15:40",
+      "o": 635.75,
+      "h": 635.79,
+      "l": 635.26,
+      "c": 635.52,
+      "v": 144306.0
      }
     ],
     "opens": [
@@ -2853,7 +2878,8 @@
      635.99,
      635.53,
      636.33,
-     635.28
+     635.28,
+     635.75
     ],
     "highs": [
      645.77,
@@ -2929,7 +2955,8 @@
      636.06,
      636.36,
      636.42,
-     635.84
+     635.84,
+     635.79
     ],
     "lows": [
      641.01,
@@ -3005,7 +3032,8 @@
      635.29,
      635.18,
      635.27,
-     635.21
+     635.21,
+     635.26
     ],
     "volumes": [
      865797.451627,
@@ -3079,9 +3107,10 @@
      176106.0,
      208844.0,
      182387.0,
-     115445.0,
+     185729.0,
      147452.672,
-     113155.0
+     113155.0,
+     144306.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -3157,9 +3186,10 @@
      642.1731,
      642.1106,
      642.0544,
-     642.0212,
-     641.9771,
-     641.9434
+     642.0011,
+     641.9574,
+     641.9238,
+     641.8811
     ]
    },
    "levels": [
