@@ -101,7 +101,7 @@
  ],
  "tape": {
   "ok": true,
-  "asof": "2026-12-14T11:50:33-05:00",
+  "asof": "2026-12-14T11:55:34-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
@@ -116,33 +116,33 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 22.87,
+   "price": 22.68,
    "prev": 23.25,
-   "chg_pct": -1.6,
-   "move": "Down 1.6% from yesterday's close of 23.2.",
-   "why": "Down 1.6% from yesterday's close of 23.2.",
+   "chg_pct": -2.5,
+   "move": "Down 2.5% from yesterday's close of 23.2.",
+   "why": "Down 2.5% from yesterday's close of 23.2.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.91,
+   "price": 77.85,
    "prev": 77.96,
    "chg_pct": -0.1,
    "move": "Down 0.1% from yesterday's close of 77.96.",
    "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 0.1% from yesterday's close of 77.96. Investing.com: Energy stocks 2027 outlook: Weighing oil surplus risks against supply shocks",
+   "why": "Down 0.1% from yesterday's close of 77.96. Oilprice.com: OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
    "headline": {
-    "source": "Investing.com",
-    "title": "Energy stocks 2027 outlook: Weighing oil surplus risks against supply shocks"
+    "source": "Oilprice.com",
+    "title": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.859,
-   "chg_bps": -2.4,
-   "move": "10-year is 4.86%, down 2.4 bp."
+   "price": 4.865,
+   "chg_bps": -1.8,
+   "move": "10-year is 4.87%, down 1.8 bp."
   }
  },
  "curve": [
@@ -387,9 +387,9 @@
   }
  ],
  "session": true,
- "next_check": "11:55 AM",
+ "next_check": "12:00 PM",
  "mode": "paper",
- "updated": "2026-12-14T11:50:33-05:00",
+ "updated": "2026-12-14T11:55:33-05:00",
  "date": "Mon \u00b7 Dec 14",
  "day": {
   "pills": [
@@ -439,7 +439,8 @@
      "11:30",
      "11:35",
      "11:40",
-     "11:45"
+     "11:45",
+     "11:50"
     ],
     "closes": [
      708.74,
@@ -469,7 +470,8 @@
      706.17,
      706.7,
      705.54,
-     703.28
+     703.28,
+     703.46
     ],
     "box": {
      "hi": 710.93,
@@ -702,10 +704,10 @@
      {
       "t": "11:35",
       "o": 706.18,
-      "h": 706.71,
-      "l": 705.86,
+      "h": 706.73,
+      "l": 705.85,
       "c": 706.7,
-      "v": 236121.7881
+      "v": 396389.7881
      },
      {
       "t": "11:40",
@@ -722,6 +724,14 @@
       "l": 703.03,
       "c": 703.28,
       "v": 692798.56701
+     },
+     {
+      "t": "11:50",
+      "o": 703.17,
+      "h": 703.58,
+      "l": 702.43,
+      "c": 703.46,
+      "v": 305989.0
      }
     ],
     "opens": [
@@ -752,7 +762,8 @@
      707.45,
      706.18,
      706.65,
-     705.48
+     705.48,
+     703.17
     ],
     "highs": [
      709.11,
@@ -780,9 +791,10 @@
      709.05,
      708.37,
      707.69,
-     706.71,
+     706.73,
      706.76,
-     705.48
+     705.48,
+     703.58
     ],
     "lows": [
      706.74,
@@ -810,9 +822,10 @@
      708.01,
      707.39,
      705.93,
-     705.86,
+     705.85,
      705.21,
-     703.03
+     703.03,
+     702.43
     ],
     "volumes": [
      863735.39577,
@@ -840,9 +853,10 @@
      187379.0,
      465883.0,
      564794.0,
-     236121.7881,
+     396389.7881,
      132855.51221,
-     692798.56701
+     692798.56701,
+     305989.0
     ],
     "shadows": [
      {
@@ -879,9 +893,10 @@
      709.4789,
      709.3873,
      709.2206,
-     709.1525,
-     709.1077,
-     708.7667
+     709.1083,
+     709.0648,
+     708.7317,
+     708.5764
     ]
    },
    "levels": [
@@ -998,7 +1013,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 703.28
+    "last_c": 703.46
    },
    "action": {
     "word": "NO BUY",
@@ -1114,7 +1129,8 @@
      "11:30",
      "11:35",
      "11:40",
-     "11:45"
+     "11:45",
+     "11:50"
     ],
     "closes": [
      645.15,
@@ -1142,9 +1158,10 @@
      644.84,
      644.52,
      642.62,
-     643.34,
+     643.32,
      642.09,
-     639.35
+     639.35,
+     639.72
     ],
     "box": {
      "hi": 649.45,
@@ -1362,11 +1379,11 @@
      },
      {
       "t": "11:35",
-      "o": 642.61,
+      "o": 642.63,
       "h": 643.37,
       "l": 642.3,
-      "c": 643.34,
-      "v": 239533.0
+      "c": 643.32,
+      "v": 356204.0
      },
      {
       "t": "11:40",
@@ -1383,6 +1400,14 @@
       "l": 639.31,
       "c": 639.35,
       "v": 340881.179269
+     },
+     {
+      "t": "11:50",
+      "o": 639.37,
+      "h": 639.91,
+      "l": 638.46,
+      "c": 639.72,
+      "v": 379903.257058
      }
     ],
     "opens": [
@@ -1411,9 +1436,10 @@
      646.13,
      644.88,
      644.56,
-     642.61,
+     642.63,
      643.32,
-     642.07
+     642.07,
+     639.37
     ],
     "highs": [
      645.77,
@@ -1443,7 +1469,8 @@
      644.77,
      643.37,
      643.38,
-     642.09
+     642.09,
+     639.91
     ],
     "lows": [
      641.01,
@@ -1473,7 +1500,8 @@
      642.43,
      642.3,
      641.73,
-     639.31
+     639.31,
+     638.46
     ],
     "volumes": [
      865797.451627,
@@ -1501,9 +1529,10 @@
      251135.0,
      306137.348,
      385448.0,
-     239533.0,
+     356204.0,
      192732.417614,
-     340881.179269
+     340881.179269,
+     379903.257058
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1533,9 +1562,10 @@
      647.0889,
      647.0096,
      646.8612,
-     646.7683,
-     646.6852,
-     646.4759
+     646.7244,
+     646.6431,
+     646.4375,
+     646.1926
     ]
    },
    "levels": [
@@ -1642,7 +1672,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-14",
     "planned_exit": "15:30",
-    "last_c": 639.35
+    "last_c": 639.72
    },
    "action": {
     "word": "NO TRADE",
