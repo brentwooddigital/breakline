@@ -346,6 +346,7 @@ footer p{margin:0;max-width:70ch}
 .planwrap>summary::-webkit-details-marker{display:none}
 .planwrap>summary h2::after{content:" ▾";font-size:.6em;color:var(--faint)}
 .planwrap:not([open])>summary h2::after{content:" ▸"}
+.dre{margin:0 0 12px}.dre p{margin:2px 0;font-size:13px;line-height:1.5}.dre p:first-child{font-weight:650}
 .pflags{display:grid;gap:6px;margin-bottom:10px}
 .pflags:empty{display:none}
 .pflag{padding:9px 12px;border-radius:12px;border:1px solid var(--line-2);background:var(--panel);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);font-size:var(--fs-ui)}
@@ -1333,7 +1334,11 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
     </div>
    </details>
   </div>
- </section>
+    <div class="panel box" id="dayReview" hidden>
+    <h3>Day review — why it worked or didn’t</h3>
+    <div id="dayReviewBody"></div>
+   </div>
+</section>
 
  <section id="record" data-tab="record" aria-labelledby="record-h">
   <div class="sh"><h2 id="record-h">Track record</h2><span class="meta">Percent per trade · no dollar amounts</span></div>
@@ -2727,6 +2732,17 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
    if(on){const a=dp.getBoundingClientRect(),b=on.getBoundingClientRect();if(b.right>a.right-24)dp.scrollLeft+=b.right-a.right+24;else if(b.left<a.left)dp.scrollLeft-=a.left-b.left}}
  }
 
+ function renderReview(AD){
+  const box=$('dayReview'), body=$('dayReviewBody');
+  if(!box||!body)return;
+  const R=AD&&AD.review, blk=R&&R.symbols&&R.symbols[SEL];
+  const evs=blk?(blk.events||[]).filter(e=>e.kind!=='no_signal'):[];
+  if(!evs.length){box.hidden=true;body.innerHTML='';return}
+  box.hidden=false;
+  body.innerHTML=evs.map(e=>'<div class="dre">'+(e.lines||[]).map(ln=>'<p>'+esc(ln)+'</p>').join('')+'</div>').join('')
+   +(blk.eod_recorded?'':'<p class="cnote">Provisional until tonight’s recorder run completes the day. Features were frozen at signal time; outcomes are joined after the close.</p>')
+   +(R.caveat?'<p class="cnote">'+esc(R.caveat)+'</p>':'');
+ }
  function chartMode(phone){const v=store.get('bl.chart');return v==='simple'||v==='full'?v:(phone?'simple':'full')}
  const ICON=(()=>{const w=d=>'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';return{
   clock:w('<circle cx="8" cy="8" r="6"/><path d="M8 4.8V8l2 1.4"/>'),
@@ -2935,7 +2951,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   const view=stocksFor(D);
   // A saved day shows its own tape, status and numbers, not today's (audit 2026-12-01).
   const AD=view.arch||D;
-  renderTape(AD); renderKpis(AD, !!view.arch); renderDays(D);
+  renderTape(AD); renderKpis(AD, !!view.arch); renderDays(D); renderReview(AD);
   if(view.arch){const f=$('fresh');f.className='fresh closed';f.textContent='Saved day \u00b7 at the close'}else renderFresh(D);
   const recs=asRows(D);
   const dayIso=view.arch?DAY:view.live?fileDay(D):(view.day&&view.day.date);
