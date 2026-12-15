@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-15T09:50:41-05:00",
+  "asof": "2026-12-15T09:55:34-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is up 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is up 1.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.4%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.4%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.85,
+   "price": 23.97,
    "prev": 24.58,
-   "chg_pct": -3.0,
-   "move": "Down 3.0% from yesterday's close of 24.6.",
-   "why": "Down 3.0% from yesterday's close of 24.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -2.5,
+   "move": "Down 2.5% from yesterday's close of 24.6.",
+   "why": "Down 2.5% from yesterday's close of 24.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.63,
+   "price": 76.66,
    "prev": 77.78,
-   "chg_pct": -1.5,
-   "move": "Down 1.5% from yesterday's close of 77.78.",
+   "chg_pct": -1.4,
+   "move": "Down 1.4% from yesterday's close of 77.78.",
    "range": "Near the bottom of the last month (low 75.68).",
-   "why": "Down 1.5% from yesterday's close of 77.78. Reuters: Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
+   "why": "Down 1.4% from yesterday's close of 77.78. Reuters: Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.867,
-   "chg_bps": 0.8,
-   "move": "10-year is 4.87%, up 0.8 bp."
+   "price": 4.871,
+   "chg_bps": 1.2,
+   "move": "10-year is 4.87%, up 1.2 bp."
   }
  },
  "curve": [
@@ -391,9 +391,9 @@
   }
  ],
  "session": true,
- "next_check": "9:55 AM",
+ "next_check": "10:00 AM",
  "mode": "paper",
- "updated": "2026-12-15T09:50:35-05:00",
+ "updated": "2026-12-15T09:55:33-05:00",
  "date": "Tue \u00b7 Dec 15",
  "day": {
   "pills": [
@@ -420,13 +420,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      700.78,
      699.87,
      700.64,
-     698.75
+     698.75,
+     699.27
     ],
     "box": {
      "hi": 701.88,
@@ -446,11 +448,11 @@
      },
      {
       "t": "9:35",
-      "o": 700.77,
+      "o": 700.78,
       "h": 701.16,
       "l": 699.82,
       "c": 699.87,
-      "v": 258059.40573
+      "v": 607600.40573
      },
      {
       "t": "9:40",
@@ -467,39 +469,52 @@
       "l": 698.46,
       "c": 698.75,
       "v": 297812.0
+     },
+     {
+      "t": "9:50",
+      "o": 698.79,
+      "h": 700.37,
+      "l": 698.36,
+      "c": 699.27,
+      "v": 349035.0
      }
     ],
     "opens": [
      701.14,
-     700.77,
+     700.78,
      699.86,
-     700.69
+     700.69,
+     698.79
     ],
     "highs": [
      701.89,
      701.16,
      700.8,
-     700.78
+     700.78,
+     700.37
     ],
     "lows": [
      699.96,
      699.82,
      699.64,
-     698.46
+     698.46,
+     698.36
     ],
     "volumes": [
      1258911.12263,
-     258059.40573,
+     607600.40573,
      243332.858673,
-     297812.0
+     297812.0,
+     349035.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      700.8767,
-     700.7757,
-     700.7183,
-     700.5174
+     700.6835,
+     700.6462,
+     700.4834,
+     700.3378
     ]
    },
    "levels": [
@@ -639,13 +654,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      637.27,
-     636.63,
+     636.67,
      637.73,
-     635.42
+     635.42,
+     635.9
     ],
     "box": {
      "hi": 639.23,
@@ -667,9 +684,9 @@
       "t": "9:35",
       "o": 637.28,
       "h": 637.81,
-      "l": 635.77,
-      "c": 636.63,
-      "v": 365927.64568
+      "l": 635.76,
+      "c": 636.67,
+      "v": 675898.64568
      },
      {
       "t": "9:40",
@@ -686,39 +703,52 @@
       "l": 635.08,
       "c": 635.42,
       "v": 244682.0
+     },
+     {
+      "t": "9:50",
+      "o": 635.51,
+      "h": 637.04,
+      "l": 634.76,
+      "c": 635.9,
+      "v": 264718.0
      }
     ],
     "opens": [
      637.32,
      637.28,
      636.66,
-     637.71
+     637.71,
+     635.51
     ],
     "highs": [
      639.23,
      637.81,
      638.0,
-     638.0
+     638.0,
+     637.04
     ],
     "lows": [
      636.15,
-     635.77,
+     635.76,
      636.43,
-     635.08
+     635.08,
+     634.76
     ],
     "volumes": [
      1003213.643829,
-     365927.64568,
+     675898.64568,
      343871.495978,
-     244682.0
+     244682.0,
+     264718.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      637.55,
-     637.3326,
-     637.3435,
-     637.1964
+     637.2266,
+     637.2538,
+     637.1365,
+     637.0073
     ]
    },
    "levels": [
