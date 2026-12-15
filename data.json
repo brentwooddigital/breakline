@@ -102,10 +102,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-15T09:40:34-05:00",
+  "asof": "2026-12-15T09:45:34-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is up 1.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is up 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -127,7 +127,7 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.6,
+   "price": 76.62,
    "prev": 77.78,
    "chg_pct": -1.5,
    "move": "Down 1.5% from yesterday's close of 77.78.",
@@ -141,9 +141,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.875,
-   "chg_bps": 1.6,
-   "move": "10-year is 4.88%, up 1.6 bp."
+   "price": 4.867,
+   "chg_bps": 0.8,
+   "move": "10-year is 4.87%, up 0.8 bp."
   }
  },
  "curve": [
@@ -388,9 +388,9 @@
   }
  ],
  "session": true,
- "next_check": "9:45 AM",
+ "next_check": "9:50 AM",
  "mode": "paper",
- "updated": "2026-12-15T09:40:33-05:00",
+ "updated": "2026-12-15T09:45:33-05:00",
  "date": "Tue \u00b7 Dec 15",
  "day": {
   "pills": [
@@ -415,13 +415,18 @@
     "symbol": "SPY",
     "times": [
      "9:30",
-     "9:35"
+     "9:35",
+     "9:40"
     ],
     "closes": [
      700.78,
-     699.87
+     699.87,
+     700.64
     ],
-    "box": null,
+    "box": {
+     "hi": 701.88,
+     "lo": 699.64
+    },
     "lines": [],
     "marks": [],
     "prev_close": 697.44,
@@ -441,29 +446,42 @@
       "l": 699.82,
       "c": 699.87,
       "v": 258059.40573
+     },
+     {
+      "t": "9:40",
+      "o": 699.86,
+      "h": 700.8,
+      "l": 699.64,
+      "c": 700.64,
+      "v": 243332.858673
      }
     ],
     "opens": [
      701.15,
-     700.77
+     700.77,
+     699.86
     ],
     "highs": [
      701.88,
-     701.16
+     701.16,
+     700.8
     ],
     "lows": [
      699.98,
-     699.82
+     699.82,
+     699.64
     ],
     "volumes": [
      529405.12263,
-     258059.40573
+     258059.40573,
+     243332.858673
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      700.88,
-     700.6845
+     700.6845,
+     700.6079
     ]
    },
    "levels": [
@@ -493,9 +511,19 @@
      false
     ],
     [
+     "Range high",
+     701.88,
+     true
+    ],
+    [
      "Pre-market low",
      700.29,
      false
+    ],
+    [
+     "Range low",
+     699.64,
+     true
     ],
     [
      "Prior-day low",
@@ -515,6 +543,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.32%",
+     "0.8x its normal \u00b7 normal"
+    ],
     [
      "Normal box",
      "0.40%",
@@ -586,13 +619,18 @@
     "symbol": "QQQ",
     "times": [
      "9:30",
-     "9:35"
+     "9:35",
+     "9:40"
     ],
     "closes": [
      637.27,
-     636.63
+     636.63,
+     637.73
     ],
-    "box": null,
+    "box": {
+     "hi": 639.23,
+     "lo": 635.77
+    },
     "lines": [],
     "marks": [],
     "prev_close": 631.8,
@@ -612,29 +650,42 @@
       "l": 635.77,
       "c": 636.63,
       "v": 365927.64568
+     },
+     {
+      "t": "9:40",
+      "o": 636.66,
+      "h": 638.0,
+      "l": 636.43,
+      "c": 637.73,
+      "v": 343871.495978
      }
     ],
     "opens": [
      637.32,
-     637.28
+     637.28,
+     636.66
     ],
     "highs": [
      639.23,
-     637.81
+     637.81,
+     638.0
     ],
     "lows": [
      636.15,
-     635.77
+     635.77,
+     636.43
     ],
     "volumes": [
      606404.643829,
-     365927.64568
+     365927.64568,
+     343871.495978
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      637.55,
-     637.2439
+     637.2439,
+     637.2812
     ]
    },
    "levels": [
@@ -664,6 +715,16 @@
      false
     ],
     [
+     "Range high",
+     639.23,
+     true
+    ],
+    [
+     "Range low",
+     635.77,
+     true
+    ],
+    [
      "Prior-day low",
      631.76,
      false
@@ -686,6 +747,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.54%",
+     "0.8x its normal \u00b7 normal"
+    ],
     [
      "Normal box",
      "0.72%",
