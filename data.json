@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-15T12:55:34-05:00",
+  "asof": "2026-12-15T13:00:35-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.2% and the 10-year is down 2.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.1% and the 10-year is down 2.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.2%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.2%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.1%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.1%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 25.31,
+   "price": 25.22,
    "prev": 24.58,
-   "chg_pct": 3.0,
-   "move": "Up 3.0% from yesterday's close of 24.6.",
-   "why": "Up 3.0% from yesterday's close of 24.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": 2.6,
+   "move": "Up 2.6% from yesterday's close of 24.6.",
+   "why": "Up 2.6% from yesterday's close of 24.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.06,
+   "price": 76.13,
    "prev": 77.78,
-   "chg_pct": -2.2,
-   "move": "Down 2.2% from yesterday's close of 77.78.",
+   "chg_pct": -2.1,
+   "move": "Down 2.1% from yesterday's close of 77.78.",
    "range": "Near the bottom of the last month (low 75.68).",
-   "why": "Down 2.2% from yesterday's close of 77.78. Oilprice.com: Brent Buckles Under the Weight of 2027 Oversupply Fears",
+   "why": "Down 2.1% from yesterday's close of 77.78. Oilprice.com: Brent Buckles Under the Weight of 2027 Oversupply Fears",
    "headline": {
     "source": "Oilprice.com",
     "title": "Brent Buckles Under the Weight of 2027 Oversupply Fears"
@@ -391,9 +391,9 @@
   }
  ],
  "session": true,
- "next_check": "1:00 PM",
+ "next_check": "1:05 PM",
  "mode": "paper",
- "updated": "2026-12-15T12:55:33-05:00",
+ "updated": "2026-12-15T13:00:34-05:00",
  "date": "Tue \u00b7 Dec 15",
  "day": {
   "pills": [
@@ -457,7 +457,8 @@
      "12:35",
      "12:40",
      "12:45",
-     "12:50"
+     "12:50",
+     "12:55"
     ],
     "closes": [
      700.78,
@@ -500,7 +501,8 @@
      692.55,
      692.83,
      692.83,
-     692.03
+     692.03,
+     692.36
     ],
     "box": {
      "hi": 701.88,
@@ -816,11 +818,11 @@
      },
      {
       "t": "12:40",
-      "o": 692.48,
+      "o": 692.52,
       "h": 692.85,
       "l": 692.13,
       "c": 692.83,
-      "v": 191215.0
+      "v": 326113.0
      },
      {
       "t": "12:45",
@@ -837,6 +839,14 @@
       "l": 691.96,
       "c": 692.03,
       "v": 205873.0
+     },
+     {
+      "t": "12:55",
+      "o": 692.08,
+      "h": 692.49,
+      "l": 691.98,
+      "c": 692.36,
+      "v": 109320.344145
      }
     ],
     "opens": [
@@ -878,9 +888,10 @@
      693.66,
      692.93,
      692.54,
-     692.48,
+     692.52,
      692.82,
-     692.83
+     692.83,
+     692.08
     ],
     "highs": [
      701.89,
@@ -923,7 +934,8 @@
      692.72,
      692.85,
      693.14,
-     692.94
+     692.94,
+     692.49
     ],
     "lows": [
      699.96,
@@ -966,7 +978,8 @@
      692.2,
      692.13,
      692.42,
-     691.96
+     691.96,
+     691.98
     ],
     "volumes": [
      1258911.12263,
@@ -1007,9 +1020,10 @@
      248410.0,
      258552.0,
      373290.778922,
-     191215.0,
+     326113.0,
      103550.0,
-     205873.0
+     205873.0,
+     109320.344145
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1052,9 +1066,10 @@
      696.4109,
      696.3597,
      696.2814,
-     696.2436,
-     696.2246,
-     696.182
+     696.2175,
+     696.1987,
+     696.1567,
+     696.1346
     ]
    },
    "levels": [
@@ -1236,7 +1251,8 @@
      "12:35",
      "12:40",
      "12:45",
-     "12:50"
+     "12:50",
+     "12:55"
     ],
     "closes": [
      637.27,
@@ -1279,7 +1295,8 @@
      632.11,
      632.38,
      632.72,
-     631.65
+     631.65,
+     632.04
     ],
     "box": {
      "hi": 639.23,
@@ -1599,7 +1616,7 @@
       "h": 632.39,
       "l": 631.55,
       "c": 632.38,
-      "v": 86962.0
+      "v": 135014.0
      },
      {
       "t": "12:45",
@@ -1616,6 +1633,14 @@
       "l": 631.53,
       "c": 631.65,
       "v": 77093.21
+     },
+     {
+      "t": "12:55",
+      "o": 631.65,
+      "h": 632.2,
+      "l": 631.64,
+      "c": 632.04,
+      "v": 64947.399031
      }
     ],
     "opens": [
@@ -1659,7 +1684,8 @@
      632.3,
      632.09,
      632.31,
-     632.64
+     632.64,
+     631.65
     ],
     "highs": [
      639.23,
@@ -1702,7 +1728,8 @@
      632.46,
      632.39,
      632.83,
-     632.83
+     632.83,
+     632.2
     ],
     "lows": [
      636.15,
@@ -1745,7 +1772,8 @@
      631.86,
      631.55,
      631.94,
-     631.53
+     631.53,
+     631.64
     ],
     "volumes": [
      1003213.643829,
@@ -1786,9 +1814,10 @@
      108133.0,
      123614.0,
      184453.449872,
-     86962.0,
+     135014.0,
      73213.020774,
-     77093.21
+     77093.21,
+     64947.399031
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1831,9 +1860,10 @@
      634.1964,
      634.1818,
      634.1539,
-     634.1407,
-     634.1319,
-     634.1199
+     634.1335,
+     634.1247,
+     634.1128,
+     634.1027
     ]
    },
    "levels": [
