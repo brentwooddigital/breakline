@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-15T09:55:34-05:00",
+  "asof": "2026-12-15T10:00:35-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is up 1.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.1% and the 10-year is up 1.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.4%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.4%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.1%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.1%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.97,
+   "price": 23.67,
    "prev": 24.58,
-   "chg_pct": -2.5,
-   "move": "Down 2.5% from yesterday's close of 24.6.",
-   "why": "Down 2.5% from yesterday's close of 24.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -3.7,
+   "move": "Down 3.7% from yesterday's close of 24.6.",
+   "why": "Down 3.7% from yesterday's close of 24.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,23 +130,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 76.66,
+   "price": 76.9,
    "prev": 77.78,
-   "chg_pct": -1.4,
-   "move": "Down 1.4% from yesterday's close of 77.78.",
-   "range": "Near the bottom of the last month (low 75.68).",
-   "why": "Down 1.4% from yesterday's close of 77.78. Reuters: Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
+   "chg_pct": -1.1,
+   "move": "Down 1.1% from yesterday's close of 77.78.",
+   "range": "Inside the last month, 75.68 to 89.49.",
+   "why": "Down 1.1% from yesterday's close of 77.78. The Wall Street Journal: Oil Futures Back in the Red on Oversupply Concerns",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output"
+    "source": "The Wall Street Journal",
+    "title": "Oil Futures Back in the Red on Oversupply Concerns"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.871,
-   "chg_bps": 1.2,
-   "move": "10-year is 4.87%, up 1.2 bp."
+   "price": 4.875,
+   "chg_bps": 1.6,
+   "move": "10-year is 4.88%, up 1.6 bp."
   }
  },
  "curve": [
@@ -391,9 +391,9 @@
   }
  ],
  "session": true,
- "next_check": "10:00 AM",
+ "next_check": "10:05 AM",
  "mode": "paper",
- "updated": "2026-12-15T09:55:33-05:00",
+ "updated": "2026-12-15T10:00:34-05:00",
  "date": "Tue \u00b7 Dec 15",
  "day": {
   "pills": [
@@ -421,14 +421,16 @@
      "9:35",
      "9:40",
      "9:45",
-     "9:50"
+     "9:50",
+     "9:55"
     ],
     "closes": [
      700.78,
      699.87,
-     700.64,
+     700.63,
      698.75,
-     699.27
+     699.27,
+     697.69
     ],
     "box": {
      "hi": 701.88,
@@ -458,9 +460,9 @@
       "t": "9:40",
       "o": 699.86,
       "h": 700.8,
-      "l": 699.64,
-      "c": 700.64,
-      "v": 243332.858673
+      "l": 699.63,
+      "c": 700.63,
+      "v": 431584.858673
      },
      {
       "t": "9:45",
@@ -477,6 +479,14 @@
       "l": 698.36,
       "c": 699.27,
       "v": 349035.0
+     },
+     {
+      "t": "9:55",
+      "o": 699.2,
+      "h": 699.4,
+      "l": 697.52,
+      "c": 697.69,
+      "v": 375985.224
      }
     ],
     "opens": [
@@ -484,37 +494,42 @@
      700.78,
      699.86,
      700.69,
-     698.79
+     698.79,
+     699.2
     ],
     "highs": [
      701.89,
      701.16,
      700.8,
      700.78,
-     700.37
+     700.37,
+     699.4
     ],
     "lows": [
      699.96,
      699.82,
-     699.64,
+     699.63,
      698.46,
-     698.36
+     698.36,
+     697.52
     ],
     "volumes": [
      1258911.12263,
      607600.40573,
-     243332.858673,
+     431584.858673,
      297812.0,
-     349035.0
+     349035.0,
+     375985.224
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      700.8767,
      700.6835,
-     700.6462,
-     700.4834,
-     700.3378
+     700.6215,
+     700.4733,
+     700.3382,
+     700.0965
     ]
    },
    "levels": [
@@ -655,14 +670,16 @@
      "9:35",
      "9:40",
      "9:45",
-     "9:50"
+     "9:50",
+     "9:55"
     ],
     "closes": [
      637.27,
      636.67,
      637.73,
      635.42,
-     635.9
+     635.9,
+     633.74
     ],
     "box": {
      "hi": 639.23,
@@ -694,7 +711,7 @@
       "h": 638.0,
       "l": 636.43,
       "c": 637.73,
-      "v": 343871.495978
+      "v": 528604.495978
      },
      {
       "t": "9:45",
@@ -711,6 +728,14 @@
       "l": 634.76,
       "c": 635.9,
       "v": 264718.0
+     },
+     {
+      "t": "9:55",
+      "o": 635.9,
+      "h": 636.18,
+      "l": 633.45,
+      "c": 633.74,
+      "v": 270478.837432
      }
     ],
     "opens": [
@@ -718,37 +743,42 @@
      637.28,
      636.66,
      637.71,
-     635.51
+     635.51,
+     635.9
     ],
     "highs": [
      639.23,
      637.81,
      638.0,
      638.0,
-     637.04
+     637.04,
+     636.18
     ],
     "lows": [
      636.15,
      635.76,
      636.43,
      635.08,
-     634.76
+     634.76,
+     633.45
     ],
     "volumes": [
      1003213.643829,
      675898.64568,
-     343871.495978,
+     528604.495978,
      244682.0,
-     264718.0
+     264718.0,
+     270478.837432
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      637.55,
      637.2266,
-     637.2538,
-     637.1365,
-     637.0073
+     637.2649,
+     637.1554,
+     637.0331,
+     636.7998
     ]
    },
    "levels": [
