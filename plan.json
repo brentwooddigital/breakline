@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-15T09:00:28-05:00",
+ "built": "2026-12-15T09:15:27-05:00",
  "for": "2026-12-15",
  "for_label": "Tuesday, Dec 15",
  "title": "Today's plan",
@@ -39,25 +39,25 @@
  ],
  "tape": {
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.1% and the 10-year is up 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.6% and the 10-year is up 0.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 23.54,
+   "price": 23.64,
    "prev": 24.58,
-   "chg_pct": -4.2,
-   "move": "Down 4.2% from yesterday's close of 24.6.",
-   "why": "Down 4.2% from yesterday's close of 24.6.",
+   "chg_pct": -3.8,
+   "move": "Down 3.8% from yesterday's close of 24.6.",
+   "why": "Down 3.8% from yesterday's close of 24.6.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 76.95,
+   "price": 76.57,
    "prev": 77.78,
-   "chg_pct": -1.1,
-   "move": "Down 1.1% from yesterday's close of 77.78.",
-   "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 1.1% from yesterday's close of 77.78. Reuters: Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
+   "chg_pct": -1.6,
+   "move": "Down 1.6% from yesterday's close of 77.78.",
+   "range": "Near the bottom of the last month (low 75.68).",
+   "why": "Down 1.6% from yesterday's close of 77.78. Reuters: Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output"
@@ -66,11 +66,11 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.867,
-   "chg_bps": 0.8,
-   "move": "10-year is 4.87%, up 0.8 bp."
+   "price": 4.865,
+   "chg_bps": 0.6,
+   "move": "10-year is 4.87%, up 0.6 bp."
   },
-  "asof": "2026-12-15T09:00:28-05:00"
+  "asof": "2026-12-15T09:15:28-05:00"
  },
  "market_news": [
   {
@@ -103,9 +103,10 @@
    "night": null,
    "walls": {
     "Most calls": 710.0,
-    "Most puts": 700.0
+    "Most puts": 690.0,
+    "Busiest strike": 703.0
    },
-   "last": 702.02,
+   "last": 701.63,
    "pc": 697.44,
    "ph": 711.64,
    "pl": 697.35,
@@ -119,7 +120,7 @@
     "R2": 716.43,
     "R3": 721.23
    },
-   "gap_pct": 0.66,
+   "gap_pct": 0.6,
    "pmh": 704.37,
    "pml": 700.29,
    "typ_box_pct": 0.402,
@@ -135,19 +136,19 @@
    "watch": [
     "Break up: take 1/3 at P 702.14, then R1 706.94.",
     "Break down: take 1/3 at S1 692.65, then S2 687.85. Prior-day low 697.35 is in the way.",
-    "Gapping up 0.7%. Expect a wide box; over 2\u00d7 normal means size down.",
-    "Open interest (yesterday's close): most calls at 710, most puts at 700. Most open overall at 710. Context only: these strikes have not held better than other levels in tests."
+    "Gapping up 0.6%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 710, most puts at 690. Most open overall at 710. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
   "QQQ": {
    "night": null,
    "walls": {
-    "Most calls": 655.0,
+    "Most calls": 645.0,
     "Most puts": 630.0,
-    "Busiest strike": 647.0
+    "Busiest strike": 650.0
    },
-   "last": 637.96,
+   "last": 637.26,
    "pc": 631.8,
    "ph": 650.16,
    "pl": 631.76,
@@ -161,7 +162,7 @@
     "R2": 656.31,
     "R3": 662.45
    },
-   "gap_pct": 0.97,
+   "gap_pct": 0.86,
    "pmh": 640.03,
    "pml": 631.33,
    "typ_box_pct": 0.724,
@@ -175,10 +176,10 @@
     "r": -24.9
    },
    "watch": [
-    "Break up: take 1/3 at R1 644.05, then R2 656.31. Prior-day high 650.16 is in the way.",
-    "Break down: take 1/3 at P 637.91, then S1 625.65. Prior-day low 631.76 is in the way.",
-    "Gapping up 1.0%. Expect a wide box; over 2\u00d7 normal means size down.",
-    "Open interest (yesterday's close): most calls at 655, most puts at 630. Most open overall at 630. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at P 637.91, then R1 644.05.",
+    "Break down: take 1/3 at S1 625.65, then S2 619.51. Prior-day low 631.76 is in the way.",
+    "Gapping up 0.9%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 645, most puts at 630. Most open overall at 630. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
