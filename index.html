@@ -1361,7 +1361,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   <div class="panel tablewrap bytick vers" id="versBox" hidden><table><thead><tr><th>Rules version</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th></tr></thead><tbody id="versRows"></tbody></table>
    <p class="calnote">The rules changed during paper trading, so here is each version on its own. SPY and QQQ going the same way the same morning count as one bet.</p></div>
   <div class="panel tablewrap bytick vers" id="sidesBox" hidden><table><thead><tr><th>Side</th><th class="r">Taken (avg)</th><th class="r">Signals graded</th><th class="r">Target first</th><th class="r">Stop first</th><th class="r">Out of time</th></tr></thead><tbody id="sidesRows"></tbody></table>
-   <p class="calnote">Every signal, taken or skipped, graded by what the stock hit first: the first target, the stop or 3:30. Calls and puts behave differently, so they're kept apart.</p></div>
+   <p class="calnote">Every morning break, taken or skipped, graded by what the stock hit first: the first target, the stop or 3:30. After-11 signals are only watched, never taken, so they get their own rows. Calls and puts behave differently, so they're kept apart.</p></div>
   <details class="fold" id="foldNums"><summary><span>More numbers</span><span class="meta">Averages, win rate, each ticker, each trade</span></summary>
   <div class="stats" id="stats"></div>
   <div class="panel tablewrap bytick"><table><thead><tr><th>Ticker</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th><th class="r">Best</th><th class="r">Worst</th></tr></thead><tbody id="byTick"></tbody></table></div>
@@ -3376,12 +3376,13 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   const box=$('sidesBox'); if(!box)return;
   try{
    const S=LRN&&LRN.sides;
-   if(!S||!((S.calls&&S.calls.graded_n)||(S.puts&&S.puts.graded_n))){box.hidden=true;return}
+   if(!S||!['calls','puts','late_calls','late_puts'].some(k=>S[k]&&S[k].graded_n)){box.hidden=true;return}
    const pc=x=>x==null?'—':Math.round(x)+'%';
    const row=(lab,s)=>{s=s||{};const cls=s.taken_avg==null?'':s.taken_avg>0?'pos':'neg';
     return '<tr><td><b>'+lab+'</b></td><td class="r '+cls+'">'+(s.taken_n&&s.taken_avg!=null?sgn(s.taken_avg)+'<div class="vnote">'+s.taken_n+' trade'+(s.taken_n===1?'':'s')+'</div>':'—')+'</td>'
      +'<td class="r">'+(s.graded_n||0)+'</td><td class="r">'+pc(s.target_pct)+'</td><td class="r">'+pc(s.stop_pct)+'</td><td class="r">'+pc(s.time_pct)+'</td></tr>'};
-   setH($('sidesRows'),row('Calls',S.calls)+row('Puts',S.puts));
+   setH($('sidesRows'),row('Calls',S.calls)+row('Puts',S.puts)
+    +(S.late_calls&&S.late_calls.graded_n?row('After-11 calls',S.late_calls):'')+(S.late_puts&&S.late_puts.graded_n?row('After-11 puts',S.late_puts):''));
    box.hidden=false;
   }catch(e){console.error(e);box.hidden=true}
  }
