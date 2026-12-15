@@ -102,48 +102,48 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-15T07:01:00-05:00",
-  "lean": "quiet",
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
+  "asof": "2026-12-15T09:20:35-05:00",
+  "lean": "bullish",
+  "label": "Lean up",
+  "strategy": "Calls and puts both stay open. Oil is down 1.3% and the 10-year is up 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 1.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 1.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil is down 1.3%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.3%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 23.92,
+   "price": 23.64,
    "prev": 24.58,
-   "chg_pct": -2.7,
-   "move": "Down 2.7% from yesterday's close of 24.6.",
-   "why": "Down 2.7% from yesterday's close of 24.6.",
+   "chg_pct": -3.8,
+   "move": "Down 3.8% from yesterday's close of 24.6.",
+   "why": "Down 3.8% from yesterday's close of 24.6.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 77.02,
+   "price": 76.79,
    "prev": 77.78,
-   "chg_pct": -1.0,
-   "move": "Down 1.0% from yesterday's close of 77.78.",
-   "range": "Inside the last month, 75.68 to 89.49.",
-   "why": "Down 1.0% from yesterday's close of 77.78. MT Newswires: Commerzbank Says Treasuries Soften, US Equity Futures Higher, Oil Prices Range-Bound",
+   "chg_pct": -1.3,
+   "move": "Down 1.3% from yesterday's close of 77.78.",
+   "range": "Near the bottom of the last month (low 75.68).",
+   "why": "Down 1.3% from yesterday's close of 77.78. Reuters: Oil prices fall on surplus concerns, even as Saudi Arabia cuts output",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Commerzbank Says Treasuries Soften, US Equity Futures Higher, Oil Prices Range-Bound"
+    "source": "Reuters",
+    "title": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.859,
-   "chg_bps": -2.4,
-   "move": "10-year is 4.86%, down 2.4 bp."
+   "price": 4.867,
+   "chg_bps": 0.8,
+   "move": "10-year is 4.87%, up 0.8 bp."
   }
  },
  "curve": [
@@ -387,18 +387,18 @@
    ]
   }
  ],
- "session": false,
- "next_check": null,
+ "session": true,
+ "next_check": "9:25 AM",
  "mode": "paper",
- "updated": "2026-12-15T07:01:00-05:00",
+ "updated": "2026-12-15T09:20:33-05:00",
  "date": "Tue \u00b7 Dec 15",
  "day": {
   "pills": [
-   "Paper",
-   "New day"
+   "Sitting out",
+   "Paper"
   ],
-  "headline": "No trades yet. The box forms 9:30\u20139:45.",
-  "sub": "Levels and targets are on the Plan tab. Buy alerts can start at 9:45."
+  "headline": "Sitting out today: CPI/PPI morning.",
+  "sub": ""
  },
  "symbols": [
   "SPY",
@@ -406,15 +406,71 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "sitout",
+   "label": "No trade today",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "Sitting out today: CPI/PPI morning.",
+   "sub": "Some days the odds are worse than usual. No trade is a position too.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Prior-day high",
+     711.64,
+     false
+    ],
+    [
+     "Most calls",
+     710.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     706.9366666666668,
+     true
+    ],
+    [
+     "Pre-market high",
+     704.37,
+     false
+    ],
+    [
+     "Busiest strike",
+     703.0,
+     false
+    ],
+    [
+     "Pre-market low",
+     700.29,
+     false
+    ],
+    [
+     "Prior-day low",
+     697.35,
+     false
+    ],
+    [
+     "S1 pivot",
+     692.6466666666669,
+     true
+    ],
+    [
+     "Most puts",
+     690.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.40%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "28%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "7 trades",
@@ -433,27 +489,105 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait",
+    "word": "NO TRADE",
+    "tone": "none",
+    "tile": "No trade today",
     "lines": [
      [
-      "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "Why",
+      "CPI/PPI morning"
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-15",
+    "price": 701.63,
+    "at": "2026-12-15T09:15:41-05:00",
+    "call_wall": {
+     "strike": 710.0,
+     "oi": 11392
+    },
+    "put_wall": {
+     "strike": 690.0,
+     "oi": 9371
+    },
+    "magnet": {
+     "strike": 710.0,
+     "oi": 14737,
+     "share": 8
+    },
+    "busiest": {
+     "strike": 703.0,
+     "vol": 6837
+    }
    }
   },
   "QQQ": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "sitout",
+   "label": "No trade today",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "Sitting out today: CPI/PPI morning.",
+   "sub": "Some days the odds are worse than usual. No trade is a position too.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Prior-day high",
+     650.16,
+     false
+    ],
+    [
+     "Busiest strike",
+     650.0,
+     false
+    ],
+    [
+     "Most calls",
+     645.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     644.0533333333333,
+     true
+    ],
+    [
+     "Pre-market high",
+     640.03,
+     false
+    ],
+    [
+     "Prior-day low",
+     631.76,
+     false
+    ],
+    [
+     "Pre-market low",
+     631.33,
+     false
+    ],
+    [
+     "Most puts",
+     630.0,
+     false
+    ],
+    [
+     "S1 pivot",
+     625.6533333333333,
+     true
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.72%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "42%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "6 trades",
@@ -472,15 +606,37 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait",
+    "word": "NO TRADE",
+    "tone": "none",
+    "tile": "No trade today",
     "lines": [
      [
-      "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "Why",
+      "CPI/PPI morning"
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-15",
+    "price": 637.26,
+    "at": "2026-12-15T09:15:46-05:00",
+    "call_wall": {
+     "strike": 645.0,
+     "oi": 6739
+    },
+    "put_wall": {
+     "strike": 630.0,
+     "oi": 10830
+    },
+    "magnet": {
+     "strike": 630.0,
+     "oi": 11428,
+     "share": 9
+    },
+    "busiest": {
+     "strike": 650.0,
+     "vol": 7505
+    }
    }
   }
  },
