@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-16T12:45:37-05:00",
+  "asof": "2026-12-16T12:50:34-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 2.2% and the 10-year is up 5.4 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 2.3% and the 10-year is up 5.6 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 2.2% and the 10-year is up 5.4 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 2.2% and the 10-year is up 5.4 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 2.3% and the 10-year is up 5.6 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 2.3% and the 10-year is up 5.6 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.34,
+   "price": 24.25,
    "prev": 25.38,
-   "chg_pct": -4.1,
-   "move": "Down 4.1% from yesterday's close of 25.4.",
-   "why": "Down 4.1% from yesterday's close of 25.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -4.5,
+   "move": "Down 4.5% from yesterday's close of 25.4.",
+   "why": "Down 4.5% from yesterday's close of 25.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 78.2,
+   "price": 78.31,
    "prev": 76.54,
-   "chg_pct": 2.2,
-   "move": "Up 2.2% from yesterday's close of 76.54.",
+   "chg_pct": 2.3,
+   "move": "Up 2.3% from yesterday's close of 76.54.",
    "range": "Inside the last month, 75.57 to 89.49.",
-   "why": "Up 2.2% from yesterday's close of 76.54. Reuters: Oil prices rise more than 2% on US crude stock draw, Middle East tanker attacks",
+   "why": "Up 2.3% from yesterday's close of 76.54. Reuters: Oil prices rise more than 2% on US crude stock draw, Middle East tanker attacks",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices rise more than 2% on US crude stock draw, Middle East tanker attacks"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.893,
-   "chg_bps": 5.4,
-   "move": "10-year is 4.89%, up 5.4 bp."
+   "price": 4.895,
+   "chg_bps": 5.6,
+   "move": "10-year is 4.89%, up 5.6 bp."
   }
  },
  "curve": [
@@ -391,9 +391,9 @@
   }
  ],
  "session": true,
- "next_check": "12:50 PM",
+ "next_check": "12:55 PM",
  "mode": "paper",
- "updated": "2026-12-16T12:45:34-05:00",
+ "updated": "2026-12-16T12:50:34-05:00",
  "date": "Wed \u00b7 Dec 16",
  "day": {
   "pills": [
@@ -454,7 +454,8 @@
      "12:25",
      "12:30",
      "12:35",
-     "12:40"
+     "12:40",
+     "12:45"
     ],
     "closes": [
      691.85,
@@ -495,7 +496,8 @@
      691.95,
      692.35,
      693.09,
-     693.93
+     693.93,
+     693.99
     ],
     "box": {
      "hi": 692.37,
@@ -819,7 +821,7 @@
       "h": 692.87,
       "l": 691.85,
       "c": 692.35,
-      "v": 120054.672
+      "v": 194471.672
      },
      {
       "t": "12:35",
@@ -836,6 +838,14 @@
       "l": 692.59,
       "c": 693.93,
       "v": 111078.549149
+     },
+     {
+      "t": "12:45",
+      "o": 693.97,
+      "h": 694.64,
+      "l": 693.81,
+      "c": 693.99,
+      "v": 191000.0
      }
     ],
     "opens": [
@@ -877,7 +887,8 @@
      692.46,
      691.99,
      692.36,
-     693.07
+     693.07,
+     693.97
     ],
     "highs": [
      692.28,
@@ -918,7 +929,8 @@
      692.81,
      692.87,
      693.14,
-     693.97
+     693.97,
+     694.64
     ],
     "lows": [
      690.81,
@@ -959,7 +971,8 @@
      691.95,
      691.85,
      692.06,
-     692.59
+     692.59,
+     693.81
     ],
     "volumes": [
      1474463.73677,
@@ -998,9 +1011,10 @@
      199712.0,
      194289.333188,
      190751.202789,
-     120054.672,
+     194471.672,
      73306.97368,
-     111078.549149
+     111078.549149,
+     191000.0
     ],
     "shadows": [
      {
@@ -1048,9 +1062,10 @@
      690.7108,
      690.7288,
      690.743,
-     690.7525,
-     690.7597,
-     690.7745
+     690.7583,
+     690.7655,
+     690.7802,
+     690.811
     ]
    },
    "levels": [
@@ -1167,7 +1182,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-16",
     "planned_exit": "15:30",
-    "last_c": 693.93
+    "last_c": 693.99
    },
    "action": {
     "word": "NO BUY",
@@ -1294,7 +1309,8 @@
      "12:25",
      "12:30",
      "12:35",
-     "12:40"
+     "12:40",
+     "12:45"
     ],
     "closes": [
      635.79,
@@ -1335,7 +1351,8 @@
      632.02,
      632.67,
      633.56,
-     634.64
+     634.64,
+     634.51
     ],
     "box": {
      "hi": 636.32,
@@ -1664,7 +1681,7 @@
       "h": 633.27,
       "l": 631.91,
       "c": 632.67,
-      "v": 94898.0
+      "v": 153183.0
      },
      {
       "t": "12:35",
@@ -1681,6 +1698,14 @@
       "l": 632.91,
       "c": 634.64,
       "v": 109718.555338
+     },
+     {
+      "t": "12:45",
+      "o": 634.63,
+      "h": 635.34,
+      "l": 634.28,
+      "c": 634.51,
+      "v": 189933.5
      }
     ],
     "opens": [
@@ -1722,7 +1747,8 @@
      632.97,
      632.13,
      632.71,
-     633.48
+     633.48,
+     634.63
     ],
     "highs": [
      636.32,
@@ -1763,7 +1789,8 @@
      633.39,
      633.27,
      633.67,
-     634.68
+     634.68,
+     635.34
     ],
     "lows": [
      634.05,
@@ -1804,7 +1831,8 @@
      632.02,
      631.91,
      632.34,
-     632.91
+     632.91,
+     634.28
     ],
     "volumes": [
      1097298.657984,
@@ -1843,9 +1871,10 @@
      130762.0,
      233022.0,
      140144.0,
-     94898.0,
+     153183.0,
      96870.0,
-     109718.555338
+     109718.555338,
+     189933.5
     ],
     "shadows": [
      {
@@ -1906,9 +1935,10 @@
      632.7415,
      632.747,
      632.7445,
-     632.7437,
-     632.7465,
-     632.756
+     632.7432,
+     632.746,
+     632.7554,
+     632.7791
     ]
    },
    "levels": [
