@@ -102,10 +102,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-16T11:40:35-05:00",
+  "asof": "2026-12-16T11:45:34-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.9% and the 10-year is up 2.8 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 2.0% and the 10-year is up 2.4 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -117,11 +117,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 25.16,
+   "price": 25.3,
    "prev": 25.38,
-   "chg_pct": -0.9,
-   "move": "Down 0.9% from yesterday's close of 25.4.",
-   "why": "Down 0.9% from yesterday's close of 25.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 25.4.",
+   "why": "Down 0.3% from yesterday's close of 25.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 77.97,
+   "price": 78.05,
    "prev": 76.54,
-   "chg_pct": 1.9,
-   "move": "Up 1.9% from yesterday's close of 76.54.",
+   "chg_pct": 2.0,
+   "move": "Up 2.0% from yesterday's close of 76.54.",
    "range": "Inside the last month, 75.57 to 89.49.",
-   "why": "Up 1.9% from yesterday's close of 76.54. Simply Wall St.: Is Shell (LSE:SHEL) Cheap After Oil Price Swings And Upgrade Hopes?",
+   "why": "Up 2.0% from yesterday's close of 76.54. Simply Wall St.: Is Shell (LSE:SHEL) Cheap After Oil Price Swings And Upgrade Hopes?",
    "headline": {
     "source": "Simply Wall St.",
     "title": "Is Shell (LSE:SHEL) Cheap After Oil Price Swings And Upgrade Hopes?"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.867,
-   "chg_bps": 2.8,
-   "move": "10-year is 4.87%, up 2.8 bp."
+   "price": 4.863,
+   "chg_bps": 2.4,
+   "move": "10-year is 4.86%, up 2.4 bp."
   }
  },
  "curve": [
@@ -391,9 +391,9 @@
   }
  ],
  "session": true,
- "next_check": "11:45 AM",
+ "next_check": "11:50 AM",
  "mode": "paper",
- "updated": "2026-12-16T11:40:34-05:00",
+ "updated": "2026-12-16T11:45:34-05:00",
  "date": "Wed \u00b7 Dec 16",
  "day": {
   "pills": [
@@ -441,7 +441,8 @@
      "11:20",
      "11:25",
      "11:30",
-     "11:35"
+     "11:35",
+     "11:40"
     ],
     "closes": [
      691.85,
@@ -469,7 +470,8 @@
      689.41,
      688.7,
      689.43,
-     690.13
+     690.13,
+     691.86
     ],
     "box": {
      "hi": 692.37,
@@ -680,11 +682,11 @@
      },
      {
       "t": "11:25",
-      "o": 689.4,
+      "o": 689.41,
       "h": 689.42,
       "l": 688.54,
       "c": 688.7,
-      "v": 153671.383504
+      "v": 323743.383504
      },
      {
       "t": "11:30",
@@ -701,6 +703,14 @@
       "l": 689.16,
       "c": 690.13,
       "v": 139309.912294
+     },
+     {
+      "t": "11:40",
+      "o": 690.12,
+      "h": 692.16,
+      "l": 689.95,
+      "c": 691.86,
+      "v": 395772.819026
      }
     ],
     "opens": [
@@ -727,9 +737,10 @@
      688.74,
      689.3,
      689.81,
-     689.4,
+     689.41,
      688.72,
-     689.41
+     689.41,
+     690.12
     ],
     "highs": [
      692.28,
@@ -757,7 +768,8 @@
      690.52,
      689.42,
      689.95,
-     690.21
+     690.21,
+     692.16
     ],
     "lows": [
      690.81,
@@ -785,7 +797,8 @@
      689.22,
      688.54,
      688.37,
-     689.16
+     689.16,
+     689.95
     ],
     "volumes": [
      1474463.73677,
@@ -811,9 +824,10 @@
      662848.585012,
      456915.66612,
      389104.93636,
-     153671.383504,
+     323743.383504,
      218405.0866,
-     139309.912294
+     139309.912294,
+     395772.819026
     ],
     "shadows": [
      {
@@ -848,9 +862,10 @@
      690.497,
      690.4641,
      690.4452,
-     690.4298,
-     690.4135,
-     690.4084
+     690.4132,
+     690.3972,
+     690.3923,
+     690.4147
     ]
    },
    "levels": [
@@ -1066,7 +1081,8 @@
      "11:20",
      "11:25",
      "11:30",
-     "11:35"
+     "11:35",
+     "11:40"
     ],
     "closes": [
      635.79,
@@ -1094,7 +1110,8 @@
      630.16,
      629.0,
      629.53,
-     630.37
+     630.37,
+     632.81
     ],
     "box": {
      "hi": 636.32,
@@ -1120,6 +1137,11 @@
       "i": 18,
       "kind": "move",
       "label": "MOVE \u2193"
+     },
+     {
+      "i": 26,
+      "kind": "moveexit",
+      "label": "-0.56%"
      }
     ],
     "prev_close": 626.37,
@@ -1310,11 +1332,11 @@
      },
      {
       "t": "11:25",
-      "o": 630.12,
+      "o": 630.11,
       "h": 630.12,
       "l": 628.77,
       "c": 629.0,
-      "v": 146282.0
+      "v": 255783.0
      },
      {
       "t": "11:30",
@@ -1331,6 +1353,14 @@
       "l": 629.19,
       "c": 630.37,
       "v": 160529.0
+     },
+     {
+      "t": "11:40",
+      "o": 630.34,
+      "h": 633.17,
+      "l": 630.26,
+      "c": 632.81,
+      "v": 306098.586567
      }
     ],
     "opens": [
@@ -1357,9 +1387,10 @@
      628.9,
      629.67,
      630.54,
-     630.12,
+     630.11,
      629.01,
-     629.58
+     629.58,
+     630.34
     ],
     "highs": [
      636.32,
@@ -1387,7 +1418,8 @@
      631.45,
      630.12,
      630.08,
-     630.44
+     630.44,
+     633.17
     ],
     "lows": [
      634.05,
@@ -1415,7 +1447,8 @@
      629.85,
      628.77,
      628.44,
-     629.19
+     629.19,
+     630.26
     ],
     "volumes": [
      1097298.657984,
@@ -1441,9 +1474,10 @@
      514347.808458,
      389881.783897,
      358352.0,
-     146282.0,
+     255783.0,
      183195.191916,
-     160529.0
+     160529.0,
+     306098.586567
     ],
     "shadows": [
      {
@@ -1491,9 +1525,10 @@
      633.0741,
      632.9657,
      632.8883,
-     632.8431,
-     632.789,
-     632.7516
+     632.8101,
+     632.7569,
+     632.7203,
+     632.7044
     ]
    },
    "levels": [
@@ -1602,15 +1637,15 @@
     "level": 630.62,
     "entry": 629.44,
     "stop": 632.08,
-    "status": "open",
-    "exit_time": null,
-    "exit": null,
-    "result": null,
-    "reason": null,
+    "status": "closed",
+    "exit_time": "11:45",
+    "exit": 632.81,
+    "result": -0.56,
+    "reason": "stop",
     "option": "puts, paper context only",
     "date": "2026-12-16",
     "planned_exit": "15:30",
-    "last_c": 630.37
+    "last_c": 632.81
    },
    "action": {
     "word": "NO BUY",
