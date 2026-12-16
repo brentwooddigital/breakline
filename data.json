@@ -102,7 +102,7 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-16T09:40:35-05:00",
+  "asof": "2026-12-16T09:45:34-05:00",
   "lean": "mixed",
   "label": "Tape split",
   "strategy": "Calls and puts both stay open. Oil is up 2.1% and the 10-year is up 3.0 bp, so they disagree. The opening-range close picks the side.",
@@ -130,7 +130,7 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 78.13,
+   "price": 78.17,
    "prev": 76.54,
    "chg_pct": 2.1,
    "move": "Up 2.1% from yesterday's close of 76.54.",
@@ -391,15 +391,15 @@
   }
  ],
  "session": true,
- "next_check": "9:45 AM",
+ "next_check": "9:50 AM",
  "mode": "paper",
- "updated": "2026-12-16T09:40:34-05:00",
+ "updated": "2026-12-16T09:45:33-05:00",
  "date": "Wed \u00b7 Dec 16",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "No trades yet. The box forms 9:30\u20139:45.",
+  "headline": "No trades yet.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -408,12 +408,84 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "waiting",
+   "label": "Wait for a break",
    "result": null,
-   "headline": "The box forms 9:30 to 9:45.",
-   "sub": "A trade needs a 5-minute close outside it.",
-   "chart": null,
+   "headline": "Waiting for a 5-minute close outside the SPY box.",
+   "sub": "Box $690.83 to $692.37. Entries allowed until 11:00.",
+   "chart": {
+    "symbol": "SPY",
+    "times": [
+     "9:30",
+     "9:35",
+     "9:40"
+    ],
+    "closes": [
+     691.85,
+     692.19,
+     691.11
+    ],
+    "box": {
+     "hi": 692.37,
+     "lo": 690.83
+    },
+    "lines": [],
+    "marks": [],
+    "prev_close": 688.53,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 691.93,
+      "h": 692.28,
+      "l": 690.83,
+      "c": 691.85,
+      "v": 650466.73677
+     },
+     {
+      "t": "9:35",
+      "o": 691.84,
+      "h": 692.24,
+      "l": 690.86,
+      "c": 692.19,
+      "v": 365134.0
+     },
+     {
+      "t": "9:40",
+      "o": 692.2,
+      "h": 692.37,
+      "l": 691.0,
+      "c": 691.11,
+      "v": 303966.563
+     }
+    ],
+    "opens": [
+     691.93,
+     691.84,
+     692.2
+    ],
+    "highs": [
+     692.28,
+     692.24,
+     692.37
+    ],
+    "lows": [
+     690.83,
+     690.86,
+     691.0
+    ],
+    "volumes": [
+     650466.73677,
+     365134.0,
+     303966.563
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     691.6533,
+     691.6929,
+     691.6469
+    ]
+   },
    "levels": [
     [
      "Prior-day high",
@@ -441,9 +513,19 @@
      false
     ],
     [
+     "Range high",
+     692.37,
+     true
+    ],
+    [
      "Pre-market low",
      691.56,
      false
+    ],
+    [
+     "Range low",
+     690.83,
+     true
     ],
     [
      "Prior-day low",
@@ -463,6 +545,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.22%",
+     "0.6x its normal \u00b7 normal"
+    ],
     [
      "Normal box",
      "0.40%",
@@ -493,11 +580,19 @@
    "action": {
     "word": "WAIT",
     "tone": "wait",
-    "tile": "Wait",
+    "tile": "Wait for a break",
     "lines": [
      [
-      "When",
-      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
+      "Buy calls if",
+      "a 5-minute candle closes above 692.37"
+     ],
+     [
+      "Buy puts if",
+      "a 5-minute candle closes below 690.83"
+     ],
+     [
+      "Until",
+      "11:00. No break by then means no trade today."
      ]
     ]
    },
@@ -525,12 +620,84 @@
    }
   },
   "QQQ": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "waiting",
+   "label": "Wait for a break",
    "result": null,
-   "headline": "The box forms 9:30 to 9:45.",
-   "sub": "A trade needs a 5-minute close outside it.",
-   "chart": null,
+   "headline": "Waiting for a 5-minute close outside the QQQ box.",
+   "sub": "Box $633.40 to $636.32. Entries allowed until 11:00.",
+   "chart": {
+    "symbol": "QQQ",
+    "times": [
+     "9:30",
+     "9:35",
+     "9:40"
+    ],
+    "closes": [
+     635.79,
+     635.58,
+     633.68
+    ],
+    "box": {
+     "hi": 636.32,
+     "lo": 633.4
+    },
+    "lines": [],
+    "marks": [],
+    "prev_close": 626.37,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 635.35,
+      "h": 636.32,
+      "l": 634.05,
+      "c": 635.79,
+      "v": 583941.657984
+     },
+     {
+      "t": "9:35",
+      "o": 635.78,
+      "h": 635.83,
+      "l": 634.08,
+      "c": 635.58,
+      "v": 331329.0
+     },
+     {
+      "t": "9:40",
+      "o": 635.57,
+      "h": 635.78,
+      "l": 633.4,
+      "c": 633.68,
+      "v": 290469.376212
+     }
+    ],
+    "opens": [
+     635.35,
+     635.78,
+     635.57
+    ],
+    "highs": [
+     636.32,
+     635.83,
+     635.78
+    ],
+    "lows": [
+     634.05,
+     634.08,
+     633.4
+    ],
+    "volumes": [
+     583941.657984,
+     331329.0,
+     290469.376212
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     635.3867,
+     635.3058,
+     635.0603
+    ]
+   },
    "levels": [
     [
      "Most calls",
@@ -553,6 +720,11 @@
      false
     ],
     [
+     "Range high",
+     636.32,
+     true
+    ],
+    [
      "Busiest strike",
      635.0,
      false
@@ -560,6 +732,11 @@
     [
      "R1 pivot",
      634.9533333333333,
+     true
+    ],
+    [
+     "Range low",
+     633.4,
      true
     ],
     [
@@ -585,6 +762,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.46%",
+     "0.6x its normal \u00b7 normal"
+    ],
     [
      "Normal box",
      "0.72%",
@@ -615,11 +797,19 @@
    "action": {
     "word": "WAIT",
     "tone": "wait",
-    "tile": "Wait",
+    "tile": "Wait for a break",
     "lines": [
      [
-      "When",
-      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
+      "Buy calls if",
+      "a 5-minute candle closes above 636.32"
+     ],
+     [
+      "Buy puts if",
+      "a 5-minute candle closes below 633.40"
+     ],
+     [
+      "Until",
+      "11:00. No break by then means no trade today."
      ]
     ]
    },
