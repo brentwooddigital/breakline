@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-15T16:20:27-05:00",
+ "built": "2026-12-16T07:00:28-05:00",
  "for": "2026-12-16",
  "for_label": "Wednesday, Dec 16",
- "title": "Tomorrow's plan",
- "phase": "evening",
+ "title": "Today's plan",
+ "phase": "premarket",
  "flags": [
   {
    "tone": "warn",
@@ -12,7 +12,7 @@
   },
   {
    "tone": "warn",
-   "text": "SPX gamma (Dec 14): negative. Breaks have tended to run further, in both directions. Context only, not a rule."
+   "text": "SPX gamma (Dec 15): negative. Breaks have tended to run further, in both directions. Context only, not a rule."
   }
  ],
  "timeline": [
@@ -34,15 +34,15 @@
   ]
  ],
  "tape": {
-  "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.4% and the 10-year is down 2.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "label": "Oil quiet",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 25.24,
-   "prev": 24.58,
-   "chg_pct": 2.7,
-   "move": "Up 2.7% from yesterday's close of 24.6.",
-   "why": "Up 2.7% from yesterday's close of 24.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "price": 24.51,
+   "prev": 25.38,
+   "chg_pct": -3.4,
+   "move": "Down 3.4% from yesterday's close of 25.4.",
+   "why": "Down 3.4% from yesterday's close of 25.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -51,17 +51,17 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 75.95,
-   "prev": 77.78,
-   "chg_pct": -2.4,
-   "move": "Down 2.4% from yesterday's close of 77.78.",
-   "range": "Near the bottom of the last month (low 75.68).",
-   "why": "Down 2.4% from yesterday's close of 77.78. Reuters: Oil prices fall to four-month low as demand worries outweigh shipping threats",
+   "price": 77.02,
+   "prev": 76.54,
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 76.54.",
+   "range": "Inside the last month, 75.57 to 89.49.",
+   "why": "Up 0.6% from yesterday's close of 76.54. Reuters: Oil rebounds slightly but remains near four-month lows",
    "headline": {
     "source": "Reuters",
-    "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats"
+    "title": "Oil rebounds slightly but remains near four-month lows"
    },
-   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
+   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
@@ -69,32 +69,32 @@
    "chg_bps": -2.0,
    "move": "10-year is 4.84%, down 2.0 bp."
   },
-  "asof": "2026-12-15T16:20:37-05:00"
+  "asof": "2026-12-16T07:00:29-05:00"
  },
  "market_news": [
   {
-   "title": "Have strategists been overly bearish since the 2008 financial crisis?",
-   "source": "Yahoo Finance Video",
-   "time": "Tue 12:59 PM",
-   "url": "https://finance.yahoo.com/video/have-strategists-been-overly-bearish-since-the-2008-financial-crisis-175902655.html"
-  },
-  {
-   "title": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
-   "source": "Yahoo Finance Video",
-   "time": "Tue 12:30 PM",
-   "url": "https://finance.yahoo.com/video/bitcoin-being-affected-hot-ppi-173000165.html"
-  },
-  {
-   "title": "JPMorgan, Jefferies slash 2027 S&P 500 targets: Here's why",
-   "source": "Yahoo Finance Video",
-   "time": "Tue 10:13 AM",
-   "url": "https://finance.yahoo.com/video/jpmorgan-jefferies-slash-2027-sp-500-targets-heres-why-151353223.html"
-  },
-  {
-   "title": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
    "source": "Yahoo Finance",
-   "time": "Tue 7:50 AM",
-   "url": "https://finance.yahoo.com/markets/article/the-sp-500-is-having-its-fourth-worst-start-to-december-since-1950-but-history-says-a-santa-claus-rally-could-still-be-coming-125014042.html"
+   "time": "Wed 4:36 AM",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  },
+  {
+   "title": "Wall Street is sending mixed messages of alarming doom and massive gains",
+   "source": "Yahoo Finance",
+   "time": "Wed 6:00 AM",
+   "url": "https://finance.yahoo.com/markets/article/wall-street-is-sending-mixed-messages-of-alarming-doom-and-massive-gains-110000721.html"
+  },
+  {
+   "title": "Dow Jones Futures: Techs Signal Another Strong Open, What Could Go Wrong? Anthropic, Nvidia Rising",
+   "source": "Investor's Business Daily",
+   "time": "Wed 6:45 AM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo"
+  },
+  {
+   "title": "Morning Bid: Nvidia halved",
+   "source": "Reuters",
+   "time": "Wed 6:35 AM",
+   "url": "https://finance.yahoo.com/economy/policy/articles/morning-bid-nvidia-halved-113531057.html"
   }
  ],
  "tickers": {
@@ -105,7 +105,7 @@
     "Most puts": 680.0,
     "Busiest strike": 690.0
    },
-   "last": 688.53,
+   "last": 692.61,
    "pc": 688.53,
    "ph": 701.89,
    "pl": 688.45,
@@ -119,13 +119,13 @@
     "R2": 706.4,
     "R3": 710.9
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 0.59,
+   "pmh": 694.47,
+   "pml": 691.56,
    "typ_box_pct": 0.402,
    "typ_box_usd": 2.77,
-   "trend5": -4.7,
-   "trend_days": 5,
+   "trend5": -6.2,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -135,7 +135,8 @@
    "watch": [
     "Break up: take 1/3 at P 692.96, then R1 697.46.",
     "Break down: take 1/3 at S1 684.02, then S2 679.52. Prior-day low 688.45 is in the way.",
-    "Open interest (yesterday's close): most calls at 700, most puts at 680. Most open overall at 680. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 16.)"
+    "Gapping up 0.6%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 700, most puts at 680. Most open overall at 680. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
@@ -143,10 +144,10 @@
    "night": null,
    "walls": {
     "Most calls": 640.0,
-    "Most puts": 616.0,
+    "Most puts": 620.0,
     "Busiest strike": 630.0
    },
-   "last": 626.37,
+   "last": 633.43,
    "pc": 626.37,
    "ph": 639.23,
    "pl": 626.34,
@@ -160,13 +161,13 @@
     "R2": 643.54,
     "R3": 647.84
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 1.13,
+   "pmh": 634.56,
+   "pml": 631.39,
    "typ_box_pct": 0.724,
    "typ_box_usd": 4.53,
-   "trend5": -3.1,
-   "trend_days": 5,
+   "trend5": -5.2,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -174,9 +175,10 @@
     "r": -24.9
    },
    "watch": [
-    "Break up: take 1/3 at P 630.65, then R1 634.95.",
-    "Break down: take 1/3 at S1 622.06, then S2 617.76. Prior-day low 626.34 is in the way.",
-    "Open interest (yesterday's close): most calls at 640, most puts at 616. Most open overall at 640. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 16.)"
+    "Break up: take 1/3 at R1 634.95, then R2 643.54. Prior-day high 639.23 is in the way.",
+    "Break down: take 1/3 at P 630.65, then S1 622.06. Prior-day low 626.34 is in the way.",
+    "Gapping up 1.1%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 640, most puts at 620. Most open overall at 640. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
