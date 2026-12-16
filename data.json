@@ -102,10 +102,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-16T10:00:35-05:00",
+  "asof": "2026-12-16T10:05:34-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.9% and the 10-year is up 3.4 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 1.7% and the 10-year is up 1.2 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -117,11 +117,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 24.46,
+   "price": 24.95,
    "prev": 25.38,
-   "chg_pct": -3.6,
-   "move": "Down 3.6% from yesterday's close of 25.4.",
-   "why": "Down 3.6% from yesterday's close of 25.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -1.7,
+   "move": "Down 1.7% from yesterday's close of 25.4.",
+   "why": "Down 1.7% from yesterday's close of 25.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,23 +130,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 78.0,
+   "price": 77.83,
    "prev": 76.54,
-   "chg_pct": 1.9,
-   "move": "Up 1.9% from yesterday's close of 76.54.",
+   "chg_pct": 1.7,
+   "move": "Up 1.7% from yesterday's close of 76.54.",
    "range": "Inside the last month, 75.57 to 89.49.",
-   "why": "Up 1.9% from yesterday's close of 76.54. 24/7 Wall St.: Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
+   "why": "Up 1.7% from yesterday's close of 76.54. Associated Press: BC-Crude Oil Futures",
    "headline": {
-    "source": "24/7 Wall St.",
-    "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next"
+    "source": "Associated Press",
+    "title": "BC-Crude Oil Futures"
    },
    "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.873,
-   "chg_bps": 3.4,
-   "move": "10-year is 4.87%, up 3.4 bp."
+   "price": 4.851,
+   "chg_bps": 1.2,
+   "move": "10-year is 4.85%, up 1.2 bp."
   }
  },
  "curve": [
@@ -391,9 +391,9 @@
   }
  ],
  "session": true,
- "next_check": "10:05 AM",
+ "next_check": "10:10 AM",
  "mode": "paper",
- "updated": "2026-12-16T10:00:34-05:00",
+ "updated": "2026-12-16T10:05:34-05:00",
  "date": "Wed \u00b7 Dec 16",
  "day": {
   "pills": [
@@ -421,15 +421,17 @@
      "9:40",
      "9:45",
      "9:50",
-     "9:55"
+     "9:55",
+     "10:00"
     ],
     "closes": [
      691.85,
      692.21,
      691.11,
-     689.39,
+     689.4,
      688.75,
-     689.19
+     689.19,
+     689.37
     ],
     "box": {
      "hi": 692.37,
@@ -480,11 +482,11 @@
      },
      {
       "t": "9:45",
-      "o": 691.12,
+      "o": 691.11,
       "h": 691.87,
       "l": 689.39,
-      "c": 689.39,
-      "v": 446033.0
+      "c": 689.4,
+      "v": 982129.0
      },
      {
       "t": "9:50",
@@ -501,15 +503,24 @@
       "l": 688.33,
       "c": 689.19,
       "v": 390666.0
+     },
+     {
+      "t": "10:00",
+      "o": 689.26,
+      "h": 689.92,
+      "l": 688.74,
+      "c": 689.37,
+      "v": 486013.326936
      }
     ],
     "opens": [
      691.9,
      691.85,
      692.22,
-     691.12,
+     691.11,
      689.38,
-     688.7
+     688.7,
+     689.26
     ],
     "highs": [
      692.28,
@@ -517,7 +528,8 @@
      692.39,
      691.87,
      689.88,
-     689.57
+     689.57,
+     689.92
     ],
     "lows": [
      690.81,
@@ -525,15 +537,17 @@
      691.0,
      689.39,
      688.49,
-     688.33
+     688.33,
+     688.74
     ],
     "volumes": [
      1474463.73677,
      752063.0,
      669289.563,
-     446033.0,
+     982129.0,
      370268.330547,
-     390666.0
+     390666.0,
+     486013.326936
     ],
     "shadows": [
      {
@@ -548,9 +562,10 @@
      691.6467,
      691.6883,
      691.6448,
-     691.4542,
-     691.2134,
-     691.0055
+     691.284,
+     691.0884,
+     690.915,
+     690.766
     ]
    },
    "levels": [
@@ -746,7 +761,8 @@
      "9:40",
      "9:45",
      "9:50",
-     "9:55"
+     "9:55",
+     "10:00"
     ],
     "closes": [
      635.79,
@@ -754,7 +770,8 @@
      633.68,
      632.03,
      631.15,
-     631.39
+     631.39,
+     632.7
     ],
     "box": {
      "hi": 636.32,
@@ -805,11 +822,11 @@
      },
      {
       "t": "9:45",
-      "o": 633.72,
+      "o": 633.69,
       "h": 634.5,
       "l": 632.03,
       "c": 632.03,
-      "v": 329676.478417
+      "v": 541028.478417
      },
      {
       "t": "9:50",
@@ -826,15 +843,24 @@
       "l": 630.62,
       "c": 631.39,
       "v": 338919.204783
+     },
+     {
+      "t": "10:00",
+      "o": 631.47,
+      "h": 632.83,
+      "l": 631.06,
+      "c": 632.7,
+      "v": 460155.128418
      }
     ],
     "opens": [
      635.35,
      635.78,
      635.57,
-     633.72,
+     633.69,
      632.11,
-     631.13
+     631.13,
+     631.47
     ],
     "highs": [
      636.32,
@@ -842,7 +868,8 @@
      635.78,
      634.5,
      632.54,
-     631.79
+     631.79,
+     632.83
     ],
     "lows": [
      634.05,
@@ -850,15 +877,17 @@
      633.4,
      632.03,
      630.66,
-     630.62
+     630.62,
+     631.06
     ],
     "volumes": [
      1097298.657984,
      569347.0,
      496253.376212,
-     329676.478417,
+     541028.478417,
      437975.83436,
-     338919.204783
+     338919.204783,
+     460155.128418
     ],
     "shadows": [
      {
@@ -873,9 +902,10 @@
      635.3867,
      635.307,
      635.0729,
-     634.7793,
-     634.2817,
-     633.9692
+     634.6288,
+     634.1856,
+     633.9014,
+     633.7024
     ]
    },
    "levels": [
