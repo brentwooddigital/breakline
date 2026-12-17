@@ -102,7 +102,7 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T09:50:37-05:00",
+  "asof": "2026-12-17T09:55:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
@@ -117,11 +117,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.77,
+   "price": 21.69,
    "prev": 23.75,
-   "chg_pct": -8.3,
-   "move": "Down 8.3% from yesterday's close of 23.8.",
-   "why": "Down 8.3% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -8.7,
+   "move": "Down 8.7% from yesterday's close of 23.8.",
+   "why": "Down 8.7% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -130,7 +130,7 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.55,
+   "price": 80.58,
    "prev": 79.92,
    "chg_pct": 0.8,
    "move": "Up 0.8% from yesterday's close of 79.92.",
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.955,
-   "chg_bps": 6.0,
-   "move": "10-year is 4.95%, up 6.0 bp."
+   "price": 4.967,
+   "chg_bps": 7.2,
+   "move": "10-year is 4.97%, up 7.2 bp."
   }
  },
  "curve": [
@@ -391,9 +391,9 @@
   }
  ],
  "session": true,
- "next_check": "9:55 AM",
+ "next_check": "10:00 AM",
  "mode": "paper",
- "updated": "2026-12-17T09:50:33-05:00",
+ "updated": "2026-12-17T09:55:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -419,13 +419,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      706.72,
      707.63,
      708.3,
-     709.99
+     709.99,
+     710.07
     ],
     "box": {
      "hi": 708.72,
@@ -460,7 +462,7 @@
       "h": 707.74,
       "l": 706.11,
       "c": 707.63,
-      "v": 432383.885092
+      "v": 915205.885092
      },
      {
       "t": "9:40",
@@ -477,31 +479,43 @@
       "l": 707.99,
       "c": 709.99,
       "v": 477505.815509
+     },
+     {
+      "t": "9:50",
+      "o": 710.03,
+      "h": 710.24,
+      "l": 709.54,
+      "c": 710.07,
+      "v": 335648.675693
      }
     ],
     "opens": [
      704.91,
      706.72,
      707.65,
-     708.28
+     708.28,
+     710.03
     ],
     "highs": [
      706.99,
      707.74,
      708.72,
-     710.29
+     710.29,
+     710.24
     ],
     "lows": [
      704.86,
      706.11,
      707.56,
-     707.99
+     707.99,
+     709.54
     ],
     "volumes": [
      1962058.0,
-     432383.885092,
+     915205.885092,
      319530.0,
-     477505.815509
+     477505.815509,
+     335648.675693
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -512,7 +526,7 @@
        "label": "Buy"
       }
      ],
-     "best_pct": 0.0
+     "best_pct": 3.4
     },
     "shadows": [],
     "strategy_b": [
@@ -525,9 +539,10 @@
     ],
     "vwap": [
      706.19,
-     706.3652,
-     706.5804,
-     707.0058
+     706.4985,
+     706.6679,
+     707.026,
+     707.2708
     ]
    },
    "levels": [
@@ -741,13 +756,15 @@
      "9:30",
      "9:35",
      "9:40",
-     "9:45"
+     "9:45",
+     "9:50"
     ],
     "closes": [
      652.96,
      654.19,
      654.74,
-     656.77
+     656.77,
+     656.93
     ],
     "box": {
      "hi": 654.99,
@@ -778,11 +795,11 @@
      },
      {
       "t": "9:35",
-      "o": 652.96,
+      "o": 652.94,
       "h": 654.35,
       "l": 652.4,
       "c": 654.19,
-      "v": 430404.0
+      "v": 796148.0
      },
      {
       "t": "9:40",
@@ -799,31 +816,43 @@
       "l": 654.54,
       "c": 656.77,
       "v": 420310.72182
+     },
+     {
+      "t": "9:50",
+      "o": 656.77,
+      "h": 657.26,
+      "l": 656.16,
+      "c": 656.93,
+      "v": 436760.131041
      }
     ],
     "opens": [
      650.67,
-     652.96,
+     652.94,
      654.21,
-     654.71
+     654.71,
+     656.77
     ],
     "highs": [
      653.04,
      654.35,
      654.99,
-     657.12
+     657.12,
+     657.26
     ],
     "lows": [
      650.19,
      652.4,
      653.58,
-     654.54
+     654.54,
+     656.16
     ],
     "volumes": [
      1483021.0,
-     430404.0,
+     796148.0,
      351497.72643,
-     420310.72182
+     420310.72182,
+     436760.131041
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -834,7 +863,7 @@
        "label": "Buy"
       }
      ],
-     "best_pct": 0.0
+     "best_pct": 10.1
     },
     "shadows": [],
     "strategy_b": [
@@ -847,9 +876,10 @@
     ],
     "vwap": [
      652.0633,
-     652.4195,
-     652.7325,
-     653.2664
+     652.6164,
+     652.8596,
+     653.312,
+     653.7467
     ]
    },
    "levels": [
