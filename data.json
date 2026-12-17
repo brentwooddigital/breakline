@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T13:10:36-05:00",
+  "asof": "2026-12-17T13:15:30-05:00",
   "lean": "bearish",
   "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 1.1% and the 10-year is up 8.2 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 1.1% and the 10-year is up 8.4 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is up 1.1% and the 10-year is up 8.2 bp, so my lean is down. This call is still the opening-range break.",
-  "agree_puts": "Oil is up 1.1% and the 10-year is up 8.2 bp, so my lean is down. This put goes with that.",
+  "agree_calls": "Oil is up 1.1% and the 10-year is up 8.4 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 1.1% and the 10-year is up 8.4 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.64,
+   "price": 20.61,
    "prev": 23.75,
-   "chg_pct": -13.1,
-   "move": "Down 13.1% from yesterday's close of 23.8.",
-   "why": "Down 13.1% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -13.2,
+   "move": "Down 13.2% from yesterday's close of 23.8.",
+   "why": "Down 13.2% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -130,7 +130,7 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.77,
+   "price": 80.76,
    "prev": 79.92,
    "chg_pct": 1.1,
    "move": "Up 1.1% from yesterday's close of 79.92.",
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.977,
-   "chg_bps": 8.2,
-   "move": "10-year is 4.98%, up 8.2 bp."
+   "price": 4.979,
+   "chg_bps": 8.4,
+   "move": "10-year is 4.98%, up 8.4 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "1:15 PM",
+ "next_check": "1:20 PM",
  "mode": "paper",
- "updated": "2026-12-17T13:10:33-05:00",
+ "updated": "2026-12-17T13:15:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -485,7 +485,8 @@
      "12:50",
      "12:55",
      "13:00",
-     "13:05"
+     "13:05",
+     "13:10"
     ],
     "closes": [
      706.72,
@@ -531,7 +532,8 @@
      716.75,
      716.65,
      717.22,
-     716.93
+     716.93,
+     717.06
     ],
     "box": {
      "hi": 708.72,
@@ -901,7 +903,7 @@
       "h": 716.78,
       "l": 716.46,
       "c": 716.65,
-      "v": 105659.717545
+      "v": 222551.717545
      },
      {
       "t": "13:00",
@@ -918,6 +920,14 @@
       "l": 716.93,
       "c": 716.93,
       "v": 139808.498729
+     },
+     {
+      "t": "13:10",
+      "o": 716.93,
+      "h": 717.3,
+      "l": 716.9,
+      "c": 717.06,
+      "v": 125429.0
      }
     ],
     "opens": [
@@ -964,7 +974,8 @@
      716.8,
      716.74,
      716.69,
-     717.25
+     717.25,
+     716.93
     ],
     "highs": [
      706.99,
@@ -1010,7 +1021,8 @@
      716.88,
      716.78,
      717.32,
-     717.32
+     717.32,
+     717.3
     ],
     "lows": [
      704.86,
@@ -1056,7 +1068,8 @@
      716.48,
      716.46,
      716.69,
-     716.93
+     716.93,
+     716.9
     ],
     "volumes": [
      1962058.0,
@@ -1100,9 +1113,10 @@
      230178.0,
      344667.0,
      361156.0,
-     105659.717545,
+     222551.717545,
      211412.930594,
-     139808.498729
+     139808.498729,
+     125429.0
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -1177,9 +1191,10 @@
      712.1831,
      712.2463,
      712.3125,
-     712.3312,
-     712.3719,
-     712.3984
+     712.3517,
+     712.392,
+     712.4183,
+     712.4417
     ]
    },
    "levels": [
@@ -1317,7 +1332,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 716.93
+    "last_c": 717.06
    },
    "action": {
     "word": "SOLD +27%",
@@ -1457,7 +1472,8 @@
      "12:50",
      "12:55",
      "13:00",
-     "13:05"
+     "13:05",
+     "13:10"
     ],
     "closes": [
      652.96,
@@ -1503,7 +1519,8 @@
      664.41,
      664.36,
      664.95,
-     664.46
+     664.46,
+     664.57
     ],
     "box": {
      "hi": 654.99,
@@ -1868,7 +1885,7 @@
       "h": 664.47,
       "l": 664.12,
       "c": 664.36,
-      "v": 106821.0
+      "v": 208722.0
      },
      {
       "t": "13:00",
@@ -1885,6 +1902,14 @@
       "l": 664.43,
       "c": 664.46,
       "v": 177088.0
+     },
+     {
+      "t": "13:10",
+      "o": 664.46,
+      "h": 664.92,
+      "l": 664.44,
+      "c": 664.57,
+      "v": 135623.0
      }
     ],
     "opens": [
@@ -1931,7 +1956,8 @@
      664.58,
      664.41,
      664.39,
-     664.97
+     664.97,
+     664.46
     ],
     "highs": [
      653.04,
@@ -1977,7 +2003,8 @@
      664.69,
      664.47,
      665.06,
-     665.07
+     665.07,
+     664.92
     ],
     "lows": [
      650.19,
@@ -2023,7 +2050,8 @@
      664.11,
      664.12,
      664.35,
-     664.43
+     664.43,
+     664.44
     ],
     "volumes": [
      1483021.0,
@@ -2067,9 +2095,10 @@
      269476.636438,
      306278.0,
      262787.199973,
-     106821.0,
+     208722.0,
      251597.0,
-     177088.0
+     177088.0,
+     135623.0
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -2139,9 +2168,10 @@
      659.0818,
      659.1659,
      659.2375,
-     659.2656,
-     659.3365,
-     659.3841
+     659.292,
+     659.3623,
+     659.4094,
+     659.4449
     ]
    },
    "levels": [
@@ -2274,7 +2304,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 664.46
+    "last_c": 664.57
    },
    "action": {
     "word": "SOLD -4%",
