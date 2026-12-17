@@ -1223,7 +1223,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(.phone) .cx dl.al dd{margin-bottom:8px}
 :where(.phone) .cx-mlab{font-size:10.5px}
 
-/* probability corridor (Plan page, collapsed by default) — local preview only */
+/* probability corridor (Plan page, collapsed by default) */
 details.corr{margin:0 0 10px}
 details.corr[open]>summary{margin-bottom:0;border-radius:14px 14px 0 0;border-bottom-color:transparent}
 html[data-skin=ledger] details.corr[open]>summary{border-radius:10px 10px 0 0}
@@ -3260,7 +3260,7 @@ html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
   setH($('pNews'),mn.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a><span class="src">'+esc(x.source)+' \u00b7 '+esc(x.time)+'</span></li>').join(''));
  }
 
- /* ---- Probability corridor (local preview) ---- */
+ /* ---- Probability corridor ---- */
  const CORR_COLOR={upper:'var(--win)',central:'var(--teal)',lower:'var(--loss)'};
  let CORR=null, corrDrawnW=0;
  function corrChart(C){
