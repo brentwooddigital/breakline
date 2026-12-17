@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T10:35:29-05:00",
+  "asof": "2026-12-17T10:40:29-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.25,
+   "price": 21.28,
    "prev": 23.75,
-   "chg_pct": -10.5,
-   "move": "Down 10.5% from yesterday's close of 23.8.",
-   "why": "Down 10.5% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -10.4,
+   "move": "Down 10.4% from yesterday's close of 23.8.",
+   "why": "Down 10.4% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.35,
+   "price": 80.45,
    "prev": 79.92,
-   "chg_pct": 0.5,
-   "move": "Up 0.5% from yesterday's close of 79.92.",
+   "chg_pct": 0.7,
+   "move": "Up 0.7% from yesterday's close of 79.92.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.5% from yesterday's close of 79.92. Associated Press: BC-Crude Oil Futures",
+   "why": "Up 0.7% from yesterday's close of 79.92. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.967,
-   "chg_bps": 7.2,
-   "move": "10-year is 4.97%, up 7.2 bp."
+   "price": 4.963,
+   "chg_bps": 6.8,
+   "move": "10-year is 4.96%, up 6.8 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "10:40 AM",
+ "next_check": "10:45 AM",
  "mode": "paper",
- "updated": "2026-12-17T10:35:29-05:00",
+ "updated": "2026-12-17T10:40:28-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -454,7 +454,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      706.72,
@@ -469,7 +470,8 @@
      712.05,
      711.69,
      711.93,
-     711.72
+     711.72,
+     711.54
     ],
     "box": {
      "hi": 708.72,
@@ -586,7 +588,7 @@
       "h": 712.19,
       "l": 711.46,
       "c": 711.69,
-      "v": 405503.311792
+      "v": 886279.311792
      },
      {
       "t": "10:25",
@@ -603,6 +605,14 @@
       "l": 711.31,
       "c": 711.72,
       "v": 295423.075
+     },
+     {
+      "t": "10:35",
+      "o": 711.71,
+      "h": 711.9,
+      "l": 711.11,
+      "c": 711.54,
+      "v": 277650.858881
      }
     ],
     "opens": [
@@ -618,7 +628,8 @@
      712.6,
      712.06,
      711.69,
-     711.92
+     711.92,
+     711.71
     ],
     "highs": [
      706.99,
@@ -633,7 +644,8 @@
      712.71,
      712.19,
      712.39,
-     712.1
+     712.1,
+     711.9
     ],
     "lows": [
      704.86,
@@ -648,7 +660,8 @@
      711.89,
      711.46,
      711.49,
-     711.31
+     711.31,
+     711.11
     ],
     "volumes": [
      1962058.0,
@@ -661,9 +674,10 @@
      669226.311792,
      886902.10627,
      785677.210124,
-     405503.311792,
+     886279.311792,
      362575.82328,
-     295423.075
+     295423.075,
+     277650.858881
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -707,9 +721,10 @@
      708.7337,
      709.1334,
      709.3987,
-     709.5,
-     709.5893,
-     709.6507
+     709.6094,
+     709.6907,
+     709.7466,
+     709.7915
     ]
    },
    "levels": [
@@ -941,7 +956,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      652.96,
@@ -956,7 +972,8 @@
      659.19,
      658.48,
      658.61,
-     658.54
+     658.54,
+     658.13
     ],
     "box": {
      "hi": 654.99,
@@ -1064,11 +1081,11 @@
      },
      {
       "t": "10:20",
-      "o": 659.2,
+      "o": 659.19,
       "h": 659.45,
       "l": 658.14,
       "c": 658.48,
-      "v": 342292.479921
+      "v": 654801.479921
      },
      {
       "t": "10:25",
@@ -1085,6 +1102,14 @@
       "l": 658.04,
       "c": 658.54,
       "v": 203761.767337
+     },
+     {
+      "t": "10:35",
+      "o": 658.56,
+      "h": 658.72,
+      "l": 657.34,
+      "c": 658.13,
+      "v": 281863.400434
      }
     ],
     "opens": [
@@ -1098,9 +1123,10 @@
      658.12,
      658.9,
      659.79,
-     659.2,
+     659.19,
      658.47,
-     658.63
+     658.63,
+     658.56
     ],
     "highs": [
      653.04,
@@ -1115,7 +1141,8 @@
      659.93,
      659.45,
      659.41,
-     658.88
+     658.88,
+     658.72
     ],
     "lows": [
      650.19,
@@ -1130,7 +1157,8 @@
      658.83,
      658.14,
      658.17,
-     658.04
+     658.04,
+     657.34
     ],
     "volumes": [
      1483021.0,
@@ -1143,9 +1171,10 @@
      615027.311904,
      516733.461466,
      610094.761642,
-     342292.479921,
+     654801.479921,
      256267.515448,
-     203761.767337
+     203761.767337,
+     281863.400434
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -1184,9 +1213,10 @@
      655.3282,
      655.6422,
      655.938,
-     656.0569,
-     656.1406,
-     656.1977
+     656.1568,
+     656.2345,
+     656.2873,
+     656.343
     ]
    },
    "levels": [
