@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-16T16:23:09-05:00",
+ "built": "2026-12-17T07:00:23-05:00",
  "for": "2026-12-17",
  "for_label": "Thursday, Dec 17",
- "title": "Tomorrow's plan",
- "phase": "evening",
+ "title": "Today's plan",
+ "phase": "premarket",
  "flags": [
   {
    "tone": "warn",
@@ -12,7 +12,7 @@
   },
   {
    "tone": "warn",
-   "text": "SPX gamma (Dec 15): negative. Breaks have tended to run further, in both directions. Context only, not a rule."
+   "text": "SPX gamma (Dec 16): negative. Breaks have tended to run further, in both directions. Context only, not a rule."
   }
  ],
  "timeline": [
@@ -34,15 +34,15 @@
   ]
  ],
  "tape": {
-  "label": "Lean down",
-  "strategy": "Calls and puts both stay open. Oil is up 3.0% and the 10-year is up 5.6 bp, which is my lean toward puts. The opening-range close still picks the side.",
+  "label": "Oil quiet",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 23.74,
-   "prev": 25.38,
-   "chg_pct": -6.5,
-   "move": "Down 6.5% from yesterday's close of 25.4.",
-   "why": "Down 6.5% from yesterday's close of 25.4. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "price": 22.18,
+   "prev": 23.75,
+   "chg_pct": -6.6,
+   "move": "Down 6.6% from yesterday's close of 23.8.",
+   "why": "Down 6.6% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -51,17 +51,17 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 78.83,
-   "prev": 76.54,
-   "chg_pct": 3.0,
-   "move": "Up 3.0% from yesterday's close of 76.54.",
-   "range": "Inside the last month, 75.57 to 89.49.",
-   "why": "Up 3.0% from yesterday's close of 76.54. The Wall Street Journal: Oil Futures Rebound Amid Gulf Shipping Threats",
+   "price": 80.06,
+   "prev": 79.92,
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 79.92.",
+   "range": "Inside the last month, 75.57 to 88.09.",
+   "why": "Up 0.2% from yesterday's close of 79.92. Reuters: Oil prices extend gains as Middle East tanker attacks fan supply concerns",
    "headline": {
-    "source": "The Wall Street Journal",
-    "title": "Oil Futures Rebound Amid Gulf Shipping Threats"
+    "source": "Reuters",
+    "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns"
    },
-   "means": "Oil up and yields up is my lean toward puts. Calls and puts both stay open. The box picks the side."
+   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
@@ -69,43 +69,42 @@
    "chg_bps": 5.6,
    "move": "10-year is 4.89%, up 5.6 bp."
   },
-  "asof": "2026-12-16T16:23:10-05:00"
+  "asof": "2026-12-17T07:00:24-05:00"
  },
  "market_news": [
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
    "source": "Yahoo Finance",
-   "time": "Wed 4:36 AM",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+   "time": "Thu 4:15 AM",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
   },
   {
-   "title": "Wall Street's December nightmare: What investors should do next",
-   "source": "Yahoo Finance Video",
-   "time": "Wed 10:23 AM",
-   "url": "https://finance.yahoo.com/video/wall-streets-december-nightmare-what-investors-should-do-next-152325158.html"
+   "title": "Nvidia stock got cut in half \u2014 and the bond market saw it coming: Chart of the Day",
+   "source": "Yahoo Finance",
+   "time": "Thu 6:00 AM",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html"
   },
   {
-   "title": "Stocks could stay under pressure until the Fed sends a critical signal",
-   "source": "Yahoo Finance",
-   "time": "Wed 6:46 AM",
-   "url": "https://finance.yahoo.com/markets/article/stocks-could-stay-under-pressure-until-the-fed-sends-a-critical-signal-114638176.html"
+   "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+   "source": "Investor's Business Daily",
+   "time": "Thu 6:48 AM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo"
   },
   {
-   "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-   "source": "Yahoo Finance",
-   "time": "Wed 8:02 AM",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html"
+   "title": "Morning Bid: Europe tightens",
+   "source": "Reuters",
+   "time": "Thu 6:46 AM",
+   "url": "https://finance.yahoo.com/markets/articles/morning-bid-europe-tightens-114647835.html"
   }
  ],
  "tickers": {
   "SPY": {
    "night": null,
    "walls": {
-    "Most calls": 701.0,
-    "Most puts": 690.0,
-    "Most open": 706.0
+    "Most calls": 707.0,
+    "Most puts": 697.0
    },
-   "last": 696.11,
+   "last": 705.18,
    "pc": 696.11,
    "ph": 698.62,
    "pl": 687.76,
@@ -119,13 +118,13 @@
     "R2": 705.02,
     "R3": 711.43
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 1.3,
+   "pmh": 705.25,
+   "pml": 702.34,
    "typ_box_pct": 0.402,
    "typ_box_usd": 2.8,
-   "trend5": -3.0,
-   "trend_days": 5,
+   "trend5": -4.0,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -133,19 +132,20 @@
     "r": -34.5
    },
    "watch": [
-    "Break up: take 1/3 at R1 700.57, then R2 705.02. Prior-day high 698.62 is in the way.",
-    "Break down: take 1/3 at P 694.16, then S1 689.71.",
-    "Open interest (yesterday's close): most calls at 701, most puts at 690. Most open overall at 706. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Thu Dec 17.)"
+    "Break up: take 1/3 at R3 711.43.",
+    "Break down: take 1/3 at R2 705.02, then R1 700.57.",
+    "Gapping up 1.3%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 707, most puts at 697. Most open overall at 707. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
   "QQQ": {
    "night": null,
    "walls": {
-    "Most calls": 640.0,
-    "Most puts": 631.0
+    "Most calls": 660.0,
+    "Most puts": 640.0
    },
-   "last": 638.85,
+   "last": 651.33,
    "pc": 638.85,
    "ph": 641.92,
    "pl": 627.83,
@@ -159,13 +159,13 @@
     "R2": 650.29,
     "R3": 658.66
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 1.95,
+   "pmh": 651.79,
+   "pml": 647.91,
    "typ_box_pct": 0.724,
    "typ_box_usd": 4.63,
    "trend5": -1.2,
-   "trend_days": 5,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-03",
@@ -173,9 +173,10 @@
     "r": -24.9
    },
    "watch": [
-    "Break up: take 1/3 at R1 644.57, then R2 650.29. Prior-day high 641.92 is in the way.",
-    "Break down: take 1/3 at P 636.20, then S1 630.48.",
-    "Open interest (yesterday's close): most calls at 640, most puts at 631. Most open overall at 640. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Thu Dec 17.)"
+    "Break up: take 1/3 at R3 658.66.",
+    "Break down: take 1/3 at R2 650.29, then R1 644.57.",
+    "Gapping up 2.0%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 660, most puts at 640. Most open overall at 640. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
