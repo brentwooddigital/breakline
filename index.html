@@ -1222,6 +1222,58 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(.phone) .cx dl.al dt{white-space:normal}
 :where(.phone) .cx dl.al dd{margin-bottom:8px}
 :where(.phone) .cx-mlab{font-size:10.5px}
+
+/* probability corridor (Plan page, collapsed by default) — local preview only */
+details.corr{margin:0 0 10px}
+details.corr[open]>summary{margin-bottom:0;border-radius:14px 14px 0 0;border-bottom-color:transparent}
+html[data-skin=ledger] details.corr[open]>summary{border-radius:10px 10px 0 0}
+html[data-skin=ember] details.corr[open]>summary{border-radius:20px 20px 0 0}
+details.corr>summary .ctitle{font-weight:500}
+details.corr>summary .meta{font:400 var(--fs-sm)/1.3 var(--display)}
+details.corr>summary .cpeek{margin-left:auto;display:flex;gap:12px;font:500 var(--fs-sm)/1 var(--mono);font-variant-numeric:tabular-nums;color:var(--dim)}
+details.corr>summary .cpeek i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;vertical-align:1px}
+details.corr[hidden]{display:none}
+.cbody{border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;background:var(--panel);padding:4px 16px 14px}
+html[data-skin=ledger] .cbody{border-radius:0 0 10px 10px}
+html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
+.chead{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;padding:10px 0 2px}
+.chead h3{margin:0;font:500 16px/1.3 var(--display)}
+.chead .csub{color:var(--dim);font-size:var(--fs-sm)}
+.clegend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-left:auto;font-size:var(--fs-sm);color:var(--dim)}
+.clegend span{display:inline-flex;align-items:center;gap:6px}
+.clegend i{width:16px;height:0;border-top:2px solid currentColor;display:inline-block}
+.clegend i.band{height:9px;border:0;border-radius:2px;background:currentColor;opacity:.28}
+.csvg{display:block;width:100%;height:auto;overflow:visible}
+.csvg text{font-family:var(--mono);font-variant-numeric:tabular-nums;fill:var(--dim)}
+.csvg .grid{stroke:var(--line);stroke-width:1}
+.csvg .axis{fill:var(--faint)}
+.csvg .now{stroke:var(--line-2);stroke-width:1}
+.csvg .hist{fill:none;stroke:var(--text);stroke-width:1.6;stroke-linejoin:round;opacity:.9}
+.csvg .med{fill:none;stroke-width:2;stroke-linejoin:round}
+.csvg .spot{fill:var(--text)}
+.csvg .lbl{font-size:12px}
+.csvg .endlbl{font-size:12px;font-weight:500}
+.ctable{width:100%;border-collapse:collapse;margin-top:6px;font-size:var(--fs-sm)}
+.ctable th{font:500 var(--fs-cap)/1.3 var(--display);color:var(--faint);text-align:right;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.ctable td{padding:8px;text-align:right;border-bottom:1px solid var(--line);font:500 var(--fs-sm)/1.3 var(--mono);font-variant-numeric:tabular-nums;color:var(--text);white-space:nowrap}
+.ctable th:first-child,.ctable td:first-child{text-align:left;padding-left:2px}
+.ctable td.nm{font-family:var(--display);font-weight:500}
+.ctable td.nm i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.ctable tr:last-child td{border-bottom:0}
+.cfoot{margin:10px 0 0;color:var(--faint);font-size:var(--fs-cap);line-height:1.5}
+@media (max-width:640px){
+ details.corr>summary .cpeek{display:none}
+ .cbody{padding:2px 10px 12px}
+ .clegend{margin-left:0}
+ .ctable th,.ctable td{padding:7px 5px}
+ .ctable .hide-sm, .clegend .hide-sm{display:none}
+ details.corr>summary .meta{flex-basis:100%}
+ .ctable th,.ctable td{font-size:12px}
+ .ctable th,.ctable td{padding-left:3px;padding-right:3px}
+ .ctable td.nm i{margin-right:5px}
+}
+.cexpl{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line);color:var(--dim);font-size:var(--fs-sm);line-height:1.55;max-width:78ch}
+.cexpl p{margin:0}.cexpl p+p{margin-top:4px}.cexpl b{font-weight:500;color:var(--text)}
 </style>
 </head>
 <body>
@@ -1260,6 +1312,18 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
    <div class="pflags" id="pFlags"></div>
    <ol class="tline" id="pTime"></ol>
    <div class="pgrid" id="pTick"></div>
+   <details class="fold corr" id="corrPanel" hidden>
+    <summary><span class="ctitle">Probability corridor</span><span class="meta" id="corrMeta">SPY · next trading day</span><span class="cpeek" id="corrPeek"></span></summary>
+    <div class="cbody">
+     <div class="chead"><h3>SPY · what similar past days did next</h3><span class="csub" id="corrSub"></span>
+      <div class="clegend" aria-hidden="true"><span style="color:var(--text)"><i></i>SPY price</span><span style="color:var(--win)"><i></i>Upper</span><span style="color:var(--teal)"><i></i>Central</span><span style="color:var(--loss)"><i></i>Lower</span><span><i class="band" style="color:var(--dim)"></i>middle half<span class="hide-sm">&nbsp;(25th–75th)</span></span></div>
+     </div>
+     <div id="corrChart"></div>
+     <div style="overflow-x:auto"><table class="ctable" id="corrTable"></table></div>
+     <p class="cfoot" id="corrFoot"></p>
+     <div class="cexpl"><p><b>How it works.</b> It searches years of SPY history for past moments whose recent price moves and volatility looked like now, then follows what SPY did over the next trading day after each one. Those next-day paths are grouped into three families, Upper, Central and Lower, and each family is drawn as its median line with a shaded band for its middle half (25th–75th percentile).</p><p>The percentages show how those past look-alikes split between the three families. They use price and volatility only, not options positioning, and they are not a forecast probability.</p></div>
+    </div>
+   </details>
    <div class="panel box pnews" id="pNewsBox"><h3>Market headlines</h3><ul class="nlist" id="pNews"></ul></div>
   </details>
  </section>
@@ -3195,11 +3259,91 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
   $('pNewsBox').hidden=!mn.length;
   setH($('pNews'),mn.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a><span class="src">'+esc(x.source)+' \u00b7 '+esc(x.time)+'</span></li>').join(''));
  }
+
+ /* ---- Probability corridor (local preview) ---- */
+ const CORR_COLOR={upper:'var(--win)',central:'var(--teal)',lower:'var(--loss)'};
+ let CORR=null, corrDrawnW=0;
+ function corrChart(C){
+  const box=$('corrChart'); const W=Math.max(300,Math.round(box.clientWidth||900)); corrDrawnW=W;
+  const phone=W<560, H=phone?300:380;
+  const mL=phone?40:48, mR=phone?74:96, mT=22, mB=30;
+  const hist=C.history, fut=C.future, nH=hist.length, nF=fut.length;
+  const xN=mL+(W-mL-mR)*(phone?0.42:0.5);
+  const x0=mL, x1=W-mR;
+  const Xh=i=>x0+(xN-x0)*i/(nH-1);
+  const Xf=k=>xN+(x1-xN)*k/nF;           /* k = 1..nF (future steps); step 0 = Now */
+  let lo=Infinity, hi=-Infinity;
+  hist.forEach(p=>{lo=Math.min(lo,p.c);hi=Math.max(hi,p.c)});
+  C.families.forEach(f=>{f.p25.forEach(v=>lo=Math.min(lo,v));f.p75.forEach(v=>hi=Math.max(hi,v))});
+  const pad=(hi-lo)*0.06; lo-=pad; hi+=pad;
+  const Y=v=>mT+(H-mT-mB)*(1-(v-lo)/(hi-lo));
+  const span=hi-lo, step=span>40?10:span>18?5:span>8?2:1;
+  let s='<svg class="csvg" viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" role="img" aria-label="SPY price and three probability corridors for the next trading day">';
+  for(let v=Math.ceil(lo/step)*step; v<=hi; v+=step){
+   const y=Y(v).toFixed(1);
+   s+='<line class="grid" x1="'+mL+'" x2="'+x1+'" y1="'+y+'" y2="'+y+'"/>';
+   s+='<text class="axis lbl" x="'+(mL-8)+'" y="'+(+y+4)+'" text-anchor="end">'+v.toFixed(0)+'</text>';
+  }
+  /* x labels: session starts in history, Now, next-session start, horizon end */
+  const xl=(x,t,a)=>'<text class="axis lbl" x="'+x.toFixed(1)+'" y="'+(H-9)+'" text-anchor="'+(a||'middle')+'">'+t+'</text>';
+  let prevDay='';
+  const fi=fut.findIndex(p=>p.t.slice(0,10)!==C.as_of.slice(0,10));
+  const dl=[]; hist.forEach((p,i)=>{const d=p.t.slice(0,10); if(d!==prevDay){dl.push([Xh(i),p.label.split(' ')[0]]); prevDay=d;}});
+  if(fi>0) dl.push([Xf(fi+1),fut[fi].day]);
+  let lastX=-1e9; dl.forEach(([x,t])=>{ if(x-lastX < (phone?34:60) || x1-x < (phone?70:110)) return; s+=xl(x,t,'start'); lastX=x; });
+  s+=xl(x1,fut[nF-1].label,'end');
+  /* bands then medians */
+  C.families.forEach(f=>{
+   const col=CORR_COLOR[f.key];
+   let up='', dn='';
+   for(let k=0;k<=nF;k++){const x=(k?Xf(k):xN).toFixed(1); up+=(k?'L':'M')+x+' '+Y(f.p75[k]).toFixed(1);}
+   for(let k=nF;k>=0;k--){const x=(k?Xf(k):xN).toFixed(1); dn+='L'+x+' '+Y(f.p25[k]).toFixed(1);}
+   s+='<path d="'+up+dn+'Z" fill="'+col+'" opacity=".13"/>';
+  });
+  s+='<path class="hist" d="'+hist.map((p,i)=>(i?'L':'M')+Xh(i).toFixed(1)+' '+Y(p.c).toFixed(1)).join('')+'"/>';
+  C.families.forEach(f=>{
+   const col=CORR_COLOR[f.key];
+   s+='<path class="med" stroke="'+col+'" d="'+f.median.map((v,k)=>(k?'L':'M')+(k?Xf(k):xN).toFixed(1)+' '+Y(v).toFixed(1)).join('')+'"/>';
+  });
+  /* Now divider */
+  s+='<line class="now" x1="'+xN.toFixed(1)+'" x2="'+xN.toFixed(1)+'" y1="'+(mT-8)+'" y2="'+(H-mB)+'"/>';
+  s+='<text class="lbl" x="'+xN.toFixed(1)+'" y="'+(mT-10)+'" text-anchor="middle" style="fill:var(--text)">Now · '+C.spot.toFixed(2)+'</text>';
+  s+='<circle class="spot" cx="'+xN.toFixed(1)+'" cy="'+Y(C.spot).toFixed(1)+'" r="3.5"/>';
+  /* end labels, nudged apart */
+  const ends=C.families.map(f=>({f,y:Y(f.median[nF])})).sort((a,b)=>a.y-b.y);
+  for(let i=1;i<ends.length;i++) if(ends[i].y-ends[i-1].y<30) ends[i].y=ends[i-1].y+30;
+  ends.forEach(e=>{
+   const f=e.f, col=CORR_COLOR[f.key], x=x1+8;
+   s+='<text class="endlbl" x="'+x+'" y="'+(e.y-1).toFixed(1)+'" style="fill:'+col+'">'+f.name+'</text>';
+   s+='<text class="endlbl" x="'+x+'" y="'+(e.y+13).toFixed(1)+'" style="fill:var(--text)">'+f.end_median.toFixed(2)+'</text>';
+  });
+  s+='</svg>';
+  box.innerHTML=s;
+ }
+ function renderCorridor(){
+  const C=CORR, p=$('corrPanel');
+  if(!C||!C.families){p.hidden=true;return}
+  p.hidden=false;
+  const by=k=>C.families.find(f=>f.key===k);
+  $('corrMeta').textContent=blPhone()?('SPY · as of '+C.as_of_label.replace(/^[A-Za-z]{3} /,'')):('SPY · next trading day · as of '+C.as_of_label);
+  $('corrPeek').innerHTML=C.families.map(f=>'<span><i style="background:'+CORR_COLOR[f.key]+'"></i>'+f.name+' '+Math.round(f.share)+'%</span>').join('');
+  $('corrSub').textContent=C.matches+' closest historical matches · median line and middle-half band per path family';
+  const f2=v=>Number(v).toFixed(2);
+  $('corrTable').innerHTML='<thead><tr><th>Corridor</th><th>Share</th><th>Matches</th><th class="hide-sm">Distinct days</th><th>End median</th><th>Middle half<span class="hide-sm"> (25th–75th)</span></th></tr></thead><tbody>'
+   +C.families.map(f=>'<tr><td class="nm"><i style="background:'+CORR_COLOR[f.key]+'"></i>'+f.name+'</td><td>'+Math.round(f.share)+'%</td><td>'+f.count+'</td><td class="hide-sm">'+f.distinct_days+'</td><td>'+f2(f.end_median)+'</td><td>'+f2(f.end_p25)+' – '+f2(f.end_p75)+'</td></tr>').join('')
+   +'</tbody>';
+  $('corrFoot').textContent='Price & volatility look-alikes only (no options positioning) · '+C.matches+' matches across '+C.distinct_days+' distinct days. Shares describe how the matched past days split, not a forecast probability. History '+C.history_span+'.';
+  if(p.open) corrChart(C);
+ }
+ const loadCorridor=()=>fetch('corridor.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{CORR=c;renderCorridor()}).catch(()=>{});
+ document.addEventListener('toggle',e=>{if(e.target&&e.target.id==='corrPanel'&&e.target.open&&CORR)requestAnimationFrame(()=>corrChart(CORR))},true);
+ let corrRT; addEventListener('resize',()=>{clearTimeout(corrRT);corrRT=setTimeout(()=>{if(CORR&&$('corrPanel').open)corrChart(CORR)},120)});
+
  const loadPlan=pre=>(pre||fetch('plan.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null)).then(p=>{PLAN=p;renderPlan();if(LAST)try{render(LAST)}catch(e){}}).catch(()=>{});
  const load=pre=>(pre||fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json())).then(d=>{d=fixDeep(d);LAST=d;applyLive(d);render(d)}).catch(()=>{if(!LAST){$('dayHead').textContent='Couldn’t load today’s data.';$('daySub').textContent='Refresh in a minute.'}});
  /* first paint waits for both files (fetched together), then the page shows in one go */
  const PRE=window.__pre||{}; window.__pre=null;
- Promise.allSettled([load(PRE.d),loadPlan(PRE.p)]).then(()=>requestAnimationFrame(()=>document.documentElement.classList.remove('boot')));
+ Promise.allSettled([load(PRE.d),loadPlan(PRE.p),loadCorridor()]).then(()=>requestAnimationFrame(()=>document.documentElement.classList.remove('boot')));
  setInterval(()=>{if(!document.hidden){load();loadPlan()}},60000);
 
  /* ---------- crypto swing tab (data: crypto.json, written by crypto.py each evening) ---------- */
