@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T13:00:30-05:00",
+  "asof": "2026-12-17T13:05:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.61,
+   "price": 20.57,
    "prev": 23.75,
-   "chg_pct": -13.2,
-   "move": "Down 13.2% from yesterday's close of 23.8.",
-   "why": "Down 13.2% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -13.4,
+   "move": "Down 13.4% from yesterday's close of 23.8.",
+   "why": "Down 13.4% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.55,
+   "price": 80.66,
    "prev": 79.92,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 79.92.",
+   "chg_pct": 0.9,
+   "move": "Up 0.9% from yesterday's close of 79.92.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.8% from yesterday's close of 79.92. Stocktwits: Tom Lee Calls Fed Hawkishness 'Needless,' Points To Fading Inflation Shocks And Cooling Oil",
+   "why": "Up 0.9% from yesterday's close of 79.92. Stocktwits: Tom Lee Calls Fed Hawkishness 'Needless,' Points To Fading Inflation Shocks And Cooling Oil",
    "headline": {
     "source": "Stocktwits",
     "title": "Tom Lee Calls Fed Hawkishness 'Needless,' Points To Fading Inflation Shocks And Cooling Oil"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.979,
-   "chg_bps": 8.4,
-   "move": "10-year is 4.98%, up 8.4 bp."
+   "price": 4.977,
+   "chg_bps": 8.2,
+   "move": "10-year is 4.98%, up 8.2 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "1:05 PM",
+ "next_check": "1:10 PM",
  "mode": "paper",
- "updated": "2026-12-17T13:00:29-05:00",
+ "updated": "2026-12-17T13:05:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -483,7 +483,8 @@
      "12:40",
      "12:45",
      "12:50",
-     "12:55"
+     "12:55",
+     "13:00"
     ],
     "closes": [
      706.72,
@@ -525,9 +526,10 @@
      716.08,
      715.95,
      716.14,
-     716.82,
+     716.8,
      716.74,
-     716.65
+     716.65,
+     717.22
     ],
     "box": {
      "hi": 708.72,
@@ -880,8 +882,8 @@
       "o": 716.15,
       "h": 716.83,
       "l": 716.08,
-      "c": 716.82,
-      "v": 157985.0
+      "c": 716.8,
+      "v": 344667.0
      },
      {
       "t": "12:50",
@@ -898,6 +900,14 @@
       "l": 716.46,
       "c": 716.65,
       "v": 105659.717545
+     },
+     {
+      "t": "13:00",
+      "o": 716.69,
+      "h": 717.32,
+      "l": 716.69,
+      "c": 717.22,
+      "v": 211412.930594
      }
     ],
     "opens": [
@@ -942,7 +952,8 @@
      715.96,
      716.15,
      716.8,
-     716.74
+     716.74,
+     716.69
     ],
     "highs": [
      706.99,
@@ -986,7 +997,8 @@
      716.31,
      716.83,
      716.88,
-     716.78
+     716.78,
+     717.32
     ],
     "lows": [
      704.86,
@@ -1030,7 +1042,8 @@
      715.96,
      716.08,
      716.48,
-     716.46
+     716.46,
+     716.69
     ],
     "volumes": [
      1962058.0,
@@ -1072,9 +1085,10 @@
      389831.874854,
      214082.004725,
      230178.0,
-     157985.0,
+     344667.0,
      178622.0,
-     105659.717545
+     105659.717545,
+     211412.930594
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -1147,9 +1161,10 @@
      712.1086,
      712.1442,
      712.1831,
-     712.2124,
-     712.2458,
-     712.2651
+     712.2463,
+     712.2793,
+     712.2982,
+     712.3395
     ]
    },
    "levels": [
@@ -1287,7 +1302,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 716.65
+    "last_c": 717.22
    },
    "action": {
     "word": "SOLD +27%",
@@ -1425,7 +1440,8 @@
      "12:40",
      "12:45",
      "12:50",
-     "12:55"
+     "12:55",
+     "13:00"
     ],
     "closes": [
      652.96,
@@ -1469,7 +1485,8 @@
      663.79,
      664.6,
      664.41,
-     664.36
+     664.36,
+     664.95
     ],
     "box": {
      "hi": 654.99,
@@ -1818,7 +1835,7 @@
       "h": 664.6,
       "l": 663.66,
       "c": 664.6,
-      "v": 175366.0
+      "v": 306278.0
      },
      {
       "t": "12:50",
@@ -1835,6 +1852,14 @@
       "l": 664.12,
       "c": 664.36,
       "v": 106821.0
+     },
+     {
+      "t": "13:00",
+      "o": 664.39,
+      "h": 665.06,
+      "l": 664.35,
+      "c": 664.95,
+      "v": 251597.0
      }
     ],
     "opens": [
@@ -1879,7 +1904,8 @@
      663.58,
      663.81,
      664.58,
-     664.41
+     664.41,
+     664.39
     ],
     "highs": [
      653.04,
@@ -1923,7 +1949,8 @@
      664.08,
      664.6,
      664.69,
-     664.47
+     664.47,
+     665.06
     ],
     "lows": [
      650.19,
@@ -1967,7 +1994,8 @@
      663.53,
      663.66,
      664.11,
-     664.12
+     664.12,
+     664.35
     ],
     "volumes": [
      1483021.0,
@@ -2009,9 +2037,10 @@
      432531.47286,
      274849.0,
      269476.636438,
-     175366.0,
+     306278.0,
      151895.199973,
-     106821.0
+     106821.0,
+     251597.0
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -2079,9 +2108,10 @@
      658.9418,
      659.0127,
      659.0818,
-     659.1303,
-     659.1725,
-     659.2013
+     659.1659,
+     659.2075,
+     659.2359,
+     659.3076
     ]
    },
    "levels": [
@@ -2214,7 +2244,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 664.36
+    "last_c": 664.95
    },
    "action": {
     "word": "SOLD -4%",
