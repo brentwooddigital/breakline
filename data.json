@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T15:40:29-05:00",
+  "asof": "2026-12-17T15:45:29-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.18,
+   "price": 20.21,
    "prev": 23.75,
-   "chg_pct": -15.0,
-   "move": "Down 15.0% from yesterday's close of 23.8.",
-   "why": "Down 15.0% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -14.9,
+   "move": "Down 14.9% from yesterday's close of 23.8.",
+   "why": "Down 14.9% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.64,
+   "price": 80.58,
    "prev": 79.92,
-   "chg_pct": 0.9,
-   "move": "Up 0.9% from yesterday's close of 79.92.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 79.92.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.9% from yesterday's close of 79.92. Reuters: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+   "why": "Up 0.8% from yesterday's close of 79.92. Reuters: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns"
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "3:45 PM",
+ "next_check": "3:50 PM",
  "mode": "paper",
- "updated": "2026-12-17T15:40:29-05:00",
+ "updated": "2026-12-17T15:45:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -515,7 +515,8 @@
      "15:20",
      "15:25",
      "15:30",
-     "15:35"
+     "15:35",
+     "15:40"
     ],
     "closes": [
      706.72,
@@ -591,7 +592,8 @@
      718.4,
      718.58,
      717.92,
-     717.45
+     717.45,
+     717.42
     ],
     "box": {
      "hi": 708.72,
@@ -1204,9 +1206,9 @@
       "t": "15:25",
       "o": 718.4,
       "h": 718.59,
-      "l": 718.11,
+      "l": 718.1,
       "c": 718.58,
-      "v": 226735.783006
+      "v": 465110.783006
      },
      {
       "t": "15:30",
@@ -1223,6 +1225,14 @@
       "l": 717.45,
       "c": 717.45,
       "v": 312993.103769
+     },
+     {
+      "t": "15:40",
+      "o": 717.45,
+      "h": 717.86,
+      "l": 717.36,
+      "c": 717.42,
+      "v": 340163.624957
      }
     ],
     "opens": [
@@ -1299,7 +1309,8 @@
      718.29,
      718.4,
      718.57,
-     717.91
+     717.91,
+     717.45
     ],
     "highs": [
      706.99,
@@ -1375,7 +1386,8 @@
      718.51,
      718.59,
      718.59,
-     717.95
+     717.95,
+     717.86
     ],
     "lows": [
      704.86,
@@ -1449,9 +1461,10 @@
      717.99,
      718.12,
      718.07,
-     718.11,
+     718.1,
      717.92,
-     717.45
+     717.45,
+     717.36
     ],
     "volumes": [
      1962058.0,
@@ -1525,9 +1538,10 @@
      434448.801642,
      433340.15009,
      575700.058227,
-     226735.783006,
+     465110.783006,
      418620.0,
-     312993.103769
+     312993.103769,
+     340163.624957
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -1632,9 +1646,10 @@
      713.7872,
      713.8425,
      713.9143,
-     713.9426,
-     713.9906,
-     714.0213
+     713.9718,
+     714.0192,
+     714.0495,
+     714.0812
     ]
    },
    "levels": [
@@ -1942,7 +1957,8 @@
      "15:20",
      "15:25",
      "15:30",
-     "15:35"
+     "15:35",
+     "15:40"
     ],
     "closes": [
      652.96,
@@ -2018,7 +2034,8 @@
      666.3,
      666.45,
      665.48,
-     665.1
+     665.1,
+     665.27
     ],
     "box": {
      "hi": 654.99,
@@ -2626,9 +2643,9 @@
       "t": "15:25",
       "o": 666.31,
       "h": 666.48,
-      "l": 666.0,
+      "l": 665.99,
       "c": 666.45,
-      "v": 210925.66945
+      "v": 386651.66945
      },
      {
       "t": "15:30",
@@ -2645,6 +2662,14 @@
       "l": 665.08,
       "c": 665.1,
       "v": 240604.133211
+     },
+     {
+      "t": "15:40",
+      "o": 665.1,
+      "h": 665.69,
+      "l": 665.09,
+      "c": 665.27,
+      "v": 321195.0
      }
     ],
     "opens": [
@@ -2721,7 +2746,8 @@
      666.21,
      666.31,
      666.47,
-     665.48
+     665.48,
+     665.1
     ],
     "highs": [
      653.04,
@@ -2797,7 +2823,8 @@
      666.43,
      666.48,
      666.51,
-     665.65
+     665.65,
+     665.69
     ],
     "lows": [
      650.19,
@@ -2871,9 +2898,10 @@
      665.84,
      666.11,
      665.89,
-     666.0,
+     665.99,
      665.47,
-     665.08
+     665.08,
+     665.09
     ],
     "volumes": [
      1483021.0,
@@ -2947,9 +2975,10 @@
      292470.0,
      309124.146331,
      408392.0,
-     210925.66945,
+     386651.66945,
      226005.02212,
-     240604.133211
+     240604.133211,
+     321195.0
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -3049,9 +3078,10 @@
      660.8532,
      660.9147,
      660.9927,
-     661.0329,
-     661.0713,
-     661.107
+     661.0658,
+     661.1038,
+     661.1389,
+     661.1857
     ]
    },
    "levels": [
