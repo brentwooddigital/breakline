@@ -102,18 +102,18 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T14:10:30-05:00",
-  "lean": "quiet",
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "asof": "2026-12-17T14:15:30-05:00",
+  "lean": "bearish",
+  "label": "Lean down",
+  "strategy": "Calls and puts both stay open. Oil is up 1.0% and the 10-year is up 8.2 bp, which is my lean toward puts. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_calls": "Oil is up 1.0% and the 10-year is up 8.2 bp, so my lean is down. This call is still the opening-range break.",
+  "agree_puts": "Oil is up 1.0% and the 10-year is up 8.2 bp, so my lean is down. This put goes with that.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -130,23 +130,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.61,
+   "price": 80.72,
    "prev": 79.92,
-   "chg_pct": 0.9,
-   "move": "Up 0.9% from yesterday's close of 79.92.",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 79.92.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.9% from yesterday's close of 79.92. Proactive: U.S. Global Investors\u2019 Frank Holmes sees travel industry opportunities in 2027 as oil prices ease",
+   "why": "Up 1.0% from yesterday's close of 79.92. TheStreet: Goldman Sachs sees twist in oil supply amid Hormuz crisis",
    "headline": {
-    "source": "Proactive",
-    "title": "U.S. Global Investors\u2019 Frank Holmes sees travel industry opportunities in 2027 as oil prices ease"
+    "source": "TheStreet",
+    "title": "Goldman Sachs sees twist in oil supply amid Hormuz crisis"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "Oil up and yields up is my lean toward puts. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.979,
-   "chg_bps": 8.4,
-   "move": "10-year is 4.98%, up 8.4 bp."
+   "price": 4.977,
+   "chg_bps": 8.2,
+   "move": "10-year is 4.98%, up 8.2 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "2:15 PM",
+ "next_check": "2:20 PM",
  "mode": "paper",
- "updated": "2026-12-17T14:10:29-05:00",
+ "updated": "2026-12-17T14:15:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -497,7 +497,8 @@
      "13:50",
      "13:55",
      "14:00",
-     "14:05"
+     "14:05",
+     "14:10"
     ],
     "closes": [
      706.72,
@@ -553,9 +554,10 @@
      716.71,
      716.87,
      717.08,
-     717.1,
+     717.09,
      716.36,
-     716.39
+     716.39,
+     716.67
     ],
     "box": {
      "hi": 708.72,
@@ -1018,10 +1020,10 @@
      {
       "t": "13:55",
       "o": 717.08,
-      "h": 717.31,
+      "h": 717.32,
       "l": 716.99,
-      "c": 717.1,
-      "v": 137176.0
+      "c": 717.09,
+      "v": 302477.0
      },
      {
       "t": "14:00",
@@ -1038,6 +1040,14 @@
       "l": 716.04,
       "c": 716.39,
       "v": 166187.97365
+     },
+     {
+      "t": "14:10",
+      "o": 716.39,
+      "h": 716.67,
+      "l": 716.2,
+      "c": 716.67,
+      "v": 119108.563
      }
     ],
     "opens": [
@@ -1096,7 +1106,8 @@
      716.87,
      717.08,
      717.07,
-     716.36
+     716.36,
+     716.39
     ],
     "highs": [
      706.99,
@@ -1152,9 +1163,10 @@
      717.36,
      717.02,
      717.14,
-     717.31,
+     717.32,
      717.07,
-     716.54
+     716.54,
+     716.67
     ],
     "lows": [
      704.86,
@@ -1212,7 +1224,8 @@
      716.67,
      716.99,
      716.18,
-     716.04
+     716.04,
+     716.2
     ],
     "volumes": [
      1962058.0,
@@ -1268,9 +1281,10 @@
      325766.938927,
      267694.0,
      318966.039642,
-     137176.0,
+     302477.0,
      492521.0,
-     166187.97365
+     166187.97365,
+     119108.563
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -1357,9 +1371,10 @@
      712.9009,
      712.9388,
      712.9843,
-     713.0044,
-     713.0647,
-     713.0833
+     713.0283,
+     713.0878,
+     713.1063,
+     713.1201
     ]
    },
    "levels": [
@@ -1497,7 +1512,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 716.39
+    "last_c": 716.67
    },
    "action": {
     "word": "SOLD +27%",
@@ -1649,7 +1664,8 @@
      "13:50",
      "13:55",
      "14:00",
-     "14:05"
+     "14:05",
+     "14:10"
     ],
     "closes": [
      652.96,
@@ -1707,7 +1723,8 @@
      665.17,
      665.02,
      664.1,
-     663.96
+     663.96,
+     664.25
     ],
     "box": {
      "hi": 654.99,
@@ -2165,10 +2182,10 @@
      {
       "t": "13:55",
       "o": 665.18,
-      "h": 665.29,
+      "h": 665.3,
       "l": 664.9,
       "c": 665.02,
-      "v": 117410.60769
+      "v": 211261.60769
      },
      {
       "t": "14:00",
@@ -2185,6 +2202,14 @@
       "l": 663.6,
       "c": 663.96,
       "v": 146398.26768
+     },
+     {
+      "t": "14:10",
+      "o": 663.93,
+      "h": 664.28,
+      "l": 663.72,
+      "c": 664.25,
+      "v": 139661.16483
      }
     ],
     "opens": [
@@ -2243,7 +2268,8 @@
      665.05,
      665.18,
      664.99,
-     664.1
+     664.1,
+     663.93
     ],
     "highs": [
      653.04,
@@ -2299,9 +2325,10 @@
      665.47,
      665.3,
      665.27,
-     665.29,
+     665.3,
      664.99,
-     664.24
+     664.24,
+     664.28
     ],
     "lows": [
      650.19,
@@ -2359,7 +2386,8 @@
      664.84,
      664.9,
      663.94,
-     663.6
+     663.6,
+     663.72
     ],
     "volumes": [
      1483021.0,
@@ -2415,9 +2443,10 @@
      297253.327192,
      223284.0,
      174464.0,
-     117410.60769,
+     211261.60769,
      214855.0,
-     146398.26768
+     146398.26768,
+     139661.16483
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -2499,9 +2528,10 @@
      659.9503,
      660.001,
      660.0407,
-     660.0669,
-     660.1074,
-     660.1318
+     660.0877,
+     660.1278,
+     660.152,
+     660.1758
     ]
    },
    "levels": [
@@ -2634,7 +2664,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 663.96
+    "last_c": 664.25
    },
    "action": {
     "word": "SOLD -4%",
