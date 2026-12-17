@@ -102,7 +102,7 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T10:05:30-05:00",
+  "asof": "2026-12-17T10:10:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
@@ -117,11 +117,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.42,
+   "price": 21.41,
    "prev": 23.75,
-   "chg_pct": -9.8,
-   "move": "Down 9.8% from yesterday's close of 23.8.",
-   "why": "Down 9.8% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -9.9,
+   "move": "Down 9.9% from yesterday's close of 23.8.",
+   "why": "Down 9.9% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -135,10 +135,10 @@
    "chg_pct": 0.6,
    "move": "Up 0.6% from yesterday's close of 79.92.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.6% from yesterday's close of 79.92. Zacks: BP vs. ExxonMobil: Which Oil Stock is the Better Buy Now?",
+   "why": "Up 0.6% from yesterday's close of 79.92. Associated Press: BC-Crude Oil Futures",
    "headline": {
-    "source": "Zacks",
-    "title": "BP vs. ExxonMobil: Which Oil Stock is the Better Buy Now?"
+    "source": "Associated Press",
+    "title": "BC-Crude Oil Futures"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "10:10 AM",
+ "next_check": "10:15 AM",
  "mode": "paper",
- "updated": "2026-12-17T10:05:29-05:00",
+ "updated": "2026-12-17T10:10:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -448,16 +448,18 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      706.72,
      707.63,
      708.3,
      710.0,
-     710.07,
+     710.08,
      710.82,
-     711.17
+     711.17,
+     712.03
     ],
     "box": {
      "hi": 708.72,
@@ -525,8 +527,8 @@
       "o": 710.03,
       "h": 710.24,
       "l": 709.54,
-      "c": 710.07,
-      "v": 335648.675693
+      "c": 710.08,
+      "v": 690518.675693
      },
      {
       "t": "9:55",
@@ -543,6 +545,14 @@
       "l": 710.12,
       "c": 711.17,
       "v": 393216.712682
+     },
+     {
+      "t": "10:05",
+      "o": 711.17,
+      "h": 712.08,
+      "l": 711.02,
+      "c": 712.03,
+      "v": 309616.311792
      }
     ],
     "opens": [
@@ -552,7 +562,8 @@
      708.28,
      710.03,
      710.08,
-     710.85
+     710.85,
+     711.17
     ],
     "highs": [
      706.99,
@@ -561,7 +572,8 @@
      710.29,
      710.24,
      711.03,
-     711.53
+     711.53,
+     712.08
     ],
     "lows": [
      704.86,
@@ -570,16 +582,18 @@
      707.98,
      709.54,
      710.05,
-     710.12
+     710.12,
+     711.02
     ],
     "volumes": [
      1962058.0,
      915205.885092,
      666773.0,
      942037.815509,
-     335648.675693,
+     690518.675693,
      389353.686751,
-     393216.712682
+     393216.712682,
+     309616.311792
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -617,9 +631,10 @@
      706.4985,
      706.818,
      707.3651,
-     707.5451,
-     707.7758,
-     707.9978
+     707.7104,
+     707.9148,
+     708.1145,
+     708.292
     ]
    },
    "levels": [
@@ -840,7 +855,8 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      652.96,
@@ -849,7 +865,8 @@
      656.77,
      656.93,
      657.52,
-     658.08
+     658.08,
+     658.89
     ],
     "box": {
      "hi": 654.99,
@@ -913,7 +930,7 @@
       "h": 657.26,
       "l": 656.16,
       "c": 656.93,
-      "v": 436760.131041
+      "v": 810442.131041
      },
      {
       "t": "9:55",
@@ -930,6 +947,14 @@
       "l": 656.44,
       "c": 658.08,
       "v": 319198.485357
+     },
+     {
+      "t": "10:05",
+      "o": 658.12,
+      "h": 659.41,
+      "l": 657.82,
+      "c": 658.89,
+      "v": 362775.311904
      }
     ],
     "opens": [
@@ -939,7 +964,8 @@
      654.72,
      656.77,
      656.97,
-     657.49
+     657.49,
+     658.12
     ],
     "highs": [
      653.04,
@@ -948,7 +974,8 @@
      657.12,
      657.26,
      657.96,
-     658.36
+     658.36,
+     659.41
     ],
     "lows": [
      650.19,
@@ -957,16 +984,18 @@
      654.52,
      656.16,
      656.8,
-     656.44
+     656.44,
+     657.82
     ],
     "volumes": [
      1483021.0,
      796148.0,
      663197.72643,
      749061.72182,
-     436760.131041,
+     810442.131041,
      476019.622172,
-     319198.485357
+     319198.485357,
+     362775.311904
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -999,9 +1028,10 @@
      652.6164,
      653.0267,
      653.6578,
-     653.9884,
-     654.3439,
-     654.5567
+     654.2204,
+     654.527,
+     654.7138,
+     654.9697
     ]
    },
    "levels": [
