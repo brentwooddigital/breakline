@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T15:10:29-05:00",
+  "asof": "2026-12-17T15:15:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.19,
+   "price": 20.14,
    "prev": 23.75,
-   "chg_pct": -15.0,
-   "move": "Down 15.0% from yesterday's close of 23.8.",
-   "why": "Down 15.0% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -15.2,
+   "move": "Down 15.2% from yesterday's close of 23.8.",
+   "why": "Down 15.2% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.65,
+   "price": 80.58,
    "prev": 79.92,
-   "chg_pct": 0.9,
-   "move": "Up 0.9% from yesterday's close of 79.92.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 79.92.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.9% from yesterday's close of 79.92. Reuters: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+   "why": "Up 0.8% from yesterday's close of 79.92. Reuters: Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.975,
-   "chg_bps": 8.0,
-   "move": "10-year is 4.97%, up 8.0 bp."
+   "price": 4.971,
+   "chg_bps": 7.6,
+   "move": "10-year is 4.97%, up 7.6 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "3:15 PM",
+ "next_check": "3:20 PM",
  "mode": "paper",
- "updated": "2026-12-17T15:10:29-05:00",
+ "updated": "2026-12-17T15:15:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -509,7 +509,8 @@
      "14:50",
      "14:55",
      "15:00",
-     "15:05"
+     "15:05",
+     "15:10"
     ],
     "closes": [
      706.72,
@@ -579,7 +580,8 @@
      717.79,
      718.17,
      718.35,
-     718.04
+     718.04,
+     718.32
     ],
     "box": {
      "hi": 708.72,
@@ -1141,7 +1143,7 @@
       "h": 718.45,
       "l": 717.6,
       "c": 718.17,
-      "v": 340385.0
+      "v": 625054.0
      },
      {
       "t": "15:00",
@@ -1158,6 +1160,14 @@
       "l": 717.76,
       "c": 718.04,
       "v": 215848.0
+     },
+     {
+      "t": "15:10",
+      "o": 718.03,
+      "h": 718.38,
+      "l": 717.99,
+      "c": 718.32,
+      "v": 232822.801642
      }
     ],
     "opens": [
@@ -1228,7 +1238,8 @@
      717.33,
      717.78,
      718.21,
-     718.37
+     718.37,
+     718.03
     ],
     "highs": [
      706.99,
@@ -1298,7 +1309,8 @@
      717.83,
      718.45,
      718.55,
-     718.56
+     718.56,
+     718.38
     ],
     "lows": [
      704.86,
@@ -1368,7 +1380,8 @@
      717.28,
      717.6,
      717.92,
-     717.76
+     717.76,
+     717.99
     ],
     "volumes": [
      1962058.0,
@@ -1436,9 +1449,10 @@
      347473.0,
      432268.677495,
      358630.840942,
-     340385.0,
+     625054.0,
      280110.0,
-     215848.0
+     215848.0,
+     232822.801642
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -1537,9 +1551,10 @@
      713.4255,
      713.4782,
      713.5234,
-     713.5699,
-     713.6091,
-     713.6379
+     713.608,
+     713.6466,
+     713.6749,
+     713.7058
     ]
    },
    "levels": [
@@ -1677,7 +1692,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 718.04
+    "last_c": 718.32
    },
    "action": {
     "word": "SOLD +27%",
@@ -1841,7 +1856,8 @@
      "14:50",
      "14:55",
      "15:00",
-     "15:05"
+     "15:05",
+     "15:10"
     ],
     "closes": [
      652.96,
@@ -1909,9 +1925,10 @@
      665.08,
      664.84,
      665.36,
+     665.99,
      666.0,
-     666.0,
-     665.89
+     665.89,
+     666.23
     ],
     "box": {
      "hi": 654.99,
@@ -2465,10 +2482,10 @@
      {
       "t": "14:55",
       "o": 665.37,
-      "h": 666.25,
+      "h": 666.27,
       "l": 665.23,
-      "c": 666.0,
-      "v": 229929.0
+      "c": 665.99,
+      "v": 400959.0
      },
      {
       "t": "15:00",
@@ -2485,6 +2502,14 @@
       "l": 665.34,
       "c": 665.89,
       "v": 170745.05464
+     },
+     {
+      "t": "15:10",
+      "o": 665.87,
+      "h": 666.39,
+      "l": 665.84,
+      "c": 666.23,
+      "v": 157788.0
      }
     ],
     "opens": [
@@ -2555,7 +2580,8 @@
      664.85,
      665.37,
      666.01,
-     666.0
+     666.0,
+     665.87
     ],
     "highs": [
      653.04,
@@ -2623,9 +2649,10 @@
      665.14,
      665.37,
      665.45,
-     666.25,
+     666.27,
      666.28,
-     666.3
+     666.3,
+     666.39
     ],
     "lows": [
      650.19,
@@ -2695,7 +2722,8 @@
      664.78,
      665.23,
      665.67,
-     665.34
+     665.34,
+     665.84
     ],
     "volumes": [
      1483021.0,
@@ -2763,9 +2791,10 @@
      346059.0,
      351155.0,
      290448.303444,
-     229929.0,
+     400959.0,
      187969.0,
-     170745.05464
+     170745.05464,
+     157788.0
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -2859,9 +2888,10 @@
      660.4755,
      660.5381,
      660.5908,
-     660.6373,
-     660.6758,
-     660.7094
+     660.6714,
+     660.7094,
+     660.7426,
+     660.7747
     ]
    },
    "levels": [
@@ -2994,7 +3024,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 665.89
+    "last_c": 666.23
    },
    "action": {
     "word": "SOLD -4%",
