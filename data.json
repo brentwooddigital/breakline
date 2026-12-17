@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T14:50:29-05:00",
+  "asof": "2026-12-17T14:55:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 1.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 1.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.45,
+   "price": 20.38,
    "prev": 23.75,
-   "chg_pct": -13.9,
-   "move": "Down 13.9% from yesterday's close of 23.8.",
-   "why": "Down 13.9% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -14.2,
+   "move": "Down 14.2% from yesterday's close of 23.8.",
+   "why": "Down 14.2% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.68,
+   "price": 80.66,
    "prev": 79.92,
-   "chg_pct": 1.0,
-   "move": "Up 1.0% from yesterday's close of 79.92.",
+   "chg_pct": 0.9,
+   "move": "Up 0.9% from yesterday's close of 79.92.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 1.0% from yesterday's close of 79.92. TheStreet: Goldman Sachs sees twist in oil supply amid Hormuz crisis",
+   "why": "Up 0.9% from yesterday's close of 79.92. TheStreet: Goldman Sachs sees twist in oil supply amid Hormuz crisis",
    "headline": {
     "source": "TheStreet",
     "title": "Goldman Sachs sees twist in oil supply amid Hormuz crisis"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.977,
-   "chg_bps": 8.2,
-   "move": "10-year is 4.98%, up 8.2 bp."
+   "price": 4.979,
+   "chg_bps": 8.4,
+   "move": "10-year is 4.98%, up 8.4 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "2:55 PM",
+ "next_check": "3:00 PM",
  "mode": "paper",
- "updated": "2026-12-17T14:50:28-05:00",
+ "updated": "2026-12-17T14:55:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -505,7 +505,8 @@
      "14:30",
      "14:35",
      "14:40",
-     "14:45"
+     "14:45",
+     "14:50"
     ],
     "closes": [
      706.72,
@@ -571,7 +572,8 @@
      716.21,
      716.6,
      717.35,
-     717.33
+     717.33,
+     717.79
     ],
     "box": {
      "hi": 708.72,
@@ -1101,7 +1103,7 @@
       "h": 716.64,
       "l": 716.0,
       "c": 716.6,
-      "v": 127941.0
+      "v": 289627.0
      },
      {
       "t": "14:40",
@@ -1118,6 +1120,14 @@
       "l": 717.26,
       "c": 717.33,
       "v": 221256.677495
+     },
+     {
+      "t": "14:50",
+      "o": 717.35,
+      "h": 717.83,
+      "l": 717.29,
+      "c": 717.79,
+      "v": 173374.840942
      }
     ],
     "opens": [
@@ -1184,7 +1194,8 @@
      716.22,
      716.2,
      716.6,
-     717.34
+     717.34,
+     717.35
     ],
     "highs": [
      706.99,
@@ -1250,7 +1261,8 @@
      716.38,
      716.64,
      717.37,
-     717.62
+     717.62,
+     717.83
     ],
     "lows": [
      704.86,
@@ -1316,7 +1328,8 @@
      715.76,
      716.0,
      716.51,
-     717.26
+     717.26,
+     717.29
     ],
     "volumes": [
      1962058.0,
@@ -1380,9 +1393,10 @@
      392964.76711,
      318344.0,
      424137.0,
-     127941.0,
+     289627.0,
      145102.0,
-     221256.677495
+     221256.677495,
+     173374.840942
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -1477,20 +1491,21 @@
      713.2883,
      713.3202,
      713.3578,
-     713.3701,
-     713.387,
-     713.4148
+     713.3856,
+     713.4023,
+     713.4298,
+     713.4523
     ]
    },
    "levels": [
     [
      "Most calls",
-     725.0,
+     732.0,
      false
     ],
     [
      "Busiest strike",
-     715.0,
+     717.0,
      false
     ],
     [
@@ -1617,7 +1632,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 717.33
+    "last_c": 717.79
    },
    "action": {
     "word": "SOLD +27%",
@@ -1644,11 +1659,11 @@
    },
    "walls": {
     "expiration": "2026-12-17",
-    "price": 716.72,
-    "at": "2026-12-17T14:20:31-05:00",
+    "price": 717.79,
+    "at": "2026-12-17T14:55:31-05:00",
     "call_wall": {
-     "strike": 725.0,
-     "oi": 5231
+     "strike": 732.0,
+     "oi": 7027
     },
     "put_wall": {
      "strike": 705.0,
@@ -1657,11 +1672,11 @@
     "magnet": {
      "strike": 707.0,
      "oi": 11797,
-     "share": 10
+     "share": 9
     },
     "busiest": {
-     "strike": 715.0,
-     "vol": 706594
+     "strike": 717.0,
+     "vol": 853028
     }
    },
    "odds": {
@@ -1777,7 +1792,8 @@
      "14:30",
      "14:35",
      "14:40",
-     "14:45"
+     "14:45",
+     "14:50"
     ],
     "closes": [
      652.96,
@@ -1841,9 +1857,10 @@
      664.05,
      663.5,
      663.88,
-     664.39,
+     664.38,
      665.08,
-     664.85
+     664.85,
+     665.36
     ],
     "box": {
      "hi": 654.99,
@@ -2367,8 +2384,8 @@
       "o": 663.84,
       "h": 664.46,
       "l": 663.59,
-      "c": 664.39,
-      "v": 163687.282497
+      "c": 664.38,
+      "v": 248382.282497
      },
      {
       "t": "14:40",
@@ -2385,6 +2402,14 @@
       "l": 664.8,
       "c": 664.85,
       "v": 196701.0
+     },
+     {
+      "t": "14:50",
+      "o": 664.85,
+      "h": 665.45,
+      "l": 664.78,
+      "c": 665.36,
+      "v": 149893.303444
      }
     ],
     "opens": [
@@ -2451,7 +2476,8 @@
      663.51,
      663.84,
      664.39,
-     665.08
+     665.08,
+     664.85
     ],
     "highs": [
      653.04,
@@ -2517,7 +2543,8 @@
      663.88,
      664.46,
      665.14,
-     665.36
+     665.36,
+     665.45
     ],
     "lows": [
      650.19,
@@ -2583,7 +2610,8 @@
      663.07,
      663.59,
      664.25,
-     664.8
+     664.8,
+     664.78
     ],
     "volumes": [
      1483021.0,
@@ -2647,9 +2675,10 @@
      186898.017949,
      330658.0,
      357412.6088,
-     163687.282497,
+     248382.282497,
      211186.0,
-     196701.0
+     196701.0,
+     149893.303444
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -2739,9 +2768,10 @@
      660.2818,
      660.3287,
      660.3767,
-     660.4018,
-     660.4394,
-     660.4753
+     660.4146,
+     660.452,
+     660.4877,
+     660.5156
     ]
    },
    "levels": [
@@ -2752,7 +2782,7 @@
     ],
     [
      "Busiest strike",
-     660.0,
+     665.0,
      false
     ],
     [
@@ -2874,7 +2904,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-17",
     "planned_exit": "15:30",
-    "last_c": 664.85
+    "last_c": 665.36
    },
    "action": {
     "word": "SOLD -4%",
@@ -2901,8 +2931,8 @@
    },
    "walls": {
     "expiration": "2026-12-17",
-    "price": 664.18,
-    "at": "2026-12-17T14:20:32-05:00",
+    "price": 665.36,
+    "at": "2026-12-17T14:55:32-05:00",
     "call_wall": {
      "strike": 670.0,
      "oi": 5240
@@ -2917,8 +2947,8 @@
      "share": 15
     },
     "busiest": {
-     "strike": 660.0,
-     "vol": 388264
+     "strike": 665.0,
+     "vol": 439953
     }
    }
   }
