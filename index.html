@@ -1274,6 +1274,89 @@ html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
 }
 .cexpl{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line);color:var(--dim);font-size:var(--fs-sm);line-height:1.55;max-width:78ch}
 .cexpl p{margin:0}.cexpl p+p{margin-top:4px}.cexpl b{font-weight:500;color:var(--text)}
+
+/* ---- Plan sub-tabs + Rhyme & Corridor workspace ---- */
+.psubbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.pseg{display:inline-flex;padding:3px;border-radius:12px;border:1px solid var(--line);background:var(--panel);gap:3px}
+html[data-skin=ledger] .pseg{border-radius:9px}
+html[data-skin=ember] .pseg{border-radius:999px}
+.pseg button{appearance:none;border:0;background:transparent;color:var(--dim);font:500 var(--fs-sm)/1 var(--display);padding:8px 14px;border-radius:9px;cursor:pointer;min-height:36px;transition:background .15s,color .15s}
+html[data-skin=ledger] .pseg button{border-radius:6px}
+html[data-skin=ember] .pseg button{border-radius:999px}
+.pseg button:hover{color:var(--text)}
+.pseg button[aria-selected="true"],.pseg button.on{background:var(--panel-2);color:var(--text);box-shadow:inset 0 0 0 1px var(--line-2)}
+.pseg.sm button{padding:6px 11px;min-height:32px;font-size:var(--fs-cap)}
+.rc-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.rc-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 12px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+html[data-skin=ledger] .rc-ctrl{border-radius:10px}
+html[data-skin=ember] .rc-ctrl{border-radius:18px}
+.rc-spot{margin-left:auto;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font:500 var(--fs-sm)/1.3 var(--mono);font-variant-numeric:tabular-nums}
+.rc-spot .sym{font-family:var(--display);font-weight:600;color:var(--text)}
+.rc-spot .px{font-size:16px;color:var(--text)}
+.rc-spot .ts{font-family:var(--display);font-weight:400;font-size:var(--fs-cap);color:var(--dim)}
+.rc-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.rc-kpi{padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--panel);display:grid;gap:3px;align-content:start}
+html[data-skin=ledger] .rc-kpi{border-radius:9px}
+html[data-skin=ember] .rc-kpi{border-radius:16px}
+.rc-kpi .kl{font:500 var(--fs-cap)/1.2 var(--display);color:var(--faint);text-transform:uppercase;letter-spacing:.04em}
+.rc-kpi .kv{font:600 20px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--text)}
+.rc-kpi .kv.pos{color:var(--win)}.rc-kpi .kv.neg{color:var(--loss)}.rc-kpi .kv.warn{color:var(--warn)}.rc-kpi .kv.teal{color:var(--teal)}
+.rc-kpi .ks{font-size:var(--fs-cap);color:var(--dim);line-height:1.35}
+.rc-split{display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:10px;align-items:start;margin:0 0 10px}
+.rc-card{min-width:0;max-width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+html[data-skin=ledger] .rc-card{border-radius:10px}
+html[data-skin=ember] .rc-card{border-radius:18px}
+.rc-ch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 8px}
+.rc-ch h3{margin:0;font:500 15px/1.3 var(--display);color:var(--text)}
+.rc-ch .meta{font-size:var(--fs-cap);color:var(--dim);margin-left:auto}
+.rc-foot3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.rc-foot3 .fl{font-size:var(--fs-cap);color:var(--faint);margin-bottom:2px}
+.rc-foot3 .fv{font:600 18px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--text)}
+.rc-foot3 .fv.pos{color:var(--win)}.rc-foot3 .fv.neg{color:var(--loss)}.rc-foot3 .fv.gold{color:var(--vwap)}
+.rc-side{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0}
+.rc-side h4{margin:0 0 8px;font:500 14px/1.3 var(--display);color:var(--text)}
+.rc-cmptbl{min-width:0;width:100%;border-collapse:collapse;margin:6px 0 8px;font-size:var(--fs-cap)}
+.rc-cmptbl td{padding:5px 2px;border-bottom:1px solid var(--line);font:500 var(--fs-cap)/1.3 var(--mono);font-variant-numeric:tabular-nums}
+.rc-cmptbl td:first-child{font-family:var(--display);color:var(--text)}
+.rc-cmptbl td:nth-child(2){text-align:right}
+.rc-cmptbl td:last-child{text-align:right;color:var(--dim)}
+.rc-cmptbl tr:last-child td{border-bottom:0}
+.rc-conf{padding:9px 11px;border-radius:10px;border:1px solid var(--line-2);background:var(--panel-2);margin:6px 0}
+.rc-conf.yes{border-color:color-mix(in srgb,var(--win) 45%,transparent)}
+.rc-conf.no{border-color:color-mix(in srgb,var(--warn) 45%,transparent)}
+.rc-conf b{display:block;font:600 var(--fs-sm)/1.2 var(--display);margin-bottom:3px}
+.rc-conf.yes b{color:var(--win)}.rc-conf.no b{color:var(--warn)}
+.rc-conf p{margin:0;font-size:var(--fs-cap);color:var(--dim);line-height:1.4}
+.rc-ov{margin:6px 0 0;font-size:var(--fs-cap);color:var(--dim);line-height:1.4}
+.rc-cav{margin:6px 0 0;font-size:11px;color:var(--faint);line-height:1.45}
+.rc-2x2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rc-mini{padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2)}
+.rc-mini .ml{font:500 10.5px/1.25 var(--display);color:var(--faint);text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px}
+.rc-mini .mv{font:600 16px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--text)}
+.rc-wallnote{margin:6px 0 0;font-size:var(--fs-cap);color:var(--faint);display:flex;flex-wrap:wrap;gap:4px 12px}
+.rc-expl{margin-top:10px;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--dim);font-size:var(--fs-sm);line-height:1.55}
+html[data-skin=ledger] .rc-expl{border-radius:10px}
+html[data-skin=ember] .rc-expl{border-radius:18px}
+.rc-expl p{margin:0;max-width:86ch}.rc-expl p+p{margin-top:5px}.rc-expl b{font-weight:500;color:var(--text)}
+.csvg .rpath-bull{fill:none;stroke:var(--win);stroke-width:1.1;opacity:.28}
+.csvg .rpath-bear{fill:none;stroke:var(--loss);stroke-width:1.1;opacity:.28}
+.csvg .ravg{fill:none;stroke:var(--vwap);stroke-width:2.3;stroke-linejoin:round}
+.csvg .rwall{stroke:var(--warn);stroke-width:1;stroke-dasharray:4 4;opacity:.55}
+@media (max-width:960px){
+ .rc-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rc-kpis .rc-kpi:last-child:nth-child(odd){grid-column:1 / -1}
+ .rc-split{grid-template-columns:1fr}
+ .rc-spot{margin-left:0;flex-basis:100%}
+}
+@media (max-width:640px){
+ .rc-card{padding:11px 11px}
+ .rc-ctrl{padding:9px 10px}
+ .rc-kpi{padding:9px 10px}
+ .rc-kpi .kv{font-size:17px}
+ .rc-foot3{grid-template-columns:1fr 1fr 1fr;gap:6px}
+ .rc-foot3 .fv{font-size:15px}
+ .pseg button{padding:7px 10px;font-size:12.5px}
+}
 </style>
 </head>
 <body>
@@ -1309,22 +1392,81 @@ html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
  <section id="gameplan" data-tab="plan" aria-labelledby="plan-h" hidden>
   <details class="planwrap" id="planWrap" open>
    <summary class="sh"><h2 id="plan-h">Game plan</h2><span class="meta" id="planMeta"></span></summary>
-   <div class="pflags" id="pFlags"></div>
-   <ol class="tline" id="pTime"></ol>
-   <div class="pgrid" id="pTick"></div>
-   <details class="fold corr" id="corrPanel" hidden>
-    <summary><span class="ctitle">Probability corridor</span><span class="meta" id="corrMeta">SPY · next trading day</span><span class="cpeek" id="corrPeek"></span></summary>
-    <div class="cbody">
-     <div class="chead"><h3>SPY · what similar past days did next</h3><span class="csub" id="corrSub"></span>
-      <div class="clegend" aria-hidden="true"><span style="color:var(--text)"><i></i>SPY price</span><span style="color:var(--win)"><i></i>Upper</span><span style="color:var(--teal)"><i></i>Central</span><span style="color:var(--loss)"><i></i>Lower</span><span><i class="band" style="color:var(--dim)"></i>middle half<span class="hide-sm">&nbsp;(25th–75th)</span></span></div>
-     </div>
-     <div id="corrChart"></div>
-     <div style="overflow-x:auto"><table class="ctable" id="corrTable"></table></div>
-     <p class="cfoot" id="corrFoot"></p>
-     <div class="cexpl"><p><b>How it works.</b> It searches years of SPY history for past moments whose recent price moves and volatility looked like now, then follows what SPY did over the next trading day after each one. Those next-day paths are grouped into three families, Upper, Central and Lower, and each family is drawn as its median line with a shaded band for its middle half (25th–75th percentile).</p><p>The percentages show how those past look-alikes split between the three families. They use price and volatility only, not options positioning, and they are not a forecast probability.</p></div>
+   <div class="psubbar" id="planSubBar">
+    <div class="pseg" role="tablist" aria-label="Plan view">
+     <button type="button" role="tab" id="ptabPlan" aria-selected="true" data-psub="plan">Today’s Plan</button>
+     <button type="button" role="tab" id="ptabRhyme" aria-selected="false" data-psub="rhyme">Rhyme &amp; Corridor</button>
     </div>
-   </details>
-   <div class="panel box pnews" id="pNewsBox"><h3>Market headlines</h3><ul class="nlist" id="pNews"></ul></div>
+   </div>
+   <div id="planMainView">
+    <div class="pflags" id="pFlags"></div>
+    <ol class="tline" id="pTime"></ol>
+    <div class="pgrid" id="pTick"></div>
+    <div class="panel box pnews" id="pNewsBox"><h3>Market headlines</h3><ul class="nlist" id="pNews"></ul></div>
+   </div>
+   <div id="planRhymeView" hidden>
+    <div class="rc-bar">
+     <div class="pseg" role="tablist" aria-label="Historical model mode">
+      <button type="button" role="tab" id="rcModeRhyme" aria-selected="true" data-rcmode="rhyme">Into-Close Rhyme (Top 20)</button>
+      <button type="button" role="tab" id="rcModeCorr" aria-selected="false" data-rcmode="corridor">Next-Day Corridor (280)</button>
+     </div>
+    </div>
+    <div id="rcRhymeMode">
+     <div class="rc-ctrl">
+      <div class="pseg sm" role="group" aria-label="Rhyme engine">
+       <button type="button" class="on" data-rceng="price">Price Rhyme</button>
+       <button type="button" data-rceng="regime">Regime Rhyme (Price + VIX/GEX)</button>
+      </div>
+      <div class="pseg sm" role="group" aria-label="Match count">
+       <button type="button" data-rck="10">10 matches</button>
+       <button type="button" class="on" data-rck="20">20 matches</button>
+      </div>
+      <div class="rc-spot" id="rcSpot"></div>
+     </div>
+     <div class="rc-kpis" id="rcRhymeKpis"></div>
+     <div class="rc-split">
+      <div class="rc-card">
+       <div class="rc-ch">
+        <h3>Historical paths · 9:30 to 4:00 PM</h3>
+        <div class="pseg sm" role="group" aria-label="Average line filter">
+         <button type="button" class="on" data-rcavg="all">All</button>
+         <button type="button" data-rcavg="bull">Bullish avg</button>
+         <button type="button" data-rcavg="bear">Bearish avg</button>
+        </div>
+        <span class="meta" id="rcChartMeta"></span>
+       </div>
+       <div id="rcRhymeChart"></div>
+       <div class="clegend" style="margin-left:0;margin-top:4px" aria-hidden="true">
+        <span style="color:var(--text)"><i></i>SPY today</span>
+        <span style="color:var(--win)"><i></i>Bullish paths</span>
+        <span style="color:var(--loss)"><i></i>Bearish paths</span>
+        <span style="color:var(--vwap)"><i></i>Selected average</span>
+       </div>
+       <div class="rc-wallnote" id="rcWallNote"></div>
+       <div class="rc-foot3" id="rcFoot3"></div>
+      </div>
+      <aside class="rc-side">
+       <div class="rc-card" id="rcCompCard"></div>
+       <div class="rc-card" id="rcConvCard"></div>
+      </aside>
+     </div>
+    </div>
+    <div id="rcCorrMode" hidden>
+     <div class="rc-kpis" id="rcCorrKpis"></div>
+     <div class="rc-card">
+      <div class="chead" style="padding-top:0"><h3>SPY · what similar past days did next</h3><span class="csub" id="corrSub"></span>
+       <div class="clegend" aria-hidden="true"><span style="color:var(--text)"><i></i>SPY price</span><span style="color:var(--win)"><i></i>Upper</span><span style="color:var(--teal)"><i></i>Central</span><span style="color:var(--loss)"><i></i>Lower</span><span><i class="band" style="color:var(--dim)"></i>middle half<span class="hide-sm">&nbsp;(25th–75th)</span></span></div>
+      </div>
+      <div id="corrChart"></div>
+      <div style="overflow-x:auto"><table class="ctable" id="corrTable"></table></div>
+      <p class="cfoot" id="corrFoot"></p>
+     </div>
+    </div>
+    <div class="rc-expl">
+     <p><b>How it works.</b> <b>Into-Close Rhyme</b> compares today’s 9:30 AM–Now SPY path against years of past sessions at the same clock time, pulls the 10 or 20 closest look-alikes, and plots each past day’s path into the 4:00 PM close alongside their average. <b>Next-Day Corridor</b> pulls the 280 closest historical moments and groups the next trading day into Upper, Central and Lower bands (median line + middle half, 25th–75th percentile).</p>
+     <p><b>Honest scope.</b> Price Rhyme and Next-Day Corridor use price and volatility only. Regime Rhyme adds prior-close daily VIX and SPX dealer GEX/DIX (a free daily macro regime proxy, not intraday 0DTE options positioning). Percentages describe how past look-alikes split, not a forecast probability.</p>
+    </div>
+   </div>
   </details>
  </section>
 
@@ -3260,18 +3402,184 @@ html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
   setH($('pNews'),mn.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a><span class="src">'+esc(x.source)+' \u00b7 '+esc(x.time)+'</span></li>').join(''));
  }
 
- /* ---- Probability corridor ---- */
+
+ /* ---- Plan sub-tabs + Rhyme & Corridor workspace ---- */
  const CORR_COLOR={upper:'var(--win)',central:'var(--teal)',lower:'var(--loss)'};
- let CORR=null, corrDrawnW=0;
+ let CORR=null;
+ const RC={sub:'plan',mode:'rhyme',eng:'price',k:'20',avg:'all'};
+ const fmtSgn=(v,d=2,suf='')=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+suf;
+ const fmtUsd=v=>(v>0?'+$':v<0?'−$':'$')+Math.abs(v).toFixed(2);
+
+ function setPlanSub(sub){
+  RC.sub=sub;
+  $('planMainView').hidden=sub!=='plan';
+  $('planRhymeView').hidden=sub!=='rhyme';
+  document.querySelectorAll('#planSubBar [data-psub]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.psub===sub)));
+  if(sub==='rhyme'&&CORR) requestAnimationFrame(renderRC);
+ }
+ function setRcMode(mode){
+  RC.mode=mode;
+  $('rcRhymeMode').hidden=mode!=='rhyme';
+  $('rcCorrMode').hidden=mode!=='corridor';
+  document.querySelectorAll('[data-rcmode]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.rcmode===mode)));
+  if(CORR) requestAnimationFrame(renderRC);
+ }
+
+ function drawRhymeChart(R, coh){
+  const box=$('rcRhymeChart');
+  const W=Math.max(300,Math.round(box.clientWidth||760));
+  const phone=W<540, H=phone?280:360;
+  const mL=phone?42:50, mR=phone?62:74, mT=22, mB=28;
+  const nTot=R.total_bars, sIdx=R.snap_idx;
+  const x0=mL, x1=W-mR;
+  const X=i=>x0+(x1-x0)*i/(nTot-1);
+  const xN=X(sIdx);
+  const avgSeries=RC.avg==='bull'?coh.avg_bull:RC.avg==='bear'?coh.avg_bear:coh.avg_all;
+  let lo=Infinity, hi=-Infinity;
+  R.today.forEach(v=>{lo=Math.min(lo,v);hi=Math.max(hi,v)});
+  coh.paths.forEach(p=>p.pts.forEach(v=>{lo=Math.min(lo,v);hi=Math.max(hi,v)}));
+  const pad=Math.max(0.5,(hi-lo)*0.09); lo-=pad; hi+=pad;
+  const Y=v=>mT+(H-mT-mB)*(1-(v-lo)/(hi-lo));
+  const span=hi-lo, step=span>24?5:span>10?2:span>4?1:0.5;
+  let s='<svg class="csvg" viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" role="img" aria-label="SPY intraday price and matched historical paths into 4:00 PM close">';
+  for(let v=Math.ceil(lo/step)*step; v<=hi; v+=step){
+   const y=Y(v).toFixed(1);
+   s+='<line class="grid" x1="'+mL+'" x2="'+x1+'" y1="'+y+'" y2="'+y+'"/>';
+   s+='<text class="axis lbl" x="'+(mL-8)+'" y="'+(+y+4)+'" text-anchor="end">'+(step<1?v.toFixed(1):v.toFixed(0))+'</text>';
+  }
+  /* Subtle wall markers if inside visible price range */
+  const walls=R.walls||{}, drawnWalls=[];
+  [['Call wall',walls.call_wall],['Put wall',walls.put_wall],['Busiest',walls.busiest]].forEach(([nm,val])=>{
+   if(val!=null&&val>=lo&&val<=hi){
+    const y=Y(val).toFixed(1);
+    s+='<line class="rwall" x1="'+mL+'" x2="'+x1+'" y1="'+y+'" y2="'+y+'"/>';
+    s+='<text class="lbl" x="'+(mL+5)+'" y="'+(+y-4)+'" style="fill:var(--warn);font-size:10.5px;opacity:.85">'+nm+' '+Number(val).toFixed(0)+'</text>';
+    drawnWalls.push(nm);
+   }
+  });
+  /* X ticks: 9:30, 10:00, 11:00, 12:00, 1:00, 2:00, 3:00, 4:00 */
+  const ticks=phone?[0,24,42,77]:[0,6,18,30,42,54,66,77];
+  ticks.forEach(idx=>{
+   const lbl=idx===77?'4:00':R.times[idx];
+   const anc=idx===0?'start':idx===77?'end':'middle';
+   s+='<text class="axis lbl" x="'+X(idx).toFixed(1)+'" y="'+(H-8)+'" text-anchor="'+anc+'">'+lbl+'</text>';
+  });
+  /* Individual forward paths */
+  coh.paths.forEach(p=>{
+   if(RC.avg==='bull'&&!p.bull) return;
+   if(RC.avg==='bear'&&p.bull) return;
+   const d=p.pts.map((v,k)=>(k?'L':'M')+X(sIdx+k).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+   s+='<path class="'+(p.bull?'rpath-bull':'rpath-bear')+'" d="'+d+'"/>';
+   const endY=Y(p.pts[p.pts.length-1]).toFixed(1);
+   s+='<circle cx="'+x1.toFixed(1)+'" cy="'+endY+'" r="2" fill="'+(p.bull?'var(--win)':'var(--loss)')+'" opacity=".65"/>';
+  });
+  /* Today intraday line */
+  s+='<path class="hist" d="'+R.today.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join('')+'"/>';
+  /* Selected average line */
+  const avgD=avgSeries.map((v,k)=>(k?'L':'M')+X(sIdx+k).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+  s+='<path class="ravg" d="'+avgD+'"/>';
+  /* Convergence zone dot if present */
+  const cz=coh.kpi.convergence_zone;
+  if(cz){
+   const cx=X(sIdx+cz.step_idx).toFixed(1), cy=Y(cz.price).toFixed(1);
+   s+='<circle cx="'+cx+'" cy="'+cy+'" r="5" fill="none" stroke="var(--vwap)" stroke-width="1.5"/>';
+   s+='<circle cx="'+cx+'" cy="'+cy+'" r="2.2" fill="var(--vwap)"/>';
+   s+='<text class="lbl" x="'+(+cx+8)+'" y="'+(+cy-6)+'" style="fill:var(--vwap);font-size:11px">Zone '+cz.hits+'/'+cz.total+' · $'+cz.price.toFixed(2)+'</text>';
+  }
+  /* Now divider */
+  s+='<line class="now" x1="'+xN.toFixed(1)+'" x2="'+xN.toFixed(1)+'" y1="'+(mT-6)+'" y2="'+(H-mB)+'" stroke-dasharray="3 3"/>';
+  s+='<text class="lbl" x="'+xN.toFixed(1)+'" y="'+(mT-9)+'" text-anchor="middle" style="fill:var(--text)">Now · '+R.spot.toFixed(2)+'</text>';
+  s+='<circle class="spot" cx="'+xN.toFixed(1)+'" cy="'+Y(R.spot).toFixed(1)+'" r="3.5"/>';
+  /* Highlighted closing-price pill on right edge */
+  const endVal=avgSeries[avgSeries.length-1], ey=Y(endVal);
+  s+='<line x1="'+xN.toFixed(1)+'" x2="'+x1.toFixed(1)+'" y1="'+ey.toFixed(1)+'" y2="'+ey.toFixed(1)+'" stroke="var(--vwap)" stroke-width="1" stroke-dasharray="2 3" opacity=".35"/>';
+  s+='<rect x="'+(x1+5).toFixed(1)+'" y="'+(ey-10).toFixed(1)+'" width="'+(mR-8)+'" height="20" rx="4" fill="var(--vwap)"/>';
+  s+='<text x="'+(x1+5+(mR-8)/2).toFixed(1)+'" y="'+(ey+4).toFixed(1)+'" text-anchor="middle" style="fill:#0b0c0e;font-size:11.5px;font-weight:700">'+endVal.toFixed(2)+'</text>';
+  s+='</svg>';
+  box.innerHTML=s;
+ }
+
+ function drawMiniComparison(R, pCoh, rCoh){
+  const W=276, H=96, mL=6, mR=48, mT=12, mB=18;
+  const pPct=pCoh.avg_all.map(v=>100*(v/R.spot-1));
+  const rPct=rCoh.avg_all.map(v=>100*(v/R.spot-1));
+  let lo=Math.min(0,...pPct,...rPct), hi=Math.max(0,...pPct,...rPct);
+  const pad=Math.max(0.06,(hi-lo)*0.2); lo-=pad; hi+=pad;
+  const X=i=>mL+(W-mL-mR)*i/(pPct.length-1);
+  const Y=v=>mT+(H-mT-mB)*(1-(v-lo)/(hi-lo));
+  const y0=Y(0).toFixed(1);
+  const dP=pPct.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+  const dR=rPct.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+  const eP=pPct[pPct.length-1], eR=rPct[rPct.length-1];
+  let yP=Y(eP), yR=Y(eR);
+  if(Math.abs(yP-yR)<13){ if(yP<yR){yP-=6;yR+=6}else{yR-=6;yP+=6} }
+  return '<svg class="csvg" viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" aria-label="Price Rhyme vs Regime Rhyme comparison">'
+   +'<line class="grid" x1="'+mL+'" x2="'+(W-mR)+'" y1="'+y0+'" y2="'+y0+'" stroke-dasharray="2 3"/>'
+   +'<path d="'+dP+'" fill="none" stroke="var(--info)" stroke-width="1.6" stroke-dasharray="4 3"/>'
+   +'<path d="'+dR+'" fill="none" stroke="var(--vwap)" stroke-width="2"/>'
+   +'<text x="'+(W-mR+5)+'" y="'+(yP+3.5).toFixed(1)+'" style="fill:var(--info);font-size:10.5px">'+fmtSgn(eP,2,'%')+'</text>'
+   +'<text x="'+(W-mR+5)+'" y="'+(yR+3.5).toFixed(1)+'" style="fill:var(--vwap);font-size:10.5px;font-weight:600">'+fmtSgn(eR,2,'%')+'</text>'
+   +'<text class="axis" x="'+mL+'" y="'+(H-4)+'" style="font-size:10px">NOW</text>'
+   +'<text class="axis" x="'+(W-mR)+'" y="'+(H-4)+'" text-anchor="end" style="font-size:10px">CLOSE</text>'
+   +'</svg>';
+ }
+
+ function renderRhyme(C){
+  const R=C.rhyme; if(!R) return;
+  const K=RC.k, coh=R.cohorts[K][RC.eng], k=coh.kpi;
+  const pCoh=R.cohorts[K].price, rCoh=R.cohorts[K].regime;
+  const regCtx=R.regime_context||{};
+  $('rcSpot').innerHTML='<span class="sym">'+R.symbol+'</span><span class="px">$'+R.spot.toFixed(2)+'</span><span class="ts">'+R.as_of_label+'</span>';
+  const cz=k.convergence_zone;
+  const agCls=k.outcome_agreement==='High'?'pos':k.outcome_agreement==='Medium'?'warn':'';
+  $('rcRhymeKpis').innerHTML=''
+   +'<div class="rc-kpi"><span class="kl">Bullish outcomes</span><span class="kv pos">'+Math.round(k.bullish_pct)+'%</span><span class="ks">'+k.bullish_count+' of '+K+' sessions</span></div>'
+   +'<div class="rc-kpi"><span class="kl">Bearish outcomes</span><span class="kv neg">'+Math.round(k.bearish_pct)+'%</span><span class="ks">'+k.bearish_count+' of '+K+' sessions</span></div>'
+   +'<div class="rc-kpi"><span class="kl">Average into close</span><span class="kv '+(k.avg_move_pct>=0?'pos':'neg')+'">'+fmtSgn(k.avg_move_pct,2,'%')+'</span><span class="ks">'+fmtUsd(k.avg_move_usd)+' · '+K+' matches</span></div>'
+   +'<div class="rc-kpi"><span class="kl">Convergence zone</span><span class="kv '+(cz?'warn':'')+'">'+(cz?'$'+cz.price.toFixed(2):'—')+'</span><span class="ks">'+(cz?cz.hits+'/'+cz.total+' paths · med '+cz.median_min+'m · '+cz.after_bias:'no shared level in next hour')+'</span></div>'
+   +'<div class="rc-kpi"><span class="kl">Outcome agreement</span><span class="kv '+agCls+'">'+k.outcome_agreement+'</span><span class="ks">similarity '+k.input_similarity_pct.toFixed(1)+'% · '+Math.round(k.same_direction_pct)+'% same dir</span></div>';
+  $('rcChartMeta').textContent=(RC.eng==='regime'?'Price + daily VIX/GEX':'Price & vol only')+' · '+R.history_sessions+' past sessions';
+  drawRhymeChart(R, coh);
+  const w=R.walls||{};
+  const wallParts=[];
+  if(w.call_wall!=null) wallParts.push('Today’s Call Wall $'+Number(w.call_wall).toFixed(0));
+  if(w.busiest!=null) wallParts.push('Busiest $'+Number(w.busiest).toFixed(0));
+  if(w.put_wall!=null) wallParts.push('Put Wall $'+Number(w.put_wall).toFixed(0));
+  $('rcWallNote').innerHTML=wallParts.length?('<span>Options walls (Public.com): '+wallParts.join(' · ')+'</span>'):'';
+  const avgSeries=RC.avg==='bull'?coh.avg_bull:RC.avg==='bear'?coh.avg_bear:coh.avg_all;
+  const endVal=avgSeries[avgSeries.length-1], dUsd=endVal-R.spot, dPct=100*(endVal/R.spot-1);
+  $('rcFoot3').innerHTML=''
+   +'<div><div class="fl">Avg equivalent close</div><div class="fv gold">$'+endVal.toFixed(2)+'</div></div>'
+   +'<div><div class="fl">Avg remaining move ($)</div><div class="fv '+(dUsd>=0?'pos':'neg')+'">'+fmtUsd(dUsd)+'</div></div>'
+   +'<div><div class="fl">Avg remaining move (%)</div><div class="fv '+(dPct>=0?'pos':'neg')+'">'+fmtSgn(dPct,2,'%')+'</div></div>';
+  const conf=R.confluence[K], ov=R.overlap[K];
+  const regTag=regCtx.prior_vix!=null?('Prior close VIX '+regCtx.prior_vix.toFixed(1)+(regCtx.prior_gex_m!=null?' · SPX GEX '+fmtSgn(regCtx.prior_gex_m,0,'M'):'')):'';
+  $('rcCompCard').innerHTML='<h4>Regime comparison</h4>'
+   +drawMiniComparison(R, pCoh, rCoh)
+   +'<table class="rc-cmptbl"><tbody>'
+   +'<tr><td style="color:var(--info)">Price Rhyme</td><td style="color:'+(pCoh.kpi.avg_move_pct>=0?'var(--win)':'var(--loss)')+'">'+fmtSgn(pCoh.kpi.avg_move_pct,2,'%')+'</td><td>'+Math.round(pCoh.kpi.bullish_pct)+'% bull</td></tr>'
+   +'<tr><td style="color:var(--vwap)">Regime (VIX/GEX)</td><td style="color:'+(rCoh.kpi.avg_move_pct>=0?'var(--win)':'var(--loss)')+'">'+fmtSgn(rCoh.kpi.avg_move_pct,2,'%')+'</td><td>'+Math.round(rCoh.kpi.bullish_pct)+'% bull</td></tr>'
+   +'</tbody></table>'
+   +'<div class="rc-conf '+(conf.state==='Confluence'?'yes':'no')+'"><b>'+conf.state+'</b><p>'+conf.text+'</p></div>'
+   +'<p class="rc-ov"><b>Top-'+K+' overlap:</b> '+ov+' of '+K+' sessions rank in both lists.'+(regTag?' '+regTag+'.':'')+'</p>'
+   +'<p class="rc-cav">Uses daily VIX &amp; SPX GEX regime, not intraday 0DTE positioning. Shared price inputs mean agreement is not independent confirmation.</p>';
+  $('rcConvCard').innerHTML='<h4>Outcome convergence</h4><div class="rc-2x2">'
+   +'<div class="rc-mini"><div class="ml">Avg input similarity</div><div class="mv">'+k.input_similarity_pct.toFixed(1)+'%</div></div>'
+   +'<div class="rc-mini"><div class="ml">Outcome agreement</div><div class="mv">'+k.outcome_agreement+'</div></div>'
+   +'<div class="rc-mini"><div class="ml">Same direction</div><div class="mv">'+Math.round(k.same_direction_pct)+'%</div></div>'
+   +'<div class="rc-mini"><div class="ml">Dispersion of closes</div><div class="mv">'+k.dispersion_pct.toFixed(2)+'%</div></div>'
+   +'</div>';
+ }
+
  function corrChart(C){
-  const box=$('corrChart'); const W=Math.max(300,Math.round(box.clientWidth||900)); corrDrawnW=W;
+  const box=$('corrChart'); const W=Math.max(300,Math.round(box.clientWidth||900));
   const phone=W<560, H=phone?300:380;
   const mL=phone?40:48, mR=phone?74:96, mT=22, mB=30;
   const hist=C.history, fut=C.future, nH=hist.length, nF=fut.length;
   const xN=mL+(W-mL-mR)*(phone?0.42:0.5);
   const x0=mL, x1=W-mR;
   const Xh=i=>x0+(xN-x0)*i/(nH-1);
-  const Xf=k=>xN+(x1-xN)*k/nF;           /* k = 1..nF (future steps); step 0 = Now */
+  const Xf=k=>xN+(x1-xN)*k/nF;
   let lo=Infinity, hi=-Infinity;
   hist.forEach(p=>{lo=Math.min(lo,p.c);hi=Math.max(hi,p.c)});
   C.families.forEach(f=>{f.p25.forEach(v=>lo=Math.min(lo,v));f.p75.forEach(v=>hi=Math.max(hi,v))});
@@ -3284,7 +3592,6 @@ html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
    s+='<line class="grid" x1="'+mL+'" x2="'+x1+'" y1="'+y+'" y2="'+y+'"/>';
    s+='<text class="axis lbl" x="'+(mL-8)+'" y="'+(+y+4)+'" text-anchor="end">'+v.toFixed(0)+'</text>';
   }
-  /* x labels: session starts in history, Now, next-session start, horizon end */
   const xl=(x,t,a)=>'<text class="axis lbl" x="'+x.toFixed(1)+'" y="'+(H-9)+'" text-anchor="'+(a||'middle')+'">'+t+'</text>';
   let prevDay='';
   const fi=fut.findIndex(p=>p.t.slice(0,10)!==C.as_of.slice(0,10));
@@ -3292,7 +3599,6 @@ html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
   if(fi>0) dl.push([Xf(fi+1),fut[fi].day]);
   let lastX=-1e9; dl.forEach(([x,t])=>{ if(x-lastX < (phone?34:60) || x1-x < (phone?70:110)) return; s+=xl(x,t,'start'); lastX=x; });
   s+=xl(x1,fut[nF-1].label,'end');
-  /* bands then medians */
   C.families.forEach(f=>{
    const col=CORR_COLOR[f.key];
    let up='', dn='';
@@ -3305,11 +3611,9 @@ html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
    const col=CORR_COLOR[f.key];
    s+='<path class="med" stroke="'+col+'" d="'+f.median.map((v,k)=>(k?'L':'M')+(k?Xf(k):xN).toFixed(1)+' '+Y(v).toFixed(1)).join('')+'"/>';
   });
-  /* Now divider */
   s+='<line class="now" x1="'+xN.toFixed(1)+'" x2="'+xN.toFixed(1)+'" y1="'+(mT-8)+'" y2="'+(H-mB)+'"/>';
   s+='<text class="lbl" x="'+xN.toFixed(1)+'" y="'+(mT-10)+'" text-anchor="middle" style="fill:var(--text)">Now · '+C.spot.toFixed(2)+'</text>';
   s+='<circle class="spot" cx="'+xN.toFixed(1)+'" cy="'+Y(C.spot).toFixed(1)+'" r="3.5"/>';
-  /* end labels, nudged apart */
   const ends=C.families.map(f=>({f,y:Y(f.median[nF])})).sort((a,b)=>a.y-b.y);
   for(let i=1;i<ends.length;i++) if(ends[i].y-ends[i-1].y<30) ends[i].y=ends[i-1].y+30;
   ends.forEach(e=>{
@@ -3320,24 +3624,55 @@ html[data-skin=ember] .cbody{border-radius:0 0 20px 20px}
   s+='</svg>';
   box.innerHTML=s;
  }
- function renderCorridor(){
-  const C=CORR, p=$('corrPanel');
-  if(!C||!C.families){p.hidden=true;return}
-  p.hidden=false;
-  const by=k=>C.families.find(f=>f.key===k);
-  $('corrMeta').textContent=blPhone()?('SPY · as of '+C.as_of_label.replace(/^[A-Za-z]{3} /,'')):('SPY · next trading day · as of '+C.as_of_label);
-  $('corrPeek').innerHTML=C.families.map(f=>'<span><i style="background:'+CORR_COLOR[f.key]+'"></i>'+f.name+' '+Math.round(f.share)+'%</span>').join('');
-  $('corrSub').textContent=C.matches+' closest historical matches · median line and middle-half band per path family';
+
+ function renderCorridorMode(C){
+  const k=C.kpi||{};
+  const agCls=k.outcome_agreement==='High'?'pos':k.outcome_agreement==='Medium'?'warn':'';
+  $('rcCorrKpis').innerHTML=''
+   +'<div class="rc-kpi"><span class="kl">Bullish outcomes</span><span class="kv pos">'+Math.round(k.bullish_pct||0)+'%</span><span class="ks">'+(k.bullish_count||0)+' of '+C.matches+' matches</span></div>'
+   +'<div class="rc-kpi"><span class="kl">Bearish outcomes</span><span class="kv neg">'+Math.round(k.bearish_pct||0)+'%</span><span class="ks">'+(k.bearish_count||0)+' of '+C.matches+' matches</span></div>'
+   +'<div class="rc-kpi"><span class="kl">Avg next-day move</span><span class="kv '+((k.avg_move_pct||0)>=0?'pos':'neg')+'">'+fmtSgn(k.avg_move_pct||0,2,'%')+'</span><span class="ks">'+fmtUsd(k.avg_move_usd||0)+' · avg $'+(k.avg_target||C.spot).toFixed(2)+'</span></div>'
+   +'<div class="rc-kpi"><span class="kl">Outcome agreement</span><span class="kv '+agCls+'">'+(k.outcome_agreement||'—')+'</span><span class="ks">similarity '+(k.input_similarity_pct||0).toFixed(1)+'% · '+Math.round(k.same_direction_pct||0)+'% same dir</span></div>'
+   +'<div class="rc-kpi"><span class="kl">Dispersion of closes</span><span class="kv">'+(k.dispersion_pct||0).toFixed(2)+'%</span><span class="ks">1-day return std across '+C.distinct_days+' days</span></div>';
+  $('corrSub').textContent=C.matches+' closest historical matches · as of '+C.as_of_label;
   const f2=v=>Number(v).toFixed(2);
   $('corrTable').innerHTML='<thead><tr><th>Corridor</th><th>Share</th><th>Matches</th><th class="hide-sm">Distinct days</th><th>End median</th><th>Middle half<span class="hide-sm"> (25th–75th)</span></th></tr></thead><tbody>'
    +C.families.map(f=>'<tr><td class="nm"><i style="background:'+CORR_COLOR[f.key]+'"></i>'+f.name+'</td><td>'+Math.round(f.share)+'%</td><td>'+f.count+'</td><td class="hide-sm">'+f.distinct_days+'</td><td>'+f2(f.end_median)+'</td><td>'+f2(f.end_p25)+' – '+f2(f.end_p75)+'</td></tr>').join('')
    +'</tbody>';
   $('corrFoot').textContent='Price & volatility look-alikes only (no options positioning) · '+C.matches+' matches across '+C.distinct_days+' distinct days. Shares describe how the matched past days split, not a forecast probability. History '+C.history_span+'.';
-  if(p.open) corrChart(C);
+  corrChart(C);
  }
+
+ function renderRC(){
+  if(!CORR) return;
+  if(RC.sub!=='rhyme') return;
+  if(RC.mode==='rhyme') renderRhyme(CORR);
+  else renderCorridorMode(CORR);
+ }
+ function renderCorridor(){ if(CORR && RC.sub==='rhyme') renderRC(); }
  const loadCorridor=()=>fetch('corridor.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{CORR=c;renderCorridor()}).catch(()=>{});
- document.addEventListener('toggle',e=>{if(e.target&&e.target.id==='corrPanel'&&e.target.open&&CORR)requestAnimationFrame(()=>corrChart(CORR))},true);
- let corrRT; addEventListener('resize',()=>{clearTimeout(corrRT);corrRT=setTimeout(()=>{if(CORR&&$('corrPanel').open)corrChart(CORR)},120)});
+
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  if(b.dataset.psub){ setPlanSub(b.dataset.psub); return; }
+  if(b.dataset.rcmode){ setRcMode(b.dataset.rcmode); return; }
+  if(b.dataset.rceng){
+   RC.eng=b.dataset.rceng;
+   document.querySelectorAll('[data-rceng]').forEach(x=>x.classList.toggle('on',x.dataset.rceng===RC.eng));
+   renderRC(); return;
+  }
+  if(b.dataset.rck){
+   RC.k=b.dataset.rck;
+   document.querySelectorAll('[data-rck]').forEach(x=>x.classList.toggle('on',x.dataset.rck===RC.k));
+   renderRC(); return;
+  }
+  if(b.dataset.rcavg){
+   RC.avg=b.dataset.rcavg;
+   document.querySelectorAll('[data-rcavg]').forEach(x=>x.classList.toggle('on',x.dataset.rcavg===RC.avg));
+   renderRC(); return;
+  }
+ });
+ let corrRT; addEventListener('resize',()=>{clearTimeout(corrRT);corrRT=setTimeout(()=>{if(CORR&&RC.sub==='rhyme')renderRC()},120)});
 
  const loadPlan=pre=>(pre||fetch('plan.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null)).then(p=>{PLAN=p;renderPlan();if(LAST)try{render(LAST)}catch(e){}}).catch(()=>{});
  const load=pre=>(pre||fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json())).then(d=>{d=fixDeep(d);LAST=d;applyLive(d);render(d)}).catch(()=>{if(!LAST){$('dayHead').textContent='Couldn’t load today’s data.';$('daySub').textContent='Refresh in a minute.'}});
