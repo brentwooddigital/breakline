@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-17T11:05:29-05:00",
+  "asof": "2026-12-17T11:10:29-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 1.0%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 1.0%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 21.14,
+   "price": 21.19,
    "prev": 23.75,
-   "chg_pct": -11.0,
-   "move": "Down 11.0% from yesterday's close of 23.8.",
-   "why": "Down 11.0% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
+   "chg_pct": -10.8,
+   "move": "Down 10.8% from yesterday's close of 23.8.",
+   "why": "Down 10.8% from yesterday's close of 23.8. Yahoo Finance Video: What the latest VIX spike may be trying to tell investors",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "What the latest VIX spike may be trying to tell investors"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.58,
+   "price": 80.71,
    "prev": 79.92,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 79.92.",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 79.92.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.8% from yesterday's close of 79.92.",
+   "why": "Up 1.0% from yesterday's close of 79.92.",
    "headline": null,
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "11:10 AM",
+ "next_check": "11:15 AM",
  "mode": "paper",
- "updated": "2026-12-17T11:05:29-05:00",
+ "updated": "2026-12-17T11:10:29-05:00",
  "date": "Thu \u00b7 Dec 17",
  "day": {
   "pills": [
@@ -457,7 +457,8 @@
      "10:45",
      "10:50",
      "10:55",
-     "11:00"
+     "11:00",
+     "11:05"
     ],
     "closes": [
      706.72,
@@ -478,7 +479,8 @@
      712.77,
      712.32,
      712.19,
-     712.65
+     712.65,
+     713.16
     ],
     "box": {
      "hi": 708.72,
@@ -505,6 +507,11 @@
       "i": 6,
       "kind": "sell",
       "label": "SELL"
+     },
+     {
+      "i": 19,
+      "kind": "move",
+      "label": "MOVE \u2191"
      }
     ],
     "prev_close": 696.11,
@@ -643,7 +650,7 @@
       "h": 712.9,
       "l": 712.16,
       "c": 712.32,
-      "v": 368550.0
+      "v": 679642.0
      },
      {
       "t": "10:55",
@@ -660,6 +667,14 @@
       "l": 711.94,
       "c": 712.65,
       "v": 213056.903843
+     },
+     {
+      "t": "11:05",
+      "o": 712.63,
+      "h": 713.16,
+      "l": 712.41,
+      "c": 713.16,
+      "v": 231024.0
      }
     ],
     "opens": [
@@ -681,7 +696,8 @@
      712.3,
      712.78,
      712.29,
-     712.18
+     712.18,
+     712.63
     ],
     "highs": [
      706.99,
@@ -702,7 +718,8 @@
      712.79,
      712.9,
      712.45,
-     712.7
+     712.7,
+     713.16
     ],
     "lows": [
      704.86,
@@ -723,7 +740,8 @@
      712.1,
      712.16,
      712.0,
-     711.94
+     711.94,
+     712.41
     ],
     "volumes": [
      1962058.0,
@@ -742,9 +760,10 @@
      557097.858881,
      473270.322892,
      435612.0,
-     368550.0,
+     679642.0,
      260187.004982,
-     213056.903843
+     213056.903843,
+     231024.0
     ],
     "option": {
      "contract": "SPY 710 call",
@@ -794,9 +813,10 @@
      709.939,
      710.0175,
      710.104,
-     710.1702,
-     710.2099,
-     710.2447
+     710.2232,
+     710.261,
+     710.2942,
+     710.3369
     ]
    },
    "levels": [
@@ -920,7 +940,22 @@
      "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
-   "late": null,
+   "late": {
+    "signal_time": "11:10",
+    "side": 1,
+    "level": 712.9,
+    "entry": 713.16,
+    "stop": 710.97,
+    "status": "open",
+    "exit_time": null,
+    "exit": null,
+    "result": null,
+    "reason": null,
+    "option": "calls, paper context only",
+    "date": "2026-12-17",
+    "planned_exit": "15:30",
+    "last_c": 713.16
+   },
    "action": {
     "word": "SOLD +27%",
     "tone": "win",
@@ -1034,7 +1069,8 @@
      "10:45",
      "10:50",
      "10:55",
-     "11:00"
+     "11:00",
+     "11:05"
     ],
     "closes": [
      652.96,
@@ -1055,7 +1091,8 @@
      659.88,
      659.45,
      659.08,
-     659.63
+     659.63,
+     660.15
     ],
     "box": {
      "hi": 654.99,
@@ -1077,6 +1114,11 @@
       "i": 5,
       "kind": "sell",
       "label": "SELL"
+     },
+     {
+      "i": 19,
+      "kind": "move",
+      "label": "MOVE \u2191"
      }
     ],
     "prev_close": 638.85,
@@ -1215,7 +1257,7 @@
       "h": 659.97,
       "l": 659.11,
       "c": 659.45,
-      "v": 213377.168345
+      "v": 376139.168345
      },
      {
       "t": "10:55",
@@ -1232,6 +1274,14 @@
       "l": 658.81,
       "c": 659.63,
       "v": 217997.190789
+     },
+     {
+      "t": "11:05",
+      "o": 659.59,
+      "h": 660.23,
+      "l": 659.39,
+      "c": 660.15,
+      "v": 199118.661307
      }
     ],
     "opens": [
@@ -1253,7 +1303,8 @@
      658.97,
      659.88,
      659.47,
-     659.08
+     659.08,
+     659.59
     ],
     "highs": [
      653.04,
@@ -1274,7 +1325,8 @@
      659.89,
      659.97,
      659.49,
-     659.69
+     659.69,
+     660.23
     ],
     "lows": [
      650.19,
@@ -1295,7 +1347,8 @@
      658.7,
      659.11,
      658.77,
-     658.81
+     658.81,
+     659.39
     ],
     "volumes": [
      1483021.0,
@@ -1314,9 +1367,10 @@
      436955.400434,
      499836.0,
      423814.691446,
-     213377.168345,
+     376139.168345,
      230144.159342,
-     217997.190789
+     217997.190789,
+     199118.661307
     ],
     "option": {
      "contract": "QQQ 657 call",
@@ -1361,9 +1415,10 @@
      656.45,
      656.5563,
      656.676,
-     656.7331,
-     656.7837,
-     656.8349
+     656.7751,
+     656.8241,
+     656.8737,
+     656.927
     ]
    },
    "levels": [
@@ -1477,7 +1532,22 @@
      "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
-   "late": null,
+   "late": {
+    "signal_time": "11:10",
+    "side": 1,
+    "level": 660.0,
+    "entry": 660.15,
+    "stop": 657.6,
+    "status": "open",
+    "exit_time": null,
+    "exit": null,
+    "result": null,
+    "reason": null,
+    "option": "calls, paper context only",
+    "date": "2026-12-17",
+    "planned_exit": "15:30",
+    "last_c": 660.15
+   },
    "action": {
     "word": "SOLD -4%",
     "tone": "loss",
