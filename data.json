@@ -102,18 +102,18 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T09:40:33-05:00",
+  "asof": "2026-12-18T09:45:29-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -127,12 +127,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.78,
+   "price": 80.93,
    "prev": 80.57,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 80.57.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.3% from yesterday's close of 80.57. Reuters: Oil set for weekly gain on Middle East tanker attacks",
+   "why": "Up 0.4% from yesterday's close of 80.57. Reuters: Oil set for weekly gain on Middle East tanker attacks",
    "headline": {
     "source": "Reuters",
     "title": "Oil set for weekly gain on Middle East tanker attacks"
@@ -141,9 +141,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.985,
-   "chg_bps": 1.4,
-   "move": "10-year is 4.98%, up 1.4 bp."
+   "price": 4.983,
+   "chg_bps": 1.2,
+   "move": "10-year is 4.98%, up 1.2 bp."
   }
  },
  "curve": [
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "9:45 AM",
+ "next_check": "9:50 AM",
  "mode": "paper",
- "updated": "2026-12-18T09:40:32-05:00",
+ "updated": "2026-12-18T09:45:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -441,13 +441,18 @@
     "symbol": "SPY",
     "times": [
      "9:30",
-     "9:35"
+     "9:35",
+     "9:40"
     ],
     "closes": [
      715.78,
-     716.76
+     716.76,
+     718.13
     ],
-    "box": null,
+    "box": {
+     "hi": 718.13,
+     "lo": 714.7
+    },
     "lines": [],
     "marks": [],
     "prev_close": 719.09,
@@ -467,29 +472,42 @@
       "l": 715.75,
       "c": 716.76,
       "v": 479504.602498
+     },
+     {
+      "t": "9:40",
+      "o": 716.75,
+      "h": 718.13,
+      "l": 716.3,
+      "c": 718.13,
+      "v": 258110.0
      }
     ],
     "opens": [
      716.94,
-     715.75
+     715.75,
+     716.75
     ],
     "highs": [
      717.68,
-     717.52
+     717.52,
+     718.13
     ],
     "lows": [
      714.7,
-     715.75
+     715.75,
+     716.3
     ],
     "volumes": [
      633894.59584,
-     479504.602498
+     479504.602498,
+     258110.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      716.0533,
-     716.3218
+     716.3218,
+     716.5473
     ]
    },
    "levels": [
@@ -514,9 +532,19 @@
      false
     ],
     [
+     "Range high",
+     718.13,
+     true
+    ],
+    [
      "Pre-market high",
-     717.67,
+     717.7,
      false
+    ],
+    [
+     "Range low",
+     714.7,
+     true
     ],
     [
      "Pre-market low",
@@ -546,6 +574,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.48%",
+     "1.2x its normal \u00b7 normal"
+    ],
     [
      "Normal box",
      "0.41%",
@@ -617,13 +650,18 @@
     "symbol": "QQQ",
     "times": [
      "9:30",
-     "9:35"
+     "9:35",
+     "9:40"
     ],
     "closes": [
      664.84,
-     665.9
+     665.9,
+     667.83
     ],
-    "box": null,
+    "box": {
+     "hi": 667.86,
+     "lo": 663.34
+    },
     "lines": [],
     "marks": [],
     "prev_close": 667.51,
@@ -643,29 +681,42 @@
       "l": 664.69,
       "c": 665.9,
       "v": 428550.676979
+     },
+     {
+      "t": "9:40",
+      "o": 665.9,
+      "h": 667.86,
+      "l": 665.36,
+      "c": 667.83,
+      "v": 321548.0
      }
     ],
     "opens": [
      664.94,
-     664.84
+     664.84,
+     665.9
     ],
     "highs": [
      666.35,
-     666.76
+     666.76,
+     667.86
     ],
     "lows": [
      663.34,
-     664.69
+     664.69,
+     665.36
     ],
     "volumes": [
      849602.145853,
-     428550.676979
+     428550.676979,
+     321548.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      664.8433,
-     665.1585
+     665.1585,
+     665.532
     ]
    },
    "levels": [
@@ -680,6 +731,11 @@
      true
     ],
     [
+     "Range high",
+     667.86,
+     true
+    ],
+    [
      "Prior-day high",
      667.68,
      false
@@ -688,6 +744,11 @@
      "Pre-market high",
      666.89,
      false
+    ],
+    [
+     "Range low",
+     663.34,
+     true
     ],
     [
      "Pre-market low",
@@ -717,6 +778,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.68%",
+     "0.9x its normal \u00b7 normal"
+    ],
     [
      "Normal box",
      "0.74%",
