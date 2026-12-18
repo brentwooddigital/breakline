@@ -102,48 +102,48 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T07:00:40-05:00",
+  "asof": "2026-12-18T09:20:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 20.84,
+   "price": 20.44,
    "prev": 20.39,
-   "chg_pct": 2.2,
-   "move": "Up 2.2% from yesterday's close of 20.4.",
-   "why": "Up 2.2% from yesterday's close of 20.4.",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 20.4.",
+   "why": "Up 0.2% from yesterday's close of 20.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 80.2,
+   "price": 80.86,
    "prev": 80.57,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 80.57.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.5% from yesterday's close of 80.57. MT Newswires: Commerzbank Says Treasuries Pare Losses, US Equity Futures Lower, Oil Prices Stabilize",
+   "why": "Up 0.4% from yesterday's close of 80.57. Insider Monkey: Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX)",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Commerzbank Says Treasuries Pare Losses, US Equity Futures Lower, Oil Prices Stabilize"
+    "source": "Insider Monkey",
+    "title": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX)"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.971,
-   "chg_bps": 7.6,
-   "move": "10-year is 4.97%, up 7.6 bp."
+   "price": 4.991,
+   "chg_bps": 2.0,
+   "move": "10-year is 4.99%, up 2.0 bp."
   }
  },
  "curve": [
@@ -413,18 +413,18 @@
    ]
   }
  ],
- "session": false,
- "next_check": null,
+ "session": true,
+ "next_check": "9:25 AM",
  "mode": "paper",
- "updated": "2026-12-18T07:00:40-05:00",
+ "updated": "2026-12-18T09:20:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
-   "Paper",
-   "New day"
+   "Sitting out",
+   "Paper"
   ],
-  "headline": "No trades yet. The box forms 9:30\u20139:45.",
-  "sub": "Levels and targets are on the Plan tab. Buy alerts can start at 9:45."
+  "headline": "Sitting out today: monthly options expiration.",
+  "sub": ""
  },
  "symbols": [
   "SPY",
@@ -432,15 +432,76 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "sitout",
+   "label": "No trade today",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "Sitting out today: monthly options expiration.",
+   "sub": "Some days the odds are worse than usual. No trade is a position too.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     725.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     723.9333333333333,
+     true
+    ],
+    [
+     "Most open",
+     720.0,
+     false
+    ],
+    [
+     "Prior-day high",
+     719.24,
+     false
+    ],
+    [
+     "Pre-market high",
+     716.04,
+     false
+    ],
+    [
+     "Pre-market low",
+     713.31,
+     false
+    ],
+    [
+     "Most puts",
+     710.0,
+     false
+    ],
+    [
+     "S1 pivot",
+     709.5533333333333,
+     true
+    ],
+    [
+     "Prior-day low",
+     704.86,
+     false
+    ],
+    [
+     "Busiest strike",
+     702.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.41%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "30%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "8 trades",
@@ -459,27 +520,105 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait",
+    "word": "NO TRADE",
+    "tone": "none",
+    "tile": "No trade today",
     "lines": [
      [
-      "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "Why",
+      "monthly options expiration"
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-18",
+    "price": 715.14,
+    "at": "2026-12-18T09:15:32-05:00",
+    "call_wall": {
+     "strike": 725.0,
+     "oi": 36813
+    },
+    "put_wall": {
+     "strike": 710.0,
+     "oi": 45014
+    },
+    "magnet": {
+     "strike": 720.0,
+     "oi": 66909,
+     "share": 11
+    },
+    "busiest": {
+     "strike": 702.0,
+     "vol": 32186
+    }
    }
   },
   "QQQ": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "sitout",
+   "label": "No trade today",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "Sitting out today: monthly options expiration.",
+   "sub": "Some days the odds are worse than usual. No trade is a position too.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     680.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     673.3966666666665,
+     true
+    ],
+    [
+     "Prior-day high",
+     667.68,
+     false
+    ],
+    [
+     "Pre-market high",
+     666.89,
+     false
+    ],
+    [
+     "Pre-market low",
+     662.01,
+     false
+    ],
+    [
+     "Busiest strike",
+     657.0,
+     false
+    ],
+    [
+     "S1 pivot",
+     655.9066666666666,
+     true
+    ],
+    [
+     "Prior-day low",
+     650.19,
+     false
+    ],
+    [
+     "Most puts",
+     650.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.74%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "45%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "7 trades",
@@ -498,15 +637,37 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait",
+    "word": "NO TRADE",
+    "tone": "none",
+    "tile": "No trade today",
     "lines": [
      [
-      "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "Why",
+      "monthly options expiration"
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-18",
+    "price": 664.79,
+    "at": "2026-12-18T09:20:32-05:00",
+    "call_wall": {
+     "strike": 680.0,
+     "oi": 66508
+    },
+    "put_wall": {
+     "strike": 650.0,
+     "oi": 66036
+    },
+    "magnet": {
+     "strike": 650.0,
+     "oi": 112449,
+     "share": 16
+    },
+    "busiest": {
+     "strike": 657.0,
+     "vol": 7281
+    }
    }
   }
  },
