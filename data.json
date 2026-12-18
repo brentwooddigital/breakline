@@ -102,18 +102,18 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T14:35:30-05:00",
+  "asof": "2026-12-18T14:40:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.7,
+   "price": 80.66,
    "prev": 80.57,
-   "chg_pct": 0.2,
-   "move": "Up 0.2% from yesterday's close of 80.57.",
+   "chg_pct": 0.1,
+   "move": "Up 0.1% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.2% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
+   "why": "Up 0.1% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
    "headline": {
     "source": "Financial Post",
     "title": "South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.981,
-   "chg_bps": 1.0,
-   "move": "10-year is 4.98%, up 1.0 bp."
+   "price": 4.983,
+   "chg_bps": 1.2,
+   "move": "10-year is 4.98%, up 1.2 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "2:40 PM",
+ "next_check": "2:45 PM",
  "mode": "paper",
- "updated": "2026-12-18T14:35:29-05:00",
+ "updated": "2026-12-18T14:40:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -503,7 +503,8 @@
      "14:15",
      "14:20",
      "14:25",
-     "14:30"
+     "14:30",
+     "14:35"
     ],
     "closes": [
      715.76,
@@ -564,9 +565,10 @@
      726.35,
      726.05,
      726.04,
-     725.77,
+     725.75,
      726.14,
-     726.01
+     726.01,
+     726.17
     ],
     "box": {
      "hi": 718.13,
@@ -1045,8 +1047,8 @@
       "o": 726.03,
       "h": 726.06,
       "l": 725.6,
-      "c": 725.77,
-      "v": 164238.912218
+      "c": 725.75,
+      "v": 291526.912218
      },
      {
       "t": "14:25",
@@ -1063,6 +1065,14 @@
       "l": 725.8,
       "c": 726.01,
       "v": 182797.0
+     },
+     {
+      "t": "14:35",
+      "o": 726.02,
+      "h": 726.3,
+      "l": 725.85,
+      "c": 726.17,
+      "v": 184140.0
      }
     ],
     "opens": [
@@ -1126,7 +1136,8 @@
      726.05,
      726.03,
      725.76,
-     726.16
+     726.16,
+     726.02
     ],
     "highs": [
      718.03,
@@ -1189,7 +1200,8 @@
      726.27,
      726.06,
      726.29,
-     726.2
+     726.2,
+     726.3
     ],
     "lows": [
      714.69,
@@ -1252,7 +1264,8 @@
      725.89,
      725.6,
      725.63,
-     725.8
+     725.8,
+     725.85
     ],
     "volumes": [
      1781179.59584,
@@ -1313,9 +1326,10 @@
      240427.0,
      294866.596107,
      396672.0,
-     164238.912218,
+     291526.912218,
      173201.0,
-     182797.0
+     182797.0,
+     184140.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1378,9 +1392,10 @@
      722.8692,
      722.904,
      722.949,
-     722.9658,
-     722.9846,
-     723.0041
+     722.9786,
+     722.9972,
+     723.0165,
+     723.0364
     ]
    },
    "levels": [
@@ -1577,7 +1592,8 @@
      "14:15",
      "14:20",
      "14:25",
-     "14:30"
+     "14:30",
+     "14:35"
     ],
     "closes": [
      664.84,
@@ -1638,9 +1654,10 @@
      676.13,
      675.88,
      675.92,
-     675.51,
+     675.5,
      676.05,
-     675.98
+     675.98,
+     675.83
     ],
     "box": {
      "hi": 667.86,
@@ -2119,8 +2136,8 @@
       "o": 675.9,
       "h": 675.92,
       "l": 675.41,
-      "c": 675.51,
-      "v": 115212.959531
+      "c": 675.5,
+      "v": 200901.959531
      },
      {
       "t": "14:25",
@@ -2137,6 +2154,14 @@
       "l": 675.74,
       "c": 675.98,
       "v": 78292.0
+     },
+     {
+      "t": "14:35",
+      "o": 675.96,
+      "h": 676.1,
+      "l": 675.55,
+      "c": 675.83,
+      "v": 115871.0
      }
     ],
     "opens": [
@@ -2200,7 +2225,8 @@
      675.9,
      675.9,
      675.49,
-     676.06
+     676.06,
+     675.96
     ],
     "highs": [
      666.35,
@@ -2263,7 +2289,8 @@
      676.18,
      675.92,
      676.16,
-     676.16
+     676.16,
+     676.1
     ],
     "lows": [
      663.33,
@@ -2326,7 +2353,8 @@
      675.67,
      675.41,
      675.42,
-     675.74
+     675.74,
+     675.55
     ],
     "volumes": [
      1425876.145853,
@@ -2387,9 +2415,10 @@
      177780.0,
      182362.0,
      193871.0,
-     115212.959531,
+     200901.959531,
      82500.106163,
-     78292.0
+     78292.0,
+     115871.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2452,9 +2481,10 @@
      671.442,
      671.4781,
      671.5157,
-     671.5362,
-     671.5517,
-     671.5666
+     671.5513,
+     671.5667,
+     671.5814,
+     671.6025
     ]
    },
    "levels": [
