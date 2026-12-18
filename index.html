@@ -1287,6 +1287,8 @@ html[data-skin=ember] .pseg button{border-radius:999px}
 .pseg button[aria-selected="true"],.pseg button.on{background:var(--panel-2);color:var(--text);box-shadow:inset 0 0 0 1px var(--line-2)}
 .pseg.sm button{padding:6px 11px;min-height:32px;font-size:var(--fs-cap)}
 .rc-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.rc-quote{margin:0 0 0 auto;padding-right:4px;font:400 var(--fs-sm)/1.4 var(--display);font-style:italic;color:var(--dim);letter-spacing:.005em}
+@media (max-width:640px){.rc-quote{margin-left:2px;padding-right:0}}
 .rc-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 12px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
 html[data-skin=ledger] .rc-ctrl{border-radius:10px}
 html[data-skin=ember] .rc-ctrl{border-radius:18px}
@@ -1410,6 +1412,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
       <button type="button" role="tab" id="rcModeRhyme" aria-selected="true" data-rcmode="rhyme">Into-Close Rhyme (Top 20)</button>
       <button type="button" role="tab" id="rcModeCorr" aria-selected="false" data-rcmode="corridor">Next-Day Corridor (280)</button>
      </div>
+     <p class="rc-quote">“History doesn’t repeat itself, but it often rhymes.”</p>
     </div>
     <div id="rcRhymeMode">
      <div class="rc-ctrl">
