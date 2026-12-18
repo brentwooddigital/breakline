@@ -102,10 +102,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T10:30:29-05:00",
+  "asof": "2026-12-18T10:35:31-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.0% and the 10-year is up 1.6 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 1.1% and the 10-year is up 1.2 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -117,11 +117,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.13,
+   "price": 19.06,
    "prev": 20.39,
-   "chg_pct": -6.2,
-   "move": "Down 6.2% from yesterday's close of 20.4.",
-   "why": "Down 6.2% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -6.5,
+   "move": "Down 6.5% from yesterday's close of 20.4.",
+   "why": "Down 6.5% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.39,
+   "price": 81.43,
    "prev": 80.57,
-   "chg_pct": 1.0,
-   "move": "Up 1.0% from yesterday's close of 80.57.",
+   "chg_pct": 1.1,
+   "move": "Up 1.1% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 1.0% from yesterday's close of 80.57. IntelliNews: Russia\u2019s crude export routes strain as refineries stay half shut",
+   "why": "Up 1.1% from yesterday's close of 80.57. IntelliNews: Russia\u2019s crude export routes strain as refineries stay half shut",
    "headline": {
     "source": "IntelliNews",
     "title": "Russia\u2019s crude export routes strain as refineries stay half shut"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.987,
-   "chg_bps": 1.6,
-   "move": "10-year is 4.99%, up 1.6 bp."
+   "price": 4.983,
+   "chg_bps": 1.2,
+   "move": "10-year is 4.98%, up 1.2 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "10:35 AM",
+ "next_check": "10:40 AM",
  "mode": "paper",
- "updated": "2026-12-18T10:30:29-05:00",
+ "updated": "2026-12-18T10:35:31-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -454,7 +454,8 @@
      "10:10",
      "10:15",
      "10:20",
-     "10:25"
+     "10:25",
+     "10:30"
     ],
     "closes": [
      715.76,
@@ -468,7 +469,8 @@
      719.14,
      719.68,
      721.19,
-     721.52
+     721.52,
+     720.48
     ],
     "box": {
      "hi": 718.13,
@@ -553,10 +555,10 @@
      {
       "t": "10:15",
       "o": 719.14,
-      "h": 719.76,
+      "h": 719.77,
       "l": 718.74,
       "c": 719.68,
-      "v": 233815.0
+      "v": 480882.0
      },
      {
       "t": "10:20",
@@ -573,6 +575,14 @@
       "l": 721.14,
       "c": 721.52,
       "v": 309183.624418
+     },
+     {
+      "t": "10:30",
+      "o": 721.65,
+      "h": 722.43,
+      "l": 720.29,
+      "c": 720.48,
+      "v": 388198.705
      }
     ],
     "opens": [
@@ -587,7 +597,8 @@
      718.9,
      719.14,
      719.71,
-     721.17
+     721.17,
+     721.65
     ],
     "highs": [
      718.03,
@@ -599,9 +610,10 @@
      719.03,
      718.98,
      719.32,
-     719.76,
+     719.77,
      721.3,
-     721.64
+     721.64,
+     722.43
     ],
     "lows": [
      714.69,
@@ -615,7 +627,8 @@
      718.48,
      718.74,
      719.56,
-     721.14
+     721.14,
+     720.29
     ],
     "volumes": [
      1781179.59584,
@@ -627,9 +640,10 @@
      763772.0,
      792241.0,
      526211.0,
-     233815.0,
+     480882.0,
      377299.0,
-     309183.624418
+     309183.624418,
+     388198.705
     ],
     "shadows": [],
     "strategy_b": [],
@@ -643,9 +657,10 @@
      717.5149,
      717.6007,
      717.6901,
-     717.7378,
-     717.8652,
-     717.9872
+     717.7856,
+     717.9074,
+     718.0248,
+     718.1469
     ]
    },
    "levels": [
@@ -793,7 +808,8 @@
      "10:10",
      "10:15",
      "10:20",
-     "10:25"
+     "10:25",
+     "10:30"
     ],
     "closes": [
      664.84,
@@ -805,9 +821,10 @@
      665.76,
      665.75,
      666.57,
-     666.81,
+     666.84,
      669.45,
-     669.42
+     669.42,
+     667.62
     ],
     "box": {
      "hi": 667.86,
@@ -891,11 +908,11 @@
      },
      {
       "t": "10:15",
-      "o": 666.57,
+      "o": 666.54,
       "h": 667.03,
       "l": 666.01,
-      "c": 666.81,
-      "v": 257537.09402
+      "c": 666.84,
+      "v": 417991.09402
      },
      {
       "t": "10:20",
@@ -912,6 +929,14 @@
       "l": 668.86,
       "c": 669.42,
       "v": 316214.655279
+     },
+     {
+      "t": "10:30",
+      "o": 669.5,
+      "h": 670.33,
+      "l": 667.29,
+      "c": 667.62,
+      "v": 403175.17663
      }
     ],
     "opens": [
@@ -924,9 +949,10 @@
      666.24,
      665.73,
      665.77,
-     666.57,
+     666.54,
      666.78,
-     669.45
+     669.45,
+     669.5
     ],
     "highs": [
      666.35,
@@ -940,7 +966,8 @@
      666.77,
      667.03,
      669.54,
-     669.94
+     669.94,
+     670.33
     ],
     "lows": [
      663.33,
@@ -954,7 +981,8 @@
      664.93,
      666.01,
      666.52,
-     668.86
+     668.86,
+     667.29
     ],
     "volumes": [
      1425876.145853,
@@ -966,9 +994,10 @@
      598896.0,
      503151.0,
      398388.679469,
-     257537.09402,
+     417991.09402,
      277598.904,
-     316214.655279
+     316214.655279,
+     403175.17663
     ],
     "shadows": [],
     "strategy_b": [],
@@ -982,9 +1011,10 @@
      666.3542,
      666.2895,
      666.2775,
-     666.2902,
-     666.376,
-     666.5043
+     666.2982,
+     666.3819,
+     666.5072,
+     666.6028
     ]
    },
    "levels": [
