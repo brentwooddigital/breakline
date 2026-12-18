@@ -102,48 +102,48 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T10:10:30-05:00",
+  "asof": "2026-12-18T10:15:29-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.65,
+   "price": 19.53,
    "prev": 20.39,
-   "chg_pct": -3.6,
-   "move": "Down 3.6% from yesterday's close of 20.4.",
-   "why": "Down 3.6% from yesterday's close of 20.4.",
+   "chg_pct": -4.2,
+   "move": "Down 4.2% from yesterday's close of 20.4.",
+   "why": "Down 4.2% from yesterday's close of 20.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.01,
+   "price": 81.11,
    "prev": 80.57,
-   "chg_pct": 0.5,
-   "move": "Up 0.5% from yesterday's close of 80.57.",
+   "chg_pct": 0.7,
+   "move": "Up 0.7% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.5% from yesterday's close of 80.57. Reuters: Oil set for weekly gain on Middle East tanker attacks",
+   "why": "Up 0.7% from yesterday's close of 80.57. IntelliNews: Russia\u2019s crude export routes strain as refineries stay half shut",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil set for weekly gain on Middle East tanker attacks"
+    "source": "IntelliNews",
+    "title": "Russia\u2019s crude export routes strain as refineries stay half shut"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.983,
-   "chg_bps": 1.2,
-   "move": "10-year is 4.98%, up 1.2 bp."
+   "price": 4.987,
+   "chg_bps": 1.6,
+   "move": "10-year is 4.99%, up 1.6 bp."
   }
  },
  "curve": [
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "10:15 AM",
+ "next_check": "10:20 AM",
  "mode": "paper",
- "updated": "2026-12-18T10:10:29-05:00",
+ "updated": "2026-12-18T10:15:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -447,7 +447,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      715.76,
@@ -457,7 +458,8 @@
      718.69,
      718.1,
      718.02,
-     718.85
+     718.85,
+     719.14
     ],
     "box": {
      "hi": 718.13,
@@ -513,7 +515,7 @@
       "h": 718.8,
       "l": 717.58,
       "c": 718.1,
-      "v": 411751.0
+      "v": 898458.0
      },
      {
       "t": "10:00",
@@ -530,6 +532,14 @@
       "l": 717.19,
       "c": 718.85,
       "v": 360876.0
+     },
+     {
+      "t": "10:10",
+      "o": 718.88,
+      "h": 719.32,
+      "l": 718.48,
+      "c": 719.14,
+      "v": 269130.0
      }
     ],
     "opens": [
@@ -540,7 +550,8 @@
      718.66,
      718.7,
      718.09,
-     718.04
+     718.04,
+     718.88
     ],
     "highs": [
      718.03,
@@ -550,7 +561,8 @@
      719.65,
      718.8,
      719.03,
-     718.98
+     718.98,
+     719.32
     ],
     "lows": [
      714.69,
@@ -560,7 +572,8 @@
      718.44,
      717.58,
      717.6,
-     717.19
+     717.19,
+     718.48
     ],
     "volumes": [
      1781179.59584,
@@ -568,9 +581,10 @@
      575050.0,
      1023053.217655,
      791809.0,
-     411751.0,
+     898458.0,
      372315.0,
-     360876.0
+     360876.0,
+     269130.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -580,9 +594,10 @@
      716.544,
      717.0008,
      717.2977,
-     717.3617,
-     717.4155,
-     717.4686
+     717.4261,
+     717.4721,
+     717.5183,
+     717.5742
     ]
    },
    "levels": [
@@ -726,7 +741,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      664.84,
@@ -736,7 +752,8 @@
      667.33,
      666.24,
      665.76,
-     665.75
+     665.75,
+     666.57
     ],
     "box": {
      "hi": 667.86,
@@ -788,11 +805,11 @@
      },
      {
       "t": "9:55",
-      "o": 667.34,
-      "h": 667.48,
+      "o": 667.33,
+      "h": 667.5,
       "l": 665.3,
       "c": 666.24,
-      "v": 360365.313717
+      "v": 624021.313717
      },
      {
       "t": "10:00",
@@ -809,6 +826,14 @@
       "l": 664.45,
       "c": 665.75,
       "v": 304383.0
+     },
+     {
+      "t": "10:10",
+      "o": 665.87,
+      "h": 666.77,
+      "l": 664.93,
+      "c": 666.57,
+      "v": 233899.679469
      }
     ],
     "opens": [
@@ -817,9 +842,10 @@
      665.9,
      667.85,
      668.13,
-     667.34,
+     667.33,
      666.25,
-     665.7
+     665.7,
+     665.87
     ],
     "highs": [
      666.35,
@@ -827,9 +853,10 @@
      667.86,
      668.49,
      669.15,
-     667.48,
+     667.5,
      667.36,
-     666.46
+     666.46,
+     666.77
     ],
     "lows": [
      663.33,
@@ -839,7 +866,8 @@
      667.33,
      665.3,
      664.97,
-     664.45
+     664.45,
+     664.93
     ],
     "volumes": [
      1425876.145853,
@@ -847,9 +875,10 @@
      599992.0,
      1091680.614815,
      524928.962854,
-     360365.313717,
+     624021.313717,
      341008.0,
-     304383.0
+     304383.0,
+     233899.679469
     ],
     "shadows": [],
     "strategy_b": [],
@@ -859,9 +888,10 @@
      665.5742,
      666.1952,
      666.3985,
-     666.3941,
-     666.3702,
-     666.3251
+     666.3922,
+     666.3695,
+     666.3265,
+     666.3172
     ]
    },
    "levels": [
