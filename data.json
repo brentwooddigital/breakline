@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T14:00:29-05:00",
+  "asof": "2026-12-18T14:05:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.99,
+   "price": 17.94,
    "prev": 20.39,
-   "chg_pct": -11.8,
-   "move": "Down 11.8% from yesterday's close of 20.4.",
-   "why": "Down 11.8% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -12.0,
+   "move": "Down 12.0% from yesterday's close of 20.4.",
+   "why": "Down 12.0% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.17,
+   "price": 81.05,
    "prev": 80.57,
-   "chg_pct": 0.7,
-   "move": "Up 0.7% from yesterday's close of 80.57.",
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.7% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
+   "why": "Up 0.6% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
    "headline": {
     "source": "Financial Post",
     "title": "South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million"
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "2:05 PM",
+ "next_check": "2:10 PM",
  "mode": "paper",
- "updated": "2026-12-18T14:00:29-05:00",
+ "updated": "2026-12-18T14:05:32-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -496,7 +496,8 @@
      "13:40",
      "13:45",
      "13:50",
-     "13:55"
+     "13:55",
+     "14:00"
     ],
     "closes": [
      715.76,
@@ -552,7 +553,8 @@
      726.3,
      726.24,
      726.25,
-     726.79
+     726.79,
+     726.53
     ],
     "box": {
      "hi": 718.13,
@@ -976,7 +978,7 @@
       "h": 726.4,
       "l": 726.07,
       "c": 726.24,
-      "v": 163158.810772
+      "v": 258266.810772
      },
      {
       "t": "13:50",
@@ -993,6 +995,14 @@
       "l": 726.19,
       "c": 726.79,
       "v": 73085.534259
+     },
+     {
+      "t": "14:00",
+      "o": 726.81,
+      "h": 726.93,
+      "l": 726.41,
+      "c": 726.53,
+      "v": 280864.0
      }
     ],
     "opens": [
@@ -1049,7 +1059,8 @@
      725.87,
      726.29,
      726.23,
-     726.25
+     726.25,
+     726.81
     ],
     "highs": [
      718.03,
@@ -1105,7 +1116,8 @@
      726.31,
      726.4,
      726.55,
-     726.87
+     726.87,
+     726.93
     ],
     "lows": [
      714.69,
@@ -1161,7 +1173,8 @@
      725.83,
      726.07,
      726.18,
-     726.19
+     726.19,
+     726.41
     ],
     "volumes": [
      1781179.59584,
@@ -1215,9 +1228,10 @@
      178152.0,
      272044.0,
      127157.145941,
-     163158.810772,
+     258266.810772,
      363512.0,
-     73085.534259
+     73085.534259,
+     280864.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1273,9 +1287,10 @@
      722.5792,
      722.6158,
      722.6334,
-     722.6563,
-     722.7077,
-     722.7186
+     722.6696,
+     722.7205,
+     722.7314,
+     722.7728
     ]
    },
    "levels": [
@@ -1465,7 +1480,8 @@
      "13:40",
      "13:45",
      "13:50",
-     "13:55"
+     "13:55",
+     "14:00"
     ],
     "closes": [
      664.84,
@@ -1519,9 +1535,10 @@
      676.14,
      675.56,
      675.99,
-     675.98,
+     675.96,
      676.02,
-     676.64
+     676.64,
+     676.42
     ],
     "box": {
      "hi": 667.86,
@@ -1944,8 +1961,8 @@
       "o": 676.03,
       "h": 676.23,
       "l": 675.77,
-      "c": 675.98,
-      "v": 75249.0
+      "c": 675.96,
+      "v": 106323.0
      },
      {
       "t": "13:50",
@@ -1962,6 +1979,14 @@
       "l": 675.8,
       "c": 676.64,
       "v": 112256.77955
+     },
+     {
+      "t": "14:00",
+      "o": 676.65,
+      "h": 676.89,
+      "l": 676.19,
+      "c": 676.42,
+      "v": 186990.815005
      }
     ],
     "opens": [
@@ -2018,7 +2043,8 @@
      675.56,
      676.03,
      675.92,
-     676.02
+     676.02,
+     676.65
     ],
     "highs": [
      666.35,
@@ -2074,7 +2100,8 @@
      676.03,
      676.23,
      676.32,
-     676.75
+     676.75,
+     676.89
     ],
     "lows": [
      663.33,
@@ -2130,7 +2157,8 @@
      675.44,
      675.77,
      675.89,
-     675.8
+     675.8,
+     676.19
     ],
     "volumes": [
      1425876.145853,
@@ -2184,9 +2212,10 @@
      132174.04713,
      184501.026916,
      100036.143869,
-     75249.0,
+     106323.0,
      71372.52851,
-     112256.77955
+     112256.77955,
+     186990.815005
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2242,9 +2271,10 @@
      671.1695,
      671.2079,
      671.2292,
-     671.2458,
-     671.2617,
-     671.288
+     671.2526,
+     671.2684,
+     671.2947,
+     671.3388
     ]
    },
    "levels": [
