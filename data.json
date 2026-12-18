@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T13:45:30-05:00",
+  "asof": "2026-12-18T13:50:34-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.09,
+   "price": 18.06,
    "prev": 20.39,
-   "chg_pct": -11.3,
-   "move": "Down 11.3% from yesterday's close of 20.4.",
-   "why": "Down 11.3% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -11.4,
+   "move": "Down 11.4% from yesterday's close of 20.4.",
+   "why": "Down 11.4% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.26,
+   "price": 81.24,
    "prev": 80.57,
-   "chg_pct": 0.9,
-   "move": "Up 0.9% from yesterday's close of 80.57.",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.9% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
+   "why": "Up 0.8% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
    "headline": {
     "source": "Financial Post",
     "title": "South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million"
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "1:50 PM",
+ "next_check": "1:55 PM",
  "mode": "paper",
- "updated": "2026-12-18T13:45:29-05:00",
+ "updated": "2026-12-18T13:50:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -493,7 +493,8 @@
      "13:25",
      "13:30",
      "13:35",
-     "13:40"
+     "13:40",
+     "13:45"
     ],
     "closes": [
      715.76,
@@ -546,7 +547,8 @@
      726.24,
      726.46,
      725.87,
-     726.3
+     726.3,
+     726.24
     ],
     "box": {
      "hi": 718.13,
@@ -944,9 +946,9 @@
       "t": "13:30",
       "o": 726.23,
       "h": 726.52,
-      "l": 726.23,
+      "l": 726.22,
       "c": 726.46,
-      "v": 85713.0
+      "v": 178152.0
      },
      {
       "t": "13:35",
@@ -963,6 +965,14 @@
       "l": 725.83,
       "c": 726.3,
       "v": 67835.145941
+     },
+     {
+      "t": "13:45",
+      "o": 726.29,
+      "h": 726.4,
+      "l": 726.07,
+      "c": 726.24,
+      "v": 163158.810772
      }
     ],
     "opens": [
@@ -1016,7 +1026,8 @@
      725.84,
      726.23,
      726.45,
-     725.85
+     725.85,
+     726.29
     ],
     "highs": [
      718.03,
@@ -1069,7 +1080,8 @@
      726.47,
      726.52,
      726.46,
-     726.3
+     726.3,
+     726.4
     ],
     "lows": [
      714.69,
@@ -1120,9 +1132,10 @@
      725.45,
      725.79,
      725.8,
-     726.23,
+     726.22,
      725.63,
-     725.83
+     725.83,
+     726.07
     ],
     "volumes": [
      1781179.59584,
@@ -1173,9 +1186,10 @@
      211145.0,
      177118.0,
      230385.0,
-     85713.0,
+     178152.0,
      164268.0,
-     67835.145941
+     67835.145941,
+     163158.810772
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1228,9 +1242,10 @@
      722.493,
      722.518,
      722.5518,
-     722.565,
-     722.5874,
-     722.597
+     722.5792,
+     722.6014,
+     722.6108,
+     722.6341
     ]
    },
    "levels": [
@@ -1337,8 +1352,8 @@
    },
    "walls": {
     "expiration": "2026-12-18",
-    "price": 725.59,
-    "at": "2026-12-18T13:15:33-05:00",
+    "price": 726.24,
+    "at": "2026-12-18T13:50:31-05:00",
     "call_wall": {
      "strike": 730.0,
      "oi": 45955
@@ -1354,7 +1369,7 @@
     },
     "busiest": {
      "strike": 725.0,
-     "vol": 798167
+     "vol": 889406
     }
    }
   },
@@ -1417,7 +1432,8 @@
      "13:25",
      "13:30",
      "13:35",
-     "13:40"
+     "13:40",
+     "13:45"
     ],
     "closes": [
      664.84,
@@ -1470,7 +1486,8 @@
      675.83,
      676.14,
      675.56,
-     675.99
+     675.99,
+     675.98
     ],
     "box": {
      "hi": 667.86,
@@ -1870,7 +1887,7 @@
       "h": 676.24,
       "l": 675.81,
       "c": 676.14,
-      "v": 88580.04713
+      "v": 132174.04713
      },
      {
       "t": "13:35",
@@ -1887,6 +1904,14 @@
       "l": 675.44,
       "c": 675.99,
       "v": 62550.143869
+     },
+     {
+      "t": "13:45",
+      "o": 676.03,
+      "h": 676.23,
+      "l": 675.77,
+      "c": 675.98,
+      "v": 75249.0
      }
     ],
     "opens": [
@@ -1940,7 +1965,8 @@
      675.38,
      675.81,
      676.13,
-     675.56
+     675.56,
+     676.03
     ],
     "highs": [
      666.35,
@@ -1993,7 +2019,8 @@
      676.13,
      676.24,
      676.14,
-     676.03
+     676.03,
+     676.23
     ],
     "lows": [
      663.33,
@@ -2046,7 +2073,8 @@
      675.34,
      675.81,
      675.23,
-     675.44
+     675.44,
+     675.77
     ],
     "volumes": [
      1425876.145853,
@@ -2097,9 +2125,10 @@
      156749.0,
      152277.0,
      241907.0,
-     88580.04713,
+     132174.04713,
      108049.026916,
-     62550.143869
+     62550.143869,
+     75249.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2152,9 +2181,10 @@
      671.054,
      671.0854,
      671.1389,
-     671.1594,
-     671.1821,
-     671.1956
+     671.1695,
+     671.192,
+     671.2055,
+     671.2222
     ]
    },
    "levels": [
@@ -2261,8 +2291,8 @@
    },
    "walls": {
     "expiration": "2026-12-18",
-    "price": 674.87,
-    "at": "2026-12-18T13:15:36-05:00",
+    "price": 675.98,
+    "at": "2026-12-18T13:50:34-05:00",
     "call_wall": {
      "strike": 680.0,
      "oi": 66508
@@ -2278,7 +2308,7 @@
     },
     "busiest": {
      "strike": 675.0,
-     "vol": 481715
+     "vol": 559886
     }
    }
   }
