@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T14:45:30-05:00",
+  "asof": "2026-12-18T14:50:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.76,
+   "price": 17.74,
    "prev": 20.39,
-   "chg_pct": -12.9,
-   "move": "Down 12.9% from yesterday's close of 20.4.",
-   "why": "Down 12.9% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -13.0,
+   "move": "Down 13.0% from yesterday's close of 20.4.",
+   "why": "Down 13.0% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,15 +130,15 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.64,
+   "price": 80.7,
    "prev": 80.57,
-   "chg_pct": 0.1,
-   "move": "Up 0.1% from yesterday's close of 80.57.",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.1% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
+   "why": "Up 0.2% from yesterday's close of 80.57. Oilprice.com: U.S. Oil Drilling Continues to Increase",
    "headline": {
-    "source": "Financial Post",
-    "title": "South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million"
+    "source": "Oilprice.com",
+    "title": "U.S. Oil Drilling Continues to Increase"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "2:50 PM",
+ "next_check": "2:55 PM",
  "mode": "paper",
- "updated": "2026-12-18T14:45:29-05:00",
+ "updated": "2026-12-18T14:50:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -505,7 +505,8 @@
      "14:25",
      "14:30",
      "14:35",
-     "14:40"
+     "14:40",
+     "14:45"
     ],
     "closes": [
      715.76,
@@ -570,7 +571,8 @@
      726.14,
      726.01,
      726.17,
-     726.63
+     726.63,
+     726.69
     ],
     "box": {
      "hi": 718.13,
@@ -1066,7 +1068,7 @@
       "h": 726.2,
       "l": 725.8,
       "c": 726.01,
-      "v": 182797.0
+      "v": 330504.0
      },
      {
       "t": "14:35",
@@ -1083,6 +1085,14 @@
       "l": 726.17,
       "c": 726.63,
       "v": 168094.870418
+     },
+     {
+      "t": "14:45",
+      "o": 726.63,
+      "h": 726.8,
+      "l": 726.47,
+      "c": 726.69,
+      "v": 195934.0
      }
     ],
     "opens": [
@@ -1148,7 +1158,8 @@
      725.75,
      726.16,
      726.02,
-     726.17
+     726.17,
+     726.63
     ],
     "highs": [
      718.03,
@@ -1213,7 +1224,8 @@
      726.31,
      726.2,
      726.3,
-     726.68
+     726.68,
+     726.8
     ],
     "lows": [
      714.69,
@@ -1278,7 +1290,8 @@
      725.63,
      725.8,
      725.85,
-     726.17
+     726.17,
+     726.47
     ],
     "volumes": [
      1781179.59584,
@@ -1341,9 +1354,10 @@
      396672.0,
      291526.912218,
      329225.0,
-     182797.0,
+     330504.0,
      184140.0,
-     168094.870418
+     168094.870418,
+     195934.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1408,9 +1422,10 @@
      722.949,
      722.9786,
      723.0139,
-     723.033,
-     723.0526,
-     723.0726
+     723.0482,
+     723.0676,
+     723.0874,
+     723.1112
     ]
    },
    "levels": [
@@ -1609,7 +1624,8 @@
      "14:25",
      "14:30",
      "14:35",
-     "14:40"
+     "14:40",
+     "14:45"
     ],
     "closes": [
      664.84,
@@ -1674,7 +1690,8 @@
      676.05,
      675.98,
      675.83,
-     676.33
+     676.33,
+     676.4
     ],
     "box": {
      "hi": 667.86,
@@ -2166,11 +2183,11 @@
      },
      {
       "t": "14:30",
-      "o": 676.06,
-      "h": 676.16,
+      "o": 676.04,
+      "h": 676.17,
       "l": 675.74,
       "c": 675.98,
-      "v": 78292.0
+      "v": 151495.0
      },
      {
       "t": "14:35",
@@ -2187,6 +2204,14 @@
       "l": 675.82,
       "c": 676.33,
       "v": 125407.932375
+     },
+     {
+      "t": "14:45",
+      "o": 676.31,
+      "h": 676.51,
+      "l": 676.2,
+      "c": 676.4,
+      "v": 136487.66587
      }
     ],
     "opens": [
@@ -2250,9 +2275,10 @@
      675.9,
      675.9,
      675.49,
-     676.06,
+     676.04,
      675.96,
-     675.85
+     675.85,
+     676.31
     ],
     "highs": [
      666.35,
@@ -2315,9 +2341,10 @@
      676.18,
      675.92,
      676.2,
-     676.16,
+     676.17,
      676.1,
-     676.37
+     676.37,
+     676.51
     ],
     "lows": [
      663.33,
@@ -2382,7 +2409,8 @@
      675.41,
      675.74,
      675.55,
-     675.82
+     675.82,
+     676.2
     ],
     "volumes": [
      1425876.145853,
@@ -2445,9 +2473,10 @@
      193871.0,
      200901.959531,
      163900.106163,
-     78292.0,
+     151495.0,
      115871.0,
-     125407.932375
+     125407.932375,
+     136487.66587
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2512,9 +2541,10 @@
      671.5157,
      671.5513,
      671.5818,
-     671.5965,
-     671.6174,
-     671.6416
+     671.6101,
+     671.6309,
+     671.6549,
+     671.682
     ]
    },
    "levels": [
