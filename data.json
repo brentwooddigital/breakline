@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T13:00:30-05:00",
+  "asof": "2026-12-18T13:05:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.17,
+   "price": 18.2,
    "prev": 20.39,
-   "chg_pct": -10.9,
-   "move": "Down 10.9% from yesterday's close of 20.4.",
-   "why": "Down 10.9% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -10.7,
+   "move": "Down 10.7% from yesterday's close of 20.4.",
+   "why": "Down 10.7% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.13,
+   "price": 81.04,
    "prev": 80.57,
-   "chg_pct": 0.7,
-   "move": "Up 0.7% from yesterday's close of 80.57.",
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.7% from yesterday's close of 80.57. MT Newswires: Oil Market Seen Returning to Supply Surplus in 2027 After 2026 Shock",
+   "why": "Up 0.6% from yesterday's close of 80.57. MT Newswires: Oil Market Seen Returning to Supply Surplus in 2027 After 2026 Shock",
    "headline": {
     "source": "MT Newswires",
     "title": "Oil Market Seen Returning to Supply Surplus in 2027 After 2026 Shock"
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "1:05 PM",
+ "next_check": "1:10 PM",
  "mode": "paper",
- "updated": "2026-12-18T13:00:29-05:00",
+ "updated": "2026-12-18T13:05:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -484,7 +484,8 @@
      "12:40",
      "12:45",
      "12:50",
-     "12:55"
+     "12:55",
+     "13:00"
     ],
     "closes": [
      715.76,
@@ -528,7 +529,8 @@
      726.67,
      726.0,
      725.49,
-     725.7
+     725.7,
+     726.11
     ],
     "box": {
      "hi": 718.13,
@@ -854,9 +856,9 @@
       "t": "12:45",
       "o": 726.68,
       "h": 726.81,
-      "l": 725.86,
+      "l": 725.85,
       "c": 726.0,
-      "v": 106381.0
+      "v": 200352.0
      },
      {
       "t": "12:50",
@@ -873,6 +875,14 @@
       "l": 725.02,
       "c": 725.7,
       "v": 228526.22607
+     },
+     {
+      "t": "13:00",
+      "o": 725.7,
+      "h": 726.25,
+      "l": 725.7,
+      "c": 726.11,
+      "v": 111474.0
      }
     ],
     "opens": [
@@ -917,7 +927,8 @@
      727.07,
      726.68,
      726.03,
-     725.49
+     725.49,
+     725.7
     ],
     "highs": [
      718.03,
@@ -961,7 +972,8 @@
      727.07,
      726.81,
      726.17,
-     725.82
+     725.82,
+     726.25
     ],
     "lows": [
      714.69,
@@ -1003,9 +1015,10 @@
      727.34,
      727.02,
      725.72,
-     725.86,
+     725.85,
      725.12,
-     725.02
+     725.02,
+     725.7
     ],
     "volumes": [
      1781179.59584,
@@ -1047,9 +1060,10 @@
      233378.459492,
      318267.0,
      484677.0,
-     106381.0,
+     200352.0,
      187119.424141,
-     228526.22607
+     228526.22607,
+     111474.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1093,9 +1107,10 @@
      722.0557,
      722.1303,
      722.2237,
-     722.2424,
-     722.2698,
-     722.3018
+     722.2588,
+     722.2859,
+     722.3177,
+     722.3353
     ]
    },
    "levels": [
@@ -1273,7 +1288,8 @@
      "12:40",
      "12:45",
      "12:50",
-     "12:55"
+     "12:55",
+     "13:00"
     ],
     "closes": [
      664.84,
@@ -1315,9 +1331,10 @@
      676.08,
      675.91,
      675.47,
-     674.78,
+     674.79,
      674.18,
-     674.4
+     674.4,
+     674.92
     ],
     "box": {
      "hi": 667.86,
@@ -1643,9 +1660,9 @@
       "t": "12:45",
       "o": 675.42,
       "h": 675.72,
-      "l": 674.59,
-      "c": 674.78,
-      "v": 152690.089
+      "l": 674.58,
+      "c": 674.79,
+      "v": 276730.089
      },
      {
       "t": "12:50",
@@ -1662,6 +1679,14 @@
       "l": 673.62,
       "c": 674.4,
       "v": 143434.904993
+     },
+     {
+      "t": "13:00",
+      "o": 674.38,
+      "h": 675.17,
+      "l": 674.34,
+      "c": 674.92,
+      "v": 167169.106163
      }
     ],
     "opens": [
@@ -1706,7 +1731,8 @@
      675.92,
      675.42,
      674.83,
-     674.15
+     674.15,
+     674.38
     ],
     "highs": [
      666.35,
@@ -1750,7 +1776,8 @@
      675.92,
      675.72,
      675.07,
-     674.44
+     674.44,
+     675.17
     ],
     "lows": [
      663.33,
@@ -1792,9 +1819,10 @@
      675.75,
      675.73,
      674.44,
-     674.59,
+     674.58,
      673.82,
-     673.62
+     673.62,
+     674.34
     ],
     "volumes": [
      1425876.145853,
@@ -1836,9 +1864,10 @@
      336409.0,
      292130.0,
      469416.0,
-     152690.089,
+     276730.089,
      219206.00231,
-     143434.904993
+     143434.904993,
+     167169.106163
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1882,9 +1911,10 @@
      670.531,
      670.617,
      670.7316,
-     670.7657,
-     670.8061,
-     670.8306
+     670.793,
+     670.8329,
+     670.857,
+     670.8903
     ]
    },
    "levels": [
