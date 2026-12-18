@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T12:35:30-05:00",
+  "asof": "2026-12-18T12:40:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.91,
+   "price": 17.89,
    "prev": 20.39,
-   "chg_pct": -12.2,
-   "move": "Down 12.2% from yesterday's close of 20.4.",
-   "why": "Down 12.2% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -12.3,
+   "move": "Down 12.3% from yesterday's close of 20.4.",
+   "why": "Down 12.3% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,23 +130,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.93,
+   "price": 80.98,
    "prev": 80.57,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 80.57.",
+   "chg_pct": 0.5,
+   "move": "Up 0.5% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.4% from yesterday's close of 80.57. Investing.com: Mizuho outlines its preferred oil and gas stocks for 2027",
+   "why": "Up 0.5% from yesterday's close of 80.57. MT Newswires: Oil Market Seen Returning to Supply Surplus in 2027 After 2026 Shock",
    "headline": {
-    "source": "Investing.com",
-    "title": "Mizuho outlines its preferred oil and gas stocks for 2027"
+    "source": "MT Newswires",
+    "title": "Oil Market Seen Returning to Supply Surplus in 2027 After 2026 Shock"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 4.987,
-   "chg_bps": 1.6,
-   "move": "10-year is 4.99%, up 1.6 bp."
+   "price": 4.985,
+   "chg_bps": 1.4,
+   "move": "10-year is 4.98%, up 1.4 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "12:40 PM",
+ "next_check": "12:45 PM",
  "mode": "paper",
- "updated": "2026-12-18T12:35:29-05:00",
+ "updated": "2026-12-18T12:40:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -479,7 +479,8 @@
      "12:15",
      "12:20",
      "12:25",
-     "12:30"
+     "12:30",
+     "12:35"
     ],
     "closes": [
      715.76,
@@ -518,7 +519,8 @@
      727.87,
      728.23,
      727.98,
-     727.52
+     727.52,
+     727.06
     ],
     "box": {
      "hi": 718.13,
@@ -806,7 +808,7 @@
       "h": 728.3,
       "l": 727.68,
       "c": 728.23,
-      "v": 164157.0
+      "v": 295957.0
      },
      {
       "t": "12:25",
@@ -823,6 +825,14 @@
       "l": 727.34,
       "c": 727.52,
       "v": 115384.459492
+     },
+     {
+      "t": "12:35",
+      "o": 727.52,
+      "h": 727.66,
+      "l": 727.02,
+      "c": 727.06,
+      "v": 160109.0
      }
     ],
     "opens": [
@@ -862,7 +872,8 @@
      727.74,
      727.87,
      728.23,
-     727.97
+     727.97,
+     727.52
     ],
     "highs": [
      718.03,
@@ -901,7 +912,8 @@
      727.93,
      728.3,
      728.45,
-     728.08
+     728.08,
+     727.66
     ],
     "lows": [
      714.69,
@@ -940,7 +952,8 @@
      727.47,
      727.68,
      727.76,
-     727.34
+     727.34,
+     727.02
     ],
     "volumes": [
      1781179.59584,
@@ -977,9 +990,10 @@
      403589.0,
      242491.487883,
      186174.0,
-     164157.0,
+     295957.0,
      166402.0,
-     115384.459492
+     115384.459492,
+     160109.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1018,9 +1032,10 @@
      721.6853,
      721.7542,
      721.8076,
-     721.8563,
-     721.9049,
-     721.9358
+     721.8949,
+     721.9428,
+     721.9734,
+     722.0124
     ]
    },
    "levels": [
@@ -1193,7 +1208,8 @@
      "12:15",
      "12:20",
      "12:25",
-     "12:30"
+     "12:30",
+     "12:35"
     ],
     "closes": [
      664.84,
@@ -1232,7 +1248,8 @@
      676.34,
      676.84,
      676.35,
-     676.08
+     676.08,
+     675.9
     ],
     "box": {
      "hi": 667.86,
@@ -1518,9 +1535,9 @@
       "t": "12:20",
       "o": 676.35,
       "h": 676.91,
-      "l": 676.04,
+      "l": 676.03,
       "c": 676.84,
-      "v": 145712.708541
+      "v": 295750.708541
      },
      {
       "t": "12:25",
@@ -1537,6 +1554,14 @@
       "l": 675.75,
       "c": 676.08,
       "v": 192554.0
+     },
+     {
+      "t": "12:35",
+      "o": 676.06,
+      "h": 676.4,
+      "l": 675.73,
+      "c": 675.9,
+      "v": 177464.0
      }
     ],
     "opens": [
@@ -1576,7 +1601,8 @@
      676.07,
      676.35,
      676.84,
-     676.35
+     676.35,
+     676.06
     ],
     "highs": [
      666.35,
@@ -1615,7 +1641,8 @@
      676.45,
      676.91,
      676.98,
-     676.42
+     676.42,
+     676.4
     ],
     "lows": [
      663.33,
@@ -1652,9 +1679,10 @@
      675.32,
      675.45,
      675.83,
+     676.03,
      676.04,
-     676.04,
-     675.75
+     675.75,
+     675.73
     ],
     "volumes": [
      1425876.145853,
@@ -1691,9 +1719,10 @@
      461504.0,
      453183.003003,
      362543.0,
-     145712.708541,
+     295750.708541,
      204361.0,
-     192554.0
+     192554.0,
+     177464.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1732,9 +1761,10 @@
      669.8954,
      670.0574,
      670.1862,
-     670.2397,
-     670.3116,
-     670.3739
+     670.2938,
+     670.3645,
+     670.4257,
+     670.4802
     ]
    },
    "levels": [
