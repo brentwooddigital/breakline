@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-18T08:00:23-05:00",
+ "built": "2026-12-18T08:15:23-05:00",
  "for": "2026-12-18",
  "for_label": "Friday, Dec 18",
  "title": "Today's plan",
@@ -39,25 +39,25 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 20.71,
+   "price": 20.74,
    "prev": 20.39,
-   "chg_pct": 1.6,
-   "move": "Up 1.6% from yesterday's close of 20.4.",
-   "why": "Up 1.6% from yesterday's close of 20.4.",
+   "chg_pct": 1.7,
+   "move": "Up 1.7% from yesterday's close of 20.4.",
+   "why": "Up 1.7% from yesterday's close of 20.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 80.29,
+   "price": 80.37,
    "prev": 80.57,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 80.57.",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.3% from yesterday's close of 80.57. Reuters: Oil prices pull back after gains on Middle East tanker attacks",
+   "why": "Down 0.2% from yesterday's close of 80.57. Reuters: Oil prices pull back after gains on Middle East tanker attacks",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices pull back after gains on Middle East tanker attacks"
@@ -70,7 +70,7 @@
    "chg_bps": 7.6,
    "move": "10-year is 4.97%, up 7.6 bp."
   },
-  "asof": "2026-12-18T08:00:24-05:00"
+  "asof": "2026-12-18T08:15:24-05:00"
  },
  "market_news": [
   {
@@ -86,27 +86,28 @@
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
   },
   {
-   "title": "Canadian stocks extend gains amid hopes for year-end rally",
-   "source": "Investing.com",
-   "time": "Fri 7:48 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stocks-extend-gains-amid-124813472.html"
+   "title": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+   "source": "Investor's Business Daily",
+   "time": "Fri 8:05 AM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-inflation-survey-micron-stock-mu-earnings/?src=A00220&yptr=yahoo"
   },
   {
-   "title": "S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide",
-   "source": "Reuters",
-   "time": "Fri 7:38 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+   "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+   "source": "Investor's Business Daily",
+   "time": "Fri 8:04 AM",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo"
   }
  ],
  "tickers": {
   "SPY": {
    "night": null,
    "walls": {
-    "Most calls": 730.0,
+    "Most calls": 725.0,
     "Most puts": 710.0,
-    "Busiest strike": 720.0
+    "Most open": 720.0,
+    "Busiest strike": 702.0
    },
-   "last": 714.79,
+   "last": 714.39,
    "pc": 719.09,
    "ph": 719.24,
    "pl": 704.86,
@@ -120,7 +121,7 @@
     "R2": 728.78,
     "R3": 738.31
    },
-   "gap_pct": -0.6,
+   "gap_pct": -0.65,
    "pmh": 716.04,
    "pml": 713.31,
    "typ_box_pct": 0.415,
@@ -134,21 +135,21 @@
     "r": 26.8
    },
    "watch": [
-    "Break up: take 1/3 at R1 723.93, then R2 728.78. Prior-day high 719.24 is in the way.",
-    "Break down: take 1/3 at P 714.40, then S1 709.55.",
-    "Gapping down 0.6%. Expect a wide box; over 2\u00d7 normal means size down.",
-    "Open interest (yesterday's close): most calls at 730, most puts at 710. Most open overall at 730. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at P 714.40, then R1 723.93. Prior-day high 719.24 is in the way.",
+    "Break down: take 1/3 at S1 709.55, then S2 700.02. Prior-day low 704.86 is in the way.",
+    "Gapping down 0.7%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 725, most puts at 710. Most open overall at 720. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
   "QQQ": {
    "night": null,
    "walls": {
-    "Most calls": 680.0,
+    "Most calls": 670.0,
     "Most puts": 650.0,
-    "Busiest strike": 660.0
+    "Busiest strike": 657.0
    },
-   "last": 663.55,
+   "last": 663.18,
    "pc": 667.51,
    "ph": 667.68,
    "pl": 650.19,
@@ -162,7 +163,7 @@
     "R2": 679.28,
     "R3": 690.89
    },
-   "gap_pct": -0.59,
+   "gap_pct": -0.65,
    "pmh": 666.89,
    "pml": 662.01,
    "typ_box_pct": 0.738,
@@ -179,7 +180,7 @@
     "Break up: take 1/3 at R1 673.40, then R2 679.28. Prior-day high 667.68 is in the way.",
     "Break down: take 1/3 at P 661.79, then S1 655.91.",
     "Gapping down 0.6%. Expect a wide box; over 2\u00d7 normal means size down.",
-    "Open interest (yesterday's close): most calls at 680, most puts at 650. Most open overall at 650. Context only: these strikes have not held better than other levels in tests."
+    "Open interest (yesterday's close): most calls at 670, most puts at 650. Most open overall at 650. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
