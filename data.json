@@ -102,10 +102,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T10:55:29-05:00",
+  "asof": "2026-12-18T11:00:33-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.1% and the 10-year is up 1.6 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 1.0% and the 10-year is up 1.6 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -117,11 +117,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.86,
+   "price": 18.7,
    "prev": 20.39,
-   "chg_pct": -7.5,
-   "move": "Down 7.5% from yesterday's close of 20.4.",
-   "why": "Down 7.5% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -8.3,
+   "move": "Down 8.3% from yesterday's close of 20.4.",
+   "why": "Down 8.3% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.46,
+   "price": 81.39,
    "prev": 80.57,
-   "chg_pct": 1.1,
-   "move": "Up 1.1% from yesterday's close of 80.57.",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 1.1% from yesterday's close of 80.57. IntelliNews: Russia\u2019s crude export routes strain as refineries stay half shut",
+   "why": "Up 1.0% from yesterday's close of 80.57. IntelliNews: Russia\u2019s crude export routes strain as refineries stay half shut",
    "headline": {
     "source": "IntelliNews",
     "title": "Russia\u2019s crude export routes strain as refineries stay half shut"
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "11:00 AM",
+ "next_check": "11:05 AM",
  "mode": "paper",
- "updated": "2026-12-18T10:55:29-05:00",
+ "updated": "2026-12-18T11:00:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -459,7 +459,8 @@
      "10:35",
      "10:40",
      "10:45",
-     "10:50"
+     "10:50",
+     "10:55"
     ],
     "closes": [
      715.76,
@@ -476,9 +477,10 @@
      721.6,
      720.48,
      722.16,
-     722.49,
+     722.53,
      723.6,
-     723.93
+     723.93,
+     724.6
     ],
     "box": {
      "hi": 718.13,
@@ -605,8 +607,8 @@
       "o": 722.16,
       "h": 722.58,
       "l": 721.7,
-      "c": 722.49,
-      "v": 227147.883657
+      "c": 722.53,
+      "v": 429178.883657
      },
      {
       "t": "10:45",
@@ -623,6 +625,14 @@
       "l": 723.53,
       "c": 723.93,
       "v": 279446.973542
+     },
+     {
+      "t": "10:55",
+      "o": 723.94,
+      "h": 724.74,
+      "l": 723.45,
+      "c": 724.6,
+      "v": 315155.0
      }
     ],
     "opens": [
@@ -642,7 +652,8 @@
      720.48,
      722.16,
      722.64,
-     723.6
+     723.6,
+     723.94
     ],
     "highs": [
      718.03,
@@ -661,7 +672,8 @@
      722.36,
      722.58,
      723.75,
-     724.19
+     724.19,
+     724.74
     ],
     "lows": [
      714.69,
@@ -680,7 +692,8 @@
      720.45,
      721.7,
      722.51,
-     723.53
+     723.53,
+     723.45
     ],
     "volumes": [
      1781179.59584,
@@ -697,9 +710,10 @@
      694817.624418,
      907200.705,
      777572.0,
-     227147.883657,
+     429178.883657,
      397471.0,
-     279446.973542
+     279446.973542,
+     315155.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -718,9 +732,10 @@
      718.2736,
      718.5035,
      718.7113,
-     718.7783,
-     718.9225,
-     719.0317
+     718.8362,
+     718.9763,
+     719.0826,
+     719.2061
     ]
    },
    "levels": [
@@ -735,13 +750,13 @@
      true
     ],
     [
-     "Prior-day high",
-     719.24,
+     "Most puts",
+     720.0,
      false
     ],
     [
-     "Busiest strike",
-     719.0,
+     "Prior-day high",
+     719.24,
      false
     ],
     [
@@ -762,11 +777,6 @@
     [
      "Pre-market low",
      713.31,
-     false
-    ],
-    [
-     "Most puts",
-     710.0,
      false
     ],
     [
@@ -827,15 +837,15 @@
    },
    "walls": {
     "expiration": "2026-12-18",
-    "price": 721.19,
-    "at": "2026-12-18T10:25:30-05:00",
+    "price": 724.6,
+    "at": "2026-12-18T11:00:31-05:00",
     "call_wall": {
      "strike": 730.0,
      "oi": 45955
     },
     "put_wall": {
-     "strike": 710.0,
-     "oi": 45014
+     "strike": 720.0,
+     "oi": 36388
     },
     "magnet": {
      "strike": 730.0,
@@ -843,8 +853,8 @@
      "share": 12
     },
     "busiest": {
-     "strike": 719.0,
-     "vol": 227352
+     "strike": 720.0,
+     "vol": 324135
     }
    }
   },
@@ -873,7 +883,8 @@
      "10:35",
      "10:40",
      "10:45",
-     "10:50"
+     "10:50",
+     "10:55"
     ],
     "closes": [
      664.84,
@@ -890,9 +901,10 @@
      669.42,
      667.62,
      669.87,
-     670.21,
+     670.2,
      671.45,
-     671.73
+     671.73,
+     671.96
     ],
     "box": {
      "hi": 667.86,
@@ -1016,11 +1028,11 @@
      },
      {
       "t": "10:40",
-      "o": 669.86,
-      "h": 670.35,
+      "o": 669.83,
+      "h": 670.36,
       "l": 669.18,
-      "c": 670.21,
-      "v": 238948.0
+      "c": 670.2,
+      "v": 406836.0
      },
      {
       "t": "10:45",
@@ -1037,6 +1049,14 @@
       "l": 671.34,
       "c": 671.73,
       "v": 286555.057693
+     },
+     {
+      "t": "10:55",
+      "o": 671.87,
+      "h": 672.26,
+      "l": 670.93,
+      "c": 671.96,
+      "v": 256353.0
      }
     ],
     "opens": [
@@ -1054,9 +1074,10 @@
      669.45,
      669.47,
      667.62,
-     669.86,
+     669.83,
      670.23,
-     671.62
+     671.62,
+     671.87
     ],
     "highs": [
      666.35,
@@ -1073,9 +1094,10 @@
      669.94,
      670.34,
      670.13,
-     670.35,
+     670.36,
      671.83,
-     672.1
+     672.1,
+     672.26
     ],
     "lows": [
      663.33,
@@ -1094,7 +1116,8 @@
      667.56,
      669.18,
      670.23,
-     671.34
+     671.34,
+     670.93
     ],
     "volumes": [
      1425876.145853,
@@ -1111,9 +1134,10 @@
      496354.655279,
      697009.17663,
      487777.900048,
-     238948.0,
+     406836.0,
      282961.074683,
-     286555.057693
+     286555.057693,
+     256353.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1132,9 +1156,10 @@
      666.6392,
      666.7803,
      666.9069,
-     666.9824,
-     667.1034,
-     667.2347
+     667.0332,
+     667.1507,
+     667.2786,
+     667.3869
     ]
    },
    "levels": [
@@ -1149,6 +1174,11 @@
      true
     ],
     [
+     "Busiest strike",
+     670.0,
+     false
+    ],
+    [
      "Range high",
      667.86,
      true
@@ -1161,11 +1191,6 @@
     [
      "Pre-market high",
      666.89,
-     false
-    ],
-    [
-     "Busiest strike",
-     665.0,
      false
     ],
     [
@@ -1241,8 +1266,8 @@
    },
    "walls": {
     "expiration": "2026-12-18",
-    "price": 669.45,
-    "at": "2026-12-18T10:25:33-05:00",
+    "price": 671.96,
+    "at": "2026-12-18T11:00:33-05:00",
     "call_wall": {
      "strike": 680.0,
      "oi": 66508
@@ -1254,11 +1279,11 @@
     "magnet": {
      "strike": 660.0,
      "oi": 95486,
-     "share": 16
+     "share": 18
     },
     "busiest": {
-     "strike": 665.0,
-     "vol": 148901
+     "strike": 670.0,
+     "vol": 255405
     }
    }
   }
