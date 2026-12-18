@@ -102,10 +102,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T10:35:31-05:00",
+  "asof": "2026-12-18T10:40:38-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.1% and the 10-year is up 1.2 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 1.0% and the 10-year is up 1.6 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -117,11 +117,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 19.06,
+   "price": 18.95,
    "prev": 20.39,
-   "chg_pct": -6.5,
-   "move": "Down 6.5% from yesterday's close of 20.4.",
-   "why": "Down 6.5% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -7.1,
+   "move": "Down 7.1% from yesterday's close of 20.4.",
+   "why": "Down 7.1% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.43,
+   "price": 81.39,
    "prev": 80.57,
-   "chg_pct": 1.1,
-   "move": "Up 1.1% from yesterday's close of 80.57.",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 1.1% from yesterday's close of 80.57. IntelliNews: Russia\u2019s crude export routes strain as refineries stay half shut",
+   "why": "Up 1.0% from yesterday's close of 80.57. IntelliNews: Russia\u2019s crude export routes strain as refineries stay half shut",
    "headline": {
     "source": "IntelliNews",
     "title": "Russia\u2019s crude export routes strain as refineries stay half shut"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.983,
-   "chg_bps": 1.2,
-   "move": "10-year is 4.98%, up 1.2 bp."
+   "price": 4.987,
+   "chg_bps": 1.6,
+   "move": "10-year is 4.99%, up 1.6 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "10:40 AM",
+ "next_check": "10:45 AM",
  "mode": "paper",
- "updated": "2026-12-18T10:35:31-05:00",
+ "updated": "2026-12-18T10:40:37-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -455,7 +455,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      715.76,
@@ -470,7 +471,8 @@
      719.68,
      721.19,
      721.52,
-     720.48
+     720.48,
+     722.16
     ],
     "box": {
      "hi": 718.13,
@@ -566,7 +568,7 @@
       "h": 721.3,
       "l": 719.56,
       "c": 721.19,
-      "v": 377299.0
+      "v": 821243.0
      },
      {
       "t": "10:25",
@@ -583,6 +585,14 @@
       "l": 720.29,
       "c": 720.48,
       "v": 388198.705
+     },
+     {
+      "t": "10:35",
+      "o": 720.48,
+      "h": 722.35,
+      "l": 720.45,
+      "c": 722.16,
+      "v": 349182.0
      }
     ],
     "opens": [
@@ -598,7 +608,8 @@
      719.14,
      719.71,
      721.17,
-     721.65
+     721.65,
+     720.48
     ],
     "highs": [
      718.03,
@@ -613,7 +624,8 @@
      719.77,
      721.3,
      721.64,
-     722.43
+     722.43,
+     722.35
     ],
     "lows": [
      714.69,
@@ -628,7 +640,8 @@
      718.74,
      719.56,
      721.14,
-     720.29
+     720.29,
+     720.45
     ],
     "volumes": [
      1781179.59584,
@@ -641,9 +654,10 @@
      792241.0,
      526211.0,
      480882.0,
-     377299.0,
+     821243.0,
      309183.624418,
-     388198.705
+     388198.705,
+     349182.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -658,9 +672,10 @@
      717.6007,
      717.6901,
      717.7856,
-     717.9074,
-     718.0248,
-     718.1469
+     718.0383,
+     718.1462,
+     718.2582,
+     718.3715
     ]
    },
    "levels": [
@@ -809,7 +824,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      664.84,
@@ -824,7 +840,8 @@
      666.84,
      669.45,
      669.42,
-     667.62
+     667.62,
+     669.87
     ],
     "box": {
      "hi": 667.86,
@@ -916,11 +933,11 @@
      },
      {
       "t": "10:20",
-      "o": 666.78,
+      "o": 666.82,
       "h": 669.54,
       "l": 666.52,
       "c": 669.45,
-      "v": 277598.904
+      "v": 551721.904
      },
      {
       "t": "10:25",
@@ -937,6 +954,14 @@
       "l": 667.29,
       "c": 667.62,
       "v": 403175.17663
+     },
+     {
+      "t": "10:35",
+      "o": 667.62,
+      "h": 670.13,
+      "l": 667.58,
+      "c": 669.87,
+      "v": 293664.900048
      }
     ],
     "opens": [
@@ -950,9 +975,10 @@
      665.73,
      665.77,
      666.54,
-     666.78,
+     666.82,
      669.45,
-     669.5
+     669.5,
+     667.62
     ],
     "highs": [
      666.35,
@@ -967,7 +993,8 @@
      667.03,
      669.54,
      669.94,
-     670.33
+     670.33,
+     670.13
     ],
     "lows": [
      663.33,
@@ -982,7 +1009,8 @@
      666.01,
      666.52,
      668.86,
-     667.29
+     667.29,
+     667.58
     ],
     "volumes": [
      1425876.145853,
@@ -995,9 +1023,10 @@
      503151.0,
      398388.679469,
      417991.09402,
-     277598.904,
+     551721.904,
      316214.655279,
-     403175.17663
+     403175.17663,
+     293664.900048
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1012,9 +1041,10 @@
      666.2895,
      666.2775,
      666.2982,
-     666.3819,
-     666.5072,
-     666.6028
+     666.4585,
+     666.5764,
+     666.6655,
+     666.7518
     ]
    },
    "levels": [
