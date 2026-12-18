@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T15:35:34-05:00",
+  "asof": "2026-12-18T15:40:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.53,
+   "price": 17.59,
    "prev": 20.39,
-   "chg_pct": -14.0,
-   "move": "Down 14.0% from yesterday's close of 20.4.",
-   "why": "Down 14.0% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -13.7,
+   "move": "Down 13.7% from yesterday's close of 20.4.",
+   "why": "Down 13.7% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.82,
+   "price": 80.93,
    "prev": 80.57,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 80.57.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.3% from yesterday's close of 80.57. Reuters: Oil set for weekly gain on Middle East tanker attacks",
+   "why": "Up 0.4% from yesterday's close of 80.57. Reuters: Oil set for weekly gain on Middle East tanker attacks",
    "headline": {
     "source": "Reuters",
     "title": "Oil set for weekly gain on Middle East tanker attacks"
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "3:40 PM",
+ "next_check": "3:45 PM",
  "mode": "paper",
- "updated": "2026-12-18T15:35:29-05:00",
+ "updated": "2026-12-18T15:40:30-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -515,7 +515,8 @@
      "15:15",
      "15:20",
      "15:25",
-     "15:30"
+     "15:30",
+     "15:35"
     ],
     "closes": [
      715.76,
@@ -590,7 +591,8 @@
      726.27,
      726.27,
      726.54,
-     726.92
+     726.92,
+     726.95
     ],
     "box": {
      "hi": 718.13,
@@ -1162,11 +1164,11 @@
      },
      {
       "t": "15:20",
-      "o": 726.29,
+      "o": 726.28,
       "h": 726.41,
       "l": 726.0,
       "c": 726.27,
-      "v": 285848.0
+      "v": 508793.0
      },
      {
       "t": "15:25",
@@ -1183,6 +1185,14 @@
       "l": 726.38,
       "c": 726.92,
       "v": 281591.0
+     },
+     {
+      "t": "15:35",
+      "o": 726.91,
+      "h": 727.04,
+      "l": 726.77,
+      "c": 726.95,
+      "v": 289374.0
      }
     ],
     "opens": [
@@ -1256,9 +1266,10 @@
      727.17,
      727.05,
      726.84,
-     726.29,
+     726.28,
      726.24,
-     726.59
+     726.59,
+     726.91
     ],
     "highs": [
      718.03,
@@ -1333,7 +1344,8 @@
      726.93,
      726.41,
      726.88,
-     726.99
+     726.99,
+     727.04
     ],
     "lows": [
      714.69,
@@ -1408,7 +1420,8 @@
      726.23,
      726.0,
      726.18,
-     726.38
+     726.38,
+     726.77
     ],
     "volumes": [
      1781179.59584,
@@ -1481,9 +1494,10 @@
      450501.52403,
      335023.0,
      383181.0,
-     285848.0,
+     508793.0,
      350650.0,
-     281591.0
+     281591.0,
+     289374.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1558,9 +1572,10 @@
      723.356,
      723.3933,
      723.4302,
-     723.4549,
-     723.488,
-     723.5159
+     723.4739,
+     723.5065,
+     723.5342,
+     723.5634
     ]
    },
    "levels": [
@@ -1769,7 +1784,8 @@
      "15:15",
      "15:20",
      "15:25",
-     "15:30"
+     "15:30",
+     "15:35"
     ],
     "closes": [
      664.84,
@@ -1842,9 +1858,10 @@
      676.7,
      676.35,
      676.13,
-     675.81,
+     675.8,
      676.24,
-     676.47
+     676.47,
+     676.57
     ],
     "box": {
      "hi": 667.86,
@@ -2416,11 +2433,11 @@
      },
      {
       "t": "15:20",
-      "o": 676.21,
+      "o": 676.14,
       "h": 676.23,
       "l": 675.51,
-      "c": 675.81,
-      "v": 260323.0
+      "c": 675.8,
+      "v": 405612.0
      },
      {
       "t": "15:25",
@@ -2437,6 +2454,14 @@
       "l": 675.87,
       "c": 676.47,
       "v": 173736.0
+     },
+     {
+      "t": "15:35",
+      "o": 676.45,
+      "h": 676.67,
+      "l": 676.25,
+      "c": 676.57,
+      "v": 190186.0
      }
     ],
     "opens": [
@@ -2510,9 +2535,10 @@
      676.81,
      676.69,
      676.36,
-     676.21,
+     676.14,
      675.79,
-     676.26
+     676.26,
+     676.45
     ],
     "highs": [
      666.35,
@@ -2587,7 +2613,8 @@
      676.49,
      676.23,
      676.63,
-     676.56
+     676.56,
+     676.67
     ],
     "lows": [
      663.33,
@@ -2662,7 +2689,8 @@
      676.1,
      675.51,
      675.67,
-     675.87
+     675.87,
+     676.25
     ],
     "volumes": [
      1425876.145853,
@@ -2735,9 +2763,10 @@
      215341.0,
      217297.0,
      221101.0,
-     260323.0,
+     405612.0,
      190638.0,
-     173736.0
+     173736.0,
+     190186.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2812,9 +2841,10 @@
      671.9281,
      671.9668,
      672.0039,
-     672.0428,
-     672.0732,
-     672.1013
+     672.0641,
+     672.0942,
+     672.122,
+     672.1534
     ]
    },
    "levels": [
