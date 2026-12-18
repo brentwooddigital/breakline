@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T13:40:30-05:00",
+  "asof": "2026-12-18T13:45:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.14,
+   "price": 18.09,
    "prev": 20.39,
-   "chg_pct": -11.0,
-   "move": "Down 11.0% from yesterday's close of 20.4.",
-   "why": "Down 11.0% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -11.3,
+   "move": "Down 11.3% from yesterday's close of 20.4.",
+   "why": "Down 11.3% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.22,
+   "price": 81.26,
    "prev": 80.57,
-   "chg_pct": 0.8,
-   "move": "Up 0.8% from yesterday's close of 80.57.",
+   "chg_pct": 0.9,
+   "move": "Up 0.9% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.8% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
+   "why": "Up 0.9% from yesterday's close of 80.57. Financial Post: South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million",
    "headline": {
     "source": "Financial Post",
     "title": "South Bow to buy out PetroChina\u2019s stake in oilsands pipeline for $920 million"
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "1:45 PM",
+ "next_check": "1:50 PM",
  "mode": "paper",
- "updated": "2026-12-18T13:40:29-05:00",
+ "updated": "2026-12-18T13:45:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -492,7 +492,8 @@
      "13:20",
      "13:25",
      "13:30",
-     "13:35"
+     "13:35",
+     "13:40"
     ],
     "closes": [
      715.76,
@@ -542,9 +543,10 @@
      725.58,
      726.1,
      725.86,
-     726.23,
+     726.24,
      726.46,
-     725.87
+     725.87,
+     726.3
     ],
     "box": {
      "hi": 718.13,
@@ -932,11 +934,11 @@
      },
      {
       "t": "13:25",
-      "o": 725.86,
+      "o": 725.84,
       "h": 726.47,
-      "l": 725.81,
-      "c": 726.23,
-      "v": 124657.0
+      "l": 725.8,
+      "c": 726.24,
+      "v": 230385.0
      },
      {
       "t": "13:30",
@@ -953,6 +955,14 @@
       "l": 725.63,
       "c": 725.87,
       "v": 164268.0
+     },
+     {
+      "t": "13:40",
+      "o": 725.85,
+      "h": 726.3,
+      "l": 725.83,
+      "c": 726.3,
+      "v": 67835.145941
      }
     ],
     "opens": [
@@ -1003,9 +1013,10 @@
      725.85,
      725.55,
      726.09,
-     725.86,
+     725.84,
      726.23,
-     726.45
+     726.45,
+     725.85
     ],
     "highs": [
      718.03,
@@ -1057,7 +1068,8 @@
      726.25,
      726.47,
      726.52,
-     726.46
+     726.46,
+     726.3
     ],
     "lows": [
      714.69,
@@ -1107,9 +1119,10 @@
      725.58,
      725.45,
      725.79,
-     725.81,
+     725.8,
      726.23,
-     725.63
+     725.63,
+     725.83
     ],
     "volumes": [
      1781179.59584,
@@ -1159,9 +1172,10 @@
      233194.0,
      211145.0,
      177118.0,
-     124657.0,
+     230385.0,
      85713.0,
-     164268.0
+     164268.0,
+     67835.145941
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1213,9 +1227,10 @@
      722.4634,
      722.493,
      722.518,
-     722.5364,
-     722.5497,
-     722.5723
+     722.5518,
+     722.565,
+     722.5874,
+     722.597
     ]
    },
    "levels": [
@@ -1401,7 +1416,8 @@
      "13:20",
      "13:25",
      "13:30",
-     "13:35"
+     "13:35",
+     "13:40"
     ],
     "closes": [
      664.84,
@@ -1453,7 +1469,8 @@
      675.36,
      675.83,
      676.14,
-     675.56
+     675.56,
+     675.99
     ],
     "box": {
      "hi": 667.86,
@@ -1845,7 +1862,7 @@
       "h": 676.13,
       "l": 675.34,
       "c": 675.83,
-      "v": 145175.0
+      "v": 241907.0
      },
      {
       "t": "13:30",
@@ -1862,6 +1879,14 @@
       "l": 675.23,
       "c": 675.56,
       "v": 108049.026916
+     },
+     {
+      "t": "13:40",
+      "o": 675.56,
+      "h": 676.03,
+      "l": 675.44,
+      "c": 675.99,
+      "v": 62550.143869
      }
     ],
     "opens": [
@@ -1914,7 +1939,8 @@
      675.46,
      675.38,
      675.81,
-     676.13
+     676.13,
+     675.56
     ],
     "highs": [
      666.35,
@@ -1966,7 +1992,8 @@
      675.58,
      676.13,
      676.24,
-     676.14
+     676.14,
+     676.03
     ],
     "lows": [
      663.33,
@@ -2018,7 +2045,8 @@
      675.2,
      675.34,
      675.81,
-     675.23
+     675.23,
+     675.44
     ],
     "volumes": [
      1425876.145853,
@@ -2068,9 +2096,10 @@
      173971.064,
      156749.0,
      152277.0,
-     145175.0,
+     241907.0,
      88580.04713,
-     108049.026916
+     108049.026916,
+     62550.143869
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2122,9 +2151,10 @@
      671.0223,
      671.054,
      671.0854,
-     671.1177,
-     671.1384,
-     671.1613
+     671.1389,
+     671.1594,
+     671.1821,
+     671.1956
     ]
    },
    "levels": [
