@@ -102,18 +102,18 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T12:05:29-05:00",
+  "asof": "2026-12-18T12:10:33-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.68,
+   "price": 80.72,
    "prev": 80.57,
-   "chg_pct": 0.1,
-   "move": "Up 0.1% from yesterday's close of 80.57.",
+   "chg_pct": 0.2,
+   "move": "Up 0.2% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.1% from yesterday's close of 80.57. Investing.com: Mizuho outlines its preferred oil and gas stocks for 2027",
+   "why": "Up 0.2% from yesterday's close of 80.57. Investing.com: Mizuho outlines its preferred oil and gas stocks for 2027",
    "headline": {
     "source": "Investing.com",
     "title": "Mizuho outlines its preferred oil and gas stocks for 2027"
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "12:10 PM",
+ "next_check": "12:15 PM",
  "mode": "paper",
- "updated": "2026-12-18T12:05:29-05:00",
+ "updated": "2026-12-18T12:10:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -473,7 +473,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      715.76,
@@ -506,7 +507,8 @@
      727.93,
      727.94,
      727.35,
-     728.1
+     728.1,
+     727.12
     ],
     "box": {
      "hi": 718.13,
@@ -746,7 +748,7 @@
       "h": 728.03,
       "l": 727.48,
       "c": 727.94,
-      "v": 262941.802407
+      "v": 498147.802407
      },
      {
       "t": "11:55",
@@ -763,6 +765,14 @@
       "l": 727.22,
       "c": 728.1,
       "v": 221856.0
+     },
+     {
+      "t": "12:05",
+      "o": 728.08,
+      "h": 728.17,
+      "l": 726.96,
+      "c": 727.12,
+      "v": 216435.0
      }
     ],
     "opens": [
@@ -796,7 +806,8 @@
      727.38,
      727.95,
      727.92,
-     727.34
+     727.34,
+     728.08
     ],
     "highs": [
      718.03,
@@ -829,7 +840,8 @@
      728.03,
      728.03,
      727.92,
-     728.23
+     728.23,
+     728.17
     ],
     "lows": [
      714.69,
@@ -862,7 +874,8 @@
      727.23,
      727.48,
      727.22,
-     727.22
+     727.22,
+     726.96
     ],
     "volumes": [
      1781179.59584,
@@ -893,9 +906,10 @@
      468265.0,
      375269.858345,
      527369.645955,
-     262941.802407,
+     498147.802407,
      228390.0,
-     221856.0
+     221856.0,
+     216435.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -928,9 +942,10 @@
      720.793,
      720.9246,
      721.1163,
-     721.2091,
-     721.2838,
-     721.3588
+     721.2899,
+     721.3628,
+     721.436,
+     721.5011
     ]
    },
    "levels": [
@@ -1037,8 +1052,8 @@
    },
    "walls": {
     "expiration": "2026-12-18",
-    "price": 726.65,
-    "at": "2026-12-18T11:35:31-05:00",
+    "price": 727.12,
+    "at": "2026-12-18T12:10:31-05:00",
     "call_wall": {
      "strike": 730.0,
      "oi": 45955
@@ -1054,7 +1069,7 @@
     },
     "busiest": {
      "strike": 725.0,
-     "vol": 492627
+     "vol": 567507
     }
    }
   },
@@ -1097,7 +1112,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      664.84,
@@ -1130,7 +1146,8 @@
      675.9,
      676.11,
      675.4,
-     676.81
+     676.81,
+     675.46
     ],
     "box": {
      "hi": 667.86,
@@ -1370,7 +1387,7 @@
       "h": 676.18,
       "l": 675.38,
       "c": 676.11,
-      "v": 308466.770238
+      "v": 525469.770238
      },
      {
       "t": "11:55",
@@ -1387,6 +1404,14 @@
       "l": 675.33,
       "c": 676.81,
       "v": 297840.0
+     },
+     {
+      "t": "12:05",
+      "o": 676.77,
+      "h": 676.92,
+      "l": 675.32,
+      "c": 675.46,
+      "v": 258950.0
      }
     ],
     "opens": [
@@ -1420,7 +1445,8 @@
      675.11,
      675.89,
      676.08,
-     675.39
+     675.39,
+     676.77
     ],
     "highs": [
      666.35,
@@ -1453,7 +1479,8 @@
      675.95,
      676.18,
      676.1,
-     676.85
+     676.85,
+     676.92
     ],
     "lows": [
      663.33,
@@ -1486,7 +1513,8 @@
      674.92,
      675.38,
      675.05,
-     675.33
+     675.33,
+     675.32
     ],
     "volumes": [
      1425876.145853,
@@ -1517,9 +1545,10 @@
      378451.313816,
      346245.0,
      443352.0,
-     308466.770238,
+     525469.770238,
      241571.293,
-     297840.0
+     297840.0,
+     258950.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1552,9 +1581,10 @@
      668.7937,
      668.9421,
      669.143,
-     669.282,
-     669.381,
-     669.5144
+     669.3764,
+     669.4725,
+     669.6024,
+     669.7043
     ]
    },
    "levels": [
@@ -1661,8 +1691,8 @@
    },
    "walls": {
     "expiration": "2026-12-18",
-    "price": 674.3,
-    "at": "2026-12-18T11:35:33-05:00",
+    "price": 675.46,
+    "at": "2026-12-18T12:10:33-05:00",
     "call_wall": {
      "strike": 680.0,
      "oi": 66508
@@ -1678,7 +1708,7 @@
     },
     "busiest": {
      "strike": 670.0,
-     "vol": 300960
+     "vol": 336252
     }
    }
   }
