@@ -102,26 +102,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-18T11:20:30-05:00",
+  "asof": "2026-12-18T11:25:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 18.39,
+   "price": 18.35,
    "prev": 20.39,
-   "chg_pct": -9.8,
-   "move": "Down 9.8% from yesterday's close of 20.4.",
-   "why": "Down 9.8% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+   "chg_pct": -10.0,
+   "move": "Down 10.0% from yesterday's close of 20.4.",
+   "why": "Down 10.0% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
@@ -130,12 +130,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.27,
+   "price": 81.07,
    "prev": 80.57,
-   "chg_pct": 0.9,
-   "move": "Up 0.9% from yesterday's close of 80.57.",
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.9% from yesterday's close of 80.57. Investing.com: Mizuho outlines its preferred oil and gas stocks for 2027",
+   "why": "Up 0.6% from yesterday's close of 80.57. Investing.com: Mizuho outlines its preferred oil and gas stocks for 2027",
    "headline": {
     "source": "Investing.com",
     "title": "Mizuho outlines its preferred oil and gas stocks for 2027"
@@ -144,9 +144,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 4.987,
-   "chg_bps": 1.6,
-   "move": "10-year is 4.99%, up 1.6 bp."
+   "price": 4.985,
+   "chg_bps": 1.4,
+   "move": "10-year is 4.98%, up 1.4 bp."
   }
  },
  "curve": [
@@ -417,9 +417,9 @@
   }
  ],
  "session": true,
- "next_check": "11:25 AM",
+ "next_check": "11:30 AM",
  "mode": "paper",
- "updated": "2026-12-18T11:20:30-05:00",
+ "updated": "2026-12-18T11:25:29-05:00",
  "date": "Fri \u00b7 Dec 18",
  "day": {
   "pills": [
@@ -464,7 +464,8 @@
      "11:00",
      "11:05",
      "11:10",
-     "11:15"
+     "11:15",
+     "11:20"
     ],
     "closes": [
      715.76,
@@ -486,9 +487,10 @@
      723.92,
      724.6,
      724.48,
-     725.44,
+     725.48,
      725.69,
-     725.29
+     725.29,
+     725.8
     ],
     "box": {
      "hi": 718.13,
@@ -655,8 +657,8 @@
       "o": 724.47,
       "h": 725.55,
       "l": 724.45,
-      "c": 725.44,
-      "v": 209220.008701
+      "c": 725.48,
+      "v": 401929.008701
      },
      {
       "t": "11:10",
@@ -673,6 +675,14 @@
       "l": 725.18,
       "c": 725.29,
       "v": 158003.0
+     },
+     {
+      "t": "11:20",
+      "o": 725.26,
+      "h": 725.83,
+      "l": 724.85,
+      "c": 725.8,
+      "v": 304485.0
      }
     ],
     "opens": [
@@ -697,7 +707,8 @@
      724.6,
      724.47,
      725.49,
-     725.72
+     725.72,
+     725.26
     ],
     "highs": [
      718.03,
@@ -721,7 +732,8 @@
      725.28,
      725.55,
      726.12,
-     725.79
+     725.79,
+     725.83
     ],
     "lows": [
      714.69,
@@ -745,7 +757,8 @@
      724.48,
      724.45,
      725.23,
-     725.18
+     725.18,
+     724.85
     ],
     "volumes": [
      1781179.59584,
@@ -767,9 +780,10 @@
      576129.973542,
      616487.0,
      529064.0,
-     209220.008701,
+     401929.008701,
      243941.0,
-     158003.0
+     158003.0,
+     304485.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -793,9 +807,10 @@
      719.2843,
      719.5016,
      719.6909,
-     719.7677,
-     719.8632,
-     719.9207
+     719.8369,
+     719.9301,
+     719.9862,
+     720.0925
     ]
    },
    "levels": [
@@ -948,7 +963,8 @@
      "11:00",
      "11:05",
      "11:10",
-     "11:15"
+     "11:15",
+     "11:20"
     ],
     "closes": [
      664.84,
@@ -972,7 +988,8 @@
      671.98,
      673.12,
      673.57,
-     673.2
+     673.2,
+     673.7
     ],
     "box": {
      "hi": 667.86,
@@ -1140,7 +1157,7 @@
       "h": 673.2,
       "l": 671.95,
       "c": 673.12,
-      "v": 186633.0
+      "v": 310240.0
      },
      {
       "t": "11:10",
@@ -1157,6 +1174,14 @@
       "l": 673.03,
       "c": 673.2,
       "v": 194333.0
+     },
+     {
+      "t": "11:20",
+      "o": 673.18,
+      "h": 673.72,
+      "l": 672.47,
+      "c": 673.7,
+      "v": 305831.0
      }
     ],
     "opens": [
@@ -1181,7 +1206,8 @@
      672.02,
      671.99,
      673.11,
-     673.6
+     673.6,
+     673.18
     ],
     "highs": [
      666.35,
@@ -1205,7 +1231,8 @@
      672.88,
      673.2,
      674.17,
-     673.9
+     673.9,
+     673.72
     ],
     "lows": [
      663.33,
@@ -1229,7 +1256,8 @@
      671.98,
      671.95,
      672.82,
-     673.03
+     673.03,
+     672.47
     ],
     "volumes": [
      1425876.145853,
@@ -1251,9 +1279,10 @@
      458236.057693,
      403501.0,
      379911.0,
-     186633.0,
+     310240.0,
      236875.09331,
-     194333.0
+     194333.0,
+     305831.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1277,9 +1306,10 @@
      667.4227,
      667.5801,
      667.7368,
-     667.8176,
-     667.9319,
-     668.0199
+     667.8698,
+     667.9818,
+     668.0682,
+     668.1966
     ]
    },
    "levels": [
