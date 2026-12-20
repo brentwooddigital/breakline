@@ -1,18 +1,26 @@
 {
  "v": 1,
- "built": "2026-12-18T16:20:23-05:00",
+ "built": "2026-12-20T16:20:23-05:00",
  "for": "2026-12-21",
  "for_label": "Monday, Dec 21",
- "title": "Plan for Monday",
+ "title": "Tomorrow's plan",
  "phase": "evening",
  "flags": [
   {
-   "tone": "info",
-   "text": "SPX gamma (Dec 17): positive, the usual state. Moves tend to be calmer. Context only."
+   "tone": "warn",
+   "text": "Thu Dec 24: early close at 1:00 pm (Christmas Eve). Trades close by 12:30."
   },
   {
    "tone": "info",
-   "text": "VIX down 16% to 17.2. Calmer tape, cheaper options."
+   "text": "Fri Dec 25: market closed (Christmas)."
+  },
+  {
+   "tone": "info",
+   "text": "SPX gamma (Dec 18): positive, the usual state. Moves tend to be calmer. Context only."
+  },
+  {
+   "tone": "info",
+   "text": "VIX down 15% to 17.4. Calmer tape, cheaper options."
   }
  ],
  "timeline": [
@@ -35,31 +43,28 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 17.23,
+   "price": 17.39,
    "prev": 20.39,
-   "chg_pct": -15.5,
-   "move": "Down 15.5% from yesterday's close of 20.4.",
-   "why": "Down 15.5% from yesterday's close of 20.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
-   "headline": {
-    "source": "24/7 Wall St.",
-    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell"
-   },
+   "chg_pct": -14.7,
+   "move": "Down 14.7% from yesterday's close of 20.4.",
+   "why": "Down 14.7% from yesterday's close of 20.4.",
+   "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.02,
+   "price": 80.69,
    "prev": 80.57,
-   "chg_pct": 0.6,
-   "move": "Up 0.6% from yesterday's close of 80.57.",
+   "chg_pct": 0.1,
+   "move": "Up 0.1% from yesterday's close of 80.57.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.6% from yesterday's close of 80.57. Reuters: Oil set for weekly gain on Middle East tanker attacks",
+   "why": "Up 0.1% from yesterday's close of 80.57. InvestorsHub: Goldman Sachs Identifies AI Investment, Interest Rates and Oil Prices as Key Market Risks",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil set for weekly gain on Middle East tanker attacks"
+    "source": "InvestorsHub",
+    "title": "Goldman Sachs Identifies AI Investment, Interest Rates and Oil Prices as Key Market Risks"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -69,32 +74,32 @@
    "chg_bps": 0.8,
    "move": "10-year is 4.98%, up 0.8 bp."
   },
-  "asof": "2026-12-18T16:20:34-05:00"
+  "asof": "2026-12-20T16:20:24-05:00"
  },
  "market_news": [
   {
-   "title": "The stock market just staged a monster rally. Don't believe the hype.",
+   "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
    "source": "Yahoo Finance",
-   "time": "Fri 5:49 AM",
-   "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html"
+   "time": "Sun 1:29 PM",
+   "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html"
   },
   {
-   "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
-   "source": "MT Newswires",
-   "time": "Fri 4:16 PM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html"
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
+   "title": "Investors need to stop chasing the next hot stock in 2027",
    "source": "Yahoo Finance",
-   "time": "Fri 4:15 AM",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   "time": "Sun 5:30 AM",
+   "url": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html"
   },
   {
-   "title": "Update: US Equity Indexes Rise as Software Heavyweights Boost Big Tech",
-   "source": "MT Newswires",
-   "time": "Fri 3:56 PM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-software-205609138.html"
+   "title": "Anthropic\u2019s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
+   "source": "Barrons.com",
+   "time": "Sun 2:00 PM",
+   "url": "https://www.barrons.com/articles/anthropic-nasdaq-100-pce-inflation-data-e6836274?siteid=yhoof2&yptr=yahoo"
+  },
+  {
+   "title": "\u201c80% of Our Volume\u201d for Fiscal 2027 Is Already Committed, Says Micron\u2019s CEO. Bears Are Fighting Over the Last 20%",
+   "source": "TIKR",
+   "time": "Sun 11:51 AM",
+   "url": "https://www.tikr.com/blog/80-of-our-volume-for-fiscal-2027-is-already-committed-says-microns-ceo-bears-are-fighting-over-the-last-20?ref=yahoofinance&tlnk=yf-261220-4c2j2p9m"
   }
  ],
  "tickers": {
