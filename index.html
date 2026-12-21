@@ -3122,6 +3122,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const st=[];
   st.push(box&&now>=OPEN+15?W('ok','Box',pxFmt(box.lo)+' to '+pxFmt(box.hi)):last?W('now','Box','forming'):W('wait','Box','9:30 to 9:45'));
   if(off){st.push(W('wait','Break','not used'),W('wait','Gap check','not used'),W('no','Trade','day off'));return st}
+  if(b.missed){st.push(W('ok','Break',(b.missed.dir<0?'down':'up')+' at '+b.missed.t),W('no','Check','ran late'),W('no','Trade','missed'));return st}
   const bb=br&&o[br.i], dn=bb&&box&&bb.c<box.lo;
   st.push(bb?W('ok','Break',(dn?'down':'up')+' at '+fmtHM(bb.t1)):box&&now>=OPEN+15?(now>=11*60?W('no','Break','none by 11:00'):W('now','Break','watching')):W('wait','Break','after 9:45'));
   const why=skip?(lineOf(b,/why/i)||String(b.sub||'')):'', gapNo=/fair value gap/i.test(why);
@@ -3646,7 +3647,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   $('acctNote').textContent=attached.length?('each trade sized at '+(D.size_pct||4)+'% · worst dip '+(D.max_dd||0).toFixed(1)+'%'):'';
   const spyL=D.spy&&attached.length?D.spy[attached[attached.length-1].date]:null;
   $('benchNote').hidden=spyL==null;
-  if(spyL!=null)$('acctNow').insertAdjacentHTML('beforeend',' <span class="meta">SPY held: <b class="'+(spyL>=0?'pos':'neg')+'">'+sgn1(spyL)+'</b></span>');
+  if(spyL!=null)$('acctNote').textContent+=' · SPY just held: '+sgn1(spyL);
   drawAccount($('curve'), cpts, {bench:spyL!=null?D.spy:null, selected:dayIso, empty:'The account line starts with the first closed trade'});
   try{renderCal(D, recs)}catch(err){console.error(err);const cb=$('calBox');if(cb)cb.hidden=true}
   try{renderVers(D)}catch(err){console.error(err);$('versBox').hidden=true}
@@ -3849,8 +3850,11 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
 
  /* The track record of these look-alikes, scored after each close by corridor.py */
  function rcScore(s){
-  if(!s||!s.n)return 'No track record yet. Each day is now scored after the close, so this line will say how often it was right.';
-  return 'Track record: right on direction '+s.hits+' of '+s.n+' days ('+Math.round(s.hits/s.n*100)+'%), off by '+Number(s.miss).toFixed(2)+'% on average. A coin flip gets 50%.'+(s.n<30?' That is too few days to trust yet.':'');
+  if(!s||!s.n)return 'No track record yet. Each day is scored after the close, so this line will say how often it was right.';
+  const r=s.hits/s.n*100, se=50/Math.sqrt(s.n), good=r>50+2*se, bad=r<50-2*se;
+  return '<b>Has it worked?</b> '+(s.n<30?'Too few days to say. ':good?'Better than a coin flip so far. ':bad?'Worse than a coin flip so far. ':'No better than a coin flip. ')+
+   'Its noon call got the direction right on '+s.hits+' of '+s.n+' days ('+Math.round(r)+'%). Its target missed by '+Number(s.miss).toFixed(2)+'% on average; guessing no change misses by '+Number(s.naive).toFixed(2)+'%. '+
+   (good?'':'Read it as context, not a reason to trade.')+(s.live?' '+s.live+(s.live===1?' day':' days')+' scored live, the rest replayed.':' Replayed on past days, using only what was known at noon each day.');
  }
  function renderRhyme(C){
   const R=C.rhyme; if(!R) return;
@@ -3860,7 +3864,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   $('rcSpot').innerHTML='<span class="sym">'+R.symbol+'</span><span class="px">$'+R.spot.toFixed(2)+'</span><span class="ts">'+R.as_of_label+'</span>';
   const cz=k.convergence_zone;
   const up_=Math.round(k.bullish_pct), split=up_>=65?'Most similar days finished higher from here':up_<=35?'Most similar days finished lower from here':'Similar days split about evenly from here';
-  const SC=C.score&&C.score[RC.eng==='regime'?'regime':'price'];
+  const SC=C.score&&(C.score[RC.eng==='regime'?'regime':'price']||{})[K];
   $('rcTake').innerHTML='<b>'+split+'.</b><p>'+k.bullish_count+' of the '+K+' closest past days rose into the close. On average they moved '+fmtSgn(k.avg_move_pct,2,'%')+', which would put SPY near $'+Number(k.avg_close).toFixed(2)+'.</p><p>'+rcScore(SC)+'</p>';
   const agCls=k.outcome_agreement==='High'?'pos':k.outcome_agreement==='Medium'?'warn':'';
   $('rcRhymeKpis').innerHTML=''
