@@ -102,7 +102,7 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T09:40:30-05:00",
+  "asof": "2026-12-21T09:45:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
@@ -127,7 +127,7 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.63,
+   "price": 81.6,
    "prev": 81.37,
    "chg_pct": 0.3,
    "move": "Up 0.3% from yesterday's close of 81.37.",
@@ -414,15 +414,15 @@
   }
  ],
  "session": true,
- "next_check": "9:45 AM",
+ "next_check": "9:50 AM",
  "mode": "paper",
- "updated": "2026-12-21T09:40:30-05:00",
+ "updated": "2026-12-21T09:45:30-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "No trades yet. The box forms 9:30\u20139:45.",
+  "headline": "No trades yet.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -431,17 +431,94 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "waiting",
+   "label": "Wait for a break",
    "result": null,
-   "headline": "The box forms 9:30 to 9:45.",
-   "sub": "A trade needs a 5-minute close outside it.",
-   "chart": null,
+   "headline": "Waiting for a 5-minute close outside the SPY box.",
+   "sub": "Box $729.84 to $733.45. Entries allowed until 11:00.",
+   "chart": {
+    "symbol": "SPY",
+    "times": [
+     "9:30",
+     "9:35",
+     "9:40"
+    ],
+    "closes": [
+     732.66,
+     730.46,
+     730.34
+    ],
+    "box": {
+     "hi": 733.45,
+     "lo": 729.84
+    },
+    "lines": [],
+    "marks": [],
+    "prev_close": 727.32,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 731.34,
+      "h": 733.45,
+      "l": 731.3,
+      "c": 732.66,
+      "v": 536275.577835
+     },
+     {
+      "t": "9:35",
+      "o": 732.69,
+      "h": 732.82,
+      "l": 730.38,
+      "c": 730.46,
+      "v": 429366.0
+     },
+     {
+      "t": "9:40",
+      "o": 730.53,
+      "h": 731.5,
+      "l": 729.84,
+      "c": 730.34,
+      "v": 312311.0
+     }
+    ],
+    "opens": [
+     731.34,
+     732.69,
+     730.53
+    ],
+    "highs": [
+     733.45,
+     732.82,
+     731.5
+    ],
+    "lows": [
+     731.3,
+     730.38,
+     729.84
+    ],
+    "volumes": [
+     536275.577835,
+     429366.0,
+     312311.0
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     732.47,
+     731.9142,
+     731.5833
+    ]
+   },
    "levels": [
     [
      "Most calls",
      740.0,
      false
+    ],
+    [
+     "Range high",
+     733.45,
+     true
     ],
     [
      "R1 pivot",
@@ -452,6 +529,11 @@
      "Pre-market high",
      731.75,
      false
+    ],
+    [
+     "Range low",
+     729.84,
+     true
     ],
     [
      "Prior-day high",
@@ -487,6 +569,11 @@
    "plan": [],
    "measures": [
     [
+     "Today's box",
+     "0.49%",
+     "1.2x its normal \u00b7 normal"
+    ],
+    [
      "Normal box",
      "0.42%",
      "median of the last 40 sessions"
@@ -516,11 +603,19 @@
    "action": {
     "word": "WAIT",
     "tone": "wait",
-    "tile": "Wait",
+    "tile": "Wait for a break",
     "lines": [
      [
-      "When",
-      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
+      "Buy calls if",
+      "a 5-minute candle closes above 733.45"
+     ],
+     [
+      "Buy puts if",
+      "a 5-minute candle closes below 729.84"
+     ],
+     [
+      "Until",
+      "11:00. No break by then means no trade today."
      ]
     ]
    },
@@ -548,12 +643,84 @@
    }
   },
   "QQQ": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "waiting",
+   "label": "Wait for a break",
    "result": null,
-   "headline": "The box forms 9:30 to 9:45.",
-   "sub": "A trade needs a 5-minute close outside it.",
-   "chart": null,
+   "headline": "Waiting for a 5-minute close outside the QQQ box.",
+   "sub": "Box $676.35 to $681.60. Entries allowed until 11:00.",
+   "chart": {
+    "symbol": "QQQ",
+    "times": [
+     "9:30",
+     "9:35",
+     "9:40"
+    ],
+    "closes": [
+     680.09,
+     676.98,
+     676.79
+    ],
+    "box": {
+     "hi": 681.6,
+     "lo": 676.35
+    },
+    "lines": [],
+    "marks": [],
+    "prev_close": 677.8,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 679.9,
+      "h": 681.6,
+      "l": 678.45,
+      "c": 680.09,
+      "v": 904536.56798
+     },
+     {
+      "t": "9:35",
+      "o": 680.15,
+      "h": 680.35,
+      "l": 676.73,
+      "c": 676.98,
+      "v": 417946.919402
+     },
+     {
+      "t": "9:40",
+      "o": 677.01,
+      "h": 678.43,
+      "l": 676.35,
+      "c": 676.79,
+      "v": 390905.615138
+     }
+    ],
+    "opens": [
+     679.9,
+     680.15,
+     677.01
+    ],
+    "highs": [
+     681.6,
+     680.35,
+     678.43
+    ],
+    "lows": [
+     678.45,
+     676.73,
+     676.35
+    ],
+    "volumes": [
+     904536.56798,
+     417946.919402,
+     390905.615138
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     680.0467,
+     679.4062,
+     678.9006
+    ]
+   },
    "levels": [
     [
      "Most calls",
@@ -571,6 +738,11 @@
      false
     ],
     [
+     "Range high",
+     681.6,
+     true
+    ],
+    [
      "Prior-day high",
      678.0,
      false
@@ -579,6 +751,11 @@
      "Pre-market low",
      677.39,
      false
+    ],
+    [
+     "Range low",
+     676.35,
+     true
     ],
     [
      "Most puts",
@@ -603,6 +780,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.78%",
+     "1.1x its normal \u00b7 normal"
+    ],
     [
      "Normal box",
      "0.74%",
@@ -633,11 +815,19 @@
    "action": {
     "word": "WAIT",
     "tone": "wait",
-    "tile": "Wait",
+    "tile": "Wait for a break",
     "lines": [
      [
-      "When",
-      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
+      "Buy calls if",
+      "a 5-minute candle closes above 681.60"
+     ],
+     [
+      "Buy puts if",
+      "a 5-minute candle closes below 676.35"
+     ],
+     [
+      "Until",
+      "11:00. No break by then means no trade today."
      ]
     ]
    },
