@@ -102,37 +102,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T12:40:30-05:00",
+  "asof": "2026-12-21T12:45:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.81,
+   "price": 17.76,
    "prev": 17.39,
-   "chg_pct": 2.4,
-   "move": "Up 2.4% from yesterday's close of 17.4.",
-   "why": "Up 2.4% from yesterday's close of 17.4.",
+   "chg_pct": 2.1,
+   "move": "Up 2.1% from yesterday's close of 17.4.",
+   "why": "Up 2.1% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.17,
+   "price": 81.32,
    "prev": 81.37,
-   "chg_pct": -0.2,
-   "move": "Down 0.2% from yesterday's close of 81.37.",
+   "chg_pct": -0.1,
+   "move": "Down 0.1% from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.2% from yesterday's close of 81.37. 24/7 Wall St.: Can Oil Majors Replace a $9,385 Yearly Income? A $250K Dividend Test",
+   "why": "Down 0.1% from yesterday's close of 81.37. 24/7 Wall St.: Can Oil Majors Replace a $9,385 Yearly Income? A $250K Dividend Test",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "Can Oil Majors Replace a $9,385 Yearly Income? A $250K Dividend Test"
@@ -141,9 +141,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.016,
-   "chg_bps": 3.7,
-   "move": "10-year is 5.02%, up 3.7 bp."
+   "price": 5.013,
+   "chg_bps": 3.4,
+   "move": "10-year is 5.01%, up 3.4 bp."
   }
  },
  "curve": [
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "12:45 PM",
+ "next_check": "12:50 PM",
  "mode": "paper",
- "updated": "2026-12-21T12:40:29-05:00",
+ "updated": "2026-12-21T12:45:29-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -476,7 +476,8 @@
      "12:20",
      "12:25",
      "12:30",
-     "12:35"
+     "12:35",
+     "12:40"
     ],
     "closes": [
      732.66,
@@ -516,7 +517,8 @@
      728.94,
      729.29,
      729.6,
-     730.67
+     730.67,
+     730.64
     ],
     "box": {
      "hi": 733.45,
@@ -833,11 +835,11 @@
      },
      {
       "t": "12:25",
-      "o": 728.98,
+      "o": 728.96,
       "h": 729.46,
       "l": 728.86,
       "c": 729.29,
-      "v": 294248.751673
+      "v": 392420.751673
      },
      {
       "t": "12:30",
@@ -854,6 +856,14 @@
       "l": 729.5,
       "c": 730.67,
       "v": 144724.0
+     },
+     {
+      "t": "12:40",
+      "o": 730.67,
+      "h": 731.1,
+      "l": 730.63,
+      "c": 730.64,
+      "v": 123964.0
      }
     ],
     "opens": [
@@ -892,9 +902,10 @@
      729.07,
      728.54,
      728.51,
-     728.98,
+     728.96,
      729.27,
-     729.59
+     729.59,
+     730.67
     ],
     "highs": [
      733.45,
@@ -934,7 +945,8 @@
      729.19,
      729.46,
      729.72,
-     730.85
+     730.85,
+     731.1
     ],
     "lows": [
      731.27,
@@ -974,7 +986,8 @@
      728.46,
      728.86,
      729.27,
-     729.5
+     729.5,
+     730.63
     ],
     "volumes": [
      1276850.577835,
@@ -1012,9 +1025,10 @@
      347619.0,
      155722.0,
      278724.08308,
-     294248.751673,
+     392420.751673,
      91259.244169,
-     144724.0
+     144724.0,
+     123964.0
     ],
     "shadows": [
      {
@@ -1061,9 +1075,10 @@
      730.6973,
      730.6739,
      730.6393,
-     730.611,
-     730.6044,
-     730.6018
+     730.6017,
+     730.5952,
+     730.5928,
+     730.5944
     ]
    },
    "levels": [
@@ -1204,8 +1219,8 @@
    },
    "walls": {
     "expiration": "2026-12-21",
-    "price": 729.09,
-    "at": "2026-12-21T12:10:31-05:00",
+    "price": 730.64,
+    "at": "2026-12-21T12:45:31-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 14357
@@ -1221,7 +1236,7 @@
     },
     "busiest": {
      "strike": 730.0,
-     "vol": 754921
+     "vol": 961341
     }
    },
    "odds": {
@@ -1311,7 +1326,8 @@
      "12:20",
      "12:25",
      "12:30",
-     "12:35"
+     "12:35",
+     "12:40"
     ],
     "closes": [
      680.16,
@@ -1349,9 +1365,10 @@
      673.72,
      673.77,
      674.44,
-     674.88,
+     674.8,
      675.12,
-     676.21
+     676.21,
+     676.39
     ],
     "box": {
      "hi": 681.6,
@@ -1658,11 +1675,11 @@
      },
      {
       "t": "12:25",
-      "o": 674.48,
+      "o": 674.49,
       "h": 675.01,
-      "l": 674.3,
-      "c": 674.88,
-      "v": 100821.321267
+      "l": 674.29,
+      "c": 674.8,
+      "v": 151039.321267
      },
      {
       "t": "12:30",
@@ -1679,6 +1696,14 @@
       "l": 675.0,
       "c": 676.21,
       "v": 296985.959573
+     },
+     {
+      "t": "12:40",
+      "o": 676.23,
+      "h": 676.9,
+      "l": 676.21,
+      "c": 676.39,
+      "v": 205707.661545
      }
     ],
     "opens": [
@@ -1717,9 +1742,10 @@
      674.29,
      673.7,
      673.78,
-     674.48,
+     674.49,
      674.83,
-     675.12
+     675.12,
+     676.23
     ],
     "highs": [
      681.6,
@@ -1759,7 +1785,8 @@
      674.6,
      675.01,
      675.24,
-     676.67
+     676.67,
+     676.9
     ],
     "lows": [
      678.45,
@@ -1797,9 +1824,10 @@
      673.49,
      673.53,
      673.69,
-     674.3,
+     674.29,
      674.75,
-     675.0
+     675.0,
+     676.21
     ],
     "volumes": [
      1317576.56798,
@@ -1837,9 +1865,10 @@
      185266.209991,
      229643.0,
      183858.0,
-     100821.321267,
+     151039.321267,
      221839.0,
-     296985.959573
+     296985.959573,
+     205707.661545
     ],
     "shadows": [
      {
@@ -1886,9 +1915,10 @@
      675.7953,
      675.7596,
      675.7386,
-     675.731,
-     675.7196,
-     675.7247
+     675.7269,
+     675.7156,
+     675.7208,
+     675.7322
     ]
    },
    "levels": [
@@ -1928,13 +1958,8 @@
      true
     ],
     [
-     "Most open",
-     675.0,
-     false
-    ],
-    [
      "Most puts",
-     674.0,
+     675.0,
      false
     ],
     [
@@ -2009,15 +2034,15 @@
    },
    "walls": {
     "expiration": "2026-12-21",
-    "price": 674.32,
-    "at": "2026-12-21T12:10:32-05:00",
+    "price": 676.39,
+    "at": "2026-12-21T12:45:32-05:00",
     "call_wall": {
      "strike": 689.0,
      "oi": 20753
     },
     "put_wall": {
-     "strike": 674.0,
-     "oi": 21420
+     "strike": 675.0,
+     "oi": 22586
     },
     "magnet": {
      "strike": 675.0,
@@ -2026,7 +2051,7 @@
     },
     "busiest": {
      "strike": 675.0,
-     "vol": 400296
+     "vol": 489064
     }
    }
   }
