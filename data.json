@@ -102,37 +102,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T14:35:57-05:00",
+  "asof": "2026-12-21T14:40:57-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.11,
+   "price": 17.13,
    "prev": 17.39,
-   "chg_pct": -1.6,
-   "move": "Down 1.6% from yesterday's close of 17.4.",
-   "why": "Down 1.6% from yesterday's close of 17.4.",
+   "chg_pct": -1.5,
+   "move": "Down 1.5% from yesterday's close of 17.4.",
+   "why": "Down 1.5% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.44,
+   "price": 81.58,
    "prev": 81.37,
-   "chg_pct": 0.1,
-   "move": "Up 0.1% from yesterday's close of 81.37.",
+   "chg_pct": 0.3,
+   "move": "Up 0.3% from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.1% from yesterday's close of 81.37. IntelliNews: Russia supplies 1.5% of EU crude imports, down from a quarter in 2021",
+   "why": "Up 0.3% from yesterday's close of 81.37. IntelliNews: Russia supplies 1.5% of EU crude imports, down from a quarter in 2021",
    "headline": {
     "source": "IntelliNews",
     "title": "Russia supplies 1.5% of EU crude imports, down from a quarter in 2021"
@@ -141,9 +141,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.013,
-   "chg_bps": 3.4,
-   "move": "10-year is 5.01%, up 3.4 bp."
+   "price": 5.016,
+   "chg_bps": 3.7,
+   "move": "10-year is 5.02%, up 3.7 bp."
   }
  },
  "curve": [
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "2:40 PM",
+ "next_check": "2:45 PM",
  "mode": "paper",
- "updated": "2026-12-21T14:35:56-05:00",
+ "updated": "2026-12-21T14:40:56-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -499,7 +499,8 @@
      "14:15",
      "14:20",
      "14:25",
-     "14:30"
+     "14:30",
+     "14:35"
     ],
     "closes": [
      732.66,
@@ -560,9 +561,10 @@
      730.23,
      730.2,
      730.32,
-     730.29,
+     730.28,
      730.3,
-     730.44
+     730.44,
+     730.29
     ],
     "box": {
      "hi": 733.45,
@@ -1064,10 +1066,10 @@
      {
       "t": "14:20",
       "o": 730.32,
-      "h": 730.55,
-      "l": 730.23,
-      "c": 730.29,
-      "v": 69333.0
+      "h": 730.56,
+      "l": 730.22,
+      "c": 730.28,
+      "v": 150412.0
      },
      {
       "t": "14:25",
@@ -1084,6 +1086,14 @@
       "l": 730.3,
       "c": 730.44,
       "v": 76676.06523
+     },
+     {
+      "t": "14:35",
+      "o": 730.43,
+      "h": 730.5,
+      "l": 730.19,
+      "c": 730.29,
+      "v": 158782.0
      }
     ],
     "opens": [
@@ -1147,7 +1157,8 @@
      730.21,
      730.32,
      730.3,
-     730.3
+     730.3,
+     730.43
     ],
     "highs": [
      733.45,
@@ -1208,9 +1219,10 @@
      730.37,
      730.39,
      730.45,
-     730.55,
+     730.56,
      730.42,
-     730.58
+     730.58,
+     730.5
     ],
     "lows": [
      731.27,
@@ -1271,9 +1283,10 @@
      729.95,
      730.13,
      730.13,
-     730.23,
+     730.22,
      730.21,
-     730.3
+     730.3,
+     730.19
     ],
     "volumes": [
      1276850.577835,
@@ -1334,9 +1347,10 @@
      194858.0,
      128715.0,
      126231.0,
-     69333.0,
+     150412.0,
      88292.0,
-     76676.06523
+     76676.06523,
+     158782.0
     ],
     "shadows": [
      {
@@ -1406,9 +1420,10 @@
      730.5754,
      730.5732,
      730.5714,
-     730.5706,
-     730.5694,
-     730.5689
+     730.5697,
+     730.5685,
+     730.568,
+     730.566
     ]
    },
    "levels": [
@@ -1679,7 +1694,8 @@
      "14:15",
      "14:20",
      "14:25",
-     "14:30"
+     "14:30",
+     "14:35"
     ],
     "closes": [
      680.16,
@@ -1740,9 +1756,10 @@
      675.78,
      675.75,
      675.95,
-     676.01,
+     676.0,
      676.13,
-     676.18
+     676.18,
+     675.68
     ],
     "box": {
      "hi": 681.6,
@@ -2236,8 +2253,8 @@
       "o": 675.95,
       "h": 676.28,
       "l": 675.92,
-      "c": 676.01,
-      "v": 118943.109383
+      "c": 676.0,
+      "v": 230168.109383
      },
      {
       "t": "14:25",
@@ -2254,6 +2271,14 @@
       "l": 676.03,
       "c": 676.18,
       "v": 172042.0
+     },
+     {
+      "t": "14:35",
+      "o": 676.18,
+      "h": 676.21,
+      "l": 675.61,
+      "c": 675.68,
+      "v": 258095.0
      }
     ],
     "opens": [
@@ -2317,7 +2342,8 @@
      675.75,
      675.95,
      675.99,
-     676.1
+     676.1,
+     676.18
     ],
     "highs": [
      681.6,
@@ -2380,7 +2406,8 @@
      676.07,
      676.28,
      676.21,
-     676.43
+     676.43,
+     676.21
     ],
     "lows": [
      678.45,
@@ -2443,7 +2470,8 @@
      675.65,
      675.92,
      675.97,
-     676.03
+     676.03,
+     675.61
     ],
     "volumes": [
      1317576.56798,
@@ -2504,9 +2532,10 @@
      209770.0,
      248470.0,
      244191.0,
-     118943.109383,
+     230168.109383,
      142434.0,
-     172042.0
+     172042.0,
+     258095.0
     ],
     "shadows": [
      {
@@ -2576,9 +2605,10 @@
      675.8111,
      675.8108,
      675.8118,
-     675.8133,
-     675.8154,
-     675.8188
+     675.8147,
+     675.8167,
+     675.8201,
+     675.8203
     ]
    },
    "levels": [
