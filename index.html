@@ -1048,6 +1048,40 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(html:not(.phone)) .cg-side{position:sticky;top:calc(var(--hdr) + 12px)}
 :where(html:not(.phone)) .cg-main>.cg-h:first-child{margin-top:4px}
 
+
+/* ---- Paper account ---- */
+.cp-note{margin:0 0 12px;padding:10px 12px;border:1px dashed var(--line-2);border-radius:10px;color:var(--dim);font-size:var(--fs-sm);line-height:1.45}
+.cp-note b{color:var(--text);font-weight:600}
+.cp-books{display:grid;gap:10px;grid-template-columns:1fr}
+:where(html:not(.phone)) .cp-books{grid-template-columns:repeat(3,minmax(0,1fr))}
+:where(html:not(.phone)) .cp-books.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cp-book{padding:12px 14px}
+.cp-book .cp-l{font-size:var(--fs-cap);color:var(--dim);display:block}
+.cp-book .cp-v{display:block;margin-top:4px;font:600 22px/1.1 var(--display);font-variant-numeric:tabular-nums}
+.cp-book .cp-r{display:block;margin-top:3px;font:500 var(--fs-sm)/1.3 var(--mono);font-variant-numeric:tabular-nums}
+.cp-book .cp-s{display:block;margin-top:6px;font-size:var(--fs-sm);color:var(--dim);line-height:1.4}
+.cp-chart{padding:12px 14px;margin-top:10px}
+.cp-chart svg{display:block;width:100%;height:auto}
+.cp-leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:var(--fs-cap);color:var(--dim)}
+.cp-leg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.cp-tbl{width:100%;border-collapse:collapse;font-size:var(--fs-sm);font-variant-numeric:tabular-nums}
+.cp-tbl th{font:500 var(--fs-cap)/1.2 var(--display);color:var(--faint);text-align:right;padding:6px 4px;border-bottom:1px solid var(--line)}
+.cp-tbl td{padding:8px 4px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+.cp-tbl th:first-child,.cp-tbl td:first-child{text-align:left;padding-left:0}
+.cp-tbl th:last-child,.cp-tbl td:last-child{padding-right:0}
+.cp-tbl td small{display:block;color:var(--dim);font-size:var(--fs-cap);margin-top:2px}
+.cp-wrap{padding:4px 14px 8px}
+.cp-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cp-chip{font:500 var(--fs-cap)/1 var(--mono);padding:6px 8px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+.cp-why{display:block;margin-top:4px;color:var(--dim);font-size:var(--fs-cap);line-height:1.45;text-align:left;white-space:normal}
+.cp-list{list-style:none;margin:0;padding:4px 14px}
+.cp-list li{padding:9px 0;border-bottom:1px solid var(--line);font-size:var(--fs-sm)}
+.cp-list li:last-child{border-bottom:0}
+.cp-list b{font-weight:600}
+.cp-tag{font:500 var(--fs-cap)/1 var(--mono);color:var(--faint);margin-right:6px}
+.cp-rules{margin:6px 2px 0;padding-left:18px;color:var(--dim);font-size:var(--fs-sm);line-height:1.5}
+:where(.phone) .cp-hide-phone{display:none}
+
 /* ================= PHONE (one section, Dec 8) =================
    Phone or computer is decided once, by the first script in the page head: class "phone" on the html element on a phone
    (a touch screen with a phone-sized short side, upright or sideways) and in a computer window 640px or narrower.
@@ -1691,7 +1725,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
 
  <section id="congress" data-tab="congress" aria-labelledby="cg-h">
   <div class="sh"><h2 id="cg-h">Congress</h2><span class="meta" id="cgUpd"></span></div>
-  <div class="seg cg-seg" id="cgSeg" role="group" aria-label="Congress view"><button type="button" data-v="latest" aria-pressed="true">Latest</button><button type="button" data-v="people" aria-pressed="false">People</button><button type="button" data-v="stocks" aria-pressed="false">Stocks</button></div>
+  <div class="seg cg-seg" id="cgSeg" role="group" aria-label="Congress view"><button type="button" data-v="latest" aria-pressed="true">Latest</button><button type="button" data-v="people" aria-pressed="false">People</button><button type="button" data-v="stocks" aria-pressed="false">Stocks</button><button type="button" data-v="paper" aria-pressed="false">Paper account</button></div>
   <p class="cg-sub" id="cgSub">Every new filing, newest first. Buys show how they’re doing since the buy.</p>
   <div id="cgBody"><p class="cg-msg">Loading the filings…</p></div>
   <p class="cg-foot">From public STOCK Act filings, which can come up to 45 days after the trade. Filings don’t include the price paid, so each trade is priced at that day’s close. Amounts are the ranges filed. Not advice.</p>
@@ -4512,10 +4546,55 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
     '<span class="cg-stack" aria-label="'+x.people+(x.people===1?' person':' people')+'">'+x.faces.slice(0,4).map(([id,k])=>cgAv(id,'sm '+k)).join('')+'</span>'+
     '<span class="cg-score">'+cgPct(x.m30,x.m30>0?'up':x.m30<0?'dn':'mut')+'<i>30 days</i></span></div>'}).join('')+'</div>';
   return h}
- const CGSUB={latest:'Every new filing, newest first. Buys show how they’re doing since the buy.',people:'Everyone who traded in the last year, ranked by how their buys have done.',stocks:'What Congress is buying and selling.'};
+
+ const CP={d:null,prom:null};
+ function cpMoney(v){return '$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+ function cpPct(v){const c=v>0?'pos':v<0?'neg':'flat';return '<span class="'+c+'">'+(v>0?'+':'')+Number(v).toFixed(2)+'%</span>'}
+ function cpDate(d){if(!d)return '';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{month:'short',day:'numeric'})}
+ function cpChart(series){
+  const all=series.flatMap(s=>s.pts.map(p=>p[1]));if(all.length<2)return '';
+  const dates=[...new Set(series.flatMap(s=>s.pts.map(p=>p[0])))].sort();
+  const W=640,H=220,L=52,R=10,T=10,B=24,lo=Math.min(...all,5000)*0.98,hi=Math.max(...all)*1.02;
+  const X=d=>L+(W-L-R)*dates.indexOf(d)/Math.max(1,dates.length-1), Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo||1));
+  let g='';for(let i=0;i<=3;i++){const v=lo+(hi-lo)*i/3;g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v).toFixed(1)+'" y2="'+Y(v).toFixed(1)+'" style="stroke:var(--line)"/><text x="'+(L-6)+'" y="'+(Y(v)+4).toFixed(1)+'" text-anchor="end" style="fill:var(--faint);font:10px var(--mono)">$'+Math.round(v).toLocaleString('en-US')+'</text>'}
+  const ticks=[0,Math.floor(dates.length/2),dates.length-1].map(i=>'<text x="'+X(dates[i]).toFixed(1)+'" y="'+(H-6)+'" text-anchor="'+(i===0?'start':i===dates.length-1?'end':'middle')+'" style="fill:var(--faint);font:10px var(--mono)">'+cpDate(dates[i])+', '+dates[i].slice(0,4)+'</text>').join('');
+  const lines=series.map(s=>'<polyline fill="none" stroke-width="'+(s.w||1.6)+'" style="stroke:'+s.c+'"'+(s.dash?' stroke-dasharray="4 3"':'')+' points="'+s.pts.map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')+'"/>').join('');
+  return '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Backtest equity curves">'+g+ticks+lines+'</svg><div class="cp-leg">'+series.map(s=>'<span><i style="background:'+s.c+'"></i>'+s.n+'</span>').join('')+'</div>'}
+ function cpRender(){
+  const d=CP.d, f=d.forward, bt=d.backtest, hy=d.hypothetical_holdings_now;
+  let h='<p class="cp-note"><b>Paper only.</b> A $5,000 paper account that copies disclosed congressional stock buys, entering at the close of the first trading day after each filing. No real orders. '+
+   (f.started?'Forward record started '+cpDate(f.start_date)+'.':'The forward record starts fresh at $5,000 on '+cpDate(f.start_date)+'; first session '+cpDate(f.first_session)+'.')+'</p>';
+  h+='<h3 class="cg-h">Forward record · since '+cpDate(f.start_date)+'</h3><div class="cp-books">'+
+   '<div class="panel cp-book"><span class="cp-l">Book 2 · realistic, 10 slots</span><span class="cp-v">'+cpMoney(f.book2.value)+'</span><span class="cp-r">'+cpPct(f.book2.return_pct)+'</span><span class="cp-s">Cash '+cpMoney(f.book2.cash)+' · '+f.book2.slots_used+' of 10 slots used · '+f.book2.skipped_count+' skipped</span></div>'+
+   '<div class="panel cp-book"><span class="cp-l">Selective · committee overlap</span><span class="cp-v">'+cpMoney(f.selective.value)+'</span><span class="cp-r">'+cpPct(f.selective.return_pct)+'</span><span class="cp-s">Cash '+cpMoney(f.selective.cash)+' · '+f.selective.slots_used+' of 10 slots used</span></div>'+
+   '<div class="panel cp-book"><span class="cp-l">SPY buy and hold</span><span class="cp-v">'+cpMoney(f.spy.value)+'</span><span class="cp-r">'+cpPct(f.spy.return_pct)+'</span><span class="cp-s">Benchmark from the same start</span></div></div>';
+  h+='<p class="cg-sub" style="margin-top:8px">Waiting on new filings'+(f.pending_entries.length?': '+f.pending_entries.length+' disclosed buys queued for the next close.':'. Nothing is queued yet.')+'</p>';
+  h+='<h3 class="cg-h">Backtest · '+cpDate(bt.start)+', '+bt.start.slice(0,4)+' to '+cpDate(bt.end)+' · hypothetical</h3>'+
+   '<div class="cp-books">'+
+   '<div class="panel cp-book"><span class="cp-l">Book 2 · 10 slots</span><span class="cp-v">'+cpMoney(bt.book2.value)+'</span><span class="cp-r">'+cpPct(bt.book2.return_pct)+'</span></div>'+
+   '<div class="panel cp-book"><span class="cp-l">Selective · committee overlap</span><span class="cp-v">'+cpMoney(bt.selective.value)+'</span><span class="cp-r">'+cpPct(bt.selective.return_pct)+'</span></div>'+
+   '<div class="panel cp-book"><span class="cp-l">SPY buy and hold</span><span class="cp-v">'+cpMoney(bt.spy.value)+'</span><span class="cp-r">'+cpPct(bt.spy.return_pct)+'</span></div></div>'+
+   '<div class="panel cp-chart">'+cpChart([{n:'Book 2 · 10 slots',c:'var(--info, var(--text))',pts:bt.curves.book2},{n:'Selective · committee overlap',c:'var(--warn, var(--text))',pts:bt.curves.selective},{n:'SPY',c:'var(--dim)',pts:bt.curves.spy,dash:true}])+'</div>'+
+   '<p class="cg-sub" style="margin-top:8px">Backtest only, not part of the forward record. The selective track finished ahead of SPY, but two IREN trades made most of its profit, and committee-overlap buys did not beat other disclosed buys on average. Not evidence of an edge.</p>';
+  const hs=hy.selective;
+  h+='<h3 class="cg-h">Selective track · what it would hold now · backtest, as of '+cpDate(hy.as_of)+'</h3><div class="panel cp-wrap"><table class="cp-tbl"><thead><tr><th>Stock</th><th>Copied from</th><th>Value</th><th>Return</th></tr></thead><tbody>'+
+   (hs.open_positions.length?hs.open_positions.map(o=>'<tr><td><b>'+esc(o.ticker)+'</b><small>'+esc((o.company&&o.company.industry)||'')+'</small></td><td>'+esc(o.politician)+'<small>'+esc(o.owner)+'</small></td><td>'+cpMoney(o.value)+'</td><td>'+cpPct(o.return_pct)+'</td></tr><tr><td colspan="4"><span class="cp-why">'+esc(o.reason)+'</span></td></tr>').join(''):'<tr><td colspan="4">No selective positions.</td></tr>')+
+   '</tbody></table></div><p class="cg-sub" style="margin-top:6px">Backtest holdings, not the forward account. Cash '+cpMoney(hs.cash)+'.</p>';
+  h+='<h3 class="cg-h">Selective track · recent backtest trades and why</h3><div class="panel"><ul class="cp-list">'+
+   hs.recent_closed.slice().reverse().slice(0,6).map(c=>'<li><span class="cp-tag">'+(c.return_pct>0?'WON':'LOST')+'</span><b>'+esc(c.ticker)+'</b> · '+esc(c.politician)+' · '+cpDate(c.entry)+' to '+cpDate(c.exit)+' · '+cpPct(c.return_pct)+'<span class="cp-why">'+esc(c.reason)+' Exit: '+esc(c.exit_reason==='90d hold'?'held the full 90 days':c.exit_reason==='mirrored sale'?"sold after the member’s sale was disclosed":c.exit_reason)+'.</span></li>').join('')+'</ul></div>';
+  h+='<h3 class="cg-h">Selective track · recently skipped buys and why</h3><div class="panel"><ul class="cp-list">'+
+   hs.recent_skipped.slice().reverse().slice(0,8).map(c=>'<li><span class="cp-tag">SKIPPED</span><b>'+esc(c.ticker)+'</b> · '+esc(c.politician)+' · '+cpDate(c.date)+'<span class="cp-why">'+esc(c.reason)+'</span></li>').join('')+'</ul></div>';
+  h+='<h3 class="cg-h">What Book 2 would hold now · backtest, as of '+cpDate(hy.as_of)+'</h3><div class="panel cp-wrap"><table class="cp-tbl"><thead><tr><th>Stock</th><th>Copied from</th><th class="cp-hide-phone">Filed</th><th class="cp-hide-phone">Entered</th><th>Value</th><th>Return</th></tr></thead><tbody>'+
+   hy.book2.open_positions.map(o=>'<tr><td><b>'+esc(o.ticker)+'</b><small>exit by '+cpDate(o.time_exit_due)+' or when their sale is filed</small></td><td>'+esc(o.politician)+'<small>'+esc(o.owner)+'</small></td><td class="cp-hide-phone">'+cpDate(o.filed)+'</td><td class="cp-hide-phone">'+cpDate(o.entry)+'</td><td>'+cpMoney(o.value)+'</td><td>'+cpPct(o.return_pct)+'</td></tr>').join('')+
+   '</tbody></table></div><p class="cg-sub" style="margin-top:6px">These are backtest holdings, not positions of the forward account. Cash '+cpMoney(hy.book2.cash)+'.</p>';
+  h+='<h3 class="cg-h">Rules</h3><ul class="cp-rules"><li>Copies stock buys only, from every member, including spouse, joint and dependent trades.</li><li>Enters at the close of the first trading day after the filing date. Never shorts.</li><li>Skips options, bonds, munis and anything without a usable ticker.</li><li>Book 2 has 10 slots of about 10%; largest disclosed amount first; skips are logged when full.</li><li>Exits at the earlier of the member’s sale being disclosed or 90 days. 0.10% slippage each side.</li><li>Selective track: same 10-slot account, but it joins a buy only when the member sat on a committee that oversees the company’s industry on the filing date. It skips funds, filings more than 45 days late, and buys with no committee overlap.</li></ul>';
+  $('cgBody').innerHTML=h}
+ function cpLoad(){if(CP.d)return Promise.resolve();CP.prom=CP.prom||fetch('congress_paper.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{CP.d=d});return CP.prom}
+ const CGSUB={latest:'Every new filing, newest first. Buys show how they’re doing since the buy.',people:'Everyone who traded in the last year, ranked by how their buys have done.',stocks:'What Congress is buying and selling.',paper:'Paper account that copies disclosed congressional stock buys. Starts at $5,000.'};
  function cgRender(){const sec=$('congress');sec.classList.remove('cg-person');
   document.querySelectorAll('#cgSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===CG.view)));
   $('cgSub').textContent=CGSUB[CG.view];
+  if(CG.view==='paper'){document.querySelectorAll('#cgSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===CG.view)));$('cgSub').textContent=CGSUB.paper;$('cgBody').innerHTML='<p class="cg-msg">Loading the paper account…</p>';cpLoad().then(cpRender).catch(()=>{$('cgBody').innerHTML='<p class="cg-msg">Couldn’t load the paper account right now.</p>'});return}
   $('cgBody').innerHTML=CG.view==='people'?cgPeople():CG.view==='stocks'?cgStocks():cgLatest()}
  function cgChart(id,t){const box=$('cgChart');if(!box||!t){if(box)box.hidden=true;return}
   const P=CG.p[id], row=P.buys.find(b=>b.t===t)||P.sales.find(s=>s.t===t);
