@@ -18,6 +18,7 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
+<script src="splash.js" defer></script>
 <title>Breakline</title>
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <!-- Fonts (2026-12-03 polish): Geist and Geist Mono are served from this site (fonts/, OFL 1.1, latin, variable
@@ -32,6 +33,8 @@
 (function(){var d=document.documentElement,tp=false;try{tp=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<=540}catch(e){}
  window.blTouchPhone=tp;window.blPhone=function(){return d.classList.contains('phone')};
  function set(){d.classList.toggle('phone',tp||innerWidth<=640)}set();addEventListener('resize',set)})();
+/* the entry screen (splash.js): once per visit, never on a deep link; ?splash=1 previews it, Learn has the off switch */
+try{var sp=new URLSearchParams(location.search).get('splash');if(sp==='1'||(sp!=='0'&&!location.hash&&!sessionStorage.getItem('bl.in')&&localStorage.getItem('bl.splash')!=='0'))document.documentElement.classList.add('splash')}catch(e){}
 document.documentElement.classList.add('boot');setTimeout(function(){document.documentElement.classList.remove('boot')},4000);
 /* start the two data files now, while the rest of the page downloads (the page script picks these up) */
 try{var t0=Date.now();window.__pre={d:fetch('data.json?t='+t0,{cache:'no-store'}).then(function(r){return r.json()}),p:fetch('plan.json?t='+t0,{cache:'no-store'}).then(function(r){return r.ok?r.json():null})};window.__pre.d.catch(function(){});window.__pre.p.catch(function(){})}catch(e){}
@@ -361,7 +364,7 @@ footer p{margin:0;max-width:70ch}
 .tline li{padding:10px 12px;border-left:2px solid color-mix(in srgb,var(--teal) 55%,transparent);background:linear-gradient(90deg,rgba(58,169,184,.08),transparent);border-radius:0 10px 10px 0;display:grid;gap:3px}
 .tline b{font:500 var(--fs-body)/1 var(--mono);color:var(--text)}
 .tline span{font-size:var(--fs-sm);color:var(--dim);line-height:1.35}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin-bottom:10px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px;margin-bottom:10px}
 .pcard{padding:12px 14px;display:grid;gap:10px;align-content:start}
 .pch{display:flex;align-items:baseline;gap:8px 12px;flex-wrap:wrap}
 .pch .sym{font-size:18px}
@@ -400,6 +403,8 @@ ul.nlist .src{display:block;font:400 var(--fs-cap)/1.3 var(--mono);color:var(--f
 nav.links a.on{color:var(--text);background:rgba(255,255,255,.07)}
 .tabbar{display:none}
 .sidewrap>summary{display:none}
+.sidewrap{display:block}
+.sidewrap>.panel+.panel{margin-top:10px}   /* the grid gap never reached them: a details wraps its content */
 
 .planwrap>summary h2::after{content:none!important}
 .planwrap>summary{cursor:default}
@@ -480,7 +485,7 @@ html[data-skin=ledger] .panel,html[data-skin=ledger] .tk,html[data-skin=ledger] 
 html[data-skin=ledger] .kpi,html[data-skin=ledger] .pflag,html[data-skin=ledger] .tip,html[data-skin=ledger] .sidewrap>summary{backdrop-filter:none;-webkit-backdrop-filter:none}
 html[data-skin=ledger] .panel,html[data-skin=ledger] .kpi,html[data-skin=ledger] .tk,html[data-skin=ledger] .stat{border-radius:10px}
 html[data-skin=ledger] header.top::before{background:var(--ink)}
-html[data-skin=ledger] .tabbar{background:rgba(20,18,11,.96)}
+html[data-skin=ledger] .tabbar{background:#14120b}
 html[data-skin=ledger] .word{font:600 19px/1 var(--serif);letter-spacing:-.01em;background:none;-webkit-text-fill-color:var(--silver-hi);color:var(--silver-hi)}
 html[data-skin=ledger] .brand svg{filter:none}
 html[data-skin=ledger] .brand svg rect{stroke:#b4b1aa;fill:rgba(237,236,236,.05)}
@@ -513,7 +518,7 @@ html[data-skin=ember] .panel,html[data-skin=ember] .tk,html[data-skin=ember] .st
 html[data-skin=ember] .kpi,html[data-skin=ember] .pflag,html[data-skin=ember] .tip,html[data-skin=ember] .sidewrap>summary{backdrop-filter:none;-webkit-backdrop-filter:none}
 html[data-skin=ember] .panel,html[data-skin=ember] .kpi,html[data-skin=ember] .tk,html[data-skin=ember] .stat,html[data-skin=ember] .calls,html[data-skin=ember] .act{border-radius:20px}
 html[data-skin=ember] header.top::before{background:var(--ink)}
-html[data-skin=ember] .tabbar{background:rgba(14,14,14,.96)}
+html[data-skin=ember] .tabbar{background:#0e0e0e}
 html[data-skin=ember] .word{background:none;-webkit-text-fill-color:#fff;color:#fff;font-weight:600}
 html[data-skin=ember] .brand svg{filter:none}
 html[data-skin=ember] .brand svg rect{stroke:#6e6e6e;fill:rgba(255,255,255,.04)}
@@ -588,7 +593,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
 .cx-news{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .cx-news a{color:var(--text);text-decoration:none;font-size:var(--fs-ui);line-height:1.45}.cx-news a:hover{text-decoration:underline}
 .cx-news .src{display:block;color:var(--faint);font-size:var(--fs-cap);margin-top:2px}
-.cx-tag{display:inline-block;font:600 11px/1.6 var(--display);padding:0 8px;border-radius:999px;border:1px solid var(--line-2);color:var(--dim);margin-right:6px;vertical-align:1px}
+.cx-tag{display:inline-block;font:600 12px/1.6 var(--display);padding:0 8px;border-radius:999px;border:1px solid var(--line-2);color:var(--dim);margin-right:6px;vertical-align:1px}
 .cx-tag.Rules{color:var(--warn);border-color:var(--warn)}.cx-tag.Funds{color:var(--accent);border-color:var(--accent)}
 .cx .cx-more{padding:0}
 .cx dl.al dt{white-space:normal}
@@ -758,7 +763,7 @@ html[data-skin=ledger]{--wall:#d39a6a}
 :where(html:not(.phone)) .daybar{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:end}
 :where(html:not(.phone)) .daytitle{grid-column:1;grid-row:1}
 :where(html:not(.phone)) .switchers{display:contents}
-:where(html:not(.phone)) .daypick{grid-column:2;grid-row:1;justify-self:end}
+:where(html:not(.phone)) .daypick{grid-column:1/-1;grid-row:1;justify-self:start}
 :where(html:not(.phone)) .tickers{grid-column:1/-1;grid-row:2}
 
 .act .aw{white-space:nowrap}
@@ -798,7 +803,7 @@ table small{font-size:var(--fs-cap)}
 /* 5. less glass: no blur anywhere, solid surfaces with a 1px ring, two levels at most */
 .panel,.tk,.stat,.chip,.day,.kpi,.pflag,.sidewrap>summary,header.top,.tabbar,.tip{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 header.top::before{background:var(--ink)}
-.tabbar{background:rgba(6,7,8,.97)}
+.tabbar{background:#060708}
 .tip{background:var(--panel-2)}
 .sky i{animation:none!important}             /* the haze holds still; the grain stays */
 .sky .s1{opacity:.42}.sky .s2{opacity:.62}   /* dimmer behind text so labels on the page keep 4.5:1 */
@@ -961,7 +966,7 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
 .cg-av{width:38px;height:38px;border-radius:50%;object-fit:cover;object-position:50% 18%;flex:none;border:1px solid var(--line-2);background:var(--panel-2)}
 .cg-av.ini{display:inline-grid;place-items:center;font:600 13px/1 var(--display);color:var(--dim)}
 .cg-av.big{width:64px;height:64px;font-size:20px}
-.cg-av.sm{width:26px;height:26px;margin-left:-8px;border:2px solid var(--ink);box-shadow:0 0 0 1.5px var(--win);font-size:10px}
+.cg-av.sm{width:26px;height:26px;margin-left:-8px;border:2px solid var(--ink);box-shadow:0 0 0 1.5px var(--win);font-size:11px;letter-spacing:-.04em}
 .cg-av.sm.s{box-shadow:0 0 0 1.5px var(--loss)}
 .cg-av.sm:first-child{margin-left:0}
 .cg-card{padding:12px 14px;margin-bottom:10px}
@@ -973,12 +978,12 @@ html[data-skin=ember] nav.links.slide>.slideind,html[data-skin=ember] .seg.slide
 .cg-nm .cnt{font:400 var(--fs-cap)/1.3 var(--mono);color:var(--faint);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cg-rep{display:grid;align-content:center;min-height:44px;text-align:right;font:500 var(--fs-cap)/1.35 var(--mono);color:var(--dim);text-decoration:none}
 .cg-rep .lag{color:var(--faint)}
-.cg-tag{font:600 11px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--warn);margin-left:6px}
-.cg-tr{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line);width:100%;min-height:44px;
+.cg-tag{font:600 12px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--warn);margin-left:6px}
+.cg-tr{display:grid;grid-template-columns:68px minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line);width:100%;min-height:44px;
  background:none;border-left:0;border-right:0;border-bottom:0;color:inherit;font:inherit;text-align:left}
 button.cg-tr{cursor:pointer}
 button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
-.cg-act{justify-self:start;font:600 11px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:4px 6px;border-radius:6px;border:1px solid}
+.cg-act{justify-self:start;font:600 12px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:4px 6px;border-radius:6px;border:1px solid}
 .cg-act.b{color:var(--win);border-color:color-mix(in srgb,var(--win) 40%,transparent)}
 .cg-act.s,.cg-act.p{color:var(--loss);border-color:color-mix(in srgb,var(--loss) 40%,transparent)}
 .cg-act.e{color:var(--dim);border-color:var(--line-2)}
@@ -987,7 +992,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 .cg-tk.nm{font:500 var(--fs-sm)/1.25 var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cg-meta{font:400 var(--fs-cap)/1.3 var(--mono);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cg-rv{display:grid;justify-items:end;gap:3px}
-.cg-rv i{font:normal 400 11px/1 var(--mono);color:var(--faint);letter-spacing:.02em;white-space:nowrap}
+.cg-rv i{font:normal 400 12px/1 var(--mono);color:var(--faint);letter-spacing:.02em;white-space:nowrap}
 .cg-pc{font:600 var(--fs-body)/1 var(--mono)}
 .cg-pc.up{color:var(--win)}.cg-pc.dn{color:var(--loss)}.cg-pc.mut{color:var(--dim);font-weight:500;font-size:var(--fs-sm)}
 .cg-bulk{padding:8px 0 6px;border-top:1px solid var(--line);font-size:var(--fs-ui);color:var(--dim)}
@@ -1001,7 +1006,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 .cg-q{width:100%;margin:0 0 10px;padding:10px 12px;border-radius:12px;border:1px solid var(--line-2);background:var(--panel);color:var(--text);font:400 16px/1.2 var(--display)}
 .cg-pr{display:flex;gap:10px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;min-height:56px}
 .cg-score{display:grid;justify-items:end;gap:3px}
-.cg-score i{font:normal 400 11px/1 var(--mono);color:var(--faint);letter-spacing:.03em}
+.cg-score i{font:normal 400 12px/1 var(--mono);color:var(--faint);letter-spacing:.03em}
 .cg-faces{display:flex;flex-wrap:wrap;gap:12px 6px}
 .cg-fc{display:grid;justify-items:center;gap:4px;width:62px;min-height:60px;color:inherit;text-decoration:none}
 .cg-fc em{font:normal 400 var(--fs-cap)/1.1 var(--display);color:var(--dim);max-width:62px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1012,16 +1017,16 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 .cg-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:14px 0}
 .cg-stats div{display:grid;gap:4px;padding:9px 10px}
 .cg-stats b{font:600 var(--fs-body)/1 var(--mono)}.cg-stats b.up{color:var(--win)}.cg-stats b.dn{color:var(--loss)}
-.cg-stats span{font-size:11px;line-height:1.2;color:var(--faint)}
+.cg-stats span{font-size:12px;line-height:1.2;color:var(--faint)}
 .cg-chart{padding:10px 12px 6px}
 .cg-cl{display:flex;align-items:baseline;gap:8px}
-.cg-cl b{font:600 var(--fs-ui)/1 var(--mono)}.cg-cl span{font-size:11px;color:var(--faint);flex:1}
+.cg-cl b{font:600 var(--fs-ui)/1 var(--mono)}.cg-cl span{font-size:12px;color:var(--faint);flex:1}
 .cg-chart svg{display:block;width:100%;height:auto;margin-top:6px}
 .cg-chart .ln{fill:none;stroke:var(--silver-lo);stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .cg-chart .bd{fill:var(--win);stroke:var(--ink);stroke-width:2}
 .cg-chart .sd{fill:var(--loss);stroke:var(--ink);stroke-width:2}
 .cg-chart .now{fill:var(--text)}
-.cg-note{font-size:11px;color:var(--faint);margin:10px 2px 0}
+.cg-note{font-size:12px;color:var(--faint);margin:10px 2px 0}
 .cg-sr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:11px 4px;border-bottom:1px solid var(--line)}
 .cg-sl{display:grid;gap:3px;min-width:0}
 .cg-sl .cnt{font:400 var(--fs-cap)/1 var(--mono);color:var(--faint)}
@@ -1039,9 +1044,13 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(html:not(.phone)) #congress{max-width:none}
 :where(html:not(.phone)) .cg-seg{max-width:420px}
 :where(html:not(.phone)) .cg-q{max-width:420px}
-:where(html:not(.phone)) .cg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:12px;align-items:start}
-:where(html:not(.phone)) .cg-grid .cg-card{margin-bottom:0}
-:where(html:not(.phone)) .cg-grid .cg-showmore{grid-column:1/-1}
+.cg-cols{display:grid;gap:12px;align-items:start;grid-template-columns:repeat(var(--n,1),minmax(0,1fr))}
+.cg-colm{display:grid;gap:12px;align-items:start;min-width:0}
+.cg-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 2px 10px;font-size:var(--fs-sm);color:var(--dim)}
+.cg-tog{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;color:var(--text)}
+.cg-tog input{width:18px;height:18px;accent-color:var(--teal)}
+.cg-colm .cg-card{margin-bottom:0}
+.cg-grid .cg-showmore{margin-top:12px}
 :where(html:not(.phone)) .cg-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));column-gap:28px}
 :where(html:not(.phone)) .cg-faces{gap:14px 10px}
 :where(html:not(.phone)) .cg-pg{display:grid;grid-template-columns:minmax(320px,420px) minmax(0,1fr);gap:8px 32px;align-items:start}
@@ -1082,6 +1091,116 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 .cp-rules{margin:6px 2px 0;padding-left:18px;color:var(--dim);font-size:var(--fs-sm);line-height:1.5}
 :where(.phone) .cp-hide-phone{display:none}
 
+/* folds: one marker on every screen (phone 12/8, computer 12/21), a chevron that turns when open */
+.st-more summary::after,.tapenote summary::after,.lrnmore summary::after,.rmore summary::after{content:"";display:inline-block;flex:none;width:7px;height:7px;margin:-4px 0 0 9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+.st-more[open] summary::after,.tapenote[open] summary::after,.lrnmore[open] summary::after,.rmore[open] summary::after{content:"";margin-top:3px;transform:rotate(-135deg)}
+.lrnmore summary,.rmore summary{list-style:none;display:flex;align-items:center}
+.lrnmore summary::-webkit-details-marker{display:none}
+.odds .oh{align-items:center}
+.odds .oh .ochev{display:inline-block;font-size:0;flex:none;align-self:center;width:7px;height:7px;margin:0 4px 0 auto;border-right:1.5px solid var(--dim);border-bottom:1.5px solid var(--dim);transform:rotate(45deg)}
+.odds .oh[aria-expanded="true"] .ochev{transform:rotate(-135deg)}
+
+.tapenote summary{list-style:none;display:flex;align-items:center}
+.tapenote summary::-webkit-details-marker{display:none}
+
+
+/* ================= Entry screen (Dec 21): the turning galaxy, one line about trading, Enter ================= */
+.gx-in{display:none}
+html.splash{overflow:hidden}
+html.splash .gx-in{display:block;position:fixed;inset:0;z-index:100;background:#020308;opacity:1;transition:opacity .5s ease}
+html.splash .gx-in.go{opacity:0}
+.gx-in canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gx-top{position:absolute;top:max(34px,calc(env(safe-area-inset-top,0px) + 22px));left:0;right:0;text-align:center;color:#f6f8fa}
+.gx-top b{display:block;font:500 26px/1 var(--display);letter-spacing:-.03em}
+.gx-top span{display:block;margin-top:9px;font:400 var(--fs-sm)/1.3 var(--display);color:#a9b6cf}
+.gx-bot{position:absolute;left:50%;transform:translateX(-50%);bottom:max(34px,calc(env(safe-area-inset-bottom,0px) + 24px));width:min(680px,calc(100% - 44px));text-align:center;color:#dbe2f0;text-shadow:0 2px 18px #020308,0 0 6px #020308}
+.gx-bot blockquote{margin:0;font:400 clamp(17px,1.5vw,21px)/1.5 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.gx-bot cite{display:block;margin-top:12px;font:500 var(--fs-sm)/1.4 var(--display);font-style:normal;color:#a9b6cf}
+.gx-bot button{display:block;margin:24px auto 0;min-height:50px;padding:0 30px;border:1px solid #6b7b99;border-radius:999px;background:rgba(8,14,27,.82);color:#f1f5fc;font:500 var(--fs-body)/1 var(--display);cursor:pointer;transition:background .2s,border-color .2s}
+.gx-bot button:hover{background:#142039;border-color:#a9b9d6}
+.gx-bot button:focus-visible{outline:2px solid #b5ceff;outline-offset:4px}
+@media(max-height:520px){.gx-top{top:14px}.gx-top span{display:none}.gx-bot{bottom:14px}.gx-bot blockquote{font-size:15px}.gx-bot button{margin-top:10px;min-height:44px}}
+@media(prefers-reduced-motion:reduce){html.splash .gx-in{transition:none}}
+
+/* ================= Reading order (Dec 21): the answer, then the steps, then the chart, then the detail ================= */
+.lead{margin:12px 0 10px}
+.lead .stripmeta{justify-content:flex-start;align-items:center}
+.lead #dayHead{margin-top:6px;font-size:30px;line-height:1.15;letter-spacing:-.03em;text-wrap:balance}
+.leadsub{margin:5px 0 0;max-width:68ch;color:var(--dim);font-size:var(--fs-body);line-height:1.45}
+.leadsub:empty{display:none}
+.rh-v .rh-dir{font-weight:400;color:var(--dim)}.rh-v .rh-nums+.rh-dir{margin-left:10px}
+:where(html:not(.phone)) .ggrid{display:block;columns:3;column-gap:12px}
+:where(html:not(.phone)) .ggrid>*{break-inside:avoid;margin:0 0 12px}
+.recsay{margin:0 0 12px}
+.fold>.panel{margin-top:0}
+.tapestrip .news{display:none}
+.tapenote .news-m{display:block}
+.orb{list-style:none;margin:12px 0 4px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));flex:1 1 100%;order:0}
+.orb li{position:relative;display:grid;justify-items:start;align-content:start;gap:3px;padding:0 10px 0 0;min-width:0}
+.orb li::before{content:"";position:absolute;left:24px;right:4px;top:10px;height:1px;background:var(--line-2)}
+.orb li:last-child::before{display:none}
+.orb .on{display:grid;place-items:center;width:21px;height:21px;border-radius:50%;border:1.5px solid var(--line-2);color:var(--dim);font:600 var(--fs-cap)/1 var(--display);background:var(--panel)}
+.orb .ok .on{border-color:var(--win);background:var(--win);color:#08110c}
+.orb .no .on{border-color:var(--warn);color:var(--warn)}
+.orb .bad .on{border-color:var(--loss);background:var(--loss);color:#1a0708}
+.orb .now .on{border-color:var(--text);color:var(--text)}
+.orb b{font:500 var(--fs-sm)/1.2 var(--display);color:var(--text);margin-top:3px}
+.orb .wait b{color:var(--dim)}
+.orb span.ov{font:400 var(--fs-cap)/1.3 var(--display);font-variant-numeric:tabular-nums;color:var(--dim)}
+details.ptape>summary{list-style:none;cursor:pointer;position:relative;padding:6px 26px 6px 2px}
+details.ptape>summary::-webkit-details-marker{display:none}
+details.ptape>summary::after{content:"";position:absolute;right:6px;top:15px;width:7px;height:7px;border-right:1.5px solid var(--dim);border-bottom:1.5px solid var(--dim);transform:rotate(45deg)}
+details.ptape[open]>summary::after{transform:rotate(-135deg);top:19px}
+details.ptape[open]>summary{margin-bottom:6px}
+dl.lv dt.nowr,dl.lv dd.nowr{color:var(--text);font-weight:600;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);padding-block:4px}
+.ctxl{display:none}
+:where(.phone) .ctxl{display:inline;color:var(--text);font-weight:600;margin-right:auto}
+.rpbtn{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line-2);background:none;color:var(--text);font:500 var(--fs-sm)/1 var(--display);cursor:pointer;position:relative}
+.rpbtn::after{content:"";position:absolute;inset:-7px 0}
+.rpbtn:hover{border-color:var(--dim)}
+.rpbtn[hidden],.rpbar[hidden]{display:none}
+.stockhead .rpbtn{margin-left:auto}.stockhead .rpbtn+.seg{margin-left:0}
+.rpbar{display:grid;gap:8px;margin:2px 0 8px;padding:12px;border:1px solid var(--line-2);border-radius:12px;background:var(--panel-2)}
+.rpcap{margin:0;font-size:var(--fs-body);line-height:1.4;min-height:2.8em;color:var(--text)}
+.rpcap b{font-variant-numeric:tabular-nums;font-weight:600;margin-right:4px}
+.rpctl{display:flex;align-items:center;gap:8px}
+.rpctl button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line-2);background:none;color:var(--text);font:500 var(--fs-ui)/1 var(--display);cursor:pointer;padding:0 12px}
+.rpctl input{flex:1;width:0;min-width:0;height:44px;accent-color:var(--teal)}
+.replaying .evgrid,.replaying .legend,.replaying .axisnote,.replaying .ptape,.replaying .odds,.replaying #chartMode,.replaying .stockhead,.replaying .runhead,.replaying #legendNote,.replaying .act>:not(.orb){display:none!important}
+.replaying .act{border-bottom:0!important;padding-bottom:0!important;margin-bottom:4px!important}
+#stockPanel{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top,0px) + 10px)}
+.rc-take{margin:0 0 12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.rc-take b{display:block;font:500 20px/1.25 var(--display);letter-spacing:-.02em;color:var(--text);text-wrap:balance}
+.rc-take p{margin:6px 0 0;color:var(--dim);font-size:var(--fs-ui);line-height:1.5;max-width:76ch}
+.rc-split{grid-template-columns:minmax(0,1fr)!important}
+.rc-side.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.helpline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 10px;padding:4px 4px 4px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-size:var(--fs-ui)}
+.helpline[hidden]{display:none}
+.helpline a{color:var(--text);display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
+.helpline button{min-width:44px;min-height:44px;border:0;background:none;color:var(--dim);font-size:18px;cursor:pointer}
+.startp{padding:16px 18px;margin-bottom:12px}
+.startp h2{margin:0 0 8px}
+.startp ol{margin:0;padding-left:20px;display:grid;gap:8px;line-height:1.5;max-width:70ch}
+.startp ol b{font-weight:600}
+.startp .btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.startp .btnrow a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line-2);border-radius:999px;color:var(--text);text-decoration:none;font-size:var(--fs-ui)}
+.stat-l{list-style:none;margin:0;padding:0}
+.stat-l li{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);font-size:var(--fs-ui)}
+.stat-l li:last-child{border-bottom:0}
+.stat-l i{width:8px;height:8px;border-radius:50%;background:var(--win);align-self:center}
+.stat-l .late i{background:var(--warn)}
+.stat-l small{display:block;color:var(--dim);font-size:var(--fs-sm)}
+.stat-l time{color:var(--dim);font-variant-numeric:tabular-nums;text-align:right}
+.offline{margin:10px 0 0;padding:10px 14px;border:1px solid color-mix(in srgb,var(--warn) 50%,transparent);border-radius:12px;color:var(--warn);font-size:var(--fs-ui)}
+.offline[hidden]{display:none}
+.wklist{list-style:none;margin:0;padding:2px 16px}
+.wklist li{border-bottom:1px solid var(--line)}.wklist li:last-child{border-bottom:0}
+.wklist a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:48px;color:var(--text);text-decoration:none;font-size:var(--fs-ui)}
+.wklist span{color:var(--dim)}
+.setrow{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:8px;font-size:var(--fs-ui);cursor:pointer}
+.setrow input{width:18px;height:18px;accent-color:var(--teal)}
+.spyk{display:inline-flex;align-items:center;gap:7px}.spyk i{width:16px;border-top:2px dashed var(--dim)}
+
 /* ================= PHONE (one section, Dec 8) =================
    Phone or computer is decided once, by the first script in the page head: class "phone" on the html element on a phone
    (a touch screen with a phone-sized short side, upright or sideways) and in a computer window 640px or narrower.
@@ -1103,7 +1222,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(.phone) .tabbar a.on svg{stroke:var(--teal)}
 
 /* type */
-:where(.phone) h2,:where(.phone) .sh h2,:where(.phone) #dayHead{font-size:19px}
+:where(.phone) h2,:where(.phone) .sh h2{font-size:19px}
 :where(.phone) .aw{font-size:20px}
 :where(.phone) .sym{font-size:18px}
 :where(.phone) .hint,:where(.phone) .news,:where(.phone) .lede{display:none}
@@ -1125,6 +1244,18 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(.phone) #tape .lean{grid-column:1/-1;margin:4px 0 0;font:600 var(--fs-sm)/1.3 var(--display);color:var(--text)}
 :where(.phone) .tapestrip .strat{font-size:var(--fs-sm);line-height:1.45;color:var(--dim)}
 :where(.phone) .tapenote .news-m{display:block}
+:where(.phone) .lead{margin:10px 0 8px}
+:where(.phone) #dayHead{font-size:26px}
+:where(.phone) #tape .lean{display:none}
+:where(.phone) .stockhead .distbig{margin-right:auto}
+:where(.phone) .stockhead .seg{margin-left:auto}
+:where(.phone) .tapestrip .strat{display:none}
+:where(.phone) .strat-m{display:block}
+:where(.phone) .mkt{padding:10px 12px 0}
+:where(.phone) .orb li{padding-right:6px}
+:where(.phone) .chartp .rpbar{order:-1}
+:where(.phone) .stockhead .rpbtn{margin-left:0}
+:where(.phone) .chartp .odds{border-bottom:0}
 :where(.phone) .kpis{gap:6px;margin:4px 0 8px}
 :where(.phone) .kpi{padding:8px 10px;border-radius:12px;gap:3px}
 :where(.phone) .kpi .kl{font-size:var(--fs-cap);letter-spacing:0}
@@ -1156,7 +1287,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 /* the label line on top, the headline under it (SPY, QQQ and BTC alike), Details right under the words (12/8) */
 :where(.phone) .act .st-top{flex:1 1 100%;margin:0}
 :where(.phone) .act .aw{flex:1 1 100%;font-size:21px;margin:0;line-height:1.15;white-space:normal;min-width:0}
-:where(.phone) .act .st-more{flex:1 1 100%;margin:-8px 0 -10px;padding:0}
+:where(.phone) .act .st-more{flex:1 1 100%;margin:-4px 0 -10px;padding:0}
 :where(.phone) .act .st-more[open]{margin-bottom:0}
 :where(.phone) .act .st-say,:where(.phone) .act .st-do,:where(.phone) .act .st-side{flex-basis:100%;margin:0}
 :where(.phone) .chartp{display:flex;flex-direction:column}
@@ -1193,15 +1324,6 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(.phone) .sidewrap>summary::after{content:"";width:8px;height:8px;border-right:1.5px solid var(--faint);border-bottom:1.5px solid var(--faint);transform:rotate(45deg)}
 :where(.phone) .sidewrap[open]>summary::after{transform:rotate(-135deg)}
 
-/* folds (12/8): one marker everywhere, a chevron that turns when open */
-:where(.phone) .st-more summary::after,:where(.phone) .tapenote summary::after,:where(.phone) .lrnmore summary::after,:where(.phone) .rmore summary::after{content:"";display:inline-block;flex:none;width:7px;height:7px;margin:-4px 0 0 9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
-:where(.phone) .st-more[open] summary::after,:where(.phone) .tapenote[open] summary::after,:where(.phone) .lrnmore[open] summary::after,:where(.phone) .rmore[open] summary::after{content:"";margin-top:3px;transform:rotate(-135deg)}
-:where(.phone) .lrnmore summary,:where(.phone) .rmore summary{list-style:none;display:flex;align-items:center}
-:where(.phone) .lrnmore summary::-webkit-details-marker{display:none}
-:where(.phone) .odds .oh{align-items:center}
-:where(.phone) .odds .oh .ochev{display:inline-block;font-size:0;flex:none;align-self:center;width:7px;height:7px;margin:0 4px 0 auto;border-right:1.5px solid var(--dim);border-bottom:1.5px solid var(--dim);transform:rotate(45deg)}
-:where(.phone) .odds .oh[aria-expanded="true"] .ochev{transform:rotate(-135deg)}
-
 /* Today, crypto: value cards */
 :where(.phone) .cgrid{grid-template-columns:minmax(0,1fr)}
 :where(.phone) .vcard .cline{grid-template-columns:auto 1fr}
@@ -1227,6 +1349,9 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(.phone) .tablewrap:not(.bytick) tbody td:nth-child(2){grid-area:c;font-weight:500}
 :where(.phone) td.note{grid-area:n}
 :where(.phone) .bytick th:nth-child(n+5),:where(.phone) .bytick td:nth-child(n+5){display:none}
+/* calls vs puts: which came first, target or stop, matters most; the count and time-outs give way */
+:where(.phone) #sidesBox th:nth-child(5),:where(.phone) #sidesBox td:nth-child(5){display:table-cell}
+:where(.phone) #sidesBox th:nth-child(3),:where(.phone) #sidesBox td:nth-child(3){display:none}
 :where(.phone) .wholestrat dl{grid-template-columns:1fr}
 :where(.phone) .wholestrat dt{padding-bottom:2px}
 :where(.phone) .wholestrat dd{border-top:0;padding-top:2px}
@@ -1245,7 +1370,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(.phone) .credit a,:where(.phone) .stratlink{padding:14px 0}
 /* Congress tab (12/8): five tabs in the bar; tighter rows */
 :where(.phone) .cg-card{padding:12px}
-:where(.phone) .cg-tr{grid-template-columns:52px minmax(0,1fr) auto;gap:8px}
+:where(.phone) .cg-tr{grid-template-columns:66px minmax(0,1fr) auto;gap:8px}
 :where(.phone) .cg-stats div{padding:8px 9px}
 :where(.phone) .cg-ph h3{font-size:19px}
 :where(.phone) .cg-split{width:72px}
@@ -1255,7 +1380,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 :where(.phone) .cx dl.al{grid-template-columns:1fr;gap:0}
 :where(.phone) .cx dl.al dt{white-space:normal}
 :where(.phone) .cx dl.al dd{margin-bottom:8px}
-:where(.phone) .cx-mlab{font-size:10.5px}
+:where(.phone) .cx-mlab{font-size:12px}
 
 /* probability corridor (Plan page, collapsed by default) */
 details.corr{margin:0 0 10px}
@@ -1364,10 +1489,10 @@ html[data-skin=ember] .rc-card{border-radius:18px}
 .rc-conf.yes b{color:var(--win)}.rc-conf.no b{color:var(--warn)}
 .rc-conf p{margin:0;font-size:var(--fs-cap);color:var(--dim);line-height:1.4}
 .rc-ov{margin:6px 0 0;font-size:var(--fs-cap);color:var(--dim);line-height:1.4}
-.rc-cav{margin:6px 0 0;font-size:11px;color:var(--faint);line-height:1.45}
+.rc-cav{margin:6px 0 0;font-size:12px;color:var(--faint);line-height:1.45}
 .rc-2x2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .rc-mini{padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2)}
-.rc-mini .ml{font:500 10.5px/1.25 var(--display);color:var(--faint);text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px}
+.rc-mini .ml{font:500 12px/1.25 var(--display);color:var(--faint);text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px}
 .rc-mini .mv{font:600 16px/1.2 var(--mono);font-variant-numeric:tabular-nums;color:var(--text)}
 .rc-wallnote{margin:6px 0 0;font-size:var(--fs-cap);color:var(--faint);display:flex;flex-wrap:wrap;gap:4px 12px}
 .rc-expl{margin-top:10px;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--dim);font-size:var(--fs-sm);line-height:1.55}
@@ -1396,6 +1521,11 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
 </style>
 </head>
 <body>
+<div class="gx-in" id="gxIn" role="dialog" aria-modal="true" aria-label="Welcome to Breakline">
+ <canvas id="gxC" aria-hidden="true"></canvas>
+ <div class="gx-top"><b>Breakline</b><span id="gxDate"></span></div>
+ <div class="gx-bot"><blockquote id="gxQ"></blockquote><cite id="gxS"></cite><button type="button" id="gxGo">Enter Breakline</button></div>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <div class="sky" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i></div>
 <div class="page">
@@ -1420,7 +1550,6 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
 
  <main id="main" tabindex="-1">
  <h1 class="vh">Breakline: a paper-traded opening-range breakout on same-day options</h1>
- <p class="lede" data-tab="how">This is what I'm doing. One box every morning, then the break. Wins, losses, and the days I sit out, plain to see.</p>
  <div class="sample" id="sample" role="note" hidden>
   <strong>Design preview.</strong> Every number on this page is an example. Real calls replace it once paper trading is on.
  </div>
@@ -1443,16 +1572,16 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    <div id="planRhymeView" hidden>
     <div class="rc-bar">
      <div class="pseg" role="tablist" aria-label="Historical model mode">
-      <button type="button" role="tab" id="rcModeRhyme" aria-selected="true" data-rcmode="rhyme">Into-Close Rhyme (Top 20)</button>
-      <button type="button" role="tab" id="rcModeCorr" aria-selected="false" data-rcmode="corridor">Next-Day Corridor (280)</button>
+      <button type="button" role="tab" id="rcModeRhyme" aria-selected="true" data-rcmode="rhyme">Into today’s close</button>
+      <button type="button" role="tab" id="rcModeCorr" aria-selected="false" data-rcmode="corridor">Next trading day</button>
      </div>
      <p class="rc-quote">“History doesn’t repeat itself, but it often rhymes.”</p>
     </div>
     <div id="rcRhymeMode">
      <div class="rc-ctrl">
       <div class="pseg sm" role="group" aria-label="Rhyme engine">
-       <button type="button" class="on" data-rceng="price">Price Rhyme</button>
-       <button type="button" data-rceng="regime">Regime Rhyme (Price + VIX/GEX)</button>
+       <button type="button" class="on" data-rceng="price">Price only</button>
+       <button type="button" data-rceng="regime">Price + VIX and gamma</button>
       </div>
       <div class="pseg sm" role="group" aria-label="Match count">
        <button type="button" data-rck="10">10 matches</button>
@@ -1460,7 +1589,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
       </div>
       <div class="rc-spot" id="rcSpot"></div>
      </div>
-     <div class="rc-kpis" id="rcRhymeKpis"></div>
+     <div class="rc-take" id="rcTake"></div>
      <div class="rc-split">
       <div class="rc-card">
        <div class="rc-ch">
@@ -1482,14 +1611,14 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
        <div class="rc-wallnote" id="rcWallNote"></div>
        <div class="rc-foot3" id="rcFoot3"></div>
       </div>
-      <aside class="rc-side">
-       <div class="rc-card" id="rcCompCard"></div>
-       <div class="rc-card" id="rcConvCard"></div>
-      </aside>
      </div>
+     <details class="fold"><summary><span>More numbers</span><span class="meta">How the matches split, and the two methods side by side</span></summary>
+      <div class="rc-kpis" id="rcRhymeKpis"></div>
+      <div class="rc-side two"><div class="rc-card" id="rcCompCard"></div><div class="rc-card" id="rcConvCard"></div></div>
+     </details>
     </div>
     <div id="rcCorrMode" hidden>
-     <div class="rc-kpis" id="rcCorrKpis"></div>
+     <div class="rc-take" id="rcCorrTake"></div>
      <div class="rc-card">
       <div class="chead" style="padding-top:0"><h3>SPY · what similar past days did next</h3><span class="csub" id="corrSub"></span>
        <div class="clegend" aria-hidden="true"><span style="color:var(--text)"><i></i>SPY price</span><span style="color:var(--win)"><i></i>Upper</span><span style="color:var(--teal)"><i></i>Central</span><span style="color:var(--loss)"><i></i>Lower</span><span><i class="band" style="color:var(--dim)"></i>middle half<span class="hide-sm">&nbsp;(25th–75th)</span></span></div>
@@ -1498,29 +1627,29 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
       <div style="overflow-x:auto"><table class="ctable" id="corrTable"></table></div>
       <p class="cfoot" id="corrFoot"></p>
      </div>
+     <details class="fold"><summary><span>More numbers</span><span class="meta">How the matches split</span></summary><div class="rc-kpis" id="rcCorrKpis"></div></details>
     </div>
-    <div class="rc-expl">
+    <details class="fold"><summary><span>How it works</span><span class="meta">What this can and can’t tell you</span></summary><div class="rc-expl">
      <p><b>How it works.</b> <b>Into-Close Rhyme</b> compares today’s 9:30 AM–Now SPY path against years of past sessions at the same clock time, pulls the 10 or 20 closest look-alikes, and plots each past day’s path into the 4:00 PM close alongside their average. <b>Next-Day Corridor</b> pulls the 280 closest historical moments and groups the next trading day into Upper, Central and Lower bands (median line + middle half, 25th–75th percentile).</p>
      <p><b>Honest scope.</b> Price Rhyme and Next-Day Corridor use price and volatility only. Regime Rhyme adds prior-close daily VIX and SPX dealer GEX/DIX (a free daily macro regime proxy, not intraday 0DTE options positioning). Percentages describe how past look-alikes split, not a forecast probability.</p>
-    </div>
+    </div></details>
    </div>
   </details>
  </section>
 
  <section id="today" data-tab="today" aria-labelledby="dayHead">
-  <div class="mkt" aria-label="Market today">
-   <div class="strip">
-    <p class="stripmeta"><span id="todayDate"></span><span class="fresh" id="fresh"></span></p>
-   </div>
+  <div class="helpline" id="helpLine" hidden><a href="#how">New here? Start with the one-minute version</a><button type="button" id="helpX" aria-label="Hide this">×</button></div>
+  <p class="offline" id="offline" role="status" hidden></p>
+  <div class="lead">
+   <p class="stripmeta"><span class="callrow" id="pills"></span><span id="todayDate"></span><span class="fresh" id="fresh"></span></p>
+   <h2 id="dayHead">Loading…</h2>
+   <p class="leadsub" id="daySub"></p>
+  </div>
+  <div class="mkt" id="mktBox" aria-label="Market today">
    <div class="kpis" id="kpis" hidden></div>
    <div class="tapestrip" id="tape" hidden></div>
   </div>
   <div class="daybar">
-   <div class="daytitle">
-    <div class="callrow" id="pills"></div>
-    <h2 id="dayHead">Loading…</h2>
-    <p class="hint" id="daySub"></p>
-   </div>
    <div class="switchers">
     <div class="tickers" id="tickers" role="tablist" aria-label="Tickers"></div>
     <div class="daypick" id="days" role="group" aria-label="Days"></div>
@@ -1534,6 +1663,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
      <div class="st-top"><span class="st-ic" id="stIcon"></span><span class="st-k" id="stKind"></span><span class="st-meta" id="stMeta"></span></div>
      <div class="aw" id="actWord"></div>
      <p class="st-say" id="stSay"></p>
+     <ol class="orb" id="orbSteps" aria-label="The setup, step by step" hidden></ol>
      <p class="st-do" id="stDo" hidden></p>
      <p class="st-side" id="stSide" hidden></p>
      <details class="st-more" id="stMore"><summary>Details</summary><dl class="al" id="actLines"></dl></details>
@@ -1545,7 +1675,12 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
      <span class="asofbig" id="pxAsOf"></span>
      <span class="distbig" id="pxDist"></span>
      <span class="tagwide" id="wideChip" hidden>Wide box</span>
+     <button type="button" class="rpbtn" id="rpBtn" hidden>▶ Replay</button>
      <div class="seg" id="chartMode" role="group" aria-label="Chart detail"><button type="button" data-m="simple">Simple</button><button type="button" data-m="full">Full</button></div>
+    </div>
+    <div class="rpbar" id="rpBar" role="group" aria-label="Replay the day" hidden>
+     <p class="rpcap" id="rpCap" aria-live="polite"></p>
+     <div class="rpctl"><button type="button" id="rpPlay">Pause</button><input type="range" id="rpAt" min="0" max="77" value="0" aria-label="Time of day"><button type="button" id="rpNext" aria-label="One candle forward">›</button><button type="button" id="rpEnd">Done</button></div>
     </div>
     <div class="runhead" id="runHead" hidden></div>
     <div class="chartbox" id="chartbox">
@@ -1560,12 +1695,12 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
     <ol class="evgrid" id="evGrid" hidden></ol>
     <div class="legend" id="legend"></div>
     <p class="axisnote">Price in dollars. Times are New York time (ET).</p>
-    <div class="ptape" id="ptapeBox" hidden>
-     <div class="pth"><span class="kl">Pattern tape</span><span class="ptrend" id="ptTrend"></span><span class="ptnow" id="ptNow"></span><span class="meta">The day as chapters · tap one to see it on the tape</span></div>
+    <details class="ptape" id="ptapeBox" hidden>
+     <summary class="pth"><span class="kl">The day in chapters</span><span class="ptrend" id="ptTrend"></span><span class="ptnow" id="ptNow"></span></summary>
      <div class="ptscroll" id="ptScroll"><svg id="ptape" role="img" aria-label="Recent candles with candle patterns labeled"></svg></div>
      <ol class="ptstory" id="ptStory"></ol>
      <div class="ptinfo" id="ptInfo" hidden></div>
-    </div>
+    </details>
     <p class="note" id="legendNote"></p>
     <p class="sub" id="sub" hidden></p>
     <p class="sub" id="headline" hidden></p>
@@ -1582,17 +1717,18 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    </details>
   </div>
     <div class="panel box" id="dayReview" hidden>
-    <h3>Day review — why it worked or didn’t</h3>
+    <h3>Why it worked, or didn’t</h3>
     <div id="dayReviewBody"></div>
    </div>
 </section>
 
  <section id="record" data-tab="record" aria-labelledby="record-h">
   <div class="sh"><h2 id="record-h">Track record</h2><span class="meta">Percent per trade · no dollar amounts</span></div>
+  <p class="leadsub recsay" id="recSay"></p>
   <div class="panel curvep rhero">
    <div class="curvehead"><span id="acctNow"></span><span class="meta" id="acctNote"></span></div>
    <svg id="curve" viewBox="0 0 640 180" role="img" aria-label="Paper account over time"></svg>
-   <p class="axisnote">Left axis: change in the paper account since the first trade, in percent. Each dot is one closed trade.</p>
+   <p class="axisnote">Left axis: change in the paper account since the first trade, in percent. Each dot is one closed trade.<span id="benchNote" hidden> <span class="spyk"><i></i></span> The dashed line is SPY bought and held from the same start.</span></p>
   </div>
   <div class="panel tablewrap">
    <table>
@@ -1601,10 +1737,11 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    </table>
    <button type="button" class="recmore" id="recMore" hidden></button>
   </div>
-  <div class="panel tablewrap bytick vers" id="versBox" hidden><table><thead><tr><th>Rules version</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th></tr></thead><tbody id="versRows"></tbody></table>
-   <p class="calnote">The rules changed during paper trading, so here is each version on its own. SPY and QQQ going the same way the same morning count as one bet.</p></div>
-  <div class="panel tablewrap bytick vers" id="sidesBox" hidden><table><thead><tr><th>Side</th><th class="r">Taken (avg)</th><th class="r">Signals graded</th><th class="r">Target first</th><th class="r">Stop first</th><th class="r">Out of time</th></tr></thead><tbody id="sidesRows"></tbody></table>
-   <p class="calnote">Every morning break, taken or skipped, graded by what the stock hit first: the first target, the stop or 3:30. After-11 signals are only watched, never taken, so they get their own rows. Calls and puts behave differently, so they're kept apart.</p></div>
+  <details class="fold" id="versBox" hidden><summary><span>By rules version</span><span class="meta">Each set of rules on its own</span></summary><div class="panel tablewrap bytick vers"><table><thead><tr><th>Rules version</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th></tr></thead><tbody id="versRows"></tbody></table>
+   <p class="calnote">The rules changed during paper trading, so here is each version on its own. SPY and QQQ going the same way the same morning count as one bet.</p></div></details>
+  <details class="fold" id="sidesBox" hidden><summary><span>Calls vs puts</span><span class="meta">Which came first, the target or the stop</span></summary><div class="panel tablewrap bytick vers"><table><thead><tr><th>Side</th><th class="r">Taken (avg)</th><th class="r">Signals graded</th><th class="r">Target first</th><th class="r">Stop first</th><th class="r">Out of time</th></tr></thead><tbody id="sidesRows"></tbody></table>
+   <p class="calnote">Every morning break, taken or skipped, graded by what the stock hit first: the first target, the stop or 3:30. After-11 signals are only watched, never taken, so they get their own rows. Calls and puts behave differently, so they're kept apart.</p></div></details>
+  <details class="fold" id="foldWeeks" hidden><summary><span>Week by week</span><span class="meta">A page for each week, easy to share</span></summary><div class="panel"><ul class="wklist" id="wkList"></ul></div></details>
   <details class="fold" id="foldNums"><summary><span>More numbers</span><span class="meta">Averages, win rate, each ticker, each trade</span></summary>
   <div class="stats" id="stats"></div>
   <div class="panel tablewrap bytick"><table><thead><tr><th>Ticker</th><th class="r">Trades</th><th class="r">Win rate</th><th class="r">Avg</th><th class="r">Best</th><th class="r">Worst</th></tr></thead><tbody id="byTick"></tbody></table></div>
@@ -1638,7 +1775,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   <div class="panel lrn">
    <p class="lrnhead" id="lrnHead"></p>
    <ul class="lrnlist" id="lrnList"></ul>
-   <p class="roadnote">Re-scored every trading day after the close. It never changes a rule by itself: a finding marked &ldquo;Ready to test&rdquo; goes to a backtest on 2018&ndash;2022, one look at the locked 2023&ndash;2025 data, then a yes or no. The bar shows how sure it is the alternative is better (50% = a coin flip).</p>
+   <p class="roadnote">Re-scored every trading day after the close. It never changes a rule by itself: a finding marked &ldquo;Ready to test&rdquo; goes to a backtest on 2018&ndash;2022, then new paper trades, then a yes or no. (2023&ndash;2025 has already been looked at, so it can&rsquo;t be the final exam anymore.) The bar shows how sure it is the alternative is better (50% = a coin flip).</p>
   </div>
   </details>
  </section>
@@ -1667,15 +1804,27 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
     <dt>Days off</dt><dd>Monthly options expiration, Fed decision days, CPI and PPI mornings. A very wide box is a warning, not a day off.</dd>
     <dt>Context, not rules</dt><dd>The Odds check (five signs that past breaks held), yesterday&rsquo;s SPX gamma, the strikes with the most open interest, and oil, the 10-year and VIX. These are shown on Today and Plan. None of them can stop or start a trade.</dd>
     <dt>The honest part</dt><dd>Over 7.5 years of SPY (2018&ndash;2025), the basic opening-range rule <b>lost money</b> on same-day options. The gap and room filters were added after that test, and paper trading is running to see whether they change the answer. That&rsquo;s why the Backtest box on the Road to real money is not checked.</dd>
-    <dt>Random-entry test</dt><dd>Does the box break pick better moments than chance? On the same 496 days from 2018&ndash;2025, with the same exits, we swapped the real entry for random ones, 500 times over. The real rule averaged <b>&minus;8.5%</b> a trade on the option estimate. Random times and sides averaged &minus;10.6%, so the break beat 84% of the random runs: a hint, not proof. Keeping the real entry time but flipping a coin for calls or puts did about as well as the rule (&minus;8.0%), so the break isn&rsquo;t picking the side. On the stock move alone, the break was no better than chance. Real or random, every version loses, so the entry alone won&rsquo;t fix this. (Run Dec 3, <code>random_entry_bt.py</code>.)</dd>
-    <dt>How rules change</dt><dd>At most one or two changes a week, each logged as a new rules version on the Record tab. The idea is tested on 2018&ndash;2022 first, then checked once on locked 2023&ndash;2025 data, then approved by a person. <a href="#record" class="stratlink" data-jump="learning">What it&rsquo;s learning</a> tracks the candidates every night. Nothing changes by itself.</dd>
+    <dt>Random-entry test</dt><dd>Does the box break pick better moments than chance? On the same 496 days from 2018&ndash;2025, with the same exits, we swapped the real entry for random ones, 500 times over. The real rule averaged <b>&minus;8.5%</b> a trade on the option estimate. The first version of this test let the random entries land at any time of the morning, and the break looked better than 84% of them. That wasn&rsquo;t a fair race, because early entries do better on their own. Matched to the same times of day, the break beats only <b>48%</b> of the random runs: a coin flip. Flipping a coin for calls or puts did about as well as the rule too (&minus;8.0%), so the break isn&rsquo;t picking the side. On the stock move alone, the break was no better than chance. Real or random, every version loses, so the entry alone won&rsquo;t fix this. (Run Dec 3, <code>random_entry_bt.py</code>.)</dd>
+    <dt>How rules change</dt><dd>At most one or two changes a week, each logged as a new rules version on the Record tab. The idea is tested on 2018&ndash;2022 first, then on new paper trades, then approved by a person. The 2023&ndash;2025 data was meant to be the locked final check, but it has been used already, so only new days count now. <a href="#record" class="stratlink" data-jump="learning">What it&rsquo;s learning</a> tracks the candidates every night. Nothing changes by itself.</dd>
     <dt>Side test</dt><dd><b>Strategy B</b> (paper only): trades the direction of the first 5-minute candle on days with above-normal opening volume. It&rsquo;s tracked to compare against the main rule, and it is never a buy alert.</dd>
-    <dt>Going live</dt><dd>Only after 20+ paper trades, a profit factor of 1.2 or better, an average trade above zero, a worst drawdown of 12% or less, and a passing backtest. Then it starts small, and size grows only after 20 more good trades.</dd>
+    <dt>Going live</dt><dd>Only after 20+ paper trades on the rules in use, a profit factor of 1.2 or better, an average trade above zero, a worst drawdown of 12% or less, and a passing backtest. Then it starts small, and size grows only after 20 more good trades.</dd>
    </dl>
   </div>
   </details>
  </section>
 
+
+ <section id="start" data-tab="how" aria-labelledby="start-h">
+  <div class="panel startp"><h2 id="start-h">Start here</h2>
+   <ol>
+    <li><b>What it is.</b> A test of one simple trading idea, run with pretend money. Nothing here is a real order.</li>
+    <li><b>The idea.</b> Watch the first 15 minutes of the stock market and mark the high and the low. That&rsquo;s the box. If the price then breaks out of the box fast enough, follow it for a short while.</li>
+    <li><b>Where to look.</b> The top of Today says what happened in one line. Press Replay on the chart to watch the day play out.</li>
+    <li><b>Is it working?</b> So far, no. The pretend account is down, and Record shows every trade, good and bad. That&rsquo;s why it isn&rsquo;t using real money.</li>
+   </ol>
+   <div class="btnrow"><a href="#today">See today</a><a href="#record">See the record</a></div>
+  </div>
+ </section>
 
  <section id="how" data-tab="how" aria-labelledby="how-h">
   <div class="sh"><h2 id="how-h">How it works</h2><span class="meta">Same rules every day</span></div>
@@ -1721,6 +1870,13 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   <div class="sh"><h2 id="learn-h">Learn the words</h2><span class="meta">Every term on this page, in plain English. On a computer, hover a term anywhere to see this.</span></div>
   <input class="gsearch" id="gSearch" type="search" placeholder="Search a word, like R1 or VWAP" aria-label="Search the glossary">
   <div class="ggrid" id="gList"></div>
+ </section>
+
+ <section id="health" data-tab="how" class="foldsec" aria-labelledby="health-h">
+  <details class="fold sfold" id="foldHealth"><summary><h2 id="health-h">Is everything up to date?</h2><span class="meta">When each part last updated</span></summary>
+  <div class="panel box"><ul class="stat-l" id="healthL"></ul>
+   <label class="setrow"><input type="checkbox" id="setSplash"> Show the galaxy screen when I open the site</label></div>
+  </details>
  </section>
 
  <section id="congress" data-tab="congress" aria-labelledby="cg-h">
@@ -2027,7 +2183,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   if(!box||px==null||box.hi==null||box.lo==null)return '';
   if(px>box.hi)return (px-box.hi).toFixed(2)+' above the box';
   if(px<box.lo)return (box.lo-px).toFixed(2)+' below the box';
-  return 'in box  ↑'+(box.hi-px).toFixed(2)+'  ↓'+(px-box.lo).toFixed(2);
+  const up=box.hi-px, dn=px-box.lo;return 'in the box, '+(dn<=up?dn.toFixed(2)+' from the low':up.toFixed(2)+' from the high');
  }
  function boxNote(stock){const m=(stock.measures||[]).find(x=>/today'?s box/i.test(x[0]));return m?{value:m[1], note:m[2]||''}:null}
  function shortStatus(b){
@@ -2136,6 +2292,11 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   ohlc.forEach(b=>{pts.push(b.l,b.h)});
   if(c.box){pts.push(+c.box.lo,+c.box.hi)}
   [trade.entry, trade.stop, trade.exitPx, trade.be].forEach(p=>{if(p!=null&&isFinite(p))pts.push(p)});
+  if(c.__range)pts.push(...c.__range);
+  /* an open trade on the Simple chart shows its next target too, when it's near enough to draw */
+  const inTrade=trade.entry!=null&&trade.exitPx==null&&(stock.status==='up'||stock.status==='down');
+  const tgtRow=inTrade?(stock.plan||[]).find(q=>/sell a third/i.test(q[1])&&!q[2]):null, tgtPx=tgtRow?+((String(tgtRow[1]).match(/at\s+(\d+\.\d+)/)||[])[1]):NaN;
+  if(simple&&isFinite(tgtPx)){const a=Math.min(...pts), z=Math.max(...pts);if(tgtPx>a-(z-a)*.6&&tgtPx<z+(z-a)*.6)pts.push(tgtPx)}
   let lo=Math.min(...pts), hi=Math.max(...pts);
   const pad=Math.max((hi-lo)*0.12, 0.05);
   if(hi===lo){lo-=1;hi+=1}else{lo-=pad;hi+=pad}
@@ -2298,13 +2459,15 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    const col=m.kind==='buy'?T('--win'):m.kind==='sell'?(partial?T('--warn'):(stock.result>0?T('--win'):T('--loss'))):m.kind==='move'?(moveDn?T('--loss'):T('--win')):m.kind==='moveexit'?T('--teal'):T('--faint');
    const text=m.kind==='buy'?'BUY':m.kind==='sell'?(partial?'1/3':('EXIT '+(stock.result==null?'':sgn(stock.result)))):m.kind==='move'?(moveDn?'Potential SELL':'Potential BUY'):(m.label||'');
    const g=mk('g',{'data-mark':m.kind,'data-t':fmtHM(b.t1)},svg);
-   const evLabel=m.kind==='buy'?(trade.dir<0?'Bought puts':'Bought calls'):m.kind==='sell'?(partial?'Sold a third':(stock.result!=null?'Out, '+sgn(stock.result):'Out')):m.kind==='move'?(moveDn?'Potential SELL':'Potential BUY'):m.kind==='skip'?'Broke out, we passed':('Held to 3:30, stock '+(m.label||''));
+   const evLabel=m.kind==='buy'?(trade.dir<0?'Bought puts':'Bought calls'):m.kind==='sell'?(partial?'Sold a third':(stock.result!=null?'Out, '+sgn(stock.result):'Out')):m.kind==='move'?(moveDn?'Potential SELL':'Potential BUY'):m.kind==='skip'?'Broke out, we passed':(lateEnd(stock.late)+', stock '+(m.label||''));
    if(!simple)EVS.push({t:b.t1, px:b.c, x, y, kind:m.kind, col, label:evLabel});
    if(simple){
     const fill=m.kind==='buy'||m.kind==='move'?T('--accent'):(m.kind==='sell'&&!partial?T('--text'):T('--ink'));
     mk('circle',{cx:x,cy:y,r:9,fill:T('--ink'),'fill-opacity':.85,stroke:col,'stroke-width':2,'data-ev':EVS.length},g);
     mk('circle',{cx:x,cy:y,r:4.5,fill},g);
     EVS.push({t:b.t1, px:b.c, x, y, kind:m.kind, col, label:evLabel});
+    const dnB=c.box&&b.c<+c.box.lo, lt=m.kind==='skip'?(dnB?'Broke down, passed':'Broke up, passed'):m.kind==='buy'?evLabel:m.kind==='sell'?(partial?'Sold a third':evLabel):m.kind==='move'?(moveDn?'New low':'New high'):'';
+    if(lt)markLabs.push({x, y, text:lt, fill:T('--text'), g, wickTop:y-9, wickBot:y+9});
     hits.marks.push({x, y, r:16, html:tipHTML(text||m.kind, [['Clock', fmtHM(b.t1)], ['Stock', pxFmt(b.c)]])});
     return;
    }
@@ -2322,6 +2485,16 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    hits.marks.push({x, y, r:16, html:tipHTML(text||m.kind, rows)});
   });
   const taken=[];
+  if(simple&&ohlc.length){
+   const put=(x,y,txt,fill,anchor)=>{const t=mk('text',{x,y,fill,'text-anchor':anchor||'start',class:'halo'},svg,txt);const w=txt.length*6.4;taken.push({x1:anchor==='end'?x-w:x,x2:anchor==='end'?x:x+w,y1:y-12,y2:y+3});return t};
+   if(c.box&&isFinite(+c.box.hi)){
+    const x=xAt(OPEN+15)+6, sh=inTrade&&trade.dir>0, sl=inTrade&&trade.dir<0, yH=yP(+c.box.hi), yL=yP(+c.box.lo);
+    put(x, Math.max(plotTop+10,yH-6), sh?'Stop '+pxFmt(c.box.hi):'Box high '+pxFmt(c.box.hi)+' · calls above', T('--warn'));
+    put(x, Math.min(plotBottom-3,yL+15), sl?'Stop '+pxFmt(c.box.lo):'Box low '+pxFmt(c.box.lo)+' · puts below', T('--warn'));
+   }
+   if(xAt(660)<plotRight-40){const x=xAt(660);mk('line',{x1:x,x2:x,y1:plotTop,y2:plotBottom,stroke:T('--dim'),'stroke-width':1,'stroke-dasharray':'1 4'},svg);const bx={x1:x+5,x2:x+70,y1:plotBottom-17,y2:plotBottom-2}, hit=taken.some(t=>bx.x1<t.x2&&bx.x2>t.x1&&bx.y1<t.y2&&bx.y2>t.y1);put(x+5,hit?plotTop+11:plotBottom-5,'last entry',T('--dim'))}
+   if(isFinite(tgtPx)&&inScale(tgtPx)){const y=yP(tgtPx);mk('line',{x1:L,x2:plotRight,y1:y,y2:y,stroke:T('--win'),'stroke-width':1.2,'stroke-dasharray':'6 4'},svg);put(plotRight-4,y-5,'Target '+pxFmt(tgtPx)+' · sell a third',T('--win'),'end')}
+  }
   function boxOf(x, y, w, anchor){
    const left=anchor==='start'?x:anchor==='end'?x-w:x-w/2;
    return {x1:left-2, y1:y-12, x2:left+w+2, y2:y+3};
@@ -2377,7 +2550,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
     // Lead with the change from yesterday's close (what "the day" means); the low-to-high run is the secondary line.
     const pc=c.prev_close, last=inS[inS.length-1].c, dch=pc?(last/pc-1)*100:null;
     setH($('runHead'),dch!=null
-     ? '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · vs yesterday\u2019s close '+pxFmt(pc)+'</div><div class="rh-v num"><span class="rh-dir">'+(up?'low to high':'high to low')+'</span> <span class="rh-nums">'+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+' <span class="rh-pc">('+sgn1(mv)+')</span></span></div></div><div class="rh-x num '+(dch<0?'dn':'')+'"><span class="rh-xl">day</span>'+(Math.abs(dch)<0.095?(dch<0?'\u2212':'+')+Math.abs(dch).toFixed(2)+'%':sgn1(dch))+'</div>'
+     ? '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · today\u2019s range · last close '+pxFmt(pc)+'</div><div class="rh-v num"><span class="rh-dir">low</span> <span class="rh-nums">'+pxFmt(lo)+'</span> <span class="rh-dir">high</span> <span class="rh-nums">'+pxFmt(hi)+'</span></div></div><div class="rh-x num '+(dch<0?'dn':'')+'"><span class="rh-xl">vs last close</span>'+(Math.abs(dch)<0.095?(dch<0?'\u2212':'+')+Math.abs(dch).toFixed(2)+'%':sgn1(dch))+'</div>'
      : '<div class="rh-l"><div class="rh-k">'+esc(sym)+' · today\u2019s range, '+(up?'low to high':'high to low')+' (not the day\u2019s change)</div><div class="rh-v num">'+pxFmt(a)+' <span class="arr">→</span> '+pxFmt(z)+'</div></div><div class="rh-x num '+(up?'':'dn')+'"><span class="rh-xl">range</span>'+sgn1(mv)+'</div>');
    }
    EVS.sort((p,q)=>p.t-q.t); svg.__evs=EVS;
@@ -2722,7 +2895,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
     else if(m.kind==='sell'&&partial){o={position:put?'belowBar':'aboveBar',shape:'circle',color:C.warn,text:'1/3'};addEv(i,'Sold a third '+pxFmt(b.c),C.warn)}
     else if(m.kind==='sell'){const col=res>0?C.win:res<0?C.loss:C.dim;o={position:put?'belowBar':'aboveBar',shape:put?'arrowUp':'arrowDown',color:col,text:'Exit'+(res==null?'':' '+sgn(res))};addEv(i,'Out '+pxFmt(b.c)+(res==null?'':' · trade '+sgn(res)),col)}
     else if(m.kind==='move'){o={position:dn?'aboveBar':'belowBar',shape:'circle',color:C.teal,text:dn?'Potential ↓':'Potential ↑'};addEv(i,'Potential '+(dn?'sell':'buy')+' (heads-up, not a rule trade)',C.teal)}
-    else if(m.kind==='moveexit'){o={position:'aboveBar',shape:'circle',color:C.teal,text:lbl};addEv(i,'Heads-up closed '+lbl,C.teal)}
+    else if(m.kind==='moveexit'){o={position:'aboveBar',shape:'circle',color:C.teal,text:lbl};addEv(i,lateEnd(stock.late)+' '+lbl,C.teal)}
     else {o={position:'aboveBar',shape:'circle',color:C.faint,text:lbl||'passed'};addEv(i,'Broke out, passed',C.faint)}
     marks.push(Object.assign({time:bars[i].time,size:1},o));
    });
@@ -2763,7 +2936,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const sel=info.find(x=>x.d===a.dayIso)||null;
   // The last-price tag is our own line: the built-in one follows the last candle on screen when you scroll back.
   if(bars.length){const L1=bars[bars.length-1], L0=bars.length>1?bars[bars.length-2].c:L1.o;addL({price:L1.c,color:L1.c>=L0?C.win:C.loss,lineStyle:1})}
-  if(sel&&sel.box){addL({price:sel.box.hi,color:C.warn,lineVisible:false});addL({price:sel.box.lo,color:C.warn,lineVisible:false})}
+  if(sel&&sel.box){addL({price:sel.box.hi,color:C.warn,lineVisible:false,title:'Box high'});addL({price:sel.box.lo,color:C.warn,lineVisible:false,title:'Box low'})}
   if(sel&&sel.trade&&!sel.trade.closed&&sessionNow(a.dayIso)!=null){
    addL({price:sel.trade.entry,color:C.text,lineStyle:2,title:'Entry'});
    if(sel.trade.stop!=null&&isFinite(sel.trade.stop))addL({price:sel.trade.stop,color:C.warn,title:'Stop'});
@@ -2855,7 +3028,8 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const H=opts.mini?110:188, L=opts.mini?36:46, R=8, TOP=8, B=opts.mini?18:34;
   svg.setAttribute('viewBox','0 0 '+W+' '+H);
   if(!pts.length){mk('text',{x:W/2,y:H/2,fill:T('--faint'),'text-anchor':'middle'},svg,opts.empty||'No trades yet');return}
-  const vals=pts.map(p=>p.acct);
+  const B0=opts.bench||null, bv=B0?pts.map((p,i)=>i===0&&p.start?0:B0[p.date]):[];
+  const vals=pts.map(p=>p.acct).concat(bv.filter(v=>v!=null));
   let lo=Math.min(0,...vals), hi=Math.max(0,...vals);
   if(hi===lo){hi+=1;lo-=1}
   const pad=(hi-lo)*0.12; lo-=pad; hi+=pad;
@@ -2874,6 +3048,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   });
   const last=pts[pts.length-1].acct;
   const col=last>=0?T('--win'):T('--loss');
+  if(bv.filter(v=>v!=null).length>1){let bd='';bv.forEach((v,i)=>{if(v!=null)bd+=(bd?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)+' '});mk('path',{d:bd,fill:'none',stroke:T('--dim'),'stroke-width':1.6,'stroke-dasharray':'5 4'},svg)}
   mk('path',{d:pts.map((p,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(p.acct).toFixed(1)).join(' '),fill:'none',stroke:col,'stroke-width':2},svg);
   const hits=[];
   pts.forEach((p,i)=>{
@@ -2900,6 +3075,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  function chgEl(pct){if(pct==null||pct==='')return '';const n=Number(pct);const cls=n>0.05?'pos':n<-0.05?'neg':'flat';const sign=n>0.05?'+':n<-0.05?'−':'';return '<span class="chg '+cls+'">'+sign+Math.abs(n).toFixed(1)+'%</span>'}
  function renderTape(D){
   const t=D.tape, el=$('tape');
+  $('mktBox').hidden=!t||(!t.vix&&!t.oil&&!t.strategy);
   if(!t||(!t.vix&&!t.oil&&!t.strategy)){el.hidden=true;return}
   el.hidden=false;
   const chips=[];
@@ -2913,9 +3089,102 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   setH(el,'<div class="chips">'+chips.join('')+'</div>'
    +(t.strategy?'<p class="strat">'+esc(t.strategy)+'</p>':'')
    +(news?'<p class="news">'+esc(news)+'</p>':'')
-   +((more.length||t.strategy)?'<details class="tapenote"><summary>Context</summary>'+(t.strategy?'<p class="strat-m">'+esc(t.strategy)+'</p>':'')+(news?'<p class="news-m">'+esc(news)+'</p>':'')+more.map(s=>'<p>'+esc(s)+'</p>').join('')+'</details>':''));
+   +((more.length||t.strategy)?'<details class="tapenote"><summary>'+(t.label?'<span class="ctxl">'+esc(t.label)+'</span>':'')+'Context</summary>'+(t.strategy?'<p class="strat-m">'+esc(t.strategy)+'</p>':'')+(news?'<p class="news-m">'+esc(news)+'</p>':'')+more.map(s=>'<p>'+esc(s)+'</p>').join('')+'</details>':''));
  }
 
+ /* The day in one plain line, then why (Dec 21, 2026). Built from each ticker's state, so it can't say
+    "No trades yet" at 3 pm after both breaks were passed. */
+ function dayAnswer(D, S, syms, dayIso){
+  const day=D.day||D.today||{}, n=etParts(new Date()), today=n.year+'-'+n.month+'-'+n.day===dayIso, m=(+n.hour)*60+(+n.minute);
+  if(/^Sitting out/i.test(day.headline||''))return {h:day.headline, s:'The chart still runs so there is something to learn from. Nothing gets bought.'};
+  const L=syms.filter(x=>S[x]).map(x=>({x, b:S[x], st:S[x].status||''}));
+  const and=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+  const side=o=>{const t=tradeOf(o.b, barsFrom(o.b.chart));return t.dir<0?'puts':'calls'};
+  const why=o=>{const w=lineOf(o.b,/why/i)||String(o.b.sub||'').replace(/^Reason:\s*/i,'').replace(/ It.s tracked.*/,'');return w.replace(/\.$/,'')};
+  const open=L.filter(o=>o.st==='up'||o.st==='down'), done=L.filter(o=>o.b.result!=null&&!open.includes(o)), pass=L.filter(o=>o.st==='skip'), rest=L.filter(o=>!open.includes(o)&&!done.includes(o)&&!pass.includes(o));
+  const groups={};pass.forEach(o=>{const w=why(o)||'the rules said no';(groups[w]=groups[w]||[]).push(o.x)});
+  const passed=Object.keys(groups).map(w=>and(groups[w])+' broke out, but the rules passed: '+w+'.').join(' ');
+  const over=!today||m>=11*60, quiet=over&&rest.length?and(rest.map(o=>o.x))+' never closed outside the box by 11:00.':'';
+  const when=today?'today':'on '+niceDate(dayIso);
+  if(open.length)return {h:'In a trade: '+and(open.map(o=>o.x+' '+side(o)))+'.', s:'The stop and the next target are in the card below.'+(done.length?' Already out: '+and(done.map(o=>o.x+' '+sgn(o.b.result)))+'.':'')};
+  if(done.length)return {h:and(done.map(o=>o.x+' '+side(o)+' '+sgn(o.b.result)))+(today?'. Done for the day.':'.'), s:[passed,quiet].filter(Boolean).join(' ')||'One trade a day on each ticker, so there is nothing left to do.'};
+  if(today&&m<OPEN)return {h:'Before the open.', s:'The box forms from 9:30 to 9:45. The levels to watch are on the Plan tab.'};
+  if(today&&m<OPEN+15)return {h:'The box is forming.', s:'Its top and bottom lock at 9:45. Nothing gets bought before then.'};
+  if(over||(pass.length&&!rest.length))return {h:'No trade '+when+'.', s:[passed,quiet].filter(Boolean).join(' ')};
+  return {h:'Watching for a break.', s:(passed?passed+' ':'')+'Waiting for '+and(rest.map(o=>o.x))+' to close a 5-minute candle outside the box. New entries stop at 11:00.'};
+ }
+ /* The setup in four steps, for the ticker being viewed. The same strip runs during a replay. */
+ function orbSteps(b, dayIso, live){
+  const o=barsFrom(b.chart), box=b.chart&&b.chart.box, last=o.length?o[o.length-1]:null, now=last?last.t1:0;
+  const mk_=(b.chart&&b.chart.marks)||[], buy=mk_.find(m=>m.kind==='buy'), skip=mk_.find(m=>m.kind==='skip'), br=buy||skip, out=mk_.filter(m=>m.kind==='sell'&&!/1\/3|third/i.test(m.label||'')).pop();
+  const W=(k,t,v)=>({k,t,v}), off=b.status==='sitout';
+  const st=[];
+  st.push(box&&now>=OPEN+15?W('ok','Box',pxFmt(box.lo)+' to '+pxFmt(box.hi)):last?W('now','Box','forming'):W('wait','Box','9:30 to 9:45'));
+  if(off){st.push(W('wait','Break','not used'),W('wait','Gap check','not used'),W('no','Trade','day off'));return st}
+  const bb=br&&o[br.i], dn=bb&&box&&bb.c<box.lo;
+  st.push(bb?W('ok','Break',(dn?'down':'up')+' at '+fmtHM(bb.t1)):box&&now>=OPEN+15?(now>=11*60?W('no','Break','none by 11:00'):W('now','Break','watching')):W('wait','Break','after 9:45'));
+  const why=skip?(lineOf(b,/why/i)||String(b.sub||'')):'', gapNo=/fair value gap/i.test(why);
+  st.push(buy?W('ok','Checks','passed'):skip?W('no',gapNo?'Gap check':'Checks',gapNo?'no gap':'not met'):W('wait','Gap check','needs a break'));
+  st.push(buy?(out?W(b.result>0?'ok':b.result<0?'bad':'no','Trade',b.result==null?'out':'out '+sgn(b.result)):W('now','Trade','open')):skip?W('no','Trade','passed'):now>=11*60?W('no','Trade','none'):W('wait','Trade','not yet'));
+  return st;
+ }
+ function drawSteps(b, dayIso, live){
+  const el=$('orbSteps'), o=barsFrom(b.chart); el.hidden=!o.length&&!live;
+  if(!el.hidden)setH(el,orbSteps(b, dayIso, live).map((x,i)=>'<li class="'+x.k+'"><span class="on" aria-hidden="true">'+(x.k==='ok'?'✓':x.k==='no'?'–':x.k==='bad'?'✕':i+1)+'</span><b>'+esc(x.t)+'</b><span class="ov">'+esc(x.v)+'</span></li>').join(''));
+ }
+ /* ---- Replay the day (Dec 21, 2026): the session candle by candle on the Simple chart, with a line that says
+    what the setup was doing at that moment. It pauses on the moments that matter. ---- */
+ const RP={i:null, t:0, play:false, key:'', ctx:null};
+ function cutStock(b, i){
+  const c=b.chart||{}, n=(c.closes||c.bars||[]).length, k=Object.assign({},c);
+  for(const f in c)if(Array.isArray(c[f])&&c[f].length===n&&f!=='marks')k[f]=c[f].slice(0,i+1);
+  const all=barsFrom0(c);
+  k.marks=(c.marks||[]).filter(m=>m.i<=i); k.__live=null; k.shadows=[]; k.strategy_b=[]; k.skipped=[]; k.trade=null; k.option=null; if(i<2)k.box=null;
+  k.__range=[Math.min(...all.map(x=>x.l)),Math.max(...all.map(x=>x.h))];
+  const out=k.marks.some(m=>m.kind==='sell'&&!/1\/3|third/i.test(m.label||''));
+  return Object.assign({},b,{chart:k, plan:[], sub:k.marks.length?b.sub:'', trade:null, option:null, result:out?b.result:null});
+ }
+ function rpSay(b, i){
+  const o=barsFrom0(b.chart), c=b.chart||{}, box=c.box, M=(c.marks||[]), bar=o[i], T1=fmtHM(bar.t1), why=(lineOf(b,/why/i)||'').replace(/\.$/,'');
+  const say=(m,at)=>{const x=o[m.i], dn=box&&x.c<box.lo, t=fmtHM(x.t1);
+   if(m.kind==='buy')return [t,'Closed '+(dn?'below':'above')+' the box and passed the checks. Bought '+(dn?'puts':'calls')+'. The other side of that edge is the stop.'];
+   if(m.kind==='skip')return [t,'Closed '+(dn?'below':'above')+' the box, but the rules passed'+(why?': '+why:'')+'.'];
+   if(m.kind==='sell')return /1\/3|third/i.test(m.label||'')?[t,'First target hit. Sold a third and moved the stop to the entry.']:[t,'Out. The option finished '+sgn(b.result)+(why?'. '+why[0].toUpperCase()+why.slice(1):'')+'.'];
+   if(m.kind==='move')return [t,'New '+(/↓|down/i.test(m.label||'')?'low':'high')+' of the day. After 11:00 this is only a heads-up, not a rule trade.'];
+   if(m.kind==='moveexit')return [t,'The heads-up ended: '+lateEnd(b.late).toLowerCase()+', stock '+m.label+'.'];
+   return [t,m.label||'']};
+  if(i<2)return [T1,'The first 15 minutes make the box. Nothing to do yet.'];
+  if(b.status==='sitout')return [i===o.length-1?T1:'9:45',(b.sub||b.headline||'A day off by the rules.')+' Watching only.'];
+  const past=M.filter(m=>m.i<=i).sort((p,q)=>p.i-q.i), ev=past[past.length-1];
+  if(ev)return say(ev);
+  if(i===2)return ['9:45','The box is set'+(box?': '+pxFmt(box.lo)+' to '+pxFmt(box.hi):'')+'. Now wait for a candle to close outside it.'];
+  if(bar.t1>=11*60)return [T1,'No close outside the box by 11:00, so there is no trade. The rest of the day is just for watching.'];
+  return [T1,'Still inside the box. A poke outside doesn’t count, only a close.'];
+ }
+ function rpDraw(){
+  const X=RP.ctx; if(!X||RP.i==null)return;
+  const cut=cutStock(X.b, RP.i);
+  drawChart(cut, X.sym, [], X.day, false); drawSteps(cut, X.day, false);
+  const [t,txt]=rpSay(X.b, RP.i), n=barsFrom0(X.b.chart).length; setH($('rpCap'),'<b>'+esc(t)+'</b>'+esc(tidyPct(txt)));
+  $('rpAt').max=n-1; $('rpAt').value=RP.i; $('rpAt').setAttribute('aria-valuetext',fmtHM(barsFrom0(X.b.chart)[RP.i].t1));
+  $('rpPlay').textContent=RP.play?'Pause':RP.i>=n-1?'Again':'Play';
+ }
+ function rpTick(){
+  clearTimeout(RP.t); if(!RP.play||RP.i==null)return;
+  const n=barsFrom0(RP.ctx.b.chart).length;
+  if(RP.i>=n-1){RP.play=false;rpDraw();return}
+  RP.i++; rpDraw();
+  const stop=RP.i===2||(RP.ctx.b.chart.marks||[]).some(m=>m.i===RP.i);
+  RP.t=setTimeout(rpTick, stop?2600:150);
+ }
+ function rpEnd(){clearTimeout(RP.t);RP.i=null;RP.play=false;$('rpBar').hidden=true;$('stockPanel').classList.remove('replaying');if(LAST)render(LAST);$('rpBtn').focus({preventScroll:true})}
+ $('rpBtn').onclick=()=>{if(!RP.ctx)return;RP.i=0;RP.play=true;$('rpBar').hidden=false;$('stockPanel').classList.add('replaying');render(LAST);rpDraw();$('stockPanel').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});RP.t=setTimeout(rpTick,900)};
+ $('rpPlay').onclick=()=>{const n=barsFrom0(RP.ctx.b.chart).length;if(!RP.play&&RP.i>=n-1)RP.i=0;RP.play=!RP.play;rpDraw();rpTick()};
+ $('rpNext').onclick=()=>{RP.play=false;clearTimeout(RP.t);RP.i=Math.min(RP.i+1,barsFrom0(RP.ctx.b.chart).length-1);rpDraw()};
+ $('rpAt').oninput=e=>{RP.play=false;clearTimeout(RP.t);RP.i=+e.target.value;rpDraw()};
+ $('rpEnd').onclick=rpEnd;
+ $('ptapeBox').open=store.get('bl.chapters')==='1';
+ $('ptapeBox').addEventListener('toggle',()=>{store.set('bl.chapters',$('ptapeBox').open?'1':'0');if($('ptapeBox').open&&TAPE_LAST)drawTape(TAPE_LAST)});
  function renderKpis(D, saved){
   const el=$('kpis'); const days=D.days||[]; const curve=D.curve||[]; const P=D.progress||{};
   // Hidden on Today (Aaron 12/2): today's % is on the date chip, the account and the go-live checks live on Record.
@@ -2991,17 +3260,19 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   if(!box||!body)return;
   const R=AD&&AD.review, blk=R&&R.symbols&&R.symbols[SEL];
   const evs=blk?(blk.events||[]).filter(e=>e.kind!=='no_signal'):[];
-  if(!evs.length){box.hidden=true;body.innerHTML='';return}
+  if(!evs.length){box.hidden=true;setH(body,'');return}
   box.hidden=false;
   const GW={target:'Hit target first',stop:'Hit stop first',time:'Ran out of time',open:'Still open'};
   const chip=e=>{const g=e.grade&&e.grade.grade;return GW[g]?'<span class="grd g-'+g+'">'+GW[g]+'</span>':''};
-  body.innerHTML=evs.map(e=>'<div class="dre">'+(e.lines||[]).map((ln,i)=>'<p>'+(i===0?chip(e):'')+esc(ln)+'</p>').join('')
-    +((e.site_lines||[]).length?'<div class="drxs">'+e.site_lines.map(ln=>'<p class="drx">'+esc(ln)+'</p>').join('')+'</div>':'')+'</div>').join('')
-   +((R.sides||[]).length?'<p class="cnote">All signals so far: '+R.sides.map(esc).join(' ')+'</p>':'')
-   +(blk.eod_recorded?'':'<p class="cnote">Provisional until tonight’s recorder run completes the day. Features were frozen at signal time; outcomes are joined after the close.</p>')
-   +(R.caveat?'<p class="cnote">'+esc(R.caveat)+'</p>':'');
+  /* the verdict first; the recorded numbers one tap down (Dec 21) */
+  const P=(l,c)=>'<p'+(c?' class="'+c+'"':'')+'>'+esc(l)+'</p>';
+  setH(body,evs.map(e=>{const L=e.lines||[], out=L.find((l,i)=>i&&/^Outcome/i.test(l)), rest=L.filter((l,i)=>i&&l!==out);
+    return '<div class="dre"><p>'+chip(e)+esc(L[0]||'')+'</p>'+(out?P(out):'')
+     +(rest.length||(e.site_lines||[]).length?'<details class="rmore"><summary>All the numbers</summary>'+rest.map(l=>P(l)).join('')+'<div class="drxs">'+(e.site_lines||[]).map(l=>P(l,'drx')).join('')+'</div></details>':'')+'</div>'}).join('')
+   +(blk.eod_recorded?'':P('Provisional until tonight\u2019s recorder run completes the day.','cnote'))
+   +((R.sides||[]).length||R.caveat?'<details class="rmore"><summary>All signals so far, and how to read this</summary>'+(R.sides||[]).map(l=>P(l,'cnote')).join('')+(R.caveat?P(R.caveat,'cnote'):'')+'</details>':''));
  }
- function chartMode(phone){const v=store.get('bl.chart');return v==='simple'||v==='full'?v:(phone?'simple':'full')}
+ function chartMode(phone){if(RP.i!=null)return 'simple';const v=store.get('bl.chart');return v==='simple'||v==='full'?v:(phone?'simple':'full')}
  const ICON=(()=>{const w=d=>'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';return{
   clock:w('<circle cx="8" cy="8" r="6"/><path d="M8 4.8V8l2 1.4"/>'),
   eye:w('<path d="M1.5 8S4 3.5 8 3.5 14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="1.8"/>'),
@@ -3015,10 +3286,12 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  function hmNow(){const n=etParts(new Date());return (+n.hour)*60+(+n.minute)}
  function lineOf(b, re){const l=((b.action&&b.action.lines)||[]).find(x=>re.test(x[0]));return l?String(l[1]):''}
  function timeIn(str){const m=String(str||'').match(/\((\d{1,2}:\d{2})\)/g);return m?m[m.length-1].slice(1,-1):''}
+ /* How a heads-up ended: the safety stop, or held to its planned exit (Dec 21: it always said "Held to 3:30") */
+ function lateEnd(L){return (L&&L.reason==='stop'?'Stopped out at ':'Held to ')+h12(L&&L.exit_time||'15:30')}
  function lateSide(L){
   if(!L)return '';
   const word=L.side>0?'Potential BUY':'Potential SELL';
-  if(L.status==='closed'&&L.result!=null)return '<b class="'+(L.result>=0?'pos':'neg')+'">'+word+'</b> at '+esc(L.signal_time)+' · held to '+esc(h12(L.exit_time||'15:30'))+' · stock '+sgn1(L.result)+'. A heads-up, not a rule trade.';
+  if(L.status==='closed'&&L.result!=null)return '<b class="'+(L.result>=0?'pos':'neg')+'">'+word+'</b> at '+esc(h12(L.signal_time))+' · '+esc(lateEnd(L).toLowerCase())+' · stock '+sgn1(L.result)+'. A heads-up, not a rule trade.';
   const now=L.last_c&&L.entry?(L.last_c/L.entry-1)*100*(L.side>0?1:-1):null;
   return '<b class="pos">'+word+'</b> at '+esc(L.signal_time)+(now!=null?' · stock '+sgn1(now)+' so far':'')+' · holding to '+esc(L.planned_exit||'3:30')+', safety stop '+pxFmt(L.stop)+'.';
  }
@@ -3061,9 +3334,9 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    do:['YOUR CALL','a heads-up, not a rule trade. Safety stop '+pxFmt(L.stop)+', out by '+h12(L.planned_exit||exitBy(dayIso))+'.'],
    say:'New '+(L.side>0?'high':'low')+' of the day at '+L.signal_time+'. Not a rule trade. Tracking it to '+(L.planned_exit||'3:30')+', safety stop '+pxFmt(L.stop)+'.', side:res!=null?'Rule trade earlier: <b class="'+(res>=0?'pos':'neg')+'">'+sgn(res)+'</b>.':''};
   if(res!=null)return {tone:res>=0?'pos':'neg', icon:'done', kind:after?'Day closed':'Done for the day', word:'Out '+sgn(res), unit:'option', say:why, do:['DONE','one trade a day. No re-entry today.'], side};
-  if(st==='skip'||st==='sitout')return {tone:'out', icon:'pause', kind:'No trade', word:'Sitting out', say:b.sub||b.headline||'', do:['NOTHING TO DO','the rules pass on this one today.'], side};
+  if(st==='skip'||st==='sitout')return {tone:'out', icon:'pause', kind:'No trade', word:'Sitting out', say:(b.sub||b.headline||'').replace(/ It.s tracked silently.*/,''), side};
   if(!last)return {tone:'wait', icon:'clock', kind:'Before the open', word:'Waiting for the open', say:'The box forms 9:30–9:45. The Plan tab has the levels to watch.', do:['WAIT','nothing happens before 9:45.'], side};
-  if(after||(mins!=null&&mins>=11*60))return {tone:'closed', icon:'moon', kind:after?'Day closed':'No rule trade', word:'No trade today', say:'No 5-minute close outside the box before 11:00, so the rules sat this one out.', do:after?null:['NOTHING TO DO','no new rule entries after 11:00.'], side};
+  if(after||(mins!=null&&mins>=11*60))return {tone:'closed', icon:'moon', kind:after?'Day closed':'No rule trade', word:'No trade today', say:'No 5-minute close outside the box before 11:00, so the rules sat this one out.', side};
   if(last.t1<OPEN+15||!box)return {tone:'wait', icon:'clock', kind:'Opening range', word:'Box forming', say:'Top and bottom lock at 9:45. Then it waits for a 5-minute close outside.', do:['WAIT','no trade inside the first 15 minutes.'], side};
   return {tone:'watch', icon:'eye', kind:'Watching', word:'Watching the box', meta:distText(last.c, box),
    say:'A 5-minute close above '+pxFmt(box.hi)+' buys calls; below '+pxFmt(box.lo)+' buys puts. New entries stop at 11:00.', do:['WATCH','no trade until a 5-minute candle closes outside the box.'], side};
@@ -3083,7 +3356,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    if(L&&L.signal_time){
     const w=L.side>0?'Potential BUY':'Potential SELL';
     const done=L.status==='closed'&&L.result!=null;
-    rows.push({k:parseHM(L.signal_time)||0, t:h12(L.signal_time), name:sym+' '+(L.side>0?'new high':'new low'), sub:done?'heads-up · held to '+h12(L.exit_time||'15:30'):'heads-up · watching',
+    rows.push({k:parseHM(L.signal_time)||0, t:h12(L.signal_time), name:sym+' '+(L.side>0?'new high':'new low'), sub:done?'heads-up · '+lateEnd(L).toLowerCase():'heads-up · watching',
      pill:done?'Stock '+sgn1(L.result):w, cls:done?(L.result>=0?'pos':'neg'):'mv'});
    }
   });
@@ -3201,10 +3474,11 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   });
  })();
 
+ const end0=D=>{const c=D.curve||[];return c.length?c[c.length-1].acct:0};
  function render(D){
   if(!D)return;
   queueMicrotask(rollNums);
-  LAST=D;
+  LAST=D; railNow();
   $('sample').hidden=!D.sample;
   const view=stocksFor(D);
   // A saved day shows its own tape, status and numbers, not today's (audit 2026-12-01).
@@ -3218,17 +3492,17 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    const ad=view.arch.day||{};
    setH($('pills'),'<span class="pill sit">Saved day</span>');
    $('dayHead').textContent=niceDate(DAY)+(ad.headline?' \u00b7 '+ad.headline.replace(/^No trades yet\..*/,'No trades.'):'');
-   $('daySub').textContent='How the day looked at the close. Tap the newest date to go back to live.';
+   $('daySub').textContent='How the day looked at the close. Press Replay on the chart to watch it happen, or tap the newest date to go back.';
   }else if(view.live){
    const day=D.day||D.today||{};
    setH($('pills'),(day.pills||[]).map(p=>'<span class="pill '+(pillCls[p]||'sit')+'">'+esc(p)+'</span>').join(''));
-   $('dayHead').textContent=afterClose(day.headline||'',fileDay(D));
-   $('daySub').textContent=day.sub||'';
+   const an=dayAnswer(D, view.stocks||{}, view.symbols||[], fileDay(D));
+   $('dayHead').textContent=an.h; $('daySub').textContent=tidyPct(an.s);
   }else{
    const d=view.day;
    setH($('pills'),'<span class="pill sit">Review</span>');
    $('dayHead').textContent=niceDate(d.date)+(d.n!=null?' · '+d.wins+' of '+d.n+' won':'');
-   $('daySub').textContent=d.acct==null?'Reviewing a saved day.':'That day on the paper account: '+sgn1(d.acct)+'. Intraday bars are kept for the latest session.';
+   $('daySub').textContent=ARCHMISS[DAY]?'No saved chart for this day.'+(d.acct==null?'':' The paper account: '+sgn1(d.acct)+'.'):'Loading this day\u2026';
   }
   const S=view.stocks, syms=view.symbols||[];
   const CS=CSYMS(), isC=CS.includes(SEL);
@@ -3296,13 +3570,20 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   try{renderOdds(b, !!view.arch)}catch(err){console.error(err);$('oddsBox').hidden=true}
   $('sub').textContent='';
   renderCalls(S, syms, view, dayIso);
-  try{drawChart(b, SEL, view.arch?asRows(view.arch):recs, dayIso, view.live)}catch(err){console.error(err);$('legendNote').textContent='Chart failed to draw. The rest of the page is still live.'}
+  const rk=SEL+'|'+dayIso;
+  if(RP.i!=null&&RP.key!==rk){clearTimeout(RP.t);RP.i=null;RP.play=false;$('rpBar').hidden=true;$('stockPanel').classList.remove('replaying')}
+  RP.key=rk; RP.ctx={b, sym:SEL, day:dayIso}; $('rpBtn').hidden=RP.i!=null||barsFrom0(b.chart).length<6;
+  if(view.live||view.arch)drawSteps(b, dayIso, view.live); else $('orbSteps').hidden=true;   // no saved file (or not here yet): never borrow another day's box
+  try{if(RP.i!=null)rpDraw();else drawChart(b, SEL, view.arch?asRows(view.arch):recs, dayIso, view.live)}catch(err){console.error(err);$('legendNote').textContent='Chart failed to draw. The rest of the page is still live.'}
   try{proSync(b, SEL, dayIso, view.live)}catch(err){console.error(err);$('chartbox').classList.remove('pro');$('proChart').hidden=true}
   TAPE_LIVE=!view.arch&&sessionNow(dayIso)!=null;
   try{drawTape(barsFrom0(b.chart))}catch(err){console.error(err);$('ptapeBox').hidden=true}
 
   const levs=b.chart||b.levels?collectLevels(b):[];
-  setH($('levels'),levs.map(l=>'<dt>'+esc(l.name)+'</dt><dd class="'+(l.kind==='pivot'||l.kind==='box'?'key':'')+'">'+pxFmt(l.price)+'</dd>').join('')||'<dt>Levels post with the morning book.</dt><dd></dd>');
+  /* the price sits in the list where it belongs, so the next level up and down can be read straight off */
+  const lvR=levs.map(l=>({p:l.price, h:'<dt>'+esc(l.name)+'</dt><dd class="'+(l.kind==='pivot'||l.kind==='box'?'key':'')+'">'+pxFmt(l.price)+'</dd>'}));
+  if(lvR.length&&last&&view.live)lvR.push({p:last.c, h:'<dt class="nowr">Price now</dt><dd class="nowr">'+pxFmt(last.c)+'</dd>'});
+  setH($('levels'),lvR.sort((x,y)=>y.p-x.p).map(l=>l.h).join('')||'<dt>Levels post with the morning book.</dt><dd></dd>');
   setH($('measures'),(b.measures||[]).map(m=>'<div><dt>'+esc(m[0])+'</dt><dd>'+esc(fmtMeasure(m[0], m[1]))+'</dd>'+(m[2]?'<dd class="nt">'+esc(m[2])+'</dd>':'')+'</div>').join('')||'<div><dt>Numbers show up after the open.</dt></div>');
   const plan=b.plan||[];
   $('planBox').hidden=!plan.length;
@@ -3323,11 +3604,11 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const P=D.progress;
   if(!P){$('road').hidden=true}else{
    $('road').hidden=false;
-   $('roadHead').textContent=P.ready?'Every check passes. Going live is still your call.':'Not yet. Paper trading continues until every box below is checked.';
+   $('roadHead').textContent=(P.ready?'Every check passes. Going live is still your call.':'Not yet. Paper trading continues until every box below is checked.')+(P.scope?' '+P.scope:'');
    const closed=recs.filter(r=>r.result!=null);
    const avgTrade=closed.length?closed.reduce((s,r)=>s+r.result,0)/closed.length:null;
    setH($('checks'),(P.checks||[]).map(c=>{
-    const val=/average trade/i.test(c.name)&&avgTrade!=null?sgn1(avgTrade):c.value;
+    const val=!P.scope&&/average trade/i.test(c.name)&&avgTrade!=null?sgn1(avgTrade):c.value;
     return '<li class="'+(c.ok?'ok':'')+'"><span class="ic">'+(c.ok?'✓':'')+'</span><span>'+esc(c.name)+'</span><span class="vl">'+esc(val)+'</span>'+(c.progress!=null?'<span class="bar"><i style="width:'+Math.round(c.progress*100)+'%"></i></span>':'')+(c.need?'<span class="nd">needs '+esc(c.need)+'</span>':'')+'</li>';
    }).join(''));
    const fc=$('checks').querySelector('li:not(.ok)'); if(fc)fc.classList.add('focal');
@@ -3351,6 +3632,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const tr=recs.filter(r=>r.result!=null), w=tr.filter(r=>r.result>0), l=tr.filter(r=>r.result<0);
   const avg=a=>a.length?a.reduce((s,r)=>s+r.result,0)/a.length:0;
   const st=[[tr.length?sgn1(avg(tr)):'—','Average trade · '+tr.length+' closed',tr.length?(avg(tr)>0?'pos':'neg'):''],[tr.length?Math.round(w.length/tr.length*100)+'%':'—','Win rate · '+w.length+' of '+tr.length,''],[w.length?sgn1(avg(w)):'—','Average winner','pos'],[l.length?sgn1(avg(l)):'—','Average loser','neg']];
+  $('recSay').textContent=tr.length?(end0(D)<0?'Losing so far. ':'Ahead so far. ')+tr.length+' closed trades, '+w.length+' won. The average trade '+(avg(tr)<0?'lost ':'made ')+Math.abs(avg(tr)).toFixed(0)+'% of what the option cost.':'';
   setH($('stats'),st.map(s=>'<div class="stat"><div class="n '+s[2]+'">'+s[0]+'</div><div class="l">'+s[1]+'</div></div>').join(''));
   const symsAll=syms.concat([...new Set(tr.map(q=>q.symbol).filter(x=>x&&!syms.includes(x)))]);
   const bySym=symsAll.map(x=>{const r=tr.filter(q=>q.symbol===x), ww=r.filter(q=>q.result>0);const a=r.length?Math.round(r.reduce((s,q)=>s+q.result,0)/r.length):0;return [x, r.length, r.length?Math.round(ww.length/r.length*100)+'%':'—', r.length?sgn(a):'—', r.length?sgn(Math.max(...r.map(q=>q.result))):'—', r.length?sgn(Math.min(...r.map(q=>q.result))):'—', a, r.length?Math.max(...r.map(q=>q.result)):0, r.length?Math.min(...r.map(q=>q.result)):0]});
@@ -3361,7 +3643,10 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const end=attached.length?attached[attached.length-1].acct:0;
   setH($('acctNow'),'Paper account <b class="'+(end>=0?'pos':'neg')+'">'+sgn1(end)+'</b>');
   $('acctNote').textContent=attached.length?('each trade sized at '+(D.size_pct||4)+'% · worst dip '+(D.max_dd||0).toFixed(1)+'%'):'';
-  drawAccount($('curve'), cpts, {selected:dayIso, empty:'The account line starts with the first closed trade'});
+  const spyL=D.spy&&attached.length?D.spy[attached[attached.length-1].date]:null;
+  $('benchNote').hidden=spyL==null;
+  if(spyL!=null)$('acctNow').insertAdjacentHTML('beforeend',' <span class="meta">SPY held: <b class="'+(spyL>=0?'pos':'neg')+'">'+sgn1(spyL)+'</b></span>');
+  drawAccount($('curve'), cpts, {bench:spyL!=null?D.spy:null, selected:dayIso, empty:'The account line starts with the first closed trade'});
   try{renderCal(D, recs)}catch(err){console.error(err);const cb=$('calBox');if(cb)cb.hidden=true}
   try{renderVers(D)}catch(err){console.error(err);$('versBox').hidden=true}
 
@@ -3391,7 +3676,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  }
 
 
- let PLAN=null;
+ let PLAN=null, railNow=()=>{};
  function etParts(o){return Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(o).map(p=>[p.type,p.value]))}
  function inSession(){const n=etParts(new Date());const m=Number(n.hour)*60+Number(n.minute);const wd=new Date().toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short'});return !/Sat|Sun/.test(wd)&&m>=570&&m<closeMin(n.year+'-'+n.month+'-'+n.day)&&!(LAST&&LAST.session===false)}
  function renderPlan(){
@@ -3401,7 +3686,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   sec.hidden=false;
   const live=inSession()&&P.for===todayIso;
   $('planWrap').open=true;
-  $('plan-h').textContent=live?'This morning\u2019s plan':P.title;
+  $('plan-h').textContent=live?'Today\u2019s plan':P.title;
   const b=new Date(P.built);
   $('planMeta').textContent=P.for_label+' \u00b7 updated '+b.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'});
   setH($('pFlags'),(P.flags||[]).map(f=>'<div class="pflag '+esc(f.tone)+'">'+esc(f.text)+'</div>').join(''));
@@ -3490,7 +3775,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    if(val!=null&&val>=lo&&val<=hi){
     const y=Y(val).toFixed(1);
     s+='<line class="rwall" x1="'+mL+'" x2="'+x1+'" y1="'+y+'" y2="'+y+'"/>';
-    s+='<text class="lbl" x="'+(mL+5)+'" y="'+(+y-4)+'" style="fill:var(--warn);font-size:10.5px;opacity:.85">'+nm+' '+Number(val).toFixed(0)+'</text>';
+    s+='<text class="lbl" x="'+(mL+5)+'" y="'+(+y-4)+'" style="fill:var(--warn);font-size:12px;opacity:.85">'+nm+' '+Number(val).toFixed(0)+'</text>';
     drawnWalls.push(nm);
    }
   });
@@ -3521,7 +3806,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    const cx=X(sIdx+cz.step_idx).toFixed(1), cy=Y(cz.price).toFixed(1);
    s+='<circle cx="'+cx+'" cy="'+cy+'" r="5" fill="none" stroke="var(--vwap)" stroke-width="1.5"/>';
    s+='<circle cx="'+cx+'" cy="'+cy+'" r="2.2" fill="var(--vwap)"/>';
-   s+='<text class="lbl" x="'+(+cx+8)+'" y="'+(+cy-6)+'" style="fill:var(--vwap);font-size:11px">Zone '+cz.hits+'/'+cz.total+' · $'+cz.price.toFixed(2)+'</text>';
+   s+='<text class="lbl" x="'+(+cx+8)+'" y="'+(+cy-6)+'" style="fill:var(--vwap);font-size:12px">Zone '+cz.hits+'/'+cz.total+' · $'+cz.price.toFixed(2)+'</text>';
   }
   /* Now divider */
   s+='<line class="now" x1="'+xN.toFixed(1)+'" x2="'+xN.toFixed(1)+'" y1="'+(mT-6)+'" y2="'+(H-mB)+'" stroke-dasharray="3 3"/>';
@@ -3531,7 +3816,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const endVal=avgSeries[avgSeries.length-1], ey=Y(endVal);
   s+='<line x1="'+xN.toFixed(1)+'" x2="'+x1.toFixed(1)+'" y1="'+ey.toFixed(1)+'" y2="'+ey.toFixed(1)+'" stroke="var(--vwap)" stroke-width="1" stroke-dasharray="2 3" opacity=".35"/>';
   s+='<rect x="'+(x1+5).toFixed(1)+'" y="'+(ey-10).toFixed(1)+'" width="'+(mR-8)+'" height="20" rx="4" fill="var(--vwap)"/>';
-  s+='<text x="'+(x1+5+(mR-8)/2).toFixed(1)+'" y="'+(ey+4).toFixed(1)+'" text-anchor="middle" style="fill:#0b0c0e;font-size:11.5px;font-weight:700">'+endVal.toFixed(2)+'</text>';
+  s+='<text x="'+(x1+5+(mR-8)/2).toFixed(1)+'" y="'+(ey+4).toFixed(1)+'" text-anchor="middle" style="fill:#0b0c0e;font-size:12px;font-weight:700">'+endVal.toFixed(2)+'</text>';
   s+='</svg>';
   box.innerHTML=s;
  }
@@ -3554,13 +3839,18 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    +'<line class="grid" x1="'+mL+'" x2="'+(W-mR)+'" y1="'+y0+'" y2="'+y0+'" stroke-dasharray="2 3"/>'
    +'<path d="'+dP+'" fill="none" stroke="var(--info)" stroke-width="1.6" stroke-dasharray="4 3"/>'
    +'<path d="'+dR+'" fill="none" stroke="var(--vwap)" stroke-width="2"/>'
-   +'<text x="'+(W-mR+5)+'" y="'+(yP+3.5).toFixed(1)+'" style="fill:var(--info);font-size:10.5px">'+fmtSgn(eP,2,'%')+'</text>'
-   +'<text x="'+(W-mR+5)+'" y="'+(yR+3.5).toFixed(1)+'" style="fill:var(--vwap);font-size:10.5px;font-weight:600">'+fmtSgn(eR,2,'%')+'</text>'
-   +'<text class="axis" x="'+mL+'" y="'+(H-4)+'" style="font-size:10px">NOW</text>'
-   +'<text class="axis" x="'+(W-mR)+'" y="'+(H-4)+'" text-anchor="end" style="font-size:10px">CLOSE</text>'
+   +'<text x="'+(W-mR+5)+'" y="'+(yP+3.5).toFixed(1)+'" style="fill:var(--info);font-size:12px">'+fmtSgn(eP,2,'%')+'</text>'
+   +'<text x="'+(W-mR+5)+'" y="'+(yR+3.5).toFixed(1)+'" style="fill:var(--vwap);font-size:12px;font-weight:600">'+fmtSgn(eR,2,'%')+'</text>'
+   +'<text class="axis" x="'+mL+'" y="'+(H-4)+'" style="font-size:12px">NOW</text>'
+   +'<text class="axis" x="'+(W-mR)+'" y="'+(H-4)+'" text-anchor="end" style="font-size:12px">CLOSE</text>'
    +'</svg>';
  }
 
+ /* The track record of these look-alikes, scored after each close by corridor.py */
+ function rcScore(s){
+  if(!s||!s.n)return 'No track record yet. Each day is now scored after the close, so this line will say how often it was right.';
+  return 'Track record: right on direction '+s.hits+' of '+s.n+' days ('+Math.round(s.hits/s.n*100)+'%), off by '+Number(s.miss).toFixed(2)+'% on average. A coin flip gets 50%.'+(s.n<30?' That is too few days to trust yet.':'');
+ }
  function renderRhyme(C){
   const R=C.rhyme; if(!R) return;
   const K=RC.k, coh=R.cohorts[K][RC.eng], k=coh.kpi;
@@ -3568,6 +3858,9 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const regCtx=R.regime_context||{};
   $('rcSpot').innerHTML='<span class="sym">'+R.symbol+'</span><span class="px">$'+R.spot.toFixed(2)+'</span><span class="ts">'+R.as_of_label+'</span>';
   const cz=k.convergence_zone;
+  const up_=Math.round(k.bullish_pct), split=up_>=65?'Most similar days finished higher from here':up_<=35?'Most similar days finished lower from here':'Similar days split about evenly from here';
+  const SC=C.score&&C.score[RC.eng==='regime'?'regime':'price'];
+  $('rcTake').innerHTML='<b>'+split+'.</b><p>'+k.bullish_count+' of the '+K+' closest past days rose into the close. On average they moved '+fmtSgn(k.avg_move_pct,2,'%')+', which would put SPY near $'+Number(k.avg_close).toFixed(2)+'.</p><p>'+rcScore(SC)+'</p>';
   const agCls=k.outcome_agreement==='High'?'pos':k.outcome_agreement==='Medium'?'warn':'';
   $('rcRhymeKpis').innerHTML=''
    +'<div class="rc-kpi"><span class="kl">Bullish outcomes</span><span class="kv pos">'+Math.round(k.bullish_pct)+'%</span><span class="ks">'+k.bullish_count+' of '+K+' sessions</span></div>'
@@ -3671,6 +3964,8 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    +'<div class="rc-kpi"><span class="kl">Avg next-day move</span><span class="kv '+((k.avg_move_pct||0)>=0?'pos':'neg')+'">'+fmtSgn(k.avg_move_pct||0,2,'%')+'</span><span class="ks">'+fmtUsd(k.avg_move_usd||0)+' · avg $'+(k.avg_target||C.spot).toFixed(2)+'</span></div>'
    +'<div class="rc-kpi"><span class="kl">Outcome agreement</span><span class="kv '+agCls+'">'+(k.outcome_agreement||'—')+'</span><span class="ks">similarity '+(k.input_similarity_pct||0).toFixed(1)+'% · '+Math.round(k.same_direction_pct||0)+'% same dir</span></div>'
    +'<div class="rc-kpi"><span class="kl">Dispersion of closes</span><span class="kv">'+(k.dispersion_pct||0).toFixed(2)+'%</span><span class="ks">1-day return std across '+C.distinct_days+' days</span></div>';
+  const ub=Math.round(k.bullish_pct||0);
+  $('rcCorrTake').innerHTML='<b>'+(ub>=60?'Similar moments leaned higher the next day.':ub<=40?'Similar moments leaned lower the next day.':'No clear lean for the next trading day.')+'</b><p>'+(k.bullish_count||0)+' of '+C.matches+' past matches rose over the next trading day, by '+fmtSgn(k.avg_move_pct||0,2,'%')+' on average. The middle of the range is $'+Number((C.families.find(f=>f.key==='central')||C.families[0]).end_median).toFixed(2)+'.</p><p>'+rcScore(C.score&&C.score.next)+'</p>';
   $('corrSub').textContent=C.matches+' closest historical matches · as of '+C.as_of_label;
   const f2=v=>Number(v).toFixed(2);
   $('corrTable').innerHTML='<thead><tr><th>Corridor</th><th>Share</th><th>Matches</th><th class="hide-sm">Distinct days</th><th>End median</th><th>Middle half<span class="hide-sm"> (25th–75th)</span></th></tr></thead><tbody>'
@@ -4143,9 +4438,9 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const pt=$('ptTrend');
   { let li=0,hi2=0; o.forEach((b,i)=>{if(b.l<o[li].l)li=i;if(b.h>o[hi2].h)hi2=i});
     const last=o[o.length-1].c, rng=o[hi2].h-o[li].l||1, pos=(last-o[li].l)/rng;
-    const day=(li<hi2&&pos>=0.55)?'up':(hi2<li&&pos<=0.45)?'dn':'flat';
-    const lowFirst=li<hi2, A=lowFirst?o[li].l:o[hi2].h, B=lowFirst?o[hi2].h:o[li].l, pct=(B/A-1)*100;
-    pt.textContent={up:'↗ Day: Uptrend',dn:'↘ Day: Downtrend',flat:'↔ Day: Choppy'}[day]+' · '+(pct>0?'+':'−')+Math.abs(pct).toFixed(2)+'% '+(lowFirst?'low to high':'high to low');
+    const since=(last/o[0].o-1)*100;            // the word and the number measure the same thing: the move since the open
+    const day=(li<hi2&&pos>=0.55&&since>=0.15)?'up':(hi2<li&&pos<=0.45&&since<=-0.15)?'dn':'flat';
+    pt.textContent={up:'↗ Trending up',dn:'↘ Trending down',flat:'↔ Back and forth'}[day]+' · '+(since>0?'+':since<0?'−':'')+Math.abs(since).toFixed(2)+'% since the open';
     pt.className='ptrend '+day;
     const now=tr.k===day?'still '+(day==='up'?'climbing':day==='dn'?'falling':'chopping'):tr.k==='flat'?'pausing':(day==='up'&&tr.k==='dn')?'pulling back':(day==='dn'&&tr.k==='up')?'bouncing':tr.k==='up'?'turning up':'turning down';
     $('ptNow').textContent=(TAPE_LIVE?'Right now: ':'At the close: ')+now+'.';
@@ -4427,8 +4722,8 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    ['Account (paper account)','The pretend account if each trade used 4% of it. Shown in percent only.',['account','paper account']],
    ['Worst dip (drawdown)','The biggest drop from a high point in the paper account. Must stay under 12% to go live.',['worst dip','worst drawdown','drawdown','max drawdown']],
    ['Rules version','Each change to the trading rules gets a number (v1, v2, \u2026). The Record tab shows each version\u2019s results on its own, so old and new rules aren\u2019t mixed. Rules change at most once or twice a week.',['rules version','rules versions']],
-   ['Random-entry test','A check of whether the break picks better entries than chance: the real entries are swapped for random ones, 500 times, with the same exits. Dec 3 result: slightly better timing than random, but no better than a coin flip on direction.',['random-entry test']],
-   ['Road to real money','The checks that must all pass before real money: 20+ trades, profit factor 1.2+, average trade above 0, drawdown 12% or less, and a passing backtest.',['real money','road to real money']],
+   ['Random-entry test','A check of whether the break picks better entries than chance: the real entries are swapped for random ones, 500 times, with the same exits. Corrected Dec 14: matched to the same time of day, the break beats 48% of random entries. That is a coin flip.',['random-entry test']],
+   ['Road to real money','The checks that must all pass before real money, on the rules in use now: 20+ trades, profit factor 1.2+, average trade above 0, drawdown 12% or less, and a passing backtest.',['real money','road to real money']],
    ['Backtest','Running the rules on past price data to see how they would have done.',['backtest','backtest, 59 days']],
    ['Normal box / today’s box','How wide the opening range usually is for this stock (median of 40 days) versus today.',['normal box','today’s box','today\'s box']]]]
  ];
@@ -4524,9 +4819,16 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   if(rest.length){const names=rest.map(r=>r.t||'other').filter((t,i,a)=>a.indexOf(t)===i);
    h+='<details class="cg-more"><summary><span>+ '+rest.length+' more: '+esc(names.slice(0,8).join(', '))+(names.length>8?'…':'')+'</span></summary>'+rest.map(r=>cgRow(r)).join('')+'</details>'}
   return h+'</article>'}
- function cgLatest(){const f=CG.d.feed||[], n=CG.more?f.length:25;
-  if(!f.length)return '<p class="cg-msg">No new filings in the last 60 days.</p>';
-  return '<div class="cg-grid">'+f.slice(0,n).map(cgCard).join('')+(f.length>n?'<button type="button" class="cg-showmore" data-cg="more">Show '+(f.length-n)+' more filings</button>':'')+'</div>'}
+ /* Stocks only (default): bonds, Treasury bills and property have no ticker and no price to follow */
+ const cgColN=()=>!blPhone()&&$('cgBody').clientWidth>=860?2:1;
+ function cgLatest(){const only=store.get('bl.cgstocks')!=='0', all=CG.d.feed||[];
+  const f=only?all.map(c=>c.paper&&!c.rows.length?c:Object.assign({},c,{rows:c.rows.filter(r=>r.t)})).filter(c=>c.rows.length||c.paper):all, n=CG.more?f.length:24;
+  const hid=all.reduce((k,c)=>k+(c.rows||[]).filter(r=>!r.t).length,0);
+  const tools='<div class="cg-tools"><label class="cg-tog"><input type="checkbox" id="cgOnly"'+(only?' checked':'')+'> Stocks only</label><span>'+(only&&hid?hid+' bonds, bills and other assets hidden':'')+'</span></div>';
+  if(!f.length)return tools+'<p class="cg-msg">No new filings in the last 60 days.</p>';
+  const k=cgColN(), cols=Array.from({length:k},()=>'');CG.cols=k;
+  f.slice(0,n).forEach((c,i)=>{cols[i%k]+=cgCard(c)});
+  return tools+'<div class="cg-grid"><div class="cg-cols" style="--n:'+k+'">'+cols.map(x=>'<div class="cg-colm">'+x+'</div>').join('')+'</div>'+(f.length>n?'<button type="button" class="cg-showmore" data-cg="more">Show '+(f.length-n)+' more filings</button>':'')+'</div>'}
  function cgPerson(id,h3){const m=CG.d.members[id];if(!m)return '';
   return '<a class="cg-pr" href="#congress/'+esc(id)+'">'+cgAv(id)+'<span class="cg-nm"><b>'+esc(m.n)+'</b><span>'+cgWho(id)+'</span><span class="cnt">'+
    m.nb+(m.nb===1?' buy':' buys')+' · '+m.ns+(m.ns===1?' sale':' sales')+(m.last?' · '+cgDate(m.last):'')+'</span></span>'+
@@ -4549,15 +4851,17 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
 
  const CP={d:null,prom:null};
  function cpMoney(v){return '$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
- function cpPct(v){const c=v>0?'pos':v<0?'neg':'flat';return '<span class="'+c+'">'+(v>0?'+':'')+Number(v).toFixed(2)+'%</span>'}
+ function cpPct(v){const c=v>0?'pos':v<0?'neg':'flat';return '<span class="'+c+'">'+(v>0?'+':v<0?'−':'')+Math.abs(Number(v)).toFixed(2)+'%</span>'}
+ /* reasons are written by the job with computer dates and hyphens: show them like the rest of the page */
+ function cpTxt(t){return tidyPct(String(t||'').replace(/\b(20\d\d-\d\d-\d\d)\b/g,(m,d)=>cpDate(d)))}
  function cpDate(d){if(!d)return '';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{month:'short',day:'numeric'})}
  function cpChart(series){
   const all=series.flatMap(s=>s.pts.map(p=>p[1]));if(all.length<2)return '';
   const dates=[...new Set(series.flatMap(s=>s.pts.map(p=>p[0])))].sort();
   const W=640,H=220,L=52,R=10,T=10,B=24,lo=Math.min(...all,5000)*0.98,hi=Math.max(...all)*1.02;
   const X=d=>L+(W-L-R)*dates.indexOf(d)/Math.max(1,dates.length-1), Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo||1));
-  let g='';for(let i=0;i<=3;i++){const v=lo+(hi-lo)*i/3;g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v).toFixed(1)+'" y2="'+Y(v).toFixed(1)+'" style="stroke:var(--line)"/><text x="'+(L-6)+'" y="'+(Y(v)+4).toFixed(1)+'" text-anchor="end" style="fill:var(--faint);font:10px var(--mono)">$'+Math.round(v).toLocaleString('en-US')+'</text>'}
-  const ticks=[0,Math.floor(dates.length/2),dates.length-1].map(i=>'<text x="'+X(dates[i]).toFixed(1)+'" y="'+(H-6)+'" text-anchor="'+(i===0?'start':i===dates.length-1?'end':'middle')+'" style="fill:var(--faint);font:10px var(--mono)">'+cpDate(dates[i])+', '+dates[i].slice(0,4)+'</text>').join('');
+  let g='';for(let i=0;i<=3;i++){const v=lo+(hi-lo)*i/3;g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v).toFixed(1)+'" y2="'+Y(v).toFixed(1)+'" style="stroke:var(--line)"/><text x="'+(L-6)+'" y="'+(Y(v)+4).toFixed(1)+'" text-anchor="end" style="fill:var(--faint);font:12px var(--mono)">$'+Math.round(v).toLocaleString('en-US')+'</text>'}
+  const ticks=[0,Math.floor(dates.length/2),dates.length-1].map(i=>'<text x="'+X(dates[i]).toFixed(1)+'" y="'+(H-6)+'" text-anchor="'+(i===0?'start':i===dates.length-1?'end':'middle')+'" style="fill:var(--faint);font:12px var(--mono)">'+cpDate(dates[i])+', '+dates[i].slice(0,4)+'</text>').join('');
   const lines=series.map(s=>'<polyline fill="none" stroke-width="'+(s.w||1.6)+'" style="stroke:'+s.c+'"'+(s.dash?' stroke-dasharray="4 3"':'')+' points="'+s.pts.map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')+'"/>').join('');
   return '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Backtest equity curves">'+g+ticks+lines+'</svg><div class="cp-leg">'+series.map(s=>'<span><i style="background:'+s.c+'"></i>'+s.n+'</span>').join('')+'</div>'}
  function cpRender(){
@@ -4578,12 +4882,12 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    '<p class="cg-sub" style="margin-top:8px">Backtest only, not part of the forward record. The selective track finished ahead of SPY, but two IREN trades made most of its profit, and committee-overlap buys did not beat other disclosed buys on average. Not evidence of an edge.</p>';
   const hs=hy.selective;
   h+='<h3 class="cg-h">Selective track · what it would hold now · backtest, as of '+cpDate(hy.as_of)+'</h3><div class="panel cp-wrap"><table class="cp-tbl"><thead><tr><th>Stock</th><th>Copied from</th><th>Value</th><th>Return</th></tr></thead><tbody>'+
-   (hs.open_positions.length?hs.open_positions.map(o=>'<tr><td><b>'+esc(o.ticker)+'</b><small>'+esc((o.company&&o.company.industry)||'')+'</small></td><td>'+esc(o.politician)+'<small>'+esc(o.owner)+'</small></td><td>'+cpMoney(o.value)+'</td><td>'+cpPct(o.return_pct)+'</td></tr><tr><td colspan="4"><span class="cp-why">'+esc(o.reason)+'</span></td></tr>').join(''):'<tr><td colspan="4">No selective positions.</td></tr>')+
+   (hs.open_positions.length?hs.open_positions.map(o=>'<tr><td><b>'+esc(o.ticker)+'</b><small>'+esc((o.company&&o.company.industry)||'')+'</small></td><td>'+esc(o.politician)+'<small>'+esc(o.owner)+'</small></td><td>'+cpMoney(o.value)+'</td><td>'+cpPct(o.return_pct)+'</td></tr><tr><td colspan="4"><span class="cp-why">'+esc(cpTxt(o.reason))+'</span></td></tr>').join(''):'<tr><td colspan="4">No selective positions.</td></tr>')+
    '</tbody></table></div><p class="cg-sub" style="margin-top:6px">Backtest holdings, not the forward account. Cash '+cpMoney(hs.cash)+'.</p>';
   h+='<h3 class="cg-h">Selective track · recent backtest trades and why</h3><div class="panel"><ul class="cp-list">'+
-   hs.recent_closed.slice().reverse().slice(0,6).map(c=>'<li><span class="cp-tag">'+(c.return_pct>0?'WON':'LOST')+'</span><b>'+esc(c.ticker)+'</b> · '+esc(c.politician)+' · '+cpDate(c.entry)+' to '+cpDate(c.exit)+' · '+cpPct(c.return_pct)+'<span class="cp-why">'+esc(c.reason)+' Exit: '+esc(c.exit_reason==='90d hold'?'held the full 90 days':c.exit_reason==='mirrored sale'?"sold after the member’s sale was disclosed":c.exit_reason)+'.</span></li>').join('')+'</ul></div>';
+   hs.recent_closed.slice().reverse().slice(0,6).map(c=>'<li><span class="cp-tag">'+(c.return_pct>0?'WON':'LOST')+'</span><b>'+esc(c.ticker)+'</b> · '+esc(c.politician)+' · '+cpDate(c.entry)+' to '+cpDate(c.exit)+' · '+cpPct(c.return_pct)+'<span class="cp-why">'+esc(cpTxt(c.reason))+' Exit: '+esc(c.exit_reason==='90d hold'?'held the full 90 days':c.exit_reason==='mirrored sale'?"sold after the member’s sale was disclosed":c.exit_reason)+'.</span></li>').join('')+'</ul></div>';
   h+='<h3 class="cg-h">Selective track · recently skipped buys and why</h3><div class="panel"><ul class="cp-list">'+
-   hs.recent_skipped.slice().reverse().slice(0,8).map(c=>'<li><span class="cp-tag">SKIPPED</span><b>'+esc(c.ticker)+'</b> · '+esc(c.politician)+' · '+cpDate(c.date)+'<span class="cp-why">'+esc(c.reason)+'</span></li>').join('')+'</ul></div>';
+   hs.recent_skipped.slice().reverse().slice(0,8).map(c=>'<li><span class="cp-tag">SKIPPED</span><b>'+esc(c.ticker)+'</b> · '+esc(c.politician)+' · '+cpDate(c.date)+'<span class="cp-why">'+esc(cpTxt(c.reason))+'</span></li>').join('')+'</ul></div>';
   h+='<h3 class="cg-h">What Book 1 would hold now · backtest, as of '+cpDate(hy.as_of)+'</h3><div class="panel cp-wrap"><table class="cp-tbl"><thead><tr><th>Stock</th><th>Copied from</th><th class="cp-hide-phone">Filed</th><th class="cp-hide-phone">Entered</th><th>Value</th><th>Return</th></tr></thead><tbody>'+
    hy.book2.open_positions.map(o=>'<tr><td><b>'+esc(o.ticker)+'</b><small>exit by '+cpDate(o.time_exit_due)+' or when their sale is filed</small></td><td>'+esc(o.politician)+'<small>'+esc(o.owner)+'</small></td><td class="cp-hide-phone">'+cpDate(o.filed)+'</td><td class="cp-hide-phone">'+cpDate(o.entry)+'</td><td>'+cpMoney(o.value)+'</td><td>'+cpPct(o.return_pct)+'</td></tr>').join('')+
    '</tbody></table></div><p class="cg-sub" style="margin-top:6px">These are backtest holdings, not positions of the forward account. Cash '+cpMoney(hy.book2.cash)+'.</p>';
@@ -4634,7 +4938,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  function cgLoad(){if(CG.prom)return CG.prom;
   CG.prom=fetch('congress.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{CG.d=d;
    const u=d.updated||'', ud=u.slice(0,10), t=new Date(u);
-   $('cgUpd').textContent=u?'updated '+(ud===d.today&&!isNaN(t)?t.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}):cgDate(ud)):'';
+   $('cgUpd').textContent=u?'updated '+(isNaN(t)?cgDate(ud):(()=>{const n=etParts(new Date()), hm=t.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'});return ud===n.year+'-'+n.month+'-'+n.day?'today, '+hm:cgDate(ud)+', '+hm})()):'';
    return d}).catch(e=>{CG.prom=null;throw e});
   return CG.prom}
  function cgShow(pid){
@@ -4645,6 +4949,8 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  $('cgBody').addEventListener('click',e=>{
   const mo=e.target.closest('[data-cg="more"]');if(mo){CG.more=true;cgRender();return}
   const tr=e.target.closest('button.cg-tr[data-t]');if(tr&&CG.pid)cgChart(CG.pid,tr.dataset.t)});
+ $('cgBody').addEventListener('change',e=>{if(e.target.id==='cgOnly'){store.set('bl.cgstocks',e.target.checked?'1':'0');cgRender();const c=$('cgOnly');if(c)c.focus()}});
+ addEventListener('resize',()=>{if(CG.d&&CG.view==='latest'&&!CG.pid&&$('cgBody').clientWidth&&CG.cols!==cgColN())cgRender()});
  $('cgBody').addEventListener('input',e=>{if(e.target.id!=='cgQ')return;CG.q=e.target.value.trim().toLowerCase();const pos=e.target.selectionStart;cgRender();const q=$('cgQ');if(q){q.focus();try{q.setSelectionRange(pos,pos)}catch(_){}}});
  const TABS=['today','plan','record','congress','how'];
  function defaultTab(){
@@ -4662,7 +4968,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   document.querySelectorAll('[data-tab]').forEach(el=>el.classList.toggle('tabon',el.dataset.tab.split(' ').includes(tab)));
   document.querySelectorAll('[data-go]').forEach(a=>{const on=a.dataset.go===tab;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(fromHash){if(anchor){const el=document.getElementById(anchor);if(el)el.scrollIntoView()}else window.scrollTo(0,0)}
-  if(tab==='today'&&LAST)render(LAST);
+  if((tab==='today'||tab==='record')&&LAST)render(LAST);   /* charts drawn while hidden guess their width */
   if(tab==='congress')cgShow(cgP);
  }
 
@@ -4678,13 +4984,34 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  document.querySelectorAll('details.fold').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&LAST)try{render(LAST)}catch(e){}}));
  const skipA=document.querySelector('.skip');
  if(skipA)skipA.addEventListener('click',e=>{e.preventDefault();const m=document.getElementById('main');if(m){m.focus({preventScroll:true});m.scrollIntoView()}});
- (function(){
-  const n=etParts(new Date()), m=Number(n.hour)*60+Number(n.minute);
+ /* "Now" marks a step only when it is happening: step 3 needs a trade that is really open */
+ railNow=()=>{
+  const n=etParts(new Date()), m=Number(n.hour)*60+Number(n.minute), D=LAST||{};
   const wd=new Date().toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short'});
+  const today=fileDay(D)===n.year+'-'+n.month+'-'+n.day, inTrade=today&&Object.values(D.stocks||{}).some(b=>b&&(b.status==='up'||b.status==='down'));
   let step=1, tag='Next';
-  if(!/Sat|Sun/.test(wd)){ if(m>=570&&m<585){step=1;tag='Now'} else if(m>=585&&m<660){step=2;tag='Now'} else if(m>=660&&m<960){step=3;tag='Now'} }
-  const li=document.querySelector('#howRail .rstep[data-step="'+step+'"]');
-  if(li){li.classList.add('focal');const t=li.querySelector('.t');if(t)t.insertAdjacentHTML('beforeend','<span class="rtag">'+tag+'</span>')}
+  if(!/Sat|Sun/.test(wd)&&!mktClosed(D)){if(inTrade){step=3;tag='Now'}else if(m>=570&&m<585)tag='Now';else if(m>=585&&m<660){step=2;tag='Now'}}
+  document.querySelectorAll('#howRail .rstep').forEach(li=>{const on=li.dataset.step===String(step);li.classList.toggle('focal',on);const t=li.querySelector('.t'), old=li.querySelector('.rtag');
+   if(old&&(!on||old.textContent!==tag))old.remove();
+   if(on&&t&&!li.querySelector('.rtag'))t.insertAdjacentHTML('beforeend','<span class="rtag">'+tag+'</span>')});
+ };
+ railNow();
+ (function(){
+  const h=$('helpLine'); h.hidden=store.get('bl.seen')==='1';
+  const seen=()=>{store.set('bl.seen','1');h.hidden=true};
+  $('helpX').onclick=seen; h.querySelector('a').addEventListener('click',seen);
+  const sp=$('setSplash'); sp.checked=store.get('bl.splash')!=='0'; sp.onchange=()=>store.set('bl.splash',sp.checked?'1':'0');
+  const off=()=>{const o=$('offline');o.hidden=navigator.onLine!==false;if(!o.hidden){const u=LAST&&LAST.updated?new Date(LAST.updated):null;o.textContent='You’re offline. This is the last saved copy'+(u?', from '+u.toLocaleString('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'2-digit'})+' ET':'')+'.'}};
+  off(); setTimeout(off,1500); addEventListener('offline',off); addEventListener('online',()=>{off();load()});
+  if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+  const HL=[['data.json','Trades and prices','every 5 minutes while the market is open',.5,96],['plan.json','Morning plan','evenings, and again before the open',72,72],['corridor.json','Rhyme & Corridor','every 15 minutes while the market is open',.75,96],['crypto.json','Crypto','every evening',30,30],['value.json','Crypto value','every evening',30,30],['learn.json','What it’s learning','after each trading day',100,100],['congress.json','Congress filings','weekdays at 6 PM',100,100],['congress_paper.json','Congress paper account','weekdays at 6 PM',100,100]];
+  $('foldHealth').addEventListener('toggle',()=>{if(!$('foldHealth').open)return;
+   const open=LAST&&!mktClosed(LAST);
+   Promise.all(HL.map(x=>fetch(x[0]+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>d.updated||d.built||d.generated_at||d.generated||null).catch(()=>null))).then(U=>{
+    setH($('healthL'),HL.map((x,i)=>{const d=U[i]?new Date(U[i]):null, ok=d&&!isNaN(d), age=ok?(Date.now()-d)/36e5:1e9, late=age>(open?x[3]:x[4]);
+     return '<li class="'+(late?'late':'')+'"><i></i><span>'+x[1]+'<small>'+(late?'Late. Should update ':'Updates ')+x[2]+'</small></span><time>'+(ok?d.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'no time')+'</time></li>'}).join(''))})});
+  fetch('week/index.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(W=>{if(!W.length)return;$('foldWeeks').hidden=false;
+   setH($('wkList'),W.map(w=>'<li><a href="week/'+esc(w.id)+'.html">'+esc(w.label)+'<span>'+(w.n?w.n+' trade'+(w.n===1?'':'s')+' · account '+sgn1(w.acct):'no trades')+'</span></a></li>').join(''))}).catch(()=>{});
  })();
  window.addEventListener('hashchange',()=>showTab(true));
  showTab(false);
