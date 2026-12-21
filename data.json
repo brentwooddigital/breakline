@@ -102,37 +102,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T11:55:31-05:00",
+  "asof": "2026-12-21T12:00:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.0%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.56,
+   "price": 17.71,
    "prev": 17.39,
-   "chg_pct": 1.0,
-   "move": "Up 1.0% from yesterday's close of 17.4.",
-   "why": "Up 1.0% from yesterday's close of 17.4.",
+   "chg_pct": 1.8,
+   "move": "Up 1.8% from yesterday's close of 17.4.",
+   "why": "Up 1.8% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.35,
+   "price": 81.44,
    "prev": 81.37,
-   "chg_pct": -0.0,
-   "move": "Flat from yesterday's close of 81.37.",
+   "chg_pct": 0.1,
+   "move": "Up 0.1% from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Flat from yesterday's close of 81.37. MT Newswires: Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution",
+   "why": "Up 0.1% from yesterday's close of 81.37. MT Newswires: Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution",
    "headline": {
     "source": "MT Newswires",
     "title": "Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution"
@@ -141,9 +141,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.011,
-   "chg_bps": 3.2,
-   "move": "10-year is 5.01%, up 3.2 bp."
+   "price": 5.01,
+   "chg_bps": 3.1,
+   "move": "10-year is 5.01%, up 3.1 bp."
   }
  },
  "curve": [
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "12:00 PM",
+ "next_check": "12:05 PM",
  "mode": "paper",
- "updated": "2026-12-21T11:55:30-05:00",
+ "updated": "2026-12-21T12:00:29-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -467,7 +467,8 @@
      "11:35",
      "11:40",
      "11:45",
-     "11:50"
+     "11:50",
+     "11:55"
     ],
     "closes": [
      732.66,
@@ -498,7 +499,8 @@
      730.43,
      729.41,
      729.46,
-     729.09
+     729.09,
+     729.26
     ],
     "box": {
      "hi": 733.45,
@@ -737,7 +739,7 @@
       "h": 730.49,
       "l": 729.27,
       "c": 729.41,
-      "v": 183353.0
+      "v": 333238.0
      },
      {
       "t": "11:45",
@@ -754,6 +756,14 @@
       "l": 729.03,
       "c": 729.09,
       "v": 118384.197236
+     },
+     {
+      "t": "11:55",
+      "o": 729.09,
+      "h": 729.43,
+      "l": 728.93,
+      "c": 729.26,
+      "v": 121827.0
      }
     ],
     "opens": [
@@ -785,7 +795,8 @@
      730.16,
      730.44,
      729.44,
-     729.44
+     729.44,
+     729.09
     ],
     "highs": [
      733.45,
@@ -816,7 +827,8 @@
      730.56,
      730.49,
      729.87,
-     729.48
+     729.48,
+     729.43
     ],
     "lows": [
      731.27,
@@ -847,7 +859,8 @@
      730.03,
      729.27,
      729.26,
-     729.03
+     729.03,
+     728.93
     ],
     "volumes": [
      1276850.577835,
@@ -876,9 +889,10 @@
      270976.0,
      558216.783298,
      154506.0,
-     183353.0,
+     333238.0,
      182419.0,
-     118384.197236
+     118384.197236,
+     121827.0
     ],
     "shadows": [
      {
@@ -916,9 +930,10 @@
      730.9582,
      730.9298,
      730.9223,
-     730.9046,
-     730.8846,
-     730.8689
+     730.8905,
+     730.871,
+     730.8555,
+     730.84
     ]
    },
    "levels": [
@@ -1142,7 +1157,8 @@
      "11:35",
      "11:40",
      "11:45",
-     "11:50"
+     "11:50",
+     "11:55"
     ],
     "closes": [
      680.16,
@@ -1173,7 +1189,8 @@
      674.73,
      673.91,
      674.22,
-     673.96
+     673.96,
+     674.37
     ],
     "box": {
      "hi": 681.6,
@@ -1412,7 +1429,7 @@
       "h": 674.81,
       "l": 673.68,
       "c": 673.91,
-      "v": 225803.250352
+      "v": 388158.250352
      },
      {
       "t": "11:45",
@@ -1429,6 +1446,14 @@
       "l": 673.87,
       "c": 673.96,
       "v": 162844.0
+     },
+     {
+      "t": "11:55",
+      "o": 673.96,
+      "h": 674.48,
+      "l": 673.67,
+      "c": 674.37,
+      "v": 175670.0
      }
     ],
     "opens": [
@@ -1460,7 +1485,8 @@
      674.15,
      674.71,
      673.85,
-     674.21
+     674.21,
+     673.96
     ],
     "highs": [
      681.6,
@@ -1491,7 +1517,8 @@
      674.84,
      674.81,
      674.55,
-     674.29
+     674.29,
+     674.48
     ],
     "lows": [
      678.45,
@@ -1522,7 +1549,8 @@
      674.0,
      673.68,
      673.84,
-     673.87
+     673.87,
+     673.67
     ],
     "volumes": [
      1317576.56798,
@@ -1551,9 +1579,10 @@
      227235.0,
      214613.0,
      343611.0,
-     225803.250352,
+     388158.250352,
      119382.04985,
-     162844.0
+     162844.0,
+     175670.0
     ],
     "shadows": [
      {
@@ -1591,9 +1620,10 @@
      676.1162,
      676.0813,
      676.0333,
-     675.9955,
-     675.9769,
-     675.9498
+     675.9693,
+     675.9512,
+     675.9248,
+     675.8992
     ]
    },
    "levels": [
