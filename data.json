@@ -102,7 +102,7 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T12:10:32-05:00",
+  "asof": "2026-12-21T12:15:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
@@ -117,33 +117,33 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.74,
+   "price": 17.72,
    "prev": 17.39,
-   "chg_pct": 2.0,
-   "move": "Up 2.0% from yesterday's close of 17.4.",
-   "why": "Up 2.0% from yesterday's close of 17.4.",
+   "chg_pct": 1.9,
+   "move": "Up 1.9% from yesterday's close of 17.4.",
+   "why": "Up 1.9% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.2,
+   "price": 81.19,
    "prev": 81.37,
    "chg_pct": -0.2,
    "move": "Down 0.2% from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.2% from yesterday's close of 81.37. MT Newswires: Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution",
+   "why": "Down 0.2% from yesterday's close of 81.37. 24/7 Wall St.: Can Oil Majors Replace a $9,385 Yearly Income? A $250K Dividend Test",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution"
+    "source": "24/7 Wall St.",
+    "title": "Can Oil Majors Replace a $9,385 Yearly Income? A $250K Dividend Test"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.013,
-   "chg_bps": 3.4,
-   "move": "10-year is 5.01%, up 3.4 bp."
+   "price": 5.016,
+   "chg_bps": 3.7,
+   "move": "10-year is 5.02%, up 3.7 bp."
   }
  },
  "curve": [
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "12:15 PM",
+ "next_check": "12:20 PM",
  "mode": "paper",
- "updated": "2026-12-21T12:10:29-05:00",
+ "updated": "2026-12-21T12:15:29-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -470,7 +470,8 @@
      "11:50",
      "11:55",
      "12:00",
-     "12:05"
+     "12:05",
+     "12:10"
     ],
     "closes": [
      732.66,
@@ -504,7 +505,8 @@
      729.1,
      729.26,
      729.6,
-     729.09
+     729.09,
+     728.57
     ],
     "box": {
      "hi": 733.45,
@@ -525,6 +527,11 @@
       "i": 5,
       "label": "passed",
       "kind": "skip"
+     },
+     {
+      "i": 32,
+      "kind": "move",
+      "label": "MOVE \u2193"
      }
     ],
     "prev_close": 727.32,
@@ -765,9 +772,9 @@
       "t": "11:55",
       "o": 729.09,
       "h": 729.43,
-      "l": 728.93,
+      "l": 728.92,
       "c": 729.26,
-      "v": 121827.0
+      "v": 228515.0
      },
      {
       "t": "12:00",
@@ -784,6 +791,14 @@
       "l": 729.04,
       "c": 729.09,
       "v": 119081.0
+     },
+     {
+      "t": "12:10",
+      "o": 729.07,
+      "h": 729.1,
+      "l": 728.35,
+      "c": 728.57,
+      "v": 214965.0
      }
     ],
     "opens": [
@@ -818,7 +833,8 @@
      729.43,
      729.09,
      729.25,
-     729.6
+     729.6,
+     729.07
     ],
     "highs": [
      733.45,
@@ -852,7 +868,8 @@
      729.48,
      729.43,
      729.72,
-     729.6
+     729.6,
+     729.1
     ],
     "lows": [
      731.27,
@@ -884,9 +901,10 @@
      729.27,
      729.26,
      729.03,
-     728.93,
+     728.92,
      729.08,
-     729.04
+     729.04,
+     728.35
     ],
     "volumes": [
      1276850.577835,
@@ -918,9 +936,10 @@
      333238.0,
      341824.0,
      215606.197236,
-     121827.0,
+     228515.0,
      124730.0,
-     119081.0
+     119081.0,
+     214965.0
     ],
     "shadows": [
      {
@@ -961,9 +980,10 @@
      730.8905,
      730.8544,
      730.8272,
-     730.8122,
-     730.7996,
-     730.7859
+     730.7993,
+     730.7869,
+     730.7734,
+     730.7406
     ]
    },
    "levels": [
@@ -1071,7 +1091,22 @@
      "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
-   "late": null,
+   "late": {
+    "signal_time": "12:15",
+    "side": -1,
+    "level": 728.71,
+    "entry": 728.57,
+    "stop": 730.52,
+    "status": "open",
+    "exit_time": null,
+    "exit": null,
+    "result": null,
+    "reason": null,
+    "option": "puts, paper context only",
+    "date": "2026-12-21",
+    "planned_exit": "15:30",
+    "last_c": 728.57
+   },
    "action": {
     "word": "NO BUY",
     "tone": "none",
@@ -1190,7 +1225,8 @@
      "11:50",
      "11:55",
      "12:00",
-     "12:05"
+     "12:05",
+     "12:10"
     ],
     "closes": [
      680.16,
@@ -1224,7 +1260,8 @@
      673.96,
      674.37,
      674.97,
-     674.32
+     674.32,
+     673.72
     ],
     "box": {
      "hi": 681.6,
@@ -1487,7 +1524,7 @@
       "h": 674.48,
       "l": 673.67,
       "c": 674.37,
-      "v": 175670.0
+      "v": 271429.0
      },
      {
       "t": "12:00",
@@ -1504,6 +1541,14 @@
       "l": 674.22,
       "c": 674.32,
       "v": 95254.0
+     },
+     {
+      "t": "12:10",
+      "o": 674.29,
+      "h": 674.31,
+      "l": 673.49,
+      "c": 673.72,
+      "v": 109306.209991
      }
     ],
     "opens": [
@@ -1538,7 +1583,8 @@
      674.21,
      673.96,
      674.47,
-     674.95
+     674.95,
+     674.29
     ],
     "highs": [
      681.6,
@@ -1572,7 +1618,8 @@
      674.29,
      674.48,
      675.07,
-     674.95
+     674.95,
+     674.31
     ],
     "lows": [
      678.45,
@@ -1606,7 +1653,8 @@
      673.87,
      673.67,
      674.17,
-     674.22
+     674.22,
+     673.49
     ],
     "volumes": [
      1317576.56798,
@@ -1638,9 +1686,10 @@
      388158.250352,
      188969.04985,
      258593.0,
-     175670.0,
+     271429.0,
      128911.53081,
-     95254.0
+     95254.0,
+     109306.209991
     ],
     "shadows": [
      {
@@ -1681,9 +1730,10 @@
      675.9693,
      675.9408,
      675.8998,
-     675.8748,
-     675.8629,
-     675.8523
+     675.8615,
+     675.8498,
+     675.8395,
+     675.8221
     ]
    },
    "levels": [
