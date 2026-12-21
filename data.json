@@ -102,37 +102,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T15:35:57-05:00",
+  "asof": "2026-12-21T15:40:57-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.92,
+   "price": 16.95,
    "prev": 17.39,
-   "chg_pct": -2.7,
-   "move": "Down 2.7% from yesterday's close of 17.4.",
-   "why": "Down 2.7% from yesterday's close of 17.4.",
+   "chg_pct": -2.5,
+   "move": "Down 2.5% from yesterday's close of 17.4.",
+   "why": "Down 2.5% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.65,
+   "price": 81.66,
    "prev": 81.37,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 81.37.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.3% from yesterday's close of 81.37. Reuters: Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+   "why": "Up 0.4% from yesterday's close of 81.37. Reuters: Oil settles higher as Middle East attacks outweigh concerns about oversupply",
    "headline": {
     "source": "Reuters",
     "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply"
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "3:40 PM",
+ "next_check": "3:45 PM",
  "mode": "paper",
- "updated": "2026-12-21T15:35:57-05:00",
+ "updated": "2026-12-21T15:40:56-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -511,7 +511,8 @@
      "15:15",
      "15:20",
      "15:25",
-     "15:30"
+     "15:30",
+     "15:35"
     ],
     "closes": [
      732.66,
@@ -586,7 +587,8 @@
      731.12,
      731.06,
      731.08,
-     730.91
+     730.91,
+     730.99
     ],
     "box": {
      "hi": 733.45,
@@ -1187,7 +1189,7 @@
       "h": 731.27,
       "l": 730.87,
       "c": 731.06,
-      "v": 168552.0
+      "v": 363438.0
      },
      {
       "t": "15:25",
@@ -1204,6 +1206,14 @@
       "l": 730.78,
       "c": 730.91,
       "v": 126476.0
+     },
+     {
+      "t": "15:35",
+      "o": 730.93,
+      "h": 731.14,
+      "l": 730.86,
+      "c": 730.99,
+      "v": 120329.0
      }
     ],
     "opens": [
@@ -1279,7 +1289,8 @@
      731.16,
      731.12,
      731.02,
-     731.06
+     731.06,
+     730.93
     ],
     "highs": [
      733.45,
@@ -1354,7 +1365,8 @@
      731.43,
      731.27,
      731.25,
-     731.24
+     731.24,
+     731.14
     ],
     "lows": [
      731.27,
@@ -1429,7 +1441,8 @@
      730.91,
      730.87,
      730.96,
-     730.78
+     730.78,
+     730.86
     ],
     "volumes": [
      1276850.577835,
@@ -1502,9 +1515,10 @@
      237772.0,
      383732.0,
      424104.0,
-     168552.0,
+     363438.0,
      225004.0,
-     126476.0
+     126476.0,
+     120329.0
     ],
     "shadows": [
      {
@@ -1586,9 +1600,10 @@
      730.5597,
      730.5718,
      730.5831,
-     730.5868,
-     730.5919,
-     730.5941
+     730.591,
+     730.5961,
+     730.5982,
+     730.6003
     ]
    },
    "levels": [
@@ -1871,7 +1886,8 @@
      "15:15",
      "15:20",
      "15:25",
-     "15:30"
+     "15:30",
+     "15:35"
     ],
     "closes": [
      680.16,
@@ -1946,7 +1962,8 @@
      677.02,
      676.89,
      676.76,
-     676.04
+     676.04,
+     676.21
     ],
     "box": {
      "hi": 681.6,
@@ -2533,11 +2550,11 @@
      },
      {
       "t": "15:20",
-      "o": 677.0,
-      "h": 677.24,
+      "o": 677.02,
+      "h": 677.25,
       "l": 676.7,
       "c": 676.89,
-      "v": 145148.224879
+      "v": 189855.224879
      },
      {
       "t": "15:25",
@@ -2554,6 +2571,14 @@
       "l": 675.89,
       "c": 676.04,
       "v": 151387.250983
+     },
+     {
+      "t": "15:35",
+      "o": 676.05,
+      "h": 676.27,
+      "l": 675.85,
+      "c": 676.21,
+      "v": 128217.0
      }
     ],
     "opens": [
@@ -2627,9 +2652,10 @@
      676.01,
      676.74,
      677.11,
-     677.0,
+     677.02,
      676.89,
-     676.76
+     676.76,
+     676.05
     ],
     "highs": [
      681.6,
@@ -2702,9 +2728,10 @@
      676.86,
      677.58,
      677.45,
-     677.24,
+     677.25,
      677.02,
-     676.96
+     676.96,
+     676.27
     ],
     "lows": [
      678.45,
@@ -2779,7 +2806,8 @@
      676.82,
      676.7,
      676.62,
-     675.89
+     675.89,
+     675.85
     ],
     "volumes": [
      1317576.56798,
@@ -2852,9 +2880,10 @@
      276727.0,
      354475.250983,
      185920.0,
-     145148.224879,
+     189855.224879,
      92354.67324,
-     151387.250983
+     151387.250983,
+     128217.0
     ],
     "shadows": [
      {
@@ -2936,9 +2965,10 @@
      675.8365,
      675.8562,
      675.866,
-     675.8726,
-     675.8762,
-     675.8789
+     675.8747,
+     675.8783,
+     675.8809,
+     675.8821
     ]
    },
    "levels": [
