@@ -102,37 +102,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T11:30:30-05:00",
+  "asof": "2026-12-21T11:35:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.36,
+   "price": 17.54,
    "prev": 17.39,
-   "chg_pct": -0.2,
-   "move": "Down 0.2% from yesterday's close of 17.4.",
-   "why": "Down 0.2% from yesterday's close of 17.4.",
+   "chg_pct": 0.9,
+   "move": "Up 0.9% from yesterday's close of 17.4.",
+   "why": "Up 0.9% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 80.93,
+   "price": 81.06,
    "prev": 81.37,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 81.37.",
+   "chg_pct": -0.4,
+   "move": "Down 0.4% from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.5% from yesterday's close of 81.37. MT Newswires: Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution",
+   "why": "Down 0.4% from yesterday's close of 81.37. MT Newswires: Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution",
    "headline": {
     "source": "MT Newswires",
     "title": "Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution"
@@ -141,9 +141,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.018,
-   "chg_bps": 3.9,
-   "move": "10-year is 5.02%, up 3.9 bp."
+   "price": 5.013,
+   "chg_bps": 3.4,
+   "move": "10-year is 5.01%, up 3.4 bp."
   }
  },
  "curve": [
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "11:35 AM",
+ "next_check": "11:40 AM",
  "mode": "paper",
- "updated": "2026-12-21T11:30:29-05:00",
+ "updated": "2026-12-21T11:35:29-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -462,7 +462,8 @@
      "11:10",
      "11:15",
      "11:20",
-     "11:25"
+     "11:25",
+     "11:30"
     ],
     "closes": [
      732.66,
@@ -488,7 +489,8 @@
      731.64,
      730.83,
      730.54,
-     730.73
+     730.73,
+     730.16
     ],
     "box": {
      "hi": 733.45,
@@ -687,7 +689,7 @@
       "h": 731.68,
       "l": 730.49,
       "c": 730.83,
-      "v": 156352.946663
+      "v": 313065.946663
      },
      {
       "t": "11:20",
@@ -704,6 +706,14 @@
       "l": 730.26,
       "c": 730.73,
       "v": 150258.0
+     },
+     {
+      "t": "11:30",
+      "o": 730.75,
+      "h": 730.85,
+      "l": 730.03,
+      "c": 730.16,
+      "v": 443642.783298
      }
     ],
     "opens": [
@@ -730,7 +740,8 @@
      732.36,
      731.66,
      730.86,
-     730.47
+     730.47,
+     730.75
     ],
     "highs": [
      733.45,
@@ -756,7 +767,8 @@
      732.44,
      731.68,
      731.11,
-     730.91
+     730.91,
+     730.85
     ],
     "lows": [
      731.27,
@@ -782,7 +794,8 @@
      731.47,
      730.49,
      730.44,
-     730.26
+     730.26,
+     730.03
     ],
     "volumes": [
      1276850.577835,
@@ -806,9 +819,10 @@
      310528.0,
      298881.0,
      294002.170025,
-     156352.946663,
+     313065.946663,
      645943.0,
-     150258.0
+     150258.0,
+     443642.783298
     ],
     "shadows": [
      {
@@ -841,9 +855,10 @@
      730.9158,
      730.9598,
      730.9857,
-     730.9859,
-     730.9688,
-     730.9642
+     730.9861,
+     730.9692,
+     730.9647,
+     730.9412
     ]
    },
    "levels": [
@@ -969,8 +984,8 @@
    },
    "walls": {
     "expiration": "2026-12-21",
-    "price": 732.24,
-    "at": "2026-12-21T11:00:31-05:00",
+    "price": 730.16,
+    "at": "2026-12-21T11:35:31-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 14357
@@ -986,7 +1001,7 @@
     },
     "busiest": {
      "strike": 731.0,
-     "vol": 411425
+     "vol": 574032
     }
    },
    "odds": {
@@ -1062,7 +1077,8 @@
      "11:10",
      "11:15",
      "11:20",
-     "11:25"
+     "11:25",
+     "11:30"
     ],
     "closes": [
      680.16,
@@ -1088,7 +1104,8 @@
      675.57,
      674.67,
      674.39,
-     674.76
+     674.76,
+     674.14
     ],
     "box": {
      "hi": 681.6,
@@ -1287,7 +1304,7 @@
       "h": 675.64,
       "l": 674.29,
       "c": 674.67,
-      "v": 232154.0
+      "v": 360808.0
      },
      {
       "t": "11:20",
@@ -1304,6 +1321,14 @@
       "l": 674.03,
       "c": 674.76,
       "v": 127973.0
+     },
+     {
+      "t": "11:30",
+      "o": 674.79,
+      "h": 675.02,
+      "l": 673.93,
+      "c": 674.14,
+      "v": 125465.0
      }
     ],
     "opens": [
@@ -1330,7 +1355,8 @@
      676.73,
      675.62,
      674.66,
-     674.35
+     674.35,
+     674.79
     ],
     "highs": [
      681.6,
@@ -1356,7 +1382,8 @@
      676.81,
      675.64,
      675.01,
-     674.8
+     674.8,
+     675.02
     ],
     "lows": [
      678.45,
@@ -1382,7 +1409,8 @@
      675.23,
      674.29,
      674.13,
-     674.03
+     674.03,
+     673.93
     ],
     "volumes": [
      1317576.56798,
@@ -1406,9 +1434,10 @@
      266308.137532,
      214170.44364,
      267783.549913,
-     232154.0,
+     360808.0,
      181068.023141,
-     127973.0
+     127973.0,
+     125465.0
     ],
     "shadows": [
      {
@@ -1441,9 +1470,10 @@
      676.262,
      676.2741,
      676.2629,
-     676.23,
-     676.1989,
-     676.1779
+     676.2124,
+     676.1821,
+     676.1615,
+     676.1399
     ]
    },
    "levels": [
@@ -1483,8 +1513,13 @@
      true
     ],
     [
-     "Most puts",
+     "Most open",
      675.0,
+     false
+    ],
+    [
+     "Most puts",
+     674.0,
      false
     ],
     [
@@ -1559,15 +1594,15 @@
    },
    "walls": {
     "expiration": "2026-12-21",
-    "price": 676.35,
-    "at": "2026-12-21T11:00:33-05:00",
+    "price": 674.14,
+    "at": "2026-12-21T11:35:32-05:00",
     "call_wall": {
      "strike": 689.0,
      "oi": 20753
     },
     "put_wall": {
-     "strike": 675.0,
-     "oi": 22586
+     "strike": 674.0,
+     "oi": 21420
     },
     "magnet": {
      "strike": 675.0,
@@ -1576,7 +1611,7 @@
     },
     "busiest": {
      "strike": 675.0,
-     "vol": 222238
+     "vol": 324008
     }
    }
   }
