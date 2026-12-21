@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-20T16:20:23-05:00",
+ "built": "2026-12-21T07:00:24-05:00",
  "for": "2026-12-21",
  "for_label": "Monday, Dec 21",
- "title": "Tomorrow's plan",
- "phase": "evening",
+ "title": "Today's plan",
+ "phase": "premarket",
  "flags": [
   {
    "tone": "warn",
@@ -17,10 +17,6 @@
   {
    "tone": "info",
    "text": "SPX gamma (Dec 18): positive, the usual state. Moves tend to be calmer. Context only."
-  },
-  {
-   "tone": "info",
-   "text": "VIX down 15% to 17.4. Calmer tape, cheaper options."
   }
  ],
  "timeline": [
@@ -43,28 +39,28 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
-   "price": 17.39,
-   "prev": 20.39,
-   "chg_pct": -14.7,
-   "move": "Down 14.7% from yesterday's close of 20.4.",
-   "why": "Down 14.7% from yesterday's close of 20.4.",
+   "price": 17.61,
+   "prev": 17.39,
+   "chg_pct": 1.3,
+   "move": "Up 1.3% from yesterday's close of 17.4.",
+   "why": "Up 1.3% from yesterday's close of 17.4.",
    "headline": null,
-   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 80.69,
-   "prev": 80.57,
-   "chg_pct": 0.1,
-   "move": "Up 0.1% from yesterday's close of 80.57.",
+   "price": 80.87,
+   "prev": 81.37,
+   "chg_pct": -0.6,
+   "move": "Down 0.6% from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.1% from yesterday's close of 80.57. InvestorsHub: Goldman Sachs Identifies AI Investment, Interest Rates and Oil Prices as Key Market Risks",
+   "why": "Down 0.6% from yesterday's close of 81.37. Oilprice.com: Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
    "headline": {
-    "source": "InvestorsHub",
-    "title": "Goldman Sachs Identifies AI Investment, Interest Rates and Oil Prices as Key Market Risks"
+    "source": "Oilprice.com",
+    "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -74,9 +70,21 @@
    "chg_bps": 0.8,
    "move": "10-year is 4.98%, up 0.8 bp."
   },
-  "asof": "2026-12-20T16:20:24-05:00"
+  "asof": "2026-12-21T07:00:24-05:00"
  },
  "market_news": [
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
+   "source": "Yahoo Finance",
+   "time": "Mon 4:00 AM",
+   "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+  },
+  {
+   "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
+   "source": "Yahoo Finance",
+   "time": "Mon 5:00 AM",
+   "url": "https://finance.yahoo.com/markets/article/even-if-youve-never-bought-ai-stocks-theyre-probably-in-your-portfolio-100000480.html"
+  },
   {
    "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
    "source": "Yahoo Finance",
@@ -84,22 +92,10 @@
    "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html"
   },
   {
-   "title": "Investors need to stop chasing the next hot stock in 2027",
-   "source": "Yahoo Finance",
-   "time": "Sun 5:30 AM",
-   "url": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html"
-  },
-  {
-   "title": "Anthropic\u2019s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
-   "source": "Barrons.com",
-   "time": "Sun 2:00 PM",
-   "url": "https://www.barrons.com/articles/anthropic-nasdaq-100-pce-inflation-data-e6836274?siteid=yhoof2&yptr=yahoo"
-  },
-  {
-   "title": "\u201c80% of Our Volume\u201d for Fiscal 2027 Is Already Committed, Says Micron\u2019s CEO. Bears Are Fighting Over the Last 20%",
-   "source": "TIKR",
-   "time": "Sun 11:51 AM",
-   "url": "https://www.tikr.com/blog/80-of-our-volume-for-fiscal-2027-is-already-committed-says-microns-ceo-bears-are-fighting-over-the-last-20?ref=yahoofinance&tlnk=yf-261220-4c2j2p9m"
+   "title": "Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up",
+   "source": "MT Newswires",
+   "time": "Mon 6:09 AM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tech-deck-lift-wall-street-110903561.html"
   }
  ],
  "tickers": {
@@ -107,11 +103,11 @@
    "night": null,
    "walls": {
     "Most calls": 740.0,
-    "Most puts": 715.0,
-    "Most open": 720.0,
+    "Most puts": 726.0,
+    "Most open": 727.0,
     "Busiest strike": 725.0
    },
-   "last": 727.32,
+   "last": 731.52,
    "pc": 727.32,
    "ph": 728.45,
    "pl": 714.69,
@@ -125,13 +121,13 @@
     "R2": 737.25,
     "R3": 746.04
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 0.58,
+   "pmh": 731.55,
+   "pml": 729.75,
    "typ_box_pct": 0.424,
    "typ_box_usd": 3.08,
-   "trend5": 2.8,
-   "trend_days": 5,
+   "trend5": 0.7,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-17",
@@ -139,21 +135,20 @@
     "r": 26.8
    },
    "watch": [
-    "Break up: take 1/3 at R1 732.28, then R2 737.25. Prior-day high 728.45 is in the way.",
+    "Break up: take 1/3 at R1 732.28, then R2 737.25.",
     "Break down: take 1/3 at P 723.49, then S1 718.52.",
-    "Open interest (yesterday's close): most calls at 740, most puts at 715. Most open overall at 720. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Mon Dec 21.)"
+    "Gapping up 0.6%. Expect a wide box; over 2\u00d7 normal means size down.",
+    "Open interest (yesterday's close): most calls at 740, most puts at 726. Most open overall at 727. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
   "QQQ": {
    "night": null,
    "walls": {
-    "Most calls": 680.0,
-    "Most puts": 662.0,
-    "Most open": 670.0,
-    "Busiest strike": 675.0
+    "Most calls": 689.0,
+    "Most puts": 675.0
    },
-   "last": 677.8,
+   "last": 681.11,
    "pc": 677.8,
    "ph": 678.0,
    "pl": 663.33,
@@ -167,13 +162,13 @@
     "R2": 687.71,
     "R3": 697.43
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 0.49,
+   "pmh": 681.9,
+   "pml": 679.81,
    "typ_box_pct": 0.738,
    "typ_box_usd": 5.0,
-   "trend5": 5.6,
-   "trend_days": 5,
+   "trend5": 4.8,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-17",
@@ -181,9 +176,9 @@
     "r": -3.8
    },
    "watch": [
-    "Break up: take 1/3 at R1 682.76, then R2 687.71. Prior-day high 678.00 is in the way.",
+    "Break up: take 1/3 at R1 682.76, then R2 687.71.",
     "Break down: take 1/3 at P 673.04, then S1 668.09.",
-    "Open interest (yesterday's close): most calls at 680, most puts at 662. Most open overall at 670. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Mon Dec 21.)"
+    "Open interest (yesterday's close): most calls at 689, most puts at 675. Most open overall at 675. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
