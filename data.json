@@ -102,7 +102,7 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T09:55:30-05:00",
+  "asof": "2026-12-21T10:00:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
@@ -117,17 +117,17 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.56,
+   "price": 17.63,
    "prev": 17.39,
-   "chg_pct": 1.0,
-   "move": "Up 1.0% from yesterday's close of 17.4.",
-   "why": "Up 1.0% from yesterday's close of 17.4.",
+   "chg_pct": 1.4,
+   "move": "Up 1.4% from yesterday's close of 17.4.",
+   "why": "Up 1.4% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.64,
+   "price": 81.59,
    "prev": 81.37,
    "chg_pct": 0.3,
    "move": "Up 0.3% from yesterday's close of 81.37.",
@@ -141,9 +141,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.02,
-   "chg_bps": 4.1,
-   "move": "10-year is 5.02%, up 4.1 bp."
+   "price": 5.018,
+   "chg_bps": 3.9,
+   "move": "10-year is 5.02%, up 3.9 bp."
   }
  },
  "curve": [
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "10:00 AM",
+ "next_check": "10:05 AM",
  "mode": "paper",
- "updated": "2026-12-21T09:55:30-05:00",
+ "updated": "2026-12-21T10:00:31-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -431,11 +431,11 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "waiting",
-   "label": "Wait for a break",
+   "status": "skip",
+   "label": "Passed",
    "result": null,
-   "headline": "Waiting for a 5-minute close outside the SPY box.",
-   "sub": "Box $729.84 to $733.45. Entries allowed until 11:00.",
+   "headline": "SPY broke down at 10:00, but we skipped it.",
+   "sub": "Reason: no fair value gap on the breakout candle. It's tracked silently so we learn whether the skip was right.",
    "chart": {
     "symbol": "SPY",
     "times": [
@@ -443,21 +443,38 @@
      "9:35",
      "9:40",
      "9:45",
-     "9:50"
+     "9:50",
+     "9:55"
     ],
     "closes": [
      732.66,
      730.51,
      730.34,
      730.09,
-     730.19
+     730.19,
+     729.6
     ],
     "box": {
      "hi": 733.45,
      "lo": 729.84
     },
-    "lines": [],
-    "marks": [],
+    "lines": [
+     {
+      "name": "P",
+      "price": 723.49
+     },
+     {
+      "name": "S1",
+      "price": 718.52
+     }
+    ],
+    "marks": [
+     {
+      "i": 5,
+      "label": "passed",
+      "kind": "skip"
+     }
+    ],
     "prev_close": 727.32,
     "bars": [
      {
@@ -478,11 +495,11 @@
      },
      {
       "t": "9:40",
-      "o": 730.53,
-      "h": 731.5,
+      "o": 730.51,
+      "h": 731.51,
       "l": 729.84,
       "c": 730.34,
-      "v": 312311.0
+      "v": 688422.0
      },
      {
       "t": "9:45",
@@ -499,44 +516,64 @@
       "l": 729.92,
       "c": 730.19,
       "v": 206042.047032
+     },
+     {
+      "t": "9:55",
+      "o": 730.19,
+      "h": 730.31,
+      "l": 729.24,
+      "c": 729.6,
+      "v": 275919.0
      }
     ],
     "opens": [
      731.34,
      732.69,
-     730.53,
+     730.51,
      730.33,
-     730.11
+     730.11,
+     730.19
     ],
     "highs": [
      733.45,
      732.82,
-     731.5,
+     731.51,
      730.9,
-     730.64
+     730.64,
+     730.31
     ],
     "lows": [
      731.27,
      730.38,
      729.84,
      729.88,
-     729.92
+     729.92,
+     729.24
     ],
     "volumes": [
      1276850.577835,
      802272.0,
-     312311.0,
+     688422.0,
      274047.688,
-     206042.047032
+     206042.047032,
+     275919.0
     ],
-    "shadows": [],
+    "shadows": [
+     {
+      "t": "10:00",
+      "price": 729.6,
+      "label": "passed",
+      "note": "no fair value gap on the breakout candle"
+     }
+    ],
     "strategy_b": [],
     "vwap": [
      732.46,
      731.988,
-     731.8015,
-     731.6461,
-     731.5459
+     731.6336,
+     731.5125,
+     731.4324,
+     731.2981
     ]
    },
    "levels": [
@@ -619,6 +656,16 @@
      "annualized, from daily closes"
     ],
     [
+     "Option at the break",
+     "IV 21%",
+     "vs 30% realized \u00b7 fair"
+    ],
+    [
+     "Option spread",
+     "under 1%",
+     "of mid at entry (max 15%)"
+    ],
+    [
      "Paper record",
      "8 trades",
      "12% win \u00b7 avg -22% \u00b7 best +27%"
@@ -636,21 +683,17 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait for a break",
+    "word": "NO BUY",
+    "tone": "none",
+    "tile": "Passed",
     "lines": [
      [
-      "Buy calls if",
-      "a 5-minute candle closes above 733.45"
+      "What happened",
+      "It broke down at 10:00."
      ],
      [
-      "Buy puts if",
-      "a 5-minute candle closes below 729.84"
-     ],
-     [
-      "Until",
-      "11:00. No break by then means no trade today."
+      "Why we passed",
+      "no fair value gap on the breakout candle"
      ]
     ]
    },
@@ -677,11 +720,11 @@
     }
    },
    "odds": {
-    "at": "09:55",
-    "px": 730.19,
+    "at": "10:00",
+    "px": 729.6,
     "h14": 719.75,
-    "e8": 729.49,
-    "e14": 728.75,
+    "e8": 729.51,
+    "e14": 728.86,
     "relvol": 1.12,
     "vix": 17.39,
     "gex_sign": "positive",
@@ -700,8 +743,8 @@
      "early": true,
      "vixhi": false
     },
-    "dir": null,
-    "shadow": false,
+    "dir": -1,
+    "shadow": true,
     "rates": {
      "base": 30,
      "0-2": 27,
@@ -730,14 +773,16 @@
      "9:35",
      "9:40",
      "9:45",
-     "9:50"
+     "9:50",
+     "9:55"
     ],
     "closes": [
      680.16,
      676.99,
-     676.79,
+     676.78,
      675.16,
-     675.24
+     675.24,
+     674.4
     ],
     "box": {
      "hi": 681.6,
@@ -783,8 +828,8 @@
       "o": 677.01,
       "h": 678.43,
       "l": 676.35,
-      "c": 676.79,
-      "v": 390905.615138
+      "c": 676.78,
+      "v": 714473.615138
      },
      {
       "t": "9:45",
@@ -801,6 +846,14 @@
       "l": 674.91,
       "c": 675.24,
       "v": 263612.981337
+     },
+     {
+      "t": "9:55",
+      "o": 675.22,
+      "h": 675.46,
+      "l": 673.8,
+      "c": 674.4,
+      "v": 295675.0
      }
     ],
     "opens": [
@@ -808,28 +861,32 @@
      680.15,
      677.01,
      676.74,
-     675.12
+     675.12,
+     675.22
     ],
     "highs": [
      681.6,
      680.35,
      678.43,
      677.28,
-     676.08
+     676.08,
+     675.46
     ],
     "lows": [
      678.45,
      676.73,
      676.35,
      675.06,
-     674.91
+     674.91,
+     673.8
     ],
     "volumes": [
      1317576.56798,
      647615.919402,
-     390905.615138,
+     714473.615138,
      248387.3138,
-     263612.981337
+     263612.981337,
+     295675.0
     ],
     "shadows": [
      {
@@ -843,9 +900,10 @@
     "vwap": [
      680.07,
      679.3955,
-     679.0296,
-     678.7248,
-     678.4201
+     678.8066,
+     678.5544,
+     678.2947,
+     677.9775
     ]
    },
    "levels": [
