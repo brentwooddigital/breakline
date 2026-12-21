@@ -102,22 +102,22 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T10:20:30-05:00",
+  "asof": "2026-12-21T10:25:33-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.6%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.6%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.6%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.77,
+   "price": 17.78,
    "prev": 17.39,
    "chg_pct": 2.2,
    "move": "Up 2.2% from yesterday's close of 17.4.",
@@ -127,12 +127,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.85,
+   "price": 81.9,
    "prev": 81.37,
-   "chg_pct": 0.6,
-   "move": "Up 0.6% from yesterday's close of 81.37.",
+   "chg_pct": 0.7,
+   "move": "Up 0.7% from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.6% from yesterday's close of 81.37. MT Newswires: Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution",
+   "why": "Up 0.7% from yesterday's close of 81.37. MT Newswires: Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution",
    "headline": {
     "source": "MT Newswires",
     "title": "Oil Prices Rally as More Ships Hit Across The Middle East; Rubio Says Iran War Not Close to Resolution"
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "10:25 AM",
+ "next_check": "10:30 AM",
  "mode": "paper",
- "updated": "2026-12-21T10:20:29-05:00",
+ "updated": "2026-12-21T10:25:30-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -448,7 +448,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      732.66,
@@ -460,7 +461,8 @@
      729.53,
      728.89,
      730.61,
-     730.46
+     730.46,
+     730.76
     ],
     "box": {
      "hi": 733.45,
@@ -547,7 +549,7 @@
       "h": 729.63,
       "l": 728.73,
       "c": 728.89,
-      "v": 239651.0
+      "v": 437182.0
      },
      {
       "t": "10:10",
@@ -564,6 +566,14 @@
       "l": 729.93,
       "c": 730.46,
       "v": 229714.0
+     },
+     {
+      "t": "10:20",
+      "o": 730.52,
+      "h": 730.87,
+      "l": 729.83,
+      "c": 730.76,
+      "v": 182805.0
      }
     ],
     "opens": [
@@ -576,7 +586,8 @@
      729.58,
      729.52,
      728.9,
-     730.61
+     730.61,
+     730.52
     ],
     "highs": [
      733.45,
@@ -588,7 +599,8 @@
      730.37,
      729.63,
      730.64,
-     731.1
+     731.1,
+     730.87
     ],
     "lows": [
      731.27,
@@ -600,7 +612,8 @@
      728.86,
      728.73,
      728.71,
-     729.93
+     729.93,
+     729.83
     ],
     "volumes": [
      1276850.577835,
@@ -610,9 +623,10 @@
      484961.047032,
      538682.0,
      659173.0,
-     239651.0,
+     437182.0,
      387561.34661,
-     229714.0
+     229714.0,
+     182805.0
     ],
     "shadows": [
      {
@@ -631,9 +645,10 @@
      731.248,
      731.0606,
      730.8686,
-     730.7879,
-     730.7333,
-     730.7241
+     730.7267,
+     730.678,
+     730.6711,
+     730.6658
     ]
    },
    "levels": [
@@ -759,8 +774,8 @@
    },
    "walls": {
     "expiration": "2026-12-21",
-    "price": 730.09,
-    "at": "2026-12-21T09:50:34-05:00",
+    "price": 730.76,
+    "at": "2026-12-21T10:25:31-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 14357
@@ -776,7 +791,7 @@
     },
     "busiest": {
      "strike": 730.0,
-     "vol": 105933
+     "vol": 294313
     }
    },
    "odds": {
@@ -838,7 +853,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      680.16,
@@ -848,9 +864,10 @@
      675.24,
      674.32,
      674.21,
-     673.6,
+     673.59,
      675.71,
-     674.98
+     674.98,
+     674.92
     ],
     "box": {
      "hi": 681.6,
@@ -934,10 +951,10 @@
      {
       "t": "10:05",
       "o": 674.17,
-      "h": 674.37,
+      "h": 674.38,
       "l": 672.93,
-      "c": 673.6,
-      "v": 375730.875173
+      "c": 673.59,
+      "v": 565092.875173
      },
      {
       "t": "10:10",
@@ -954,6 +971,14 @@
       "l": 674.31,
       "c": 674.98,
       "v": 262531.0
+     },
+     {
+      "t": "10:20",
+      "o": 674.99,
+      "h": 675.37,
+      "l": 674.12,
+      "c": 674.92,
+      "v": 202269.0
      }
     ],
     "opens": [
@@ -966,7 +991,8 @@
      674.32,
      674.17,
      673.64,
-     675.71
+     675.71,
+     674.99
     ],
     "highs": [
      681.6,
@@ -976,9 +1002,10 @@
      676.08,
      675.46,
      675.68,
-     674.37,
+     674.38,
      675.78,
-     676.2
+     676.2,
+     675.37
     ],
     "lows": [
      678.45,
@@ -990,7 +1017,8 @@
      673.24,
      672.93,
      673.39,
-     674.31
+     674.31,
+     674.12
     ],
     "volumes": [
      1317576.56798,
@@ -1000,9 +1028,10 @@
      457749.981337,
      462521.0,
      663450.07553,
-     375730.875173,
+     565092.875173,
      332780.566943,
-     262531.0
+     262531.0,
+     202269.0
     ],
     "shadows": [
      {
@@ -1021,9 +1050,10 @@
      678.0059,
      677.6077,
      677.152,
-     676.8917,
-     676.7729,
-     676.6985
+     676.7746,
+     676.6668,
+     676.5995,
+     676.5396
     ]
    },
    "levels": [
@@ -1048,11 +1078,6 @@
      true
     ],
     [
-     "Busiest strike",
-     680.0,
-     false
-    ],
-    [
      "Prior-day high",
      678.0,
      false
@@ -1068,8 +1093,13 @@
      true
     ],
     [
-     "Most puts",
+     "Most open",
      675.0,
+     false
+    ],
+    [
+     "Most puts",
+     674.0,
      false
     ],
     [
@@ -1144,15 +1174,15 @@
    },
    "walls": {
     "expiration": "2026-12-21",
-    "price": 675.16,
-    "at": "2026-12-21T09:50:36-05:00",
+    "price": 674.92,
+    "at": "2026-12-21T10:25:33-05:00",
     "call_wall": {
      "strike": 689.0,
      "oi": 20753
     },
     "put_wall": {
-     "strike": 675.0,
-     "oi": 22586
+     "strike": 674.0,
+     "oi": 21420
     },
     "magnet": {
      "strike": 675.0,
@@ -1160,8 +1190,8 @@
      "share": 15
     },
     "busiest": {
-     "strike": 680.0,
-     "vol": 60879
+     "strike": 675.0,
+     "vol": 150125
     }
    }
   }
