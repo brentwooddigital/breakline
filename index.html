@@ -1078,6 +1078,7 @@ button.cg-tr[aria-pressed=true] .cg-tk{color:var(--teal)}
 .cp-tbl td{padding:8px 4px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
 .cp-tbl th:first-child,.cp-tbl td:first-child{text-align:left;padding-left:0}
 .cp-tbl th:last-child,.cp-tbl td:last-child{padding-right:0}
+.cp-tbl td:first-child small{white-space:nowrap}
 .cp-tbl td small{display:block;color:var(--dim);font-size:var(--fs-cap);margin-top:2px}
 .cp-wrap{padding:4px 14px 8px}
 .cp-chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -4855,15 +4856,29 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  /* reasons are written by the job with computer dates and hyphens: show them like the rest of the page */
  function cpTxt(t){return tidyPct(String(t||'').replace(/\b(20\d\d-\d\d-\d\d)\b/g,(m,d)=>cpDate(d)))}
  function cpDate(d){if(!d)return '';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{month:'short',day:'numeric'})}
- function cpChart(series){
+ /* what the forward account really holds: the same table for both tracks, then what it sold */
+ function cpHeld(o, why){
+  return '<div class="panel cp-wrap"><table class="cp-tbl"><thead><tr><th>Stock</th><th>Copied from</th><th>Value</th><th>Return</th></tr></thead><tbody>'+
+   o.slice().sort((a,b)=>b.return_pct-a.return_pct).map(x=>'<tr><td><b>'+esc(x.ticker)+'</b><small>bought '+cpDate(x.entry)+'</small></td><td>'+esc(x.politician)+'<small>'+esc(x.owner)+'</small></td><td>'+cpMoney(x.value)+'</td><td class="'+(x.return_pct>0?'pos':x.return_pct<0?'neg':'')+'">'+cpPct(x.return_pct)+'</td></tr>'+(why&&x.reason?'<tr><td colspan="4"><span class="cp-why">'+esc(cpTxt(x.reason))+'</span></td></tr>':'')).join('')+'</tbody></table></div>'}
+ function cpSold(c){
+  return c.length?'<div class="panel" style="margin-top:8px"><ul class="cp-list">'+c.slice().reverse().slice(0,8).map(x=>'<li><span class="cp-tag">'+(x.return_pct>0?'WON':'LOST')+'</span><b>'+esc(x.ticker)+'</b> · '+esc(x.politician)+' · '+cpDate(x.entry)+' to '+cpDate(x.exit)+' · '+cpPct(x.return_pct)+'<span class="cp-why">'+(x.exit_reason==='90d hold'?'Held the full 90 days.':'Sold after the member’s sale was disclosed.')+'</span></li>').join('')+'</ul></div>':''}
+ function cpForward(f){
+  const n=(k,w)=>k+' '+w+(k===1?'':'s'), q=f.pending_entries.length, A=f.book2, B=f.selective;
+  if(!f.started)return '<p class="cg-sub" style="margin-top:8px">'+(q?n(q,'disclosed buy')+' queued for the next close.':'Nothing bought yet. It buys at the close of the first trading day after a filing.')+'</p>';
+  let h='<p class="cg-sub" style="margin-top:8px">Through the '+cpDate(f.last_session)+' close. '+(q?n(q,'disclosed buy')+' queued for the next close.':'Nothing queued.')+'</p>';
+  if((A.curve||[]).length>2)h+='<div class="panel cp-chart">'+cpChart([{n:'Book 1 · 10 slots',c:'var(--info, var(--text))',pts:A.curve},{n:'Selective · committee overlap',c:'var(--warn, var(--text))',pts:B.curve},{n:'SPY',c:'var(--dim)',pts:f.spy.curve,dash:true}],'Forward record since the start')+'</div>';
+  h+='<h3 class="cg-h">Book 1 holds now</h3>'+(A.open_positions.length?cpHeld(A.open_positions):'<p class="cg-sub">Nothing yet. No stock buys have been filed since it started.</p>')+cpSold(A.closed_trades||[]);
+  h+='<h3 class="cg-h">Selective holds now</h3>'+(B.open_positions.length?cpHeld(B.open_positions,true):'<p class="cg-sub">Nothing yet. It waits for a buy where the member’s committee oversees the company’s industry.</p>')+cpSold(B.closed_trades||[]);
+  return h}
+ function cpChart(series, label){
   const all=series.flatMap(s=>s.pts.map(p=>p[1]));if(all.length<2)return '';
   const dates=[...new Set(series.flatMap(s=>s.pts.map(p=>p[0])))].sort();
-  const W=640,H=220,L=52,R=10,T=10,B=24,lo=Math.min(...all,5000)*0.98,hi=Math.max(...all)*1.02;
+  const W=blPhone()?350:640,H=220,L=52,R=10,T=10,B=24,lo=Math.min(...all,5000)*0.98,hi=Math.max(...all,5000)*1.02;
   const X=d=>L+(W-L-R)*dates.indexOf(d)/Math.max(1,dates.length-1), Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo||1));
   let g='';for(let i=0;i<=3;i++){const v=lo+(hi-lo)*i/3;g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v).toFixed(1)+'" y2="'+Y(v).toFixed(1)+'" style="stroke:var(--line)"/><text x="'+(L-6)+'" y="'+(Y(v)+4).toFixed(1)+'" text-anchor="end" style="fill:var(--faint);font:12px var(--mono)">$'+Math.round(v).toLocaleString('en-US')+'</text>'}
-  const ticks=[0,Math.floor(dates.length/2),dates.length-1].map(i=>'<text x="'+X(dates[i]).toFixed(1)+'" y="'+(H-6)+'" text-anchor="'+(i===0?'start':i===dates.length-1?'end':'middle')+'" style="fill:var(--faint);font:12px var(--mono)">'+cpDate(dates[i])+', '+dates[i].slice(0,4)+'</text>').join('');
+  const ticks=[0,Math.floor(dates.length/2),dates.length-1].map(i=>'<text x="'+X(dates[i]).toFixed(1)+'" y="'+(H-6)+'" text-anchor="'+(i===0?'start':i===dates.length-1?'end':'middle')+'" style="fill:var(--faint);font:12px var(--mono)">'+cpDate(dates[i])+(dates[0].slice(0,4)===dates[dates.length-1].slice(0,4)?'':', '+dates[i].slice(0,4))+'</text>').join('');
   const lines=series.map(s=>'<polyline fill="none" stroke-width="'+(s.w||1.6)+'" style="stroke:'+s.c+'"'+(s.dash?' stroke-dasharray="4 3"':'')+' points="'+s.pts.map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')+'"/>').join('');
-  return '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Backtest equity curves">'+g+ticks+lines+'</svg><div class="cp-leg">'+series.map(s=>'<span><i style="background:'+s.c+'"></i>'+s.n+'</span>').join('')+'</div>'}
+  return '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(label||'Backtest equity curves')+'">'+g+ticks+lines+'</svg><div class="cp-leg">'+series.map(s=>'<span><i style="background:'+s.c+'"></i>'+s.n+'</span>').join('')+'</div>'}
  function cpRender(){
   const d=CP.d, f=d.forward, bt=d.backtest, hy=d.hypothetical_holdings_now;
   let h='<p class="cp-note"><b>Paper only.</b> A $5,000 paper account that copies disclosed congressional stock buys, entering at the close of the first trading day after each filing. No real orders. '+
@@ -4872,7 +4887,8 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    '<div class="panel cp-book"><span class="cp-l">Book 1 · realistic, 10 slots</span><span class="cp-v">'+cpMoney(f.book2.value)+'</span><span class="cp-r">'+cpPct(f.book2.return_pct)+'</span><span class="cp-s">Cash '+cpMoney(f.book2.cash)+' · '+f.book2.slots_used+' of 10 slots used · '+f.book2.skipped_count+' skipped</span></div>'+
    '<div class="panel cp-book"><span class="cp-l">Selective · committee overlap</span><span class="cp-v">'+cpMoney(f.selective.value)+'</span><span class="cp-r">'+cpPct(f.selective.return_pct)+'</span><span class="cp-s">Cash '+cpMoney(f.selective.cash)+' · '+f.selective.slots_used+' of 10 slots used</span></div>'+
    '<div class="panel cp-book"><span class="cp-l">SPY buy and hold</span><span class="cp-v">'+cpMoney(f.spy.value)+'</span><span class="cp-r">'+cpPct(f.spy.return_pct)+'</span><span class="cp-s">Benchmark from the same start</span></div></div>';
-  h+='<p class="cg-sub" style="margin-top:8px">Waiting on new filings'+(f.pending_entries.length?': '+f.pending_entries.length+' disclosed buys queued for the next close.':'. Nothing is queued yet.')+'</p>';
+  h+=cpForward(f);
+  h+='<details class="fold" id="cpBt" style="margin-top:18px"><summary><span>The backtest</span><span class="meta">Jan 2024 to '+cpDate(bt.end)+': what these rules would have done</span></summary>';
   h+='<h3 class="cg-h">Backtest · '+cpDate(bt.start)+', '+bt.start.slice(0,4)+' to '+cpDate(bt.end)+' · hypothetical</h3>'+
    '<div class="cp-books">'+
    '<div class="panel cp-book"><span class="cp-l">Book 1 · 10 slots</span><span class="cp-v">'+cpMoney(bt.book2.value)+'</span><span class="cp-r">'+cpPct(bt.book2.return_pct)+'</span></div>'+
@@ -4891,8 +4907,8 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   h+='<h3 class="cg-h">What Book 1 would hold now · backtest, as of '+cpDate(hy.as_of)+'</h3><div class="panel cp-wrap"><table class="cp-tbl"><thead><tr><th>Stock</th><th>Copied from</th><th class="cp-hide-phone">Filed</th><th class="cp-hide-phone">Entered</th><th>Value</th><th>Return</th></tr></thead><tbody>'+
    hy.book2.open_positions.map(o=>'<tr><td><b>'+esc(o.ticker)+'</b><small>exit by '+cpDate(o.time_exit_due)+' or when their sale is filed</small></td><td>'+esc(o.politician)+'<small>'+esc(o.owner)+'</small></td><td class="cp-hide-phone">'+cpDate(o.filed)+'</td><td class="cp-hide-phone">'+cpDate(o.entry)+'</td><td>'+cpMoney(o.value)+'</td><td>'+cpPct(o.return_pct)+'</td></tr>').join('')+
    '</tbody></table></div><p class="cg-sub" style="margin-top:6px">These are backtest holdings, not positions of the forward account. Cash '+cpMoney(hy.book2.cash)+'.</p>';
-  h+='<h3 class="cg-h">Rules</h3><ul class="cp-rules"><li>Copies stock buys only, from every member, including spouse, joint and dependent trades.</li><li>Enters at the close of the first trading day after the filing date. Never shorts.</li><li>Skips options, bonds, munis and anything without a usable ticker.</li><li>Book 1 has 10 slots of about 10%; largest disclosed amount first; skips are logged when full.</li><li>Exits at the earlier of the member’s sale being disclosed or 90 days. 0.10% slippage each side.</li><li>Selective track: same 10-slot account, but it joins a buy only when the member sat on a committee that oversees the company’s industry on the filing date. It skips funds, filings more than 45 days late, and buys with no committee overlap.</li></ul>';
-  $('cgBody').innerHTML=h}
+  h+='</details><h3 class="cg-h">Rules</h3><ul class="cp-rules"><li>Copies stock buys only, from every member, including spouse, joint and dependent trades.</li><li>Enters at the close of the first trading day after the filing date. Never shorts.</li><li>Skips options, bonds, munis and anything without a usable ticker.</li><li>Book 1 has 10 slots of about 10%; largest disclosed amount first; skips are logged when full.</li><li>Exits at the earlier of the member’s sale being disclosed or 90 days. 0.10% slippage each side.</li><li>Selective track: same 10-slot account, but it joins a buy only when the member sat on a committee that oversees the company’s industry on the filing date. It skips funds, filings more than 45 days late, and buys with no committee overlap.</li></ul>';
+  const was=$('cpBt')&&$('cpBt').open; $('cgBody').innerHTML=h; if(was)$('cpBt').open=true}
  function cpLoad(){if(CP.d)return Promise.resolve();CP.prom=CP.prom||fetch('congress_paper.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{CP.d=d});return CP.prom}
  const CGSUB={latest:'Every new filing, newest first. Buys show how they’re doing since the buy.',people:'Everyone who traded in the last year, ranked by how their buys have done.',stocks:'What Congress is buying and selling.',paper:'Paper account that copies disclosed congressional stock buys. Starts at $5,000.'};
  function cgRender(){const sec=$('congress');sec.classList.remove('cg-person');
