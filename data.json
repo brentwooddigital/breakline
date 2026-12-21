@@ -102,37 +102,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-21T13:55:30-05:00",
+  "asof": "2026-12-21T14:00:30-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.0%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.0%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.0%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.17,
+   "price": 17.06,
    "prev": 17.39,
-   "chg_pct": -1.3,
-   "move": "Down 1.3% from yesterday's close of 17.4.",
-   "why": "Down 1.3% from yesterday's close of 17.4.",
+   "chg_pct": -1.9,
+   "move": "Down 1.9% from yesterday's close of 17.4.",
+   "why": "Down 1.9% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.5,
+   "price": 81.38,
    "prev": 81.37,
-   "chg_pct": 0.2,
-   "move": "Up 0.2% from yesterday's close of 81.37.",
+   "chg_pct": 0.0,
+   "move": "Flat from yesterday's close of 81.37.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.2% from yesterday's close of 81.37. Reuters: Oil prices choppy as market assesses Middle East attacks and supply expectations",
+   "why": "Flat from yesterday's close of 81.37. Reuters: Oil prices choppy as market assesses Middle East attacks and supply expectations",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices choppy as market assesses Middle East attacks and supply expectations"
@@ -414,9 +414,9 @@
   }
  ],
  "session": true,
- "next_check": "2:00 PM",
+ "next_check": "2:05 PM",
  "mode": "paper",
- "updated": "2026-12-21T13:55:29-05:00",
+ "updated": "2026-12-21T14:00:30-05:00",
  "date": "Mon \u00b7 Dec 21",
  "day": {
   "pills": [
@@ -491,7 +491,8 @@
      "13:35",
      "13:40",
      "13:45",
-     "13:50"
+     "13:50",
+     "13:55"
     ],
     "closes": [
      732.66,
@@ -546,7 +547,8 @@
      730.26,
      730.75,
      730.71,
-     730.7
+     730.7,
+     730.5
     ],
     "box": {
      "hi": 733.45,
@@ -987,7 +989,7 @@
       "h": 730.8,
       "l": 730.21,
       "c": 730.75,
-      "v": 87463.0
+      "v": 180122.0
      },
      {
       "t": "13:45",
@@ -1004,6 +1006,14 @@
       "l": 730.57,
       "c": 730.7,
       "v": 54153.0
+     },
+     {
+      "t": "13:55",
+      "o": 730.7,
+      "h": 730.74,
+      "l": 730.5,
+      "c": 730.5,
+      "v": 36991.0
      }
     ],
     "opens": [
@@ -1059,7 +1069,8 @@
      730.14,
      730.27,
      730.75,
-     730.73
+     730.73,
+     730.7
     ],
     "highs": [
      733.45,
@@ -1114,7 +1125,8 @@
      730.44,
      730.8,
      730.88,
-     730.83
+     730.83,
+     730.74
     ],
     "lows": [
      731.27,
@@ -1169,7 +1181,8 @@
      730.02,
      730.21,
      730.63,
-     730.57
+     730.57,
+     730.5
     ],
     "volumes": [
      1276850.577835,
@@ -1222,9 +1235,10 @@
      200613.0,
      164627.0,
      191733.0,
-     87463.0,
+     180122.0,
      78456.0,
-     54153.0
+     54153.0,
+     36991.0
     ],
     "shadows": [
      {
@@ -1288,6 +1302,7 @@
      730.5842,
      730.5843,
      730.5849,
+     730.5853,
      730.5853
     ]
    },
@@ -1551,7 +1566,8 @@
      "13:35",
      "13:40",
      "13:45",
-     "13:50"
+     "13:50",
+     "13:55"
     ],
     "closes": [
      680.16,
@@ -1606,7 +1622,8 @@
      675.95,
      676.47,
      676.26,
-     676.16
+     676.16,
+     676.09
     ],
     "box": {
      "hi": 681.6,
@@ -2037,7 +2054,7 @@
       "h": 676.55,
       "l": 675.9,
       "c": 676.47,
-      "v": 101979.0
+      "v": 184294.0
      },
      {
       "t": "13:45",
@@ -2054,6 +2071,14 @@
       "l": 676.0,
       "c": 676.16,
       "v": 95266.479
+     },
+     {
+      "t": "13:55",
+      "o": 676.17,
+      "h": 676.21,
+      "l": 675.98,
+      "c": 676.09,
+      "v": 105401.0
      }
     ],
     "opens": [
@@ -2109,7 +2134,8 @@
      676.0,
      675.95,
      676.46,
-     676.27
+     676.27,
+     676.17
     ],
     "highs": [
      681.6,
@@ -2164,7 +2190,8 @@
      676.25,
      676.55,
      676.59,
-     676.34
+     676.34,
+     676.21
     ],
     "lows": [
      678.45,
@@ -2219,7 +2246,8 @@
      675.85,
      675.9,
      676.1,
-     676.0
+     676.0,
+     675.98
     ],
     "volumes": [
      1317576.56798,
@@ -2272,9 +2300,10 @@
      370597.707463,
      349138.0,
      238680.0,
-     101979.0,
+     184294.0,
      89449.690393,
-     95266.479
+     95266.479,
+     105401.0
     ],
     "shadows": [
      {
@@ -2336,9 +2365,10 @@
      675.7915,
      675.7943,
      675.7972,
-     675.8001,
-     675.8026,
-     675.8045
+     675.8024,
+     675.8049,
+     675.8068,
+     675.8084
     ]
    },
    "levels": [
