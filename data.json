@@ -126,10 +126,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-22T12:20:57-05:00",
+  "asof": "2026-12-22T12:25:57-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 3.2% and the 10-year is flat, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.1% and the 10-year is flat, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -141,32 +141,32 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.89,
+   "price": 17.82,
    "prev": 17.01,
-   "chg_pct": 5.2,
-   "move": "Up 5.2% from yesterday's close of 17.0.",
-   "why": "Up 5.2% from yesterday's close of 17.0.",
+   "chg_pct": 4.8,
+   "move": "Up 4.8% from yesterday's close of 17.0.",
+   "why": "Up 4.8% from yesterday's close of 17.0.",
    "headline": null,
-   "means": "Fear picked up and VIX is still under 35, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.09,
+   "price": 84.04,
    "prev": 81.49,
-   "chg_pct": 3.2,
-   "move": "Up 3.2% from yesterday's close of 81.49.",
+   "chg_pct": 3.1,
+   "move": "Up 3.1% from yesterday's close of 81.49.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 3.2% from yesterday's close of 81.49. GuruFocus.com: Goldman Sachs Sees Oil Prices Defying Wall Street",
+   "why": "Up 3.1% from yesterday's close of 81.49. Reuters: Oil prices jump 3% on escalating Middle East attacks",
    "headline": {
-    "source": "GuruFocus.com",
-    "title": "Goldman Sachs Sees Oil Prices Defying Wall Street"
+    "source": "Reuters",
+    "title": "Oil prices jump 3% on escalating Middle East attacks"
    },
    "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.011,
-   "chg_bps": 0.1,
+   "price": 5.013,
+   "chg_bps": 0.3,
    "move": "10-year is 5.01%, flat."
   }
  },
@@ -438,9 +438,9 @@
   }
  ],
  "session": true,
- "next_check": "12:25 PM",
+ "next_check": "12:30 PM",
  "mode": "paper",
- "updated": "2026-12-22T12:20:56-05:00",
+ "updated": "2026-12-22T12:25:56-05:00",
  "date": "Tue \u00b7 Dec 22",
  "day": {
   "pills": [
@@ -496,7 +496,8 @@
      "12:00",
      "12:05",
      "12:10",
-     "12:15"
+     "12:15",
+     "12:20"
     ],
     "closes": [
      727.47,
@@ -530,9 +531,10 @@
      726.86,
      726.65,
      725.36,
-     725.67,
+     725.69,
      725.63,
-     725.12
+     725.12,
+     725.15
     ],
     "box": {
      "hi": 728.95,
@@ -817,11 +819,11 @@
      },
      {
       "t": "12:05",
-      "o": 725.38,
+      "o": 725.37,
       "h": 725.82,
       "l": 725.3,
-      "c": 725.67,
-      "v": 158509.037209
+      "c": 725.69,
+      "v": 301816.037209
      },
      {
       "t": "12:10",
@@ -838,6 +840,14 @@
       "l": 725.09,
       "c": 725.12,
       "v": 102337.0
+     },
+     {
+      "t": "12:20",
+      "o": 725.14,
+      "h": 725.42,
+      "l": 724.99,
+      "c": 725.15,
+      "v": 106600.0
      }
     ],
     "opens": [
@@ -872,9 +882,10 @@
      726.77,
      726.87,
      726.65,
-     725.38,
+     725.37,
      725.71,
-     725.63
+     725.63,
+     725.14
     ],
     "highs": [
      728.96,
@@ -910,7 +921,8 @@
      726.76,
      725.82,
      725.87,
-     725.71
+     725.71,
+     725.42
     ],
     "lows": [
      727.06,
@@ -946,7 +958,8 @@
      725.14,
      725.3,
      725.34,
-     725.09
+     725.09,
+     724.99
     ],
     "volumes": [
      918957.064112,
@@ -980,9 +993,10 @@
      156448.096338,
      130486.0,
      577616.424241,
-     158509.037209,
+     301816.037209,
      97520.0,
-     102337.0
+     102337.0,
+     106600.0
     ],
     "shadows": [
      {
@@ -1025,9 +1039,10 @@
      727.2631,
      727.2563,
      727.177,
-     727.1545,
-     727.1411,
-     727.1245
+     727.1348,
+     727.1217,
+     727.1055,
+     727.0878
     ]
    },
    "levels": [
@@ -1266,7 +1281,8 @@
      "12:00",
      "12:05",
      "12:10",
-     "12:15"
+     "12:15",
+     "12:20"
     ],
     "closes": [
      668.27,
@@ -1302,7 +1318,8 @@
      664.27,
      664.8,
      664.99,
-     664.31
+     664.31,
+     664.15
     ],
     "box": {
      "hi": 670.27,
@@ -1578,11 +1595,11 @@
      },
      {
       "t": "12:05",
-      "o": 664.38,
+      "o": 664.35,
       "h": 664.94,
       "l": 664.16,
       "c": 664.8,
-      "v": 197739.0
+      "v": 339638.0
      },
      {
       "t": "12:10",
@@ -1599,6 +1616,14 @@
       "l": 664.21,
       "c": 664.31,
       "v": 95303.0
+     },
+     {
+      "t": "12:20",
+      "o": 664.3,
+      "h": 664.44,
+      "l": 663.94,
+      "c": 664.15,
+      "v": 147668.065
      }
     ],
     "opens": [
@@ -1633,9 +1658,10 @@
      666.47,
      666.57,
      665.97,
-     664.38,
+     664.35,
      664.84,
-     664.99
+     664.99,
+     664.3
     ],
     "highs": [
      670.27,
@@ -1671,7 +1697,8 @@
      665.98,
      664.94,
      665.15,
-     665.14
+     665.14,
+     664.44
     ],
     "lows": [
      667.6,
@@ -1707,7 +1734,8 @@
      664.06,
      664.16,
      664.4,
-     664.21
+     664.21,
+     663.94
     ],
     "volumes": [
      1069476.17317,
@@ -1741,9 +1769,10 @@
      128062.0,
      136451.0,
      398966.0,
-     197739.0,
+     339638.0,
      118810.0,
-     95303.0
+     95303.0,
+     147668.065
     ],
     "shadows": [
      {
@@ -1786,9 +1815,10 @@
      667.2124,
      667.1998,
      667.1173,
-     667.0762,
-     667.0543,
-     667.0347
+     667.0476,
+     667.0262,
+     667.007,
+     666.9735
     ]
    },
    "levels": [
@@ -1910,7 +1940,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-22",
     "planned_exit": "15:30",
-    "last_c": 664.31
+    "last_c": 664.15
    },
    "action": {
     "word": "NO BUY",
