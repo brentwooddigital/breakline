@@ -126,10 +126,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-22T07:01:07-05:00",
+  "asof": "2026-12-22T09:20:57-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 1.5% and the 10-year is up 3.1 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.4% and the 10-year is up 1.2 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -141,33 +141,33 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.73,
+   "price": 17.71,
    "prev": 17.01,
-   "chg_pct": 4.2,
-   "move": "Up 4.2% from yesterday's close of 17.0.",
-   "why": "Up 4.2% from yesterday's close of 17.0.",
+   "chg_pct": 4.1,
+   "move": "Up 4.1% from yesterday's close of 17.0.",
+   "why": "Up 4.1% from yesterday's close of 17.0.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 82.75,
+   "price": 84.29,
    "prev": 81.49,
-   "chg_pct": 1.5,
-   "move": "Up 1.5% from yesterday's close of 81.49.",
+   "chg_pct": 3.4,
+   "move": "Up 3.4% from yesterday's close of 81.49.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 1.5% from yesterday's close of 81.49. MT Newswires: Bank, Food and Oil Shares Lift European Bourses Midday",
+   "why": "Up 3.4% from yesterday's close of 81.49. Reuters: Oil prices jump more than 3% on escalating Middle East attacks",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Bank, Food and Oil Shares Lift European Bourses Midday"
+    "source": "Reuters",
+    "title": "Oil prices jump more than 3% on escalating Middle East attacks"
    },
    "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.01,
-   "chg_bps": 3.1,
-   "move": "10-year is 5.01%, up 3.1 bp."
+   "price": 5.022,
+   "chg_bps": 1.2,
+   "move": "10-year is 5.02%, up 1.2 bp."
   }
  },
  "curve": [
@@ -437,18 +437,17 @@
    ]
   }
  ],
- "session": false,
- "next_check": null,
+ "session": true,
+ "next_check": "9:25 AM",
  "mode": "paper",
- "updated": "2026-12-22T07:01:07-05:00",
+ "updated": "2026-12-22T09:20:56-05:00",
  "date": "Tue \u00b7 Dec 22",
  "day": {
   "pills": [
-   "Paper",
-   "New day"
+   "Paper"
   ],
   "headline": "No trades yet. The box forms 9:30\u20139:45.",
-  "sub": "Levels and targets are on the Plan tab. Buy alerts can start at 9:45."
+  "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
   "SPY",
@@ -459,12 +458,68 @@
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "R1 pivot",
+     733.8966666666669,
+     true
+    ],
+    [
+     "Prior-day high",
+     733.45,
+     false
+    ],
+    [
+     "Most calls",
+     733.0,
+     false
+    ],
+    [
+     "Pre-market high",
+     730.27,
+     false
+    ],
+    [
+     "S1 pivot",
+     728.7966666666669,
+     true
+    ],
+    [
+     "Prior-day low",
+     728.35,
+     false
+    ],
+    [
+     "Busiest strike",
+     728.0,
+     false
+    ],
+    [
+     "Pre-market low",
+     726.76,
+     false
+    ],
+    [
+     "Most puts",
+     720.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.48%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "26%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "8 trades",
@@ -489,21 +544,99 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-22",
+    "price": 728.89,
+    "at": "2026-12-22T09:16:02-05:00",
+    "call_wall": {
+     "strike": 733.0,
+     "oi": 21093
+    },
+    "put_wall": {
+     "strike": 720.0,
+     "oi": 8813
+    },
+    "magnet": {
+     "strike": 733.0,
+     "oi": 22662,
+     "share": 9
+    },
+    "busiest": {
+     "strike": 728.0,
+     "vol": 9278
+    }
    }
   },
   "QQQ": {
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     685.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     682.1166666666667,
+     true
+    ],
+    [
+     "Prior-day high",
+     681.6,
+     false
+    ],
+    [
+     "Busiest strike",
+     675.0,
+     false
+    ],
+    [
+     "S1 pivot",
+     673.4466666666666,
+     true
+    ],
+    [
+     "Prior-day low",
+     672.93,
+     false
+    ],
+    [
+     "Pre-market high",
+     672.36,
+     false
+    ],
+    [
+     "Most puts",
+     669.0,
+     false
+    ],
+    [
+     "Pre-market low",
+     666.68,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.76%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "38%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "7 trades",
@@ -528,9 +661,31 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-22",
+    "price": 670.32,
+    "at": "2026-12-22T09:16:07-05:00",
+    "call_wall": {
+     "strike": 685.0,
+     "oi": 11899
+    },
+    "put_wall": {
+     "strike": 669.0,
+     "oi": 11183
+    },
+    "magnet": {
+     "strike": 685.0,
+     "oi": 12146,
+     "share": 7
+    },
+    "busiest": {
+     "strike": 675.0,
+     "vol": 7318
+    }
    }
   }
  },
