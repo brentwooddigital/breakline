@@ -126,10 +126,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-22T11:25:56-05:00",
+  "asof": "2026-12-22T11:30:56-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 3.9% and the 10-year is up 1.0 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.6% and the 10-year is up 0.6 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -141,22 +141,22 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.59,
+   "price": 17.65,
    "prev": 17.01,
-   "chg_pct": 3.4,
-   "move": "Up 3.4% from yesterday's close of 17.0.",
-   "why": "Up 3.4% from yesterday's close of 17.0.",
+   "chg_pct": 3.8,
+   "move": "Up 3.8% from yesterday's close of 17.0.",
+   "why": "Up 3.8% from yesterday's close of 17.0.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.66,
+   "price": 84.46,
    "prev": 81.49,
-   "chg_pct": 3.9,
-   "move": "Up 3.9% from yesterday's close of 81.49.",
+   "chg_pct": 3.6,
+   "move": "Up 3.6% from yesterday's close of 81.49.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 3.9% from yesterday's close of 81.49. Reuters: Wall Street slips, oil surges amid US chip limits and Mideast tensions",
+   "why": "Up 3.6% from yesterday's close of 81.49. Reuters: Wall Street slips, oil surges amid US chip limits and Mideast tensions",
    "headline": {
     "source": "Reuters",
     "title": "Wall Street slips, oil surges amid US chip limits and Mideast tensions"
@@ -165,9 +165,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.02,
-   "chg_bps": 1.0,
-   "move": "10-year is 5.02%, up 1.0 bp."
+   "price": 5.016,
+   "chg_bps": 0.6,
+   "move": "10-year is 5.02%, up 0.6 bp."
   }
  },
  "curve": [
@@ -438,9 +438,9 @@
   }
  ],
  "session": true,
- "next_check": "11:30 AM",
+ "next_check": "11:35 AM",
  "mode": "paper",
- "updated": "2026-12-22T11:25:56-05:00",
+ "updated": "2026-12-22T11:30:56-05:00",
  "date": "Tue \u00b7 Dec 22",
  "day": {
   "pills": [
@@ -485,7 +485,8 @@
      "11:05",
      "11:10",
      "11:15",
-     "11:20"
+     "11:20",
+     "11:25"
     ],
     "closes": [
      727.47,
@@ -508,9 +509,10 @@
      726.99,
      727.24,
      726.95,
-     726.77,
+     726.81,
      726.41,
-     725.8
+     725.8,
+     726.34
     ],
     "box": {
      "hi": 728.95,
@@ -702,11 +704,11 @@
      },
      {
       "t": "11:10",
-      "o": 726.92,
+      "o": 726.94,
       "h": 726.99,
       "l": 726.62,
-      "c": 726.77,
-      "v": 126696.411073
+      "c": 726.81,
+      "v": 241630.411073
      },
      {
       "t": "11:15",
@@ -723,6 +725,14 @@
       "l": 725.72,
       "c": 725.8,
       "v": 178278.0
+     },
+     {
+      "t": "11:25",
+      "o": 725.76,
+      "h": 726.55,
+      "l": 725.75,
+      "c": 726.34,
+      "v": 112521.0
      }
     ],
     "opens": [
@@ -746,9 +756,10 @@
      727.54,
      727.0,
      727.26,
-     726.92,
+     726.94,
      726.8,
-     726.36
+     726.36,
+     725.76
     ],
     "highs": [
      728.96,
@@ -773,7 +784,8 @@
      727.59,
      726.99,
      726.96,
-     726.44
+     726.44,
+     726.55
     ],
     "lows": [
      727.06,
@@ -798,7 +810,8 @@
      726.86,
      726.62,
      726.34,
-     725.72
+     725.72,
+     725.75
     ],
     "volumes": [
      918957.064112,
@@ -821,9 +834,10 @@
      228334.662922,
      200920.0,
      168130.0,
-     126696.411073,
+     241630.411073,
      196262.0,
-     178278.0
+     178278.0,
+     112521.0
     ],
     "shadows": [
      {
@@ -855,9 +869,10 @@
      727.4465,
      727.442,
      727.4358,
-     727.4262,
-     727.4068,
-     727.3781
+     727.4181,
+     727.3991,
+     727.371,
+     727.3566
     ]
    },
    "levels": [
@@ -974,7 +989,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-22",
     "planned_exit": "15:30",
-    "last_c": 725.8
+    "last_c": 726.34
    },
    "action": {
     "word": "NO BUY",
@@ -1085,7 +1100,8 @@
      "11:05",
      "11:10",
      "11:15",
-     "11:20"
+     "11:20",
+     "11:25"
     ],
     "closes": [
      668.27,
@@ -1110,7 +1126,8 @@
      666.17,
      665.72,
      665.36,
-     664.7
+     664.7,
+     665.69
     ],
     "box": {
      "hi": 670.27,
@@ -1300,9 +1317,9 @@
       "t": "11:10",
       "o": 666.16,
       "h": 666.26,
-      "l": 665.52,
+      "l": 665.5,
       "c": 665.72,
-      "v": 179695.1
+      "v": 285091.1
      },
      {
       "t": "11:15",
@@ -1319,6 +1336,14 @@
       "l": 664.5,
       "c": 664.7,
       "v": 196936.0
+     },
+     {
+      "t": "11:25",
+      "o": 664.72,
+      "h": 665.95,
+      "l": 664.72,
+      "c": 665.69,
+      "v": 175661.973
      }
     ],
     "opens": [
@@ -1344,7 +1369,8 @@
      667.0,
      666.16,
      665.75,
-     665.35
+     665.35,
+     664.72
     ],
     "highs": [
      670.27,
@@ -1369,7 +1395,8 @@
      667.6,
      666.26,
      666.1,
-     665.43
+     665.43,
+     665.95
     ],
     "lows": [
      667.6,
@@ -1392,9 +1419,10 @@
      666.0,
      666.19,
      665.82,
-     665.52,
+     665.5,
      665.31,
-     664.5
+     664.5,
+     664.72
     ],
     "volumes": [
      1069476.17317,
@@ -1417,9 +1445,10 @@
      458608.65503,
      288164.217135,
      271716.0,
-     179695.1,
+     285091.1,
      205234.0,
-     196936.0
+     196936.0,
+     175661.973
     ],
     "shadows": [
      {
@@ -1451,9 +1480,10 @@
      667.622,
      667.5987,
      667.5668,
-     667.5332,
-     667.4912,
-     667.438
+     667.5139,
+     667.4728,
+     667.4206,
+     667.3859
     ]
    },
    "levels": [
@@ -1575,7 +1605,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-22",
     "planned_exit": "15:30",
-    "last_c": 664.7
+    "last_c": 665.69
    },
    "action": {
     "word": "NO BUY",
