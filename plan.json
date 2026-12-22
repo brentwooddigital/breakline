@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-22T09:15:51-05:00",
- "for": "2026-12-22",
- "for_label": "Tuesday, Dec 22",
- "title": "Today's plan",
- "phase": "premarket",
+ "built": "2026-12-22T16:20:51-05:00",
+ "for": "2026-12-23",
+ "for_label": "Wednesday, Dec 23",
+ "title": "Tomorrow's plan",
+ "phase": "evening",
  "flags": [
   {
    "tone": "warn",
@@ -39,94 +39,94 @@
  ],
  "tape": {
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 3.8% and the 10-year is up 1.6 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.8% and the 10-year is flat, so they disagree. The opening-range close picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 17.78,
+   "price": 17.32,
    "prev": 17.01,
-   "chg_pct": 4.5,
-   "move": "Up 4.5% from yesterday's close of 17.0.",
-   "why": "Up 4.5% from yesterday's close of 17.0.",
+   "chg_pct": 1.8,
+   "move": "Up 1.8% from yesterday's close of 17.0.",
+   "why": "Up 1.8% from yesterday's close of 17.0.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.55,
+   "price": 84.57,
    "prev": 81.49,
    "chg_pct": 3.8,
    "move": "Up 3.8% from yesterday's close of 81.49.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 3.8% from yesterday's close of 81.49. Reuters: Oil prices jump more than 3% on escalating Middle East attacks",
+   "why": "Up 3.8% from yesterday's close of 81.49. Reuters: Oil prices up more than 3% on escalating Middle East attacks",
    "headline": {
     "source": "Reuters",
-    "title": "Oil prices jump more than 3% on escalating Middle East attacks"
+    "title": "Oil prices up more than 3% on escalating Middle East attacks"
    },
    "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.026,
-   "chg_bps": 1.6,
-   "move": "10-year is 5.03%, up 1.6 bp."
+   "price": 5.011,
+   "chg_bps": 0.1,
+   "move": "10-year is 5.01%, flat."
   },
-  "asof": "2026-12-22T09:15:51-05:00"
+  "asof": "2026-12-22T16:21:00-05:00"
  },
  "market_news": [
+  {
+   "title": "Citi is bullish on the S&P 500 for 2027. The damage beneath the surface says be careful.",
+   "source": "Yahoo Finance",
+   "time": "Tue 11:44 AM",
+   "url": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html"
+  },
+  {
+   "title": "Consumer confidence plunges in largest monthly drop since 2020",
+   "source": "Yahoo Finance",
+   "time": "Tue 11:22 AM",
+   "url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html"
+  },
+  {
+   "title": "Could 2026 be the year for a Santa Claus Rally?",
+   "source": "Yahoo Finance Video",
+   "time": "Tue 9:45 AM",
+   "url": "https://finance.yahoo.com/video/could-2026-be-the-year-for-a-santa-claus-rally-144506824.html"
+  },
   {
    "title": "The stock market's Santa Claus rally could finally return after 3 years of coal",
    "source": "Yahoo Finance",
    "time": "Tue 8:06 AM",
    "url": "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html"
-  },
-  {
-   "title": "Update: US Equity Futures Mostly Lower on Looming China Chip Woes",
-   "source": "MT Newswires",
-   "time": "Tue 9:02 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-140216989.html"
-  },
-  {
-   "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
-   "source": "Yahoo Finance",
-   "time": "Tue 4:04 AM",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-  },
-  {
-   "title": "Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views",
-   "source": "BeInCrypto",
-   "time": "Tue 8:40 AM",
-   "url": "https://beincrypto.com/bitcoin-market-warning-mcglone-scaramucci/?utm_source=yahoo&utm_medium=syndication"
   }
  ],
  "tickers": {
   "SPY": {
    "night": null,
    "walls": {
-    "Most calls": 733.0,
-    "Most puts": 720.0,
-    "Busiest strike": 728.0
+    "Most calls": 740.0,
+    "Most puts": 725.0,
+    "Busiest strike": 727.0
    },
-   "last": 728.89,
-   "pc": 731.57,
-   "ph": 733.45,
-   "pl": 728.35,
-   "prior_day": "2026-12-21",
+   "last": 728.68,
+   "pc": 728.68,
+   "ph": 729.06,
+   "pl": 724.55,
+   "prior_day": "2026-12-22",
    "piv": {
-    "S3": 723.7,
-    "S2": 726.02,
-    "S1": 728.8,
-    "P": 731.12,
-    "R1": 733.9,
-    "R2": 736.22,
-    "R3": 739.0
+    "S3": 721.29,
+    "S2": 722.92,
+    "S1": 725.8,
+    "P": 727.43,
+    "R1": 730.31,
+    "R2": 731.94,
+    "R3": 734.82
    },
-   "gap_pct": -0.37,
-   "pmh": 730.27,
-   "pml": 726.76,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
    "typ_box_pct": 0.481,
-   "typ_box_usd": 3.52,
-   "trend5": 4.1,
-   "trend_days": 7,
+   "typ_box_usd": 3.5,
+   "trend5": 5.3,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
     "date": "2026-12-17",
@@ -134,40 +134,40 @@
     "r": 26.8
    },
    "watch": [
-    "Break up: take 1/3 at P 731.12, then R1 733.90. Prior-day high 733.45 is in the way.",
-    "Break down: take 1/3 at S1 728.80, then S2 726.02. Prior-day low 728.35 is in the way.",
-    "Open interest (yesterday's close): most calls at 733, most puts at 720. Most open overall at 733. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at R1 730.31, then R2 731.94. Prior-day high 729.06 is in the way.",
+    "Break down: take 1/3 at P 727.43, then S1 725.80.",
+    "Open interest (yesterday's close): most calls at 740, most puts at 725. Most open overall at 740. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 23.)"
    ],
    "news": []
   },
   "QQQ": {
    "night": null,
    "walls": {
-    "Most calls": 685.0,
-    "Most puts": 669.0,
-    "Busiest strike": 675.0
+    "Most calls": 680.0,
+    "Most puts": 660.0,
+    "Busiest strike": 670.0
    },
-   "last": 670.32,
-   "pc": 678.04,
-   "ph": 681.6,
-   "pl": 672.93,
-   "prior_day": "2026-12-21",
+   "last": 669.23,
+   "pc": 669.23,
+   "ph": 670.27,
+   "pl": 663.36,
+   "prior_day": "2026-12-22",
    "piv": {
-    "S3": 664.78,
-    "S2": 668.85,
-    "S1": 673.45,
-    "P": 677.52,
-    "R1": 682.12,
-    "R2": 686.19,
-    "R3": 690.79
+    "S3": 658.06,
+    "S2": 660.71,
+    "S1": 664.97,
+    "P": 667.62,
+    "R1": 671.88,
+    "R2": 674.53,
+    "R3": 678.79
    },
-   "gap_pct": -1.14,
-   "pmh": 672.36,
-   "pml": 666.68,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
    "typ_box_pct": 0.755,
-   "typ_box_usd": 5.12,
-   "trend5": 7.0,
-   "trend_days": 7,
+   "typ_box_usd": 5.05,
+   "trend5": 5.3,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
     "date": "2026-12-17",
@@ -175,10 +175,9 @@
     "r": -3.8
    },
    "watch": [
-    "Break up: take 1/3 at S1 673.45, then P 677.52.",
-    "Break down: take 1/3 at S2 668.85, then S3 664.78.",
-    "Gapping down 1.1%. Expect a wide box; over 2\u00d7 normal means size down.",
-    "Open interest (yesterday's close): most calls at 685, most puts at 669. Most open overall at 685. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at R1 671.88, then R2 674.53. Prior-day high 670.27 is in the way.",
+    "Break down: take 1/3 at P 667.62, then S1 664.97.",
+    "Open interest (yesterday's close): most calls at 680, most puts at 660. Most open overall at 660. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 23.)"
    ],
    "news": []
   }
