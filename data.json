@@ -126,10 +126,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-22T12:05:57-05:00",
+  "asof": "2026-12-22T12:10:59-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 3.2% and the 10-year is up 0.8 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.4% and the 10-year is up 0.8 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -141,22 +141,22 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.56,
+   "price": 17.52,
    "prev": 17.01,
-   "chg_pct": 3.2,
-   "move": "Up 3.2% from yesterday's close of 17.0.",
-   "why": "Up 3.2% from yesterday's close of 17.0.",
+   "chg_pct": 3.0,
+   "move": "Up 3.0% from yesterday's close of 17.0.",
+   "why": "Up 3.0% from yesterday's close of 17.0.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.09,
+   "price": 84.24,
    "prev": 81.49,
-   "chg_pct": 3.2,
-   "move": "Up 3.2% from yesterday's close of 81.49.",
+   "chg_pct": 3.4,
+   "move": "Up 3.4% from yesterday's close of 81.49.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 3.2% from yesterday's close of 81.49. GuruFocus.com: Goldman Sachs Sees Oil Prices Defying Wall Street",
+   "why": "Up 3.4% from yesterday's close of 81.49. GuruFocus.com: Goldman Sachs Sees Oil Prices Defying Wall Street",
    "headline": {
     "source": "GuruFocus.com",
     "title": "Goldman Sachs Sees Oil Prices Defying Wall Street"
@@ -438,9 +438,9 @@
   }
  ],
  "session": true,
- "next_check": "12:10 PM",
+ "next_check": "12:15 PM",
  "mode": "paper",
- "updated": "2026-12-22T12:05:56-05:00",
+ "updated": "2026-12-22T12:10:56-05:00",
  "date": "Tue \u00b7 Dec 22",
  "day": {
   "pills": [
@@ -493,7 +493,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      727.47,
@@ -526,7 +527,8 @@
      726.77,
      726.86,
      726.65,
-     725.36
+     725.36,
+     725.67
     ],
     "box": {
      "hi": 728.95,
@@ -787,11 +789,11 @@
      },
      {
       "t": "11:50",
-      "o": 726.76,
+      "o": 726.77,
       "h": 727.28,
       "l": 726.73,
       "c": 726.86,
-      "v": 80663.096338
+      "v": 156448.096338
      },
      {
       "t": "11:55",
@@ -808,6 +810,14 @@
       "l": 725.14,
       "c": 725.36,
       "v": 243222.424241
+     },
+     {
+      "t": "12:05",
+      "o": 725.38,
+      "h": 725.82,
+      "l": 725.3,
+      "c": 725.67,
+      "v": 158509.037209
      }
     ],
     "opens": [
@@ -839,9 +849,10 @@
      726.31,
      726.72,
      726.67,
-     726.76,
+     726.77,
      726.87,
-     726.62
+     726.62,
+     725.38
     ],
     "highs": [
      728.96,
@@ -874,7 +885,8 @@
      726.95,
      727.28,
      726.94,
-     726.76
+     726.76,
+     725.82
     ],
     "lows": [
      727.06,
@@ -907,7 +919,8 @@
      726.61,
      726.73,
      726.57,
-     725.14
+     725.14,
+     725.3
     ],
     "volumes": [
      918957.064112,
@@ -938,9 +951,10 @@
      222547.0,
      151730.59002,
      135905.0,
-     80663.096338,
+     156448.096338,
      68655.0,
-     243222.424241
+     243222.424241,
+     158509.037209
     ],
     "shadows": [
      {
@@ -980,9 +994,10 @@
      727.2822,
      727.2745,
      727.2678,
-     727.2654,
-     727.2617,
-     727.2267
+     727.2631,
+     727.2595,
+     727.2248,
+     727.2007
     ]
    },
    "levels": [
@@ -1118,8 +1133,8 @@
    },
    "walls": {
     "expiration": "2026-12-22",
-    "price": 726.33,
-    "at": "2026-12-22T11:36:02-05:00",
+    "price": 725.67,
+    "at": "2026-12-22T12:10:58-05:00",
     "call_wall": {
      "strike": 733.0,
      "oi": 21093
@@ -1135,7 +1150,7 @@
     },
     "busiest": {
      "strike": 727.0,
-     "vol": 637624
+     "vol": 837755
     }
    },
    "odds": {
@@ -1218,7 +1233,8 @@
      "11:45",
      "11:50",
      "11:55",
-     "12:00"
+     "12:00",
+     "12:05"
     ],
     "closes": [
      668.27,
@@ -1251,7 +1267,8 @@
      666.5,
      666.57,
      665.97,
-     664.27
+     664.27,
+     664.8
     ],
     "box": {
      "hi": 670.27,
@@ -1503,11 +1520,11 @@
      },
      {
       "t": "11:50",
-      "o": 666.46,
+      "o": 666.47,
       "h": 667.04,
       "l": 666.42,
       "c": 666.57,
-      "v": 79728.0
+      "v": 128062.0
      },
      {
       "t": "11:55",
@@ -1524,6 +1541,14 @@
       "l": 664.07,
       "c": 664.27,
       "v": 238662.0
+     },
+     {
+      "t": "12:05",
+      "o": 664.38,
+      "h": 664.94,
+      "l": 664.16,
+      "c": 664.8,
+      "v": 197739.0
      }
     ],
     "opens": [
@@ -1555,9 +1580,10 @@
      665.57,
      665.99,
      666.33,
-     666.46,
+     666.47,
      666.57,
-     665.97
+     665.97,
+     664.38
     ],
     "highs": [
      670.27,
@@ -1590,7 +1616,8 @@
      666.75,
      667.04,
      666.66,
-     665.98
+     665.98,
+     664.94
     ],
     "lows": [
      667.6,
@@ -1623,7 +1650,8 @@
      666.22,
      666.42,
      665.87,
-     664.07
+     664.07,
+     664.16
     ],
     "volumes": [
      1069476.17317,
@@ -1654,9 +1682,10 @@
      171111.65998,
      262998.0,
      96049.278172,
-     79728.0,
+     128062.0,
      83418.0,
-     238662.0
+     238662.0,
+     197739.0
     ],
     "shadows": [
      {
@@ -1696,9 +1725,10 @@
      667.2494,
      667.225,
      667.2186,
-     667.2147,
-     667.207,
-     667.1564
+     667.2124,
+     667.2047,
+     667.1544,
+     667.1119
     ]
    },
    "levels": [
@@ -1743,11 +1773,6 @@
      false
     ],
     [
-     "Busiest strike",
-     667.0,
-     false
-    ],
-    [
      "Pre-market low",
      666.68,
      false
@@ -1756,6 +1781,11 @@
      "Range low",
      666.58,
      true
+    ],
+    [
+     "Busiest strike",
+     666.0,
+     false
     ],
     [
      "Most puts",
@@ -1820,7 +1850,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-22",
     "planned_exit": "15:30",
-    "last_c": 664.27
+    "last_c": 664.8
    },
    "action": {
     "word": "NO BUY",
@@ -1839,8 +1869,8 @@
    },
    "walls": {
     "expiration": "2026-12-22",
-    "price": 665.58,
-    "at": "2026-12-22T11:36:06-05:00",
+    "price": 664.8,
+    "at": "2026-12-22T12:10:59-05:00",
     "call_wall": {
      "strike": 680.0,
      "oi": 10475
@@ -1855,8 +1885,8 @@
      "share": 8
     },
     "busiest": {
-     "strike": 667.0,
-     "vol": 288670
+     "strike": 666.0,
+     "vol": 375846
     }
    }
   }
