@@ -126,10 +126,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-22T11:40:57-05:00",
+  "asof": "2026-12-22T11:45:57-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 3.6% and the 10-year is up 0.6 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.7% and the 10-year is up 0.8 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -141,33 +141,33 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.92,
+   "price": 17.79,
    "prev": 17.01,
-   "chg_pct": 5.3,
-   "move": "Up 5.3% from yesterday's close of 17.0.",
-   "why": "Up 5.3% from yesterday's close of 17.0.",
+   "chg_pct": 4.6,
+   "move": "Up 4.6% from yesterday's close of 17.0.",
+   "why": "Up 4.6% from yesterday's close of 17.0.",
    "headline": null,
-   "means": "Fear picked up and VIX is still under 35, so size stays normal."
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.39,
+   "price": 84.52,
    "prev": 81.49,
-   "chg_pct": 3.6,
-   "move": "Up 3.6% from yesterday's close of 81.49.",
+   "chg_pct": 3.7,
+   "move": "Up 3.7% from yesterday's close of 81.49.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 3.6% from yesterday's close of 81.49. Reuters: Wall Street slips, oil surges amid US chip limits and Mideast tensions",
+   "why": "Up 3.7% from yesterday's close of 81.49. Investing.com: Canadian dollar steadies after three-day rally as oil, U.S. rate outlook weigh",
    "headline": {
-    "source": "Reuters",
-    "title": "Wall Street slips, oil surges amid US chip limits and Mideast tensions"
+    "source": "Investing.com",
+    "title": "Canadian dollar steadies after three-day rally as oil, U.S. rate outlook weigh"
    },
    "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.016,
-   "chg_bps": 0.6,
-   "move": "10-year is 5.02%, up 0.6 bp."
+   "price": 5.018,
+   "chg_bps": 0.8,
+   "move": "10-year is 5.02%, up 0.8 bp."
   }
  },
  "curve": [
@@ -438,9 +438,9 @@
   }
  ],
  "session": true,
- "next_check": "11:45 AM",
+ "next_check": "11:50 AM",
  "mode": "paper",
- "updated": "2026-12-22T11:40:56-05:00",
+ "updated": "2026-12-22T11:45:56-05:00",
  "date": "Tue \u00b7 Dec 22",
  "day": {
   "pills": [
@@ -488,7 +488,8 @@
      "11:20",
      "11:25",
      "11:30",
-     "11:35"
+     "11:35",
+     "11:40"
     ],
     "closes": [
      727.47,
@@ -514,9 +515,10 @@
      726.81,
      726.41,
      725.78,
-     726.34,
+     726.38,
      726.33,
-     726.72
+     726.72,
+     726.67
     ],
     "box": {
      "hi": 728.95,
@@ -734,9 +736,9 @@
       "t": "11:25",
       "o": 725.76,
       "h": 726.55,
-      "l": 725.75,
-      "c": 726.34,
-      "v": 112521.0
+      "l": 725.74,
+      "c": 726.38,
+      "v": 220226.0
      },
      {
       "t": "11:30",
@@ -753,6 +755,14 @@
       "l": 726.27,
       "c": 726.72,
       "v": 132142.0
+     },
+     {
+      "t": "11:40",
+      "o": 726.72,
+      "h": 727.13,
+      "l": 726.56,
+      "c": 726.67,
+      "v": 77940.59002
      }
     ],
     "opens": [
@@ -781,7 +791,8 @@
      726.38,
      725.76,
      726.32,
-     726.31
+     726.31,
+     726.72
     ],
     "highs": [
      728.96,
@@ -809,7 +820,8 @@
      726.44,
      726.55,
      726.45,
-     726.81
+     726.81,
+     727.13
     ],
     "lows": [
      727.06,
@@ -835,9 +847,10 @@
      726.62,
      726.34,
      725.71,
-     725.75,
+     725.74,
      726.1,
-     726.27
+     726.27,
+     726.56
     ],
     "volumes": [
      918957.064112,
@@ -863,9 +876,10 @@
      241630.411073,
      309635.0,
      307390.0,
-     112521.0,
+     220226.0,
      79844.0,
-     132142.0
+     132142.0,
+     77940.59002
     ],
     "shadows": [
      {
@@ -900,9 +914,10 @@
      727.4181,
      727.3887,
      727.3414,
-     727.3278,
-     727.319,
-     727.309
+     727.3153,
+     727.3067,
+     727.297,
+     727.2929
     ]
    },
    "levels": [
@@ -1019,7 +1034,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-22",
     "planned_exit": "15:30",
-    "last_c": 726.72
+    "last_c": 726.67
    },
    "action": {
     "word": "NO BUY",
@@ -1133,7 +1148,8 @@
      "11:20",
      "11:25",
      "11:30",
-     "11:35"
+     "11:35",
+     "11:40"
     ],
     "closes": [
      668.27,
@@ -1159,9 +1175,10 @@
      665.72,
      665.36,
      664.7,
-     665.69,
+     665.68,
      665.58,
-     665.99
+     665.99,
+     666.33
     ],
     "box": {
      "hi": 670.27,
@@ -1375,9 +1392,9 @@
       "t": "11:25",
       "o": 664.72,
       "h": 665.95,
-      "l": 664.72,
-      "c": 665.69,
-      "v": 175661.973
+      "l": 664.69,
+      "c": 665.68,
+      "v": 277081.973
      },
      {
       "t": "11:30",
@@ -1394,6 +1411,14 @@
       "l": 665.29,
       "c": 665.99,
       "v": 98356.65998
+     },
+     {
+      "t": "11:40",
+      "o": 666.0,
+      "h": 666.62,
+      "l": 665.73,
+      "c": 666.33,
+      "v": 173924.0
      }
     ],
     "opens": [
@@ -1422,7 +1447,8 @@
      665.35,
      664.72,
      665.66,
-     665.58
+     665.58,
+     666.0
     ],
     "highs": [
      670.27,
@@ -1450,7 +1476,8 @@
      665.43,
      665.95,
      665.79,
-     666.18
+     666.18,
+     666.62
     ],
     "lows": [
      667.6,
@@ -1476,9 +1503,10 @@
      665.5,
      665.31,
      664.5,
-     664.72,
+     664.69,
      665.32,
-     665.29
+     665.29,
+     665.73
     ],
     "volumes": [
      1069476.17317,
@@ -1504,9 +1532,10 @@
      285091.1,
      315354.0,
      349117.0,
-     175661.973,
+     277081.973,
      159624.0,
-     98356.65998
+     98356.65998,
+     173924.0
     ],
     "shadows": [
      {
@@ -1541,9 +1570,10 @@
      667.5139,
      667.4514,
      667.362,
-     667.3292,
-     667.3021,
-     667.2882
+     667.3104,
+     667.2838,
+     667.2702,
+     667.2534
     ]
    },
    "levels": [
@@ -1665,7 +1695,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-22",
     "planned_exit": "15:30",
-    "last_c": 665.99
+    "last_c": 666.33
    },
    "action": {
     "word": "NO BUY",
