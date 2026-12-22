@@ -271,6 +271,12 @@ ol.plan b{font:500 var(--fs-cap)/1.4 var(--mono);color:var(--text)}
 .lrnbar{position:relative;height:6px;border-radius:3px;background:var(--line);overflow:hidden;max-width:420px}
 .lrnbar i{position:absolute;left:0;top:0;bottom:0;background:var(--teal);opacity:.75;border-radius:3px}
 .lrnbar b{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--faint)}
+.lrnwhy{font:400 var(--fs-sm)/1.45 var(--display);color:var(--ink-2,var(--dim))}
+.factlist{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.factlist li{display:grid;gap:2px}
+.factlist b{font:500 var(--fs-body)/1.3 var(--display);font-variant-numeric:tabular-nums}
+.factlist span{font-size:var(--fs-ui);line-height:1.45;color:var(--dim)}
+:where(html:not(.phone)) .factlist{grid-template-columns:repeat(3,1fr);gap:20px}
 .lrnmore{font-size:var(--fs-sm);color:var(--dim);margin-top:4px}
 .lrnmore summary{cursor:pointer}
 .roadhead{margin:0 0 10px;font-size:var(--fs-body)}
@@ -1776,7 +1782,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   <div class="panel lrn">
    <p class="lrnhead" id="lrnHead"></p>
    <ul class="lrnlist" id="lrnList"></ul>
-   <p class="roadnote">Re-scored every trading day after the close. It never changes a rule by itself: a finding marked &ldquo;Ready to test&rdquo; goes to a backtest on 2018&ndash;2022, then new paper trades, then a yes or no. (2023&ndash;2025 has already been looked at, so it can&rsquo;t be the final exam anymore.) The bar shows how sure it is the alternative is better (50% = a coin flip).</p>
+   <p class="roadnote">Re-scored every trading day after the close. It never changes a rule by itself: a finding marked &ldquo;Ready to test&rdquo; goes to a backtest on 2018&ndash;2022, then new paper trades, then a yes or no. (2023&ndash;2025 has already been looked at, so it can&rsquo;t be the final exam anymore.) The bar leans right for yes and left for no; the middle is a coin flip.</p>
   </div>
   </details>
  </section>
@@ -1865,6 +1871,12 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
    <p id="trialsText"></p>
    <p class="calnote" id="trialsNote"></p>
   </div>
+ </section>
+
+ <section id="facts" data-tab="how" aria-labelledby="facts-h" hidden>
+  <div class="sh"><h2 id="facts-h">What your breakouts have done</h2><span class="meta" id="factsMeta"></span></div>
+  <div class="panel lrn"><ul class="factlist" id="factsList"></ul>
+   <p class="roadnote">Counts from paper trading so far, taken or skipped. A small sample, so expect these to move.</p></div>
  </section>
 
  <section id="learn" data-tab="how" aria-labelledby="learn-h">
@@ -4204,29 +4216,31 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  }
  function renderLearn(){
   renderSides();
+  const fb=$('facts'), FX=(LRN&&LRN.facts)||[];
+  if(fb){fb.hidden=!FX.length; $('factsList').innerHTML=FX.map(f=>'<li><b>'+esc(f.k)+'</b><span>'+esc(f.t)+'</span></li>').join('')}
   const box=$('learning'); if(!box)return;
   try{
    if(!LRN||!(LRN.findings||[]).length){box.hidden=true;return}
    box.hidden=false;
    const sg=x=>x==null?'—':sgn(x);
-   $('lrnMeta').textContent=LRN.trades+' paper trades · '+LRN.days+' days · updated '+String(LRN.updated||'').slice(5,10).replace('-','/');
+   $('lrnMeta').textContent=(LRN.breaks?LRN.breaks+' breakouts':LRN.trades+' paper trades')+' · '+LRN.days+' days · updated '+String(LRN.updated||'').slice(5,10).replace('-','/');
    const F=LRN.findings, ready=F.filter(f=>f.status==='ready to test'), lean=F.filter(f=>/leaning/.test(f.status));
    const g=LRN.giveback;
    let head=ready.length?ready.length+' finding'+(ready.length>1?'s are':' is')+' ready to test.'
      :lean.length?'Nothing is proven yet. '+lean.length+' finding'+(lean.length>1?'s are':' is')+' leaning one way.'
      :'Nothing is proven yet. It needs more trades.';
    if(g&&g.n)head+=' Trades so far went up '+sg(g.avg_best)+' on average at their best and ended '+sg(g.avg_result)+'.';
-   const nT=Math.max(0,...F.map(f=>f.n||0));
-   if(nT&&LRN.trades&&nT<LRN.trades)head+=' The tests below use the '+nT+' trades with a full record of option prices, so “ours” there is not the same average as the Track record.';
+   if(LRN.breaks)head+=' The questions below count every breakout, taken or skipped, so “ours” there is not the same average as the Track record.';
    $('lrnHead').textContent=head;
+   const sure=p=>p>40&&p<60?'about a coin flip':Math.min(99,Math.max(p,100-p))+'% sure it’s a '+(p>=50?'yes':'no');
    const row=f=>{
     const st=LRN_ST[f.status]||[f.status,''], p=f.p==null?null:Math.round(f.p*100);
     const vs=f.base==null||f.alt_avg==null?esc(f.note||'Not enough trades on one side yet.')
-      :esc(String(f.alt).charAt(0).toUpperCase()+String(f.alt).slice(1))+' '+sg(f.alt_avg)+' vs '+esc(f.now)+' '+sg(f.base)+' per trade · '+f.n+' trades'+(p==null?'':' · '+p+'% sure');
-    const T=f.trail||[], tr=T.length>=6?' · was '+Math.round(T[T.length-6]*100)+'% a week ago':'';   // 5 trading days back
-    return '<li><div class="lrnq"><span>'+esc(f.q)+'</span><span class="lrnst '+st[1]+'">'+st[0]+'</span></div>'
+      :esc(String(f.alt).charAt(0).toUpperCase()+String(f.alt).slice(1))+' '+sg(f.alt_avg)+' vs '+esc(f.now)+' '+sg(f.base)+' each · '+(f.note?esc(f.note):f.n+' breakouts')+(p==null||f.status==='too early'?'':' · '+sure(p));
+    const T=f.trail||[], tr=T.length>=6?' · a week ago: '+sure(Math.round(T[T.length-6]*100)):'';   // 5 trading days back
+    return '<li><div class="lrnq"><span>'+esc(f.q)+'</span><span class="lrnst '+st[1]+'">'+st[0]+'</span></div>'+(f.why?'<div class="lrnwhy">'+esc(f.why)+'</div>':'')
      +'<div class="lrnd">'+vs+(f.status==='too early'?'':tr)+'</div>'
-     +(p==null||f.status==='too early'?'':'<div class="lrnbar" role="img" aria-label="'+p+'% sure"><i style="width:'+p+'%"></i><b></b></div>')+'</li>';
+     +(p==null||f.status==='too early'?'':'<div class="lrnbar" role="img" aria-label="'+sure(p)+'"><i style="width:'+p+'%"></i><b></b></div>')+'</li>';
    };
    const main=F.filter(f=>f.status!=='too early'), early=F.filter(f=>f.status==='too early');
    $('lrnList').innerHTML=main.map(row).join('')
