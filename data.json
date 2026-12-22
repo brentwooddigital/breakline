@@ -126,10 +126,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-22T10:30:57-05:00",
+  "asof": "2026-12-22T10:35:56-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 3.3% and the 10-year is flat, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.4% and the 10-year is flat, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -141,22 +141,22 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.6,
+   "price": 17.44,
    "prev": 17.01,
-   "chg_pct": 3.5,
-   "move": "Up 3.5% from yesterday's close of 17.0.",
-   "why": "Up 3.5% from yesterday's close of 17.0.",
+   "chg_pct": 2.5,
+   "move": "Up 2.5% from yesterday's close of 17.0.",
+   "why": "Up 2.5% from yesterday's close of 17.0.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.16,
+   "price": 84.26,
    "prev": 81.49,
-   "chg_pct": 3.3,
-   "move": "Up 3.3% from yesterday's close of 81.49.",
+   "chg_pct": 3.4,
+   "move": "Up 3.4% from yesterday's close of 81.49.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 3.3% from yesterday's close of 81.49. Reuters: Wall Street slips, oil surges amid US chip limits and Mideast tensions",
+   "why": "Up 3.4% from yesterday's close of 81.49. Reuters: Wall Street slips, oil surges amid US chip limits and Mideast tensions",
    "headline": {
     "source": "Reuters",
     "title": "Wall Street slips, oil surges amid US chip limits and Mideast tensions"
@@ -438,9 +438,9 @@
   }
  ],
  "session": true,
- "next_check": "10:35 AM",
+ "next_check": "10:40 AM",
  "mode": "paper",
- "updated": "2026-12-22T10:30:56-05:00",
+ "updated": "2026-12-22T10:35:56-05:00",
  "date": "Tue \u00b7 Dec 22",
  "day": {
   "pills": [
@@ -474,7 +474,8 @@
      "10:10",
      "10:15",
      "10:20",
-     "10:25"
+     "10:25",
+     "10:30"
     ],
     "closes": [
      727.47,
@@ -486,9 +487,10 @@
      726.28,
      726.0,
      726.92,
-     728.16,
+     728.1,
      728.22,
-     728.6
+     728.6,
+     727.92
     ],
     "box": {
      "hi": 728.95,
@@ -588,10 +590,10 @@
      {
       "t": "10:15",
       "o": 726.92,
-      "h": 728.53,
-      "l": 726.87,
-      "c": 728.16,
-      "v": 301024.0
+      "h": 728.54,
+      "l": 726.86,
+      "c": 728.1,
+      "v": 656457.0
      },
      {
       "t": "10:20",
@@ -608,6 +610,14 @@
       "l": 728.13,
       "c": 728.6,
       "v": 114355.854559
+     },
+     {
+      "t": "10:30",
+      "o": 728.59,
+      "h": 728.74,
+      "l": 727.76,
+      "c": 727.92,
+      "v": 157469.18961
      }
     ],
     "opens": [
@@ -622,7 +632,8 @@
      725.99,
      726.92,
      728.11,
-     728.23
+     728.23,
+     728.59
     ],
     "highs": [
      728.96,
@@ -634,9 +645,10 @@
      727.48,
      726.56,
      727.01,
-     728.53,
+     728.54,
      728.77,
-     728.79
+     728.79,
+     728.74
     ],
     "lows": [
      727.06,
@@ -648,9 +660,10 @@
      726.24,
      725.87,
      725.98,
-     726.87,
+     726.86,
      727.98,
-     728.13
+     728.13,
+     727.76
     ],
     "volumes": [
      918957.064112,
@@ -662,9 +675,10 @@
      628584.0,
      573565.0,
      549149.0,
-     301024.0,
+     656457.0,
      219228.0,
-     114355.854559
+     114355.854559,
+     157469.18961
     ],
     "shadows": [
      {
@@ -685,9 +699,10 @@
      727.3776,
      727.22,
      727.1565,
-     727.1957,
-     727.2402,
-     727.2657
+     727.2345,
+     727.2748,
+     727.2982,
+     727.3196
     ]
    },
    "levels": [
@@ -889,7 +904,8 @@
      "10:10",
      "10:15",
      "10:20",
-     "10:25"
+     "10:25",
+     "10:30"
     ],
     "closes": [
      668.27,
@@ -903,7 +919,8 @@
      666.46,
      668.57,
      668.8,
-     669.05
+     669.05,
+     667.96
     ],
     "box": {
      "hi": 670.27,
@@ -1002,7 +1019,7 @@
       "h": 668.8,
       "l": 666.34,
       "c": 668.57,
-      "v": 319321.0
+      "v": 491601.0
      },
      {
       "t": "10:20",
@@ -1019,6 +1036,14 @@
       "l": 668.55,
       "c": 669.05,
       "v": 162291.727245
+     },
+     {
+      "t": "10:30",
+      "o": 669.03,
+      "h": 669.08,
+      "l": 667.73,
+      "c": 667.96,
+      "v": 160636.0
      }
     ],
     "opens": [
@@ -1033,7 +1058,8 @@
      666.02,
      666.44,
      668.38,
-     668.82
+     668.82,
+     669.03
     ],
     "highs": [
      670.27,
@@ -1047,7 +1073,8 @@
      666.75,
      668.8,
      669.83,
-     669.38
+     669.38,
+     669.08
     ],
     "lows": [
      667.6,
@@ -1061,7 +1088,8 @@
      665.52,
      666.34,
      668.11,
-     668.55
+     668.55,
+     667.73
     ],
     "volumes": [
      1069476.17317,
@@ -1073,9 +1101,10 @@
      490918.0,
      494807.0,
      367933.546706,
-     319321.0,
+     491601.0,
      304140.0,
-     162291.727245
+     162291.727245,
+     160636.0
     ],
     "shadows": [
      {
@@ -1096,9 +1125,10 @@
      667.6884,
      667.5543,
      667.4684,
-     667.4918,
-     667.5611,
-     667.5974
+     667.5034,
+     667.5703,
+     667.6054,
+     667.621
     ]
    },
    "levels": [
