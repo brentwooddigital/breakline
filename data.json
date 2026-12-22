@@ -126,10 +126,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-22T11:20:57-05:00",
+  "asof": "2026-12-22T11:25:56-05:00",
   "lean": "mixed",
   "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 3.9% and the 10-year is up 1.4 bp, so they disagree. The opening-range close picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is up 3.9% and the 10-year is up 1.0 bp, so they disagree. The opening-range close picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -141,17 +141,17 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.52,
+   "price": 17.59,
    "prev": 17.01,
-   "chg_pct": 3.0,
-   "move": "Up 3.0% from yesterday's close of 17.0.",
-   "why": "Up 3.0% from yesterday's close of 17.0.",
+   "chg_pct": 3.4,
+   "move": "Up 3.4% from yesterday's close of 17.0.",
+   "why": "Up 3.4% from yesterday's close of 17.0.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.65,
+   "price": 84.66,
    "prev": 81.49,
    "chg_pct": 3.9,
    "move": "Up 3.9% from yesterday's close of 81.49.",
@@ -165,9 +165,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.024,
-   "chg_bps": 1.4,
-   "move": "10-year is 5.02%, up 1.4 bp."
+   "price": 5.02,
+   "chg_bps": 1.0,
+   "move": "10-year is 5.02%, up 1.0 bp."
   }
  },
  "curve": [
@@ -438,9 +438,9 @@
   }
  ],
  "session": true,
- "next_check": "11:25 AM",
+ "next_check": "11:30 AM",
  "mode": "paper",
- "updated": "2026-12-22T11:20:56-05:00",
+ "updated": "2026-12-22T11:25:56-05:00",
  "date": "Tue \u00b7 Dec 22",
  "day": {
   "pills": [
@@ -484,7 +484,8 @@
      "11:00",
      "11:05",
      "11:10",
-     "11:15"
+     "11:15",
+     "11:20"
     ],
     "closes": [
      727.47,
@@ -508,7 +509,8 @@
      727.24,
      726.95,
      726.77,
-     726.41
+     726.41,
+     725.8
     ],
     "box": {
      "hi": 728.95,
@@ -529,6 +531,11 @@
       "i": 4,
       "label": "passed",
       "kind": "skip"
+     },
+     {
+      "i": 22,
+      "kind": "move",
+      "label": "MOVE \u2193"
      }
     ],
     "prev_close": 731.57,
@@ -688,10 +695,10 @@
      {
       "t": "11:05",
       "o": 727.26,
-      "h": 727.58,
-      "l": 726.87,
+      "h": 727.59,
+      "l": 726.86,
       "c": 726.95,
-      "v": 88898.0
+      "v": 168130.0
      },
      {
       "t": "11:10",
@@ -708,6 +715,14 @@
       "l": 726.34,
       "c": 726.41,
       "v": 196262.0
+     },
+     {
+      "t": "11:20",
+      "o": 726.36,
+      "h": 726.44,
+      "l": 725.72,
+      "c": 725.8,
+      "v": 178278.0
      }
     ],
     "opens": [
@@ -732,7 +747,8 @@
      727.0,
      727.26,
      726.92,
-     726.8
+     726.8,
+     726.36
     ],
     "highs": [
      728.96,
@@ -754,9 +770,10 @@
      728.12,
      727.7,
      727.67,
-     727.58,
+     727.59,
      726.99,
-     726.96
+     726.96,
+     726.44
     ],
     "lows": [
      727.06,
@@ -778,9 +795,10 @@
      727.46,
      726.99,
      726.88,
-     726.87,
+     726.86,
      726.62,
-     726.34
+     726.34,
+     725.72
     ],
     "volumes": [
      918957.064112,
@@ -802,9 +820,10 @@
      114887.436263,
      228334.662922,
      200920.0,
-     88898.0,
+     168130.0,
      126696.411073,
-     196262.0
+     196262.0,
+     178278.0
     ],
     "shadows": [
      {
@@ -835,9 +854,10 @@
      727.453,
      727.4465,
      727.442,
-     727.4387,
-     727.429,
-     727.4093
+     727.4358,
+     727.4262,
+     727.4068,
+     727.3781
     ]
    },
    "levels": [
@@ -940,7 +960,22 @@
      "the go-live test \u00b7 the rule lost over 7.5 years of SPY (2018\u20132025)"
     ]
    ],
-   "late": null,
+   "late": {
+    "signal_time": "11:25",
+    "side": -1,
+    "level": 725.87,
+    "entry": 725.8,
+    "stop": 726.83,
+    "status": "open",
+    "exit_time": null,
+    "exit": null,
+    "result": null,
+    "reason": null,
+    "option": "puts, paper context only",
+    "date": "2026-12-22",
+    "planned_exit": "15:30",
+    "last_c": 725.8
+   },
    "action": {
     "word": "NO BUY",
     "tone": "none",
@@ -1049,7 +1084,8 @@
      "11:00",
      "11:05",
      "11:10",
-     "11:15"
+     "11:15",
+     "11:20"
     ],
     "closes": [
      668.27,
@@ -1073,7 +1109,8 @@
      667.0,
      666.17,
      665.72,
-     665.36
+     665.36,
+     664.7
     ],
     "box": {
      "hi": 670.27,
@@ -1257,7 +1294,7 @@
       "h": 667.6,
       "l": 665.82,
       "c": 666.17,
-      "v": 158548.0
+      "v": 271716.0
      },
      {
       "t": "11:10",
@@ -1274,6 +1311,14 @@
       "l": 665.31,
       "c": 665.36,
       "v": 205234.0
+     },
+     {
+      "t": "11:20",
+      "o": 665.35,
+      "h": 665.43,
+      "l": 664.5,
+      "c": 664.7,
+      "v": 196936.0
      }
     ],
     "opens": [
@@ -1298,7 +1343,8 @@
      666.42,
      667.0,
      666.16,
-     665.75
+     665.75,
+     665.35
     ],
     "highs": [
      670.27,
@@ -1322,7 +1368,8 @@
      667.53,
      667.6,
      666.26,
-     666.1
+     666.1,
+     665.43
     ],
     "lows": [
      667.6,
@@ -1346,7 +1393,8 @@
      666.19,
      665.82,
      665.52,
-     665.31
+     665.31,
+     664.5
     ],
     "volumes": [
      1069476.17317,
@@ -1368,9 +1416,10 @@
      195203.022805,
      458608.65503,
      288164.217135,
-     158548.0,
+     271716.0,
      179695.1,
-     205234.0
+     205234.0,
+     196936.0
     ],
     "shadows": [
      {
@@ -1401,9 +1450,10 @@
      667.6817,
      667.622,
      667.5987,
-     667.5798,
-     667.5456,
-     667.5028
+     667.5668,
+     667.5332,
+     667.4912,
+     667.438
     ]
    },
    "levels": [
@@ -1525,7 +1575,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-22",
     "planned_exit": "15:30",
-    "last_c": 665.36
+    "last_c": 664.7
    },
    "action": {
     "word": "NO BUY",
