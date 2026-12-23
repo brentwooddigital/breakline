@@ -127,18 +127,18 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T12:25:57-05:00",
+  "asof": "2026-12-23T12:30:57-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.7% and the 10-year is up 2.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.8% and the 10-year is up 1.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.7%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.7%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.8%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.8%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -155,23 +155,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.54,
+   "price": 81.44,
    "prev": 83.81,
-   "chg_pct": -2.7,
-   "move": "Down 2.7% from yesterday's close of 83.81.",
+   "chg_pct": -2.8,
+   "move": "Down 2.8% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 2.7% from yesterday's close of 83.81. Zacks: Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus",
+   "why": "Down 2.8% from yesterday's close of 83.81. MT Newswires: European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan",
    "headline": {
-    "source": "Zacks",
-    "title": "Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus"
+    "source": "MT Newswires",
+    "title": "European Equities Gain as Oil Prices Fall; Shell, Chevron, China Firms Sign Gas Deal With Kazakhstan"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.034,
-   "chg_bps": 2.3,
-   "move": "10-year is 5.03%, up 2.3 bp."
+   "price": 5.028,
+   "chg_bps": 1.7,
+   "move": "10-year is 5.03%, up 1.7 bp."
   }
  },
  "curve": [
@@ -442,9 +442,9 @@
   }
  ],
  "session": true,
- "next_check": "12:30 PM",
+ "next_check": "12:35 PM",
  "mode": "paper",
- "updated": "2026-12-23T12:25:56-05:00",
+ "updated": "2026-12-23T12:30:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -501,7 +501,8 @@
      "12:05",
      "12:10",
      "12:15",
-     "12:20"
+     "12:20",
+     "12:25"
     ],
     "closes": [
      728.49,
@@ -538,7 +539,8 @@
      730.24,
      730.29,
      730.12,
-     730.64
+     730.64,
+     730.66
     ],
     "box": {
      "hi": 731.57,
@@ -807,10 +809,10 @@
      {
       "t": "12:10",
       "o": 730.23,
-      "h": 730.5,
+      "h": 730.51,
       "l": 730.12,
       "c": 730.29,
-      "v": 78754.327892
+      "v": 187940.327892
      },
      {
       "t": "12:15",
@@ -827,6 +829,14 @@
       "l": 730.14,
       "c": 730.64,
       "v": 79000.481436
+     },
+     {
+      "t": "12:25",
+      "o": 730.66,
+      "h": 730.69,
+      "l": 730.44,
+      "c": 730.66,
+      "v": 81927.0
      }
     ],
     "opens": [
@@ -864,7 +874,8 @@
      730.25,
      730.23,
      730.28,
-     730.14
+     730.14,
+     730.66
     ],
     "highs": [
      728.98,
@@ -899,9 +910,10 @@
      729.9,
      730.47,
      730.29,
-     730.5,
+     730.51,
      730.38,
-     730.73
+     730.73,
+     730.69
     ],
     "lows": [
      726.94,
@@ -938,7 +950,8 @@
      729.88,
      730.12,
      730.05,
-     730.14
+     730.14,
+     730.44
     ],
     "volumes": [
      814510.294206,
@@ -973,9 +986,10 @@
      128885.0,
      258397.0,
      171748.0,
-     78754.327892,
+     187940.327892,
      71674.0,
-     79000.481436
+     79000.481436,
+     81927.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1012,9 +1026,10 @@
      729.6151,
      729.6313,
      729.6412,
-     729.647,
-     729.6513,
-     729.6587
+     729.655,
+     729.6592,
+     729.6665,
+     729.6747
     ]
    },
    "levels": [
@@ -1225,7 +1240,8 @@
      "12:05",
      "12:10",
      "12:15",
-     "12:20"
+     "12:20",
+     "12:25"
     ],
     "closes": [
      668.25,
@@ -1262,7 +1278,8 @@
      672.37,
      672.44,
      672.03,
-     672.62
+     672.62,
+     672.74
     ],
     "box": {
      "hi": 672.95,
@@ -1541,11 +1558,11 @@
      },
      {
       "t": "12:10",
-      "o": 672.32,
+      "o": 672.36,
       "h": 672.72,
       "l": 672.24,
       "c": 672.44,
-      "v": 58954.607927
+      "v": 82932.607927
      },
      {
       "t": "12:15",
@@ -1562,6 +1579,14 @@
       "l": 672.01,
       "c": 672.62,
       "v": 58361.0
+     },
+     {
+      "t": "12:25",
+      "o": 672.6,
+      "h": 672.77,
+      "l": 672.38,
+      "c": 672.74,
+      "v": 53862.33452
      }
     ],
     "opens": [
@@ -1597,9 +1622,10 @@
      671.63,
      671.87,
      672.41,
-     672.32,
+     672.36,
      672.43,
-     672.01
+     672.01,
+     672.6
     ],
     "highs": [
      668.91,
@@ -1636,7 +1662,8 @@
      672.41,
      672.72,
      672.52,
-     672.75
+     672.75,
+     672.77
     ],
     "lows": [
      666.39,
@@ -1673,7 +1700,8 @@
      671.89,
      672.24,
      671.84,
-     672.01
+     672.01,
+     672.38
     ],
     "volumes": [
      744692.61441,
@@ -1708,9 +1736,10 @@
      58947.0,
      80416.416338,
      73024.0,
-     58954.607927,
+     82932.607927,
      73457.3,
-     58361.0
+     58361.0,
+     53862.33452
     ],
     "shadows": [
      {
@@ -1761,9 +1790,10 @@
      671.1004,
      671.1133,
      671.1246,
-     671.1357,
-     671.1458,
-     671.1563
+     671.1401,
+     671.1501,
+     671.1605,
+     671.1713
     ]
    },
    "levels": [
