@@ -127,26 +127,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T11:45:57-05:00",
+  "asof": "2026-12-23T11:50:57-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.8% and the 10-year is up 2.1 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.9% and the 10-year is up 2.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.8%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.8%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.9%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.9%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.41,
+   "price": 16.36,
    "prev": 17.36,
-   "chg_pct": -5.5,
-   "move": "Down 5.5% from yesterday's close of 17.4.",
-   "why": "Down 5.5% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+   "chg_pct": -5.8,
+   "move": "Down 5.8% from yesterday's close of 17.4.",
+   "why": "Down 5.8% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
@@ -155,12 +155,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.45,
+   "price": 81.4,
    "prev": 83.81,
-   "chg_pct": -2.8,
-   "move": "Down 2.8% from yesterday's close of 83.81.",
+   "chg_pct": -2.9,
+   "move": "Down 2.9% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 2.8% from yesterday's close of 83.81. Zacks: Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus",
+   "why": "Down 2.9% from yesterday's close of 83.81. Zacks: Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus",
    "headline": {
     "source": "Zacks",
     "title": "Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus"
@@ -169,9 +169,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.032,
-   "chg_bps": 2.1,
-   "move": "10-year is 5.03%, up 2.1 bp."
+   "price": 5.038,
+   "chg_bps": 2.7,
+   "move": "10-year is 5.04%, up 2.7 bp."
   }
  },
  "curve": [
@@ -442,9 +442,9 @@
   }
  ],
  "session": true,
- "next_check": "11:50 AM",
+ "next_check": "11:55 AM",
  "mode": "paper",
- "updated": "2026-12-23T11:45:56-05:00",
+ "updated": "2026-12-23T11:50:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -493,7 +493,8 @@
      "11:25",
      "11:30",
      "11:35",
-     "11:40"
+     "11:40",
+     "11:45"
     ],
     "closes": [
      728.49,
@@ -522,7 +523,8 @@
      729.62,
      729.83,
      729.79,
-     729.89
+     729.89,
+     729.75
     ],
     "box": {
      "hi": 731.57,
@@ -730,7 +732,7 @@
       "h": 729.92,
       "l": 729.46,
       "c": 729.83,
-      "v": 77417.0
+      "v": 144372.0
      },
      {
       "t": "11:35",
@@ -747,6 +749,14 @@
       "l": 729.77,
       "c": 729.89,
       "v": 107258.0
+     },
+     {
+      "t": "11:45",
+      "o": 729.87,
+      "h": 730.08,
+      "l": 729.6,
+      "c": 729.75,
+      "v": 88465.41184
      }
     ],
     "opens": [
@@ -776,7 +786,8 @@
      729.35,
      729.63,
      729.81,
-     729.79
+     729.79,
+     729.87
     ],
     "highs": [
      728.98,
@@ -805,7 +816,8 @@
      729.66,
      729.92,
      730.0,
-     730.04
+     730.04,
+     730.08
     ],
     "lows": [
      726.94,
@@ -834,7 +846,8 @@
      729.29,
      729.46,
      729.68,
-     729.77
+     729.77,
+     729.6
     ],
     "volumes": [
      814510.294206,
@@ -861,9 +874,10 @@
      115199.0,
      155465.0,
      138545.125185,
-     77417.0,
+     144372.0,
      65389.0,
-     107258.0
+     107258.0,
+     88465.41184
     ],
     "shadows": [],
     "strategy_b": [],
@@ -892,9 +906,10 @@
      729.6,
      729.5966,
      729.5953,
-     729.5967,
-     729.5986,
-     729.6028
+     729.5979,
+     729.5998,
+     729.604,
+     729.6063
     ]
    },
    "levels": [
@@ -1097,7 +1112,8 @@
      "11:25",
      "11:30",
      "11:35",
-     "11:40"
+     "11:40",
+     "11:45"
     ],
     "closes": [
      668.25,
@@ -1126,7 +1142,8 @@
      671.95,
      672.39,
      672.33,
-     672.36
+     672.36,
+     672.06
     ],
     "box": {
      "hi": 672.95,
@@ -1343,9 +1360,9 @@
       "t": "11:30",
       "o": 671.95,
       "h": 672.56,
-      "l": 671.86,
+      "l": 671.85,
       "c": 672.39,
-      "v": 96882.0
+      "v": 157549.0
      },
      {
       "t": "11:35",
@@ -1362,6 +1379,14 @@
       "l": 672.27,
       "c": 672.36,
       "v": 46253.0
+     },
+     {
+      "t": "11:45",
+      "o": 672.38,
+      "h": 672.61,
+      "l": 671.86,
+      "c": 672.06,
+      "v": 66547.0
      }
     ],
     "opens": [
@@ -1391,7 +1416,8 @@
      671.76,
      671.95,
      672.35,
-     672.33
+     672.33,
+     672.38
     ],
     "highs": [
      668.91,
@@ -1420,7 +1446,8 @@
      672.04,
      672.56,
      672.65,
-     672.6
+     672.6,
+     672.61
     ],
     "lows": [
      666.39,
@@ -1447,9 +1474,10 @@
      671.14,
      671.75,
      671.49,
-     671.86,
+     671.85,
      672.25,
-     672.27
+     672.27,
+     671.86
     ],
     "volumes": [
      744692.61441,
@@ -1476,9 +1504,10 @@
      103877.0,
      122065.0,
      87074.0,
-     96882.0,
+     157549.0,
      67253.0,
-     46253.0
+     46253.0,
+     66547.0
     ],
     "shadows": [
      {
@@ -1521,9 +1550,10 @@
      670.9724,
      670.9905,
      671.002,
-     671.021,
-     671.0353,
-     671.045
+     671.0325,
+     671.0466,
+     671.0561,
+     671.0672
     ]
    },
    "levels": [
