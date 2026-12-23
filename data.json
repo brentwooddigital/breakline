@@ -127,37 +127,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T10:15:58-05:00",
+  "asof": "2026-12-23T10:18:52-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.4% and the 10-year is up 1.9 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.5% and the 10-year is up 2.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.4%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.4%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.5%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.5%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.58,
+   "price": 16.65,
    "prev": 17.36,
-   "chg_pct": -4.5,
-   "move": "Down 4.5% from yesterday's close of 17.4.",
-   "why": "Down 4.5% from yesterday's close of 17.4.",
+   "chg_pct": -4.1,
+   "move": "Down 4.1% from yesterday's close of 17.4.",
+   "why": "Down 4.1% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 80.95,
+   "price": 80.84,
    "prev": 83.81,
-   "chg_pct": -3.4,
-   "move": "Down 3.4% from yesterday's close of 83.81.",
+   "chg_pct": -3.5,
+   "move": "Down 3.5% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 3.4% from yesterday's close of 83.81. MT Newswires: Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran",
+   "why": "Down 3.5% from yesterday's close of 83.81. MT Newswires: Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran",
    "headline": {
     "source": "MT Newswires",
     "title": "Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran"
@@ -166,9 +166,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.03,
-   "chg_bps": 1.9,
-   "move": "10-year is 5.03%, up 1.9 bp."
+   "price": 5.034,
+   "chg_bps": 2.3,
+   "move": "10-year is 5.03%, up 2.3 bp."
   }
  },
  "curve": [
@@ -441,7 +441,7 @@
  "session": true,
  "next_check": "10:20 AM",
  "mode": "paper",
- "updated": "2026-12-23T10:15:57-05:00",
+ "updated": "2026-12-23T10:18:51-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -1082,8 +1082,8 @@
     ],
     [
      "Skipped breaks",
-     "7",
-     "would have averaged -15%"
+     "8",
+     "would have averaged -16%"
     ],
     [
      "Backtest",
