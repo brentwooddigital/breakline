@@ -127,26 +127,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T10:35:57-05:00",
+  "asof": "2026-12-23T10:40:57-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.5% and the 10-year is up 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.4% and the 10-year is up 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.5%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.5%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.4%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.4%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.22,
+   "price": 17.12,
    "prev": 17.36,
-   "chg_pct": -0.8,
-   "move": "Down 0.8% from yesterday's close of 17.4.",
-   "why": "Down 0.8% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+   "chg_pct": -1.4,
+   "move": "Down 1.4% from yesterday's close of 17.4.",
+   "why": "Down 1.4% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
@@ -155,12 +155,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.85,
+   "price": 80.92,
    "prev": 83.81,
-   "chg_pct": -3.5,
-   "move": "Down 3.5% from yesterday's close of 83.81.",
+   "chg_pct": -3.4,
+   "move": "Down 3.4% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 3.5% from yesterday's close of 83.81. MT Newswires: Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran",
+   "why": "Down 3.4% from yesterday's close of 83.81. MT Newswires: Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran",
    "headline": {
     "source": "MT Newswires",
     "title": "Oil Prices Fall After President Trump Says \"No Immediate Plan\" to Attack Iran"
@@ -442,9 +442,9 @@
   }
  ],
  "session": true,
- "next_check": "10:40 AM",
+ "next_check": "10:45 AM",
  "mode": "paper",
- "updated": "2026-12-23T10:35:56-05:00",
+ "updated": "2026-12-23T10:40:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -479,7 +479,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      728.49,
@@ -492,9 +493,10 @@
      730.4,
      730.29,
      728.58,
-     728.55,
+     728.54,
      729.01,
-     729.34
+     729.34,
+     728.8
     ],
     "box": {
      "hi": 731.57,
@@ -589,8 +591,8 @@
       "o": 728.58,
       "h": 728.87,
       "l": 728.15,
-      "c": 728.55,
-      "v": 167395.0
+      "c": 728.54,
+      "v": 333337.0
      },
      {
       "t": "10:25",
@@ -607,6 +609,14 @@
       "l": 728.97,
       "c": 729.34,
       "v": 131208.0
+     },
+     {
+      "t": "10:35",
+      "o": 729.34,
+      "h": 729.6,
+      "l": 728.78,
+      "c": 728.8,
+      "v": 113767.0
      }
     ],
     "opens": [
@@ -622,7 +632,8 @@
      730.29,
      728.58,
      728.52,
-     728.98
+     728.98,
+     729.34
     ],
     "highs": [
      728.98,
@@ -637,7 +648,8 @@
      730.34,
      728.87,
      729.26,
-     729.67
+     729.67,
+     729.6
     ],
     "lows": [
      726.94,
@@ -652,7 +664,8 @@
      728.28,
      728.15,
      728.46,
-     728.97
+     728.97,
+     728.78
     ],
     "volumes": [
      814510.294206,
@@ -665,9 +678,10 @@
      233457.413867,
      211268.45273,
      490170.13928,
-     167395.0,
+     333337.0,
      137100.162144,
-     131208.0
+     131208.0,
+     113767.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -682,9 +696,10 @@
      729.9772,
      729.9978,
      729.8983,
-     729.8499,
-     729.8236,
-     729.8106
+     729.805,
+     729.7807,
+     729.7693,
+     729.754
     ]
    },
    "levels": [
@@ -820,25 +835,25 @@
     }
    },
    "odds": {
-    "at": "10:35",
-    "px": 729.34,
+    "at": "10:40",
+    "px": 728.8,
     "h14": 727.61,
-    "e8": 729.41,
-    "e14": 729.35,
+    "e8": 729.28,
+    "e14": 729.28,
     "relvol": 0.63,
     "vix": 17.0,
     "gex_sign": "positive",
     "gex_date": "2026-12-22",
     "up": {
      "h14": true,
-     "e814": true,
+     "e814": false,
      "relvol": false,
      "early": false,
      "vixhi": false
     },
     "down": {
      "h14": false,
-     "e814": false,
+     "e814": true,
      "relvol": false,
      "early": false,
      "vixhi": false
@@ -881,7 +896,8 @@
      "10:15",
      "10:20",
      "10:25",
-     "10:30"
+     "10:30",
+     "10:35"
     ],
     "closes": [
      668.25,
@@ -896,7 +912,8 @@
      670.19,
      670.4,
      671.03,
-     671.38
+     671.38,
+     670.86
     ],
     "box": {
      "hi": 672.95,
@@ -1003,7 +1020,7 @@
       "h": 670.86,
       "l": 669.76,
       "c": 670.4,
-      "v": 223534.851021
+      "v": 313595.851021
      },
      {
       "t": "10:25",
@@ -1020,6 +1037,14 @@
       "l": 670.92,
       "c": 671.38,
       "v": 157566.271783
+     },
+     {
+      "t": "10:35",
+      "o": 671.41,
+      "h": 671.78,
+      "l": 670.41,
+      "c": 670.86,
+      "v": 168353.261976
      }
     ],
     "opens": [
@@ -1035,7 +1060,8 @@
      673.1,
      670.21,
      670.43,
-     671.11
+     671.11,
+     671.41
     ],
     "highs": [
      668.91,
@@ -1050,7 +1076,8 @@
      673.11,
      670.86,
      671.62,
-     671.87
+     671.87,
+     671.78
     ],
     "lows": [
      666.39,
@@ -1065,7 +1092,8 @@
      669.73,
      669.76,
      670.43,
-     670.92
+     670.92,
+     670.41
     ],
     "volumes": [
      744692.61441,
@@ -1078,9 +1106,10 @@
      260034.0,
      187242.791677,
      462547.0,
-     223534.851021,
+     313595.851021,
      170786.0,
-     157566.271783
+     157566.271783,
+     168353.261976
     ],
     "shadows": [
      {
@@ -1109,9 +1138,10 @@
      670.6987,
      670.8221,
      670.8438,
-     670.8171,
-     670.8253,
-     670.8448
+     670.8072,
+     670.8155,
+     670.835,
+     670.8414
     ]
    },
    "levels": [
