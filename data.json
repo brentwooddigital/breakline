@@ -127,37 +127,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T10:05:57-05:00",
+  "asof": "2026-12-23T10:10:56-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.1% and the 10-year is up 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.3% and the 10-year is up 1.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.1%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.1%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.3%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.3%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.73,
+   "price": 16.75,
    "prev": 17.36,
-   "chg_pct": -3.6,
-   "move": "Down 3.6% from yesterday's close of 17.4.",
-   "why": "Down 3.6% from yesterday's close of 17.4.",
+   "chg_pct": -3.5,
+   "move": "Down 3.5% from yesterday's close of 17.4.",
+   "why": "Down 3.5% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.19,
+   "price": 81.07,
    "prev": 83.81,
-   "chg_pct": -3.1,
-   "move": "Down 3.1% from yesterday's close of 83.81.",
+   "chg_pct": -3.3,
+   "move": "Down 3.3% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 3.1% from yesterday's close of 83.81. Yahoo Finance Video: Oil prices fall after Trump's meeting with new Israeli prime minister",
+   "why": "Down 3.3% from yesterday's close of 83.81. Yahoo Finance Video: Oil prices fall after Trump's meeting with new Israeli prime minister",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "Oil prices fall after Trump's meeting with new Israeli prime minister"
@@ -166,9 +166,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.024,
-   "chg_bps": 1.3,
-   "move": "10-year is 5.02%, up 1.3 bp."
+   "price": 5.028,
+   "chg_bps": 1.7,
+   "move": "10-year is 5.03%, up 1.7 bp."
   }
  },
  "curve": [
@@ -439,9 +439,9 @@
   }
  ],
  "session": true,
- "next_check": "10:10 AM",
+ "next_check": "10:15 AM",
  "mode": "paper",
- "updated": "2026-12-23T10:05:56-05:00",
+ "updated": "2026-12-23T10:10:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -470,7 +470,8 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      728.49,
@@ -479,7 +480,8 @@
      731.05,
      730.41,
      731.16,
-     730.67
+     730.67,
+     730.4
     ],
     "box": {
      "hi": 731.57,
@@ -523,11 +525,11 @@
      },
      {
       "t": "9:50",
-      "o": 731.05,
+      "o": 731.04,
       "h": 731.19,
-      "l": 730.15,
+      "l": 730.14,
       "c": 730.41,
-      "v": 181109.0
+      "v": 381282.0
      },
      {
       "t": "9:55",
@@ -544,6 +546,14 @@
       "l": 730.52,
       "c": 730.67,
       "v": 189562.0
+     },
+     {
+      "t": "10:05",
+      "o": 730.56,
+      "h": 730.58,
+      "l": 729.99,
+      "c": 730.4,
+      "v": 111388.413867
      }
     ],
     "opens": [
@@ -551,9 +561,10 @@
      728.46,
      728.84,
      731.3,
-     731.05,
+     731.04,
      730.4,
-     731.18
+     731.18,
+     730.56
     ],
     "highs": [
      728.98,
@@ -562,25 +573,28 @@
      731.43,
      731.19,
      731.26,
-     731.55
+     731.55,
+     730.58
     ],
     "lows": [
      726.94,
      728.03,
      728.76,
      730.35,
-     730.15,
+     730.14,
      730.21,
-     730.52
+     730.52,
+     729.99
     ],
     "volumes": [
      814510.294206,
      337816.0,
      912566.0,
      596389.0,
-     181109.0,
+     381282.0,
      161481.0,
-     189562.0
+     189562.0,
+     111388.413867
     ],
     "shadows": [],
     "strategy_b": [],
@@ -589,9 +603,10 @@
      728.2735,
      729.2781,
      729.6513,
-     729.7107,
-     729.7733,
-     729.841
+     729.7677,
+     729.8236,
+     729.8844,
+     729.8984
     ]
    },
    "levels": [
@@ -727,11 +742,11 @@
     }
    },
    "odds": {
-    "at": "10:05",
-    "px": 730.67,
+    "at": "10:10",
+    "px": 730.4,
     "h14": 727.39,
-    "e8": 730.13,
-    "e14": 729.48,
+    "e8": 730.19,
+    "e14": 729.6,
     "relvol": 0.63,
     "vix": 17.0,
     "gex_sign": "positive",
@@ -782,7 +797,8 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      668.25,
@@ -791,7 +807,8 @@
      672.72,
      671.82,
      672.7,
-     672.76
+     672.76,
+     672.86
     ],
     "box": {
      "hi": 672.95,
@@ -835,11 +852,11 @@
      },
      {
       "t": "9:50",
-      "o": 672.67,
+      "o": 672.69,
       "h": 673.02,
       "l": 671.6,
       "c": 671.82,
-      "v": 204818.0
+      "v": 341366.0
      },
      {
       "t": "9:55",
@@ -856,6 +873,14 @@
       "l": 672.39,
       "c": 672.76,
       "v": 196751.0
+     },
+     {
+      "t": "10:05",
+      "o": 672.77,
+      "h": 672.9,
+      "l": 672.0,
+      "c": 672.86,
+      "v": 161862.0
      }
     ],
     "opens": [
@@ -863,9 +888,10 @@
      668.25,
      668.85,
      672.62,
-     672.67,
+     672.69,
      671.86,
-     672.72
+     672.72,
+     672.77
     ],
     "highs": [
      668.91,
@@ -874,7 +900,8 @@
      672.97,
      673.02,
      672.9,
-     673.74
+     673.74,
+     672.9
     ],
     "lows": [
      666.39,
@@ -883,16 +910,18 @@
      671.24,
      671.6,
      671.63,
-     672.39
+     672.39,
+     672.0
     ],
     "volumes": [
      744692.61441,
      461861.0,
      661125.004652,
      351007.754767,
-     204818.0,
+     341366.0,
      129851.0,
-     196751.0
+     196751.0,
+     161862.0
     ],
     "shadows": [],
     "strategy_b": [
@@ -908,9 +937,10 @@
      668.1384,
      669.2894,
      669.7673,
-     669.9684,
-     670.0925,
-     670.2979
+     670.0845,
+     670.1968,
+     670.3854,
+     670.5022
     ]
    },
    "levels": [
