@@ -127,22 +127,22 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T07:01:07-05:00",
+  "asof": "2026-12-23T09:20:59-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.6% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.5% and the 10-year is up 1.5 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.6%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.6%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.5%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.5%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.23,
+   "price": 17.24,
    "prev": 17.36,
    "chg_pct": -0.7,
    "move": "Down 0.7% from yesterday's close of 17.4.",
@@ -152,23 +152,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.67,
+   "price": 81.68,
    "prev": 83.81,
-   "chg_pct": -2.6,
-   "move": "Down 2.6% from yesterday's close of 83.81.",
+   "chg_pct": -2.5,
+   "move": "Down 2.5% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 2.6% from yesterday's close of 83.81. MT Newswires: Lower Oil Prices Help Boost European Bourses Higher Midday",
+   "why": "Down 2.5% from yesterday's close of 83.81. Simply Wall St.: Canadian Stock Market Today: TSX Futures Steady As Oil Driven Inflation Risks Return",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Lower Oil Prices Help Boost European Bourses Higher Midday"
+    "source": "Simply Wall St.",
+    "title": "Canadian Stock Market Today: TSX Futures Steady As Oil Driven Inflation Risks Return"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.011,
-   "chg_bps": 0.1,
-   "move": "10-year is 5.01%, flat."
+   "price": 5.026,
+   "chg_bps": 1.5,
+   "move": "10-year is 5.03%, up 1.5 bp."
   }
  },
  "curve": [
@@ -438,18 +438,17 @@
    ]
   }
  ],
- "session": false,
- "next_check": null,
+ "session": true,
+ "next_check": "9:25 AM",
  "mode": "paper",
- "updated": "2026-12-23T07:01:07-05:00",
+ "updated": "2026-12-23T09:20:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
-   "Paper",
-   "New day"
+   "Paper"
   ],
   "headline": "No trades yet. The box forms 9:30\u20139:45.",
-  "sub": "Levels and targets are on the Plan tab. Buy alerts can start at 9:45."
+  "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
   "SPY",
@@ -460,12 +459,73 @@
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     740.0,
+     false
+    ],
+    [
+     "Pre-market high",
+     730.78,
+     false
+    ],
+    [
+     "R1 pivot",
+     730.31,
+     true
+    ],
+    [
+     "Most open",
+     730.0,
+     false
+    ],
+    [
+     "Prior-day high",
+     729.06,
+     false
+    ],
+    [
+     "Busiest strike",
+     729.0,
+     false
+    ],
+    [
+     "Pre-market low",
+     728.11,
+     false
+    ],
+    [
+     "S1 pivot",
+     725.8,
+     true
+    ],
+    [
+     "Most puts",
+     725.0,
+     false
+    ],
+    [
+     "Prior-day low",
+     724.55,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.48%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "26%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "8 trades",
@@ -490,21 +550,99 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-23",
+    "price": 728.39,
+    "at": "2026-12-23T09:20:57-05:00",
+    "call_wall": {
+     "strike": 740.0,
+     "oi": 20130
+    },
+    "put_wall": {
+     "strike": 725.0,
+     "oi": 10269
+    },
+    "magnet": {
+     "strike": 730.0,
+     "oi": 22407,
+     "share": 8
+    },
+    "busiest": {
+     "strike": 729.0,
+     "vol": 8793
+    }
    }
   },
   "QQQ": {
    "status": "pending",
    "label": "Wait",
    "result": null,
-   "headline": "Morning brief posts at 9:20.",
-   "sub": "Levels first, then the box from 9:30 to 9:45.",
+   "headline": "The box forms 9:30 to 9:45.",
+   "sub": "A trade needs a 5-minute close outside it.",
    "chart": null,
-   "levels": [],
+   "levels": [
+    [
+     "Most calls",
+     680.0,
+     false
+    ],
+    [
+     "Busiest strike",
+     672.0,
+     false
+    ],
+    [
+     "R1 pivot",
+     671.88,
+     true
+    ],
+    [
+     "Prior-day high",
+     670.27,
+     false
+    ],
+    [
+     "Pre-market high",
+     670.12,
+     false
+    ],
+    [
+     "Pre-market low",
+     666.98,
+     false
+    ],
+    [
+     "S1 pivot",
+     664.97,
+     true
+    ],
+    [
+     "Prior-day low",
+     663.36,
+     false
+    ],
+    [
+     "Most puts",
+     660.0,
+     false
+    ]
+   ],
    "plan": [],
    "measures": [
+    [
+     "Normal box",
+     "0.76%",
+     "median of the last 40 sessions"
+    ],
+    [
+     "20-day volatility",
+     "38%",
+     "annualized, from daily closes"
+    ],
     [
      "Paper record",
      "7 trades",
@@ -529,9 +667,31 @@
     "lines": [
      [
       "When",
-      "Buy levels post at 9:45, after the opening range forms."
+      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
      ]
     ]
+   },
+   "walls": {
+    "expiration": "2026-12-23",
+    "price": 667.85,
+    "at": "2026-12-23T09:20:59-05:00",
+    "call_wall": {
+     "strike": 680.0,
+     "oi": 12940
+    },
+    "put_wall": {
+     "strike": 660.0,
+     "oi": 15561
+    },
+    "magnet": {
+     "strike": 660.0,
+     "oi": 16512,
+     "share": 11
+    },
+    "busiest": {
+     "strike": 672.0,
+     "vol": 2918
+    }
    }
   }
  },
