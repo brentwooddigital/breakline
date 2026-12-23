@@ -127,26 +127,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T15:10:57-05:00",
+  "asof": "2026-12-23T15:15:56-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.0% and the 10-year is up 1.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.9% and the 10-year is up 1.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.0%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.0%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.9%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.9%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.89,
+   "price": 15.86,
    "prev": 17.36,
-   "chg_pct": -8.5,
-   "move": "Down 8.5% from yesterday's close of 17.4.",
-   "why": "Down 8.5% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+   "chg_pct": -8.6,
+   "move": "Down 8.6% from yesterday's close of 17.4.",
+   "why": "Down 8.6% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
@@ -155,12 +155,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.26,
+   "price": 81.42,
    "prev": 83.81,
-   "chg_pct": -3.0,
-   "move": "Down 3.0% from yesterday's close of 83.81.",
+   "chg_pct": -2.9,
+   "move": "Down 2.9% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 3.0% from yesterday's close of 83.81. Associated Press: BC-OILS",
+   "why": "Down 2.9% from yesterday's close of 83.81. Associated Press: BC-OILS",
    "headline": {
     "source": "Associated Press",
     "title": "BC-OILS"
@@ -442,9 +442,9 @@
   }
  ],
  "session": true,
- "next_check": "3:15 PM",
+ "next_check": "3:20 PM",
  "mode": "paper",
- "updated": "2026-12-23T15:10:56-05:00",
+ "updated": "2026-12-23T15:15:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -534,7 +534,8 @@
      "14:50",
      "14:55",
      "15:00",
-     "15:05"
+     "15:05",
+     "15:10"
     ],
     "closes": [
      728.49,
@@ -604,7 +605,8 @@
      732.8,
      732.86,
      732.95,
-     732.86
+     732.86,
+     733.18
     ],
     "box": {
      "hi": 731.57,
@@ -1143,10 +1145,10 @@
      {
       "t": "14:55",
       "o": 732.81,
-      "h": 732.92,
+      "h": 732.93,
       "l": 732.68,
       "c": 732.86,
-      "v": 127447.0
+      "v": 216997.0
      },
      {
       "t": "15:00",
@@ -1163,6 +1165,14 @@
       "l": 732.77,
       "c": 732.86,
       "v": 118764.0
+     },
+     {
+      "t": "15:10",
+      "o": 732.86,
+      "h": 733.22,
+      "l": 732.83,
+      "c": 733.18,
+      "v": 144657.0
      }
     ],
     "opens": [
@@ -1233,7 +1243,8 @@
      732.65,
      732.81,
      732.89,
-     732.93
+     732.93,
+     732.86
     ],
     "highs": [
      728.98,
@@ -1301,9 +1312,10 @@
      733.01,
      732.81,
      732.82,
-     732.92,
+     732.93,
      732.95,
-     732.97
+     732.97,
+     733.22
     ],
     "lows": [
      726.94,
@@ -1373,7 +1385,8 @@
      732.58,
      732.68,
      732.75,
-     732.77
+     732.77,
+     732.83
     ],
     "volumes": [
      814510.294206,
@@ -1441,9 +1454,10 @@
      106863.0,
      232148.0,
      198160.0,
-     127447.0,
+     216997.0,
      78695.0,
-     118764.0
+     118764.0,
+     144657.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1513,9 +1527,10 @@
      730.6045,
      730.6363,
      730.6636,
-     730.6815,
-     730.6927,
-     730.7094
+     730.694,
+     730.7051,
+     730.7215,
+     730.7431
     ]
    },
    "levels": [
@@ -1627,7 +1642,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-23",
     "planned_exit": "15:30",
-    "last_c": 732.86
+    "last_c": 733.18
    },
    "action": {
     "word": "NO TRADE",
@@ -1779,7 +1794,8 @@
      "14:50",
      "14:55",
      "15:00",
-     "15:05"
+     "15:05",
+     "15:10"
     ],
     "closes": [
      668.25,
@@ -1849,7 +1865,8 @@
      674.94,
      675.1,
      675.39,
-     675.34
+     675.34,
+     675.83
     ],
     "box": {
      "hi": 672.95,
@@ -2398,10 +2415,10 @@
      {
       "t": "14:55",
       "o": 674.95,
-      "h": 675.11,
+      "h": 675.12,
       "l": 674.76,
       "c": 675.1,
-      "v": 53645.484499
+      "v": 106932.484499
      },
      {
       "t": "15:00",
@@ -2418,6 +2435,14 @@
       "l": 675.2,
       "c": 675.34,
       "v": 79191.0
+     },
+     {
+      "t": "15:10",
+      "o": 675.36,
+      "h": 675.89,
+      "l": 675.3,
+      "c": 675.83,
+      "v": 114307.0
      }
     ],
     "opens": [
@@ -2488,7 +2513,8 @@
      674.68,
      674.95,
      675.15,
-     675.39
+     675.39,
+     675.36
     ],
     "highs": [
      668.91,
@@ -2556,9 +2582,10 @@
      675.2,
      674.94,
      674.95,
-     675.11,
+     675.12,
      675.39,
-     675.5
+     675.5,
+     675.89
     ],
     "lows": [
      666.39,
@@ -2628,7 +2655,8 @@
      674.6,
      674.76,
      675.01,
-     675.2
+     675.2,
+     675.3
     ],
     "volumes": [
      744692.61441,
@@ -2696,9 +2724,10 @@
      155805.0,
      121486.0,
      139137.0,
-     53645.484499,
+     106932.484499,
      114770.0,
-     79191.0
+     79191.0,
+     114307.0
     ],
     "shadows": [
      {
@@ -2782,9 +2811,10 @@
      672.1943,
      672.2216,
      672.2537,
-     672.2666,
-     672.2966,
-     672.3175
+     672.2794,
+     672.3091,
+     672.3298,
+     672.3624
     ]
    },
    "levels": [
@@ -2901,7 +2931,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-23",
     "planned_exit": "15:30",
-    "last_c": 675.34
+    "last_c": 675.83
    },
    "action": {
     "word": "NO BUY",
