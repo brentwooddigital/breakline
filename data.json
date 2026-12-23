@@ -127,22 +127,22 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T14:05:57-05:00",
+  "asof": "2026-12-23T14:10:57-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.4% and the 10-year is up 1.3 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.7% and the 10-year is up 1.5 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.4%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.4%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.7%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.7%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.86,
+   "price": 15.87,
    "prev": 17.36,
    "chg_pct": -8.6,
    "move": "Down 8.6% from yesterday's close of 17.4.",
@@ -155,12 +155,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.95,
+   "price": 80.69,
    "prev": 83.81,
-   "chg_pct": -3.4,
-   "move": "Down 3.4% from yesterday's close of 83.81.",
+   "chg_pct": -3.7,
+   "move": "Down 3.7% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 3.4% from yesterday's close of 83.81. Yahoo Finance Video: Oil prices fall after Trump's meeting with new Israeli prime minister",
+   "why": "Down 3.7% from yesterday's close of 83.81. Yahoo Finance Video: Oil prices fall after Trump's meeting with new Israeli prime minister",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "Oil prices fall after Trump's meeting with new Israeli prime minister"
@@ -169,9 +169,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.024,
-   "chg_bps": 1.3,
-   "move": "10-year is 5.02%, up 1.3 bp."
+   "price": 5.026,
+   "chg_bps": 1.5,
+   "move": "10-year is 5.03%, up 1.5 bp."
   }
  },
  "curve": [
@@ -442,9 +442,9 @@
   }
  ],
  "session": true,
- "next_check": "2:10 PM",
+ "next_check": "2:15 PM",
  "mode": "paper",
- "updated": "2026-12-23T14:05:56-05:00",
+ "updated": "2026-12-23T14:10:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -521,7 +521,8 @@
      "13:45",
      "13:50",
      "13:55",
-     "14:00"
+     "14:00",
+     "14:05"
     ],
     "closes": [
      728.49,
@@ -578,7 +579,8 @@
      732.91,
      732.85,
      733.0,
-     732.82
+     732.82,
+     732.77
     ],
     "box": {
      "hi": 731.57,
@@ -1012,11 +1014,11 @@
      },
      {
       "t": "13:50",
-      "o": 732.88,
+      "o": 732.89,
       "h": 732.98,
       "l": 732.69,
       "c": 732.85,
-      "v": 79102.223018
+      "v": 189853.223018
      },
      {
       "t": "13:55",
@@ -1033,6 +1035,14 @@
       "l": 732.81,
       "c": 732.82,
       "v": 297044.0
+     },
+     {
+      "t": "14:05",
+      "o": 732.84,
+      "h": 732.91,
+      "l": 732.66,
+      "c": 732.77,
+      "v": 114109.654
      }
     ],
     "opens": [
@@ -1088,9 +1098,10 @@
      732.55,
      732.6,
      732.79,
-     732.88,
+     732.89,
      732.85,
-     733.0
+     733.0,
+     732.84
     ],
     "highs": [
      728.98,
@@ -1147,7 +1158,8 @@
      733.04,
      732.98,
      733.07,
-     733.05
+     733.05,
+     732.91
     ],
     "lows": [
      726.94,
@@ -1204,7 +1216,8 @@
      732.75,
      732.69,
      732.76,
-     732.81
+     732.81,
+     732.66
     ],
     "volumes": [
      814510.294206,
@@ -1259,9 +1272,10 @@
      211204.906056,
      233998.462,
      159648.0,
-     79102.223018,
+     189853.223018,
      102020.0,
-     297044.0
+     297044.0,
+     114109.654
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1318,9 +1332,10 @@
      730.1201,
      730.1703,
      730.2052,
-     730.2219,
-     730.2438,
-     730.3046
+     730.2448,
+     730.2663,
+     730.3261,
+     730.3473
     ]
    },
    "levels": [
@@ -1427,7 +1442,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-23",
     "planned_exit": "15:30",
-    "last_c": 732.82
+    "last_c": 732.77
    },
    "action": {
     "word": "NO TRADE",
@@ -1566,7 +1581,8 @@
      "13:45",
      "13:50",
      "13:55",
-     "14:00"
+     "14:00",
+     "14:05"
     ],
     "closes": [
      668.25,
@@ -1623,7 +1639,8 @@
      674.8,
      674.7,
      674.89,
-     674.87
+     674.87,
+     674.73
     ],
     "box": {
      "hi": 672.95,
@@ -2067,11 +2084,11 @@
      },
      {
       "t": "13:50",
-      "o": 674.76,
+      "o": 674.77,
       "h": 674.9,
       "l": 674.63,
       "c": 674.7,
-      "v": 71696.0
+      "v": 116957.0
      },
      {
       "t": "13:55",
@@ -2088,6 +2105,14 @@
       "l": 674.81,
       "c": 674.87,
       "v": 57599.0
+     },
+     {
+      "t": "14:05",
+      "o": 674.89,
+      "h": 674.99,
+      "l": 674.71,
+      "c": 674.73,
+      "v": 41156.0
      }
     ],
     "opens": [
@@ -2143,9 +2168,10 @@
      674.67,
      674.67,
      674.79,
-     674.76,
+     674.77,
      674.69,
-     674.93
+     674.93,
+     674.89
     ],
     "highs": [
      668.91,
@@ -2202,7 +2228,8 @@
      675.02,
      674.9,
      674.98,
-     675.05
+     675.05,
+     674.99
     ],
     "lows": [
      666.39,
@@ -2259,7 +2286,8 @@
      674.64,
      674.63,
      674.58,
-     674.81
+     674.81,
+     674.71
     ],
     "volumes": [
      744692.61441,
@@ -2314,9 +2342,10 @@
      90610.0,
      123678.0,
      152908.556968,
-     71696.0,
+     116957.0,
      78731.0,
-     57599.0
+     57599.0,
+     41156.0
     ],
     "shadows": [
      {
@@ -2387,9 +2416,10 @@
      671.7589,
      671.7979,
      671.8455,
-     671.8667,
-     671.8903,
-     671.9078
+     671.88,
+     671.9033,
+     671.9207,
+     671.9325
     ]
    },
    "levels": [
@@ -2506,7 +2536,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-23",
     "planned_exit": "15:30",
-    "last_c": 674.87
+    "last_c": 674.73
    },
    "action": {
     "word": "NO BUY",
