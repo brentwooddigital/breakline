@@ -127,22 +127,22 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T11:50:57-05:00",
+  "asof": "2026-12-23T11:55:57-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.9% and the 10-year is up 2.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.8% and the 10-year is up 2.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.9%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.9%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.8%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.8%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.36,
+   "price": 16.35,
    "prev": 17.36,
    "chg_pct": -5.8,
    "move": "Down 5.8% from yesterday's close of 17.4.",
@@ -155,12 +155,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.4,
+   "price": 81.43,
    "prev": 83.81,
-   "chg_pct": -2.9,
-   "move": "Down 2.9% from yesterday's close of 83.81.",
+   "chg_pct": -2.8,
+   "move": "Down 2.8% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 2.9% from yesterday's close of 83.81. Zacks: Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus",
+   "why": "Down 2.8% from yesterday's close of 83.81. Zacks: Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus",
    "headline": {
     "source": "Zacks",
     "title": "Oil Likely to Slip on Supply Gains Despite Hormuz Risks: ETFs in Focus"
@@ -442,9 +442,9 @@
   }
  ],
  "session": true,
- "next_check": "11:55 AM",
+ "next_check": "12:00 PM",
  "mode": "paper",
- "updated": "2026-12-23T11:50:56-05:00",
+ "updated": "2026-12-23T11:55:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -494,7 +494,8 @@
      "11:30",
      "11:35",
      "11:40",
-     "11:45"
+     "11:45",
+     "11:50"
     ],
     "closes": [
      728.49,
@@ -522,9 +523,10 @@
      729.35,
      729.62,
      729.83,
-     729.79,
+     729.81,
      729.89,
-     729.75
+     729.75,
+     729.61
     ],
     "box": {
      "hi": 731.57,
@@ -739,8 +741,8 @@
       "o": 729.81,
       "h": 730.0,
       "l": 729.68,
-      "c": 729.79,
-      "v": 65389.0
+      "c": 729.81,
+      "v": 116793.0
      },
      {
       "t": "11:40",
@@ -757,6 +759,14 @@
       "l": 729.6,
       "c": 729.75,
       "v": 88465.41184
+     },
+     {
+      "t": "11:50",
+      "o": 729.76,
+      "h": 729.87,
+      "l": 729.3,
+      "c": 729.61,
+      "v": 91943.0
      }
     ],
     "opens": [
@@ -787,7 +797,8 @@
      729.63,
      729.81,
      729.79,
-     729.87
+     729.87,
+     729.76
     ],
     "highs": [
      728.98,
@@ -817,7 +828,8 @@
      729.92,
      730.0,
      730.04,
-     730.08
+     730.08,
+     729.87
     ],
     "lows": [
      726.94,
@@ -847,7 +859,8 @@
      729.46,
      729.68,
      729.77,
-     729.6
+     729.6,
+     729.3
     ],
     "volumes": [
      814510.294206,
@@ -875,9 +888,10 @@
      155465.0,
      138545.125185,
      144372.0,
-     65389.0,
+     116793.0,
      107258.0,
-     88465.41184
+     88465.41184,
+     91943.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -907,9 +921,10 @@
      729.5966,
      729.5953,
      729.5979,
-     729.5998,
-     729.604,
-     729.6063
+     729.6014,
+     729.6055,
+     729.6078,
+     729.6076
     ]
    },
    "levels": [
@@ -1113,7 +1128,8 @@
      "11:30",
      "11:35",
      "11:40",
-     "11:45"
+     "11:45",
+     "11:50"
     ],
     "closes": [
      668.25,
@@ -1143,7 +1159,8 @@
      672.39,
      672.33,
      672.36,
-     672.06
+     672.06,
+     671.62
     ],
     "box": {
      "hi": 672.95,
@@ -1366,11 +1383,11 @@
      },
      {
       "t": "11:35",
-      "o": 672.35,
+      "o": 672.39,
       "h": 672.65,
-      "l": 672.25,
+      "l": 672.24,
       "c": 672.33,
-      "v": 67253.0
+      "v": 103255.0
      },
      {
       "t": "11:40",
@@ -1387,6 +1404,14 @@
       "l": 671.86,
       "c": 672.06,
       "v": 66547.0
+     },
+     {
+      "t": "11:50",
+      "o": 672.07,
+      "h": 672.07,
+      "l": 671.35,
+      "c": 671.62,
+      "v": 65971.446736
      }
     ],
     "opens": [
@@ -1415,9 +1440,10 @@
      671.91,
      671.76,
      671.95,
-     672.35,
+     672.39,
      672.33,
-     672.38
+     672.38,
+     672.07
     ],
     "highs": [
      668.91,
@@ -1447,7 +1473,8 @@
      672.56,
      672.65,
      672.6,
-     672.61
+     672.61,
+     672.07
     ],
     "lows": [
      666.39,
@@ -1475,9 +1502,10 @@
      671.75,
      671.49,
      671.85,
-     672.25,
+     672.24,
      672.27,
-     671.86
+     671.86,
+     671.35
     ],
     "volumes": [
      744692.61441,
@@ -1505,9 +1533,10 @@
      122065.0,
      87074.0,
      157549.0,
-     67253.0,
+     103255.0,
      46253.0,
-     66547.0
+     66547.0,
+     65971.446736
     ],
     "shadows": [
      {
@@ -1551,9 +1580,10 @@
      670.9905,
      671.002,
      671.0325,
-     671.0466,
-     671.0561,
-     671.0672
+     671.0539,
+     671.0633,
+     671.0743,
+     671.0802
     ]
    },
    "levels": [
