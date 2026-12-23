@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-22T16:20:51-05:00",
+ "built": "2026-12-23T07:00:50-05:00",
  "for": "2026-12-23",
  "for_label": "Wednesday, Dec 23",
- "title": "Tomorrow's plan",
- "phase": "evening",
+ "title": "Today's plan",
+ "phase": "premarket",
  "flags": [
   {
    "tone": "warn",
@@ -16,7 +16,7 @@
   },
   {
    "tone": "info",
-   "text": "SPX gamma (Dec 21): positive, the usual state. Moves tend to be calmer. Context only."
+   "text": "SPX gamma (Dec 22): positive, the usual state. Moves tend to be calmer. Context only."
   }
  ],
  "timeline": [
@@ -38,31 +38,31 @@
   ]
  ],
  "tape": {
-  "label": "Tape split",
-  "strategy": "Calls and puts both stay open. Oil is up 3.8% and the 10-year is flat, so they disagree. The opening-range close picks the side.",
+  "label": "Lean up",
+  "strategy": "Calls and puts both stay open. Oil is down 2.6% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 17.32,
-   "prev": 17.01,
-   "chg_pct": 1.8,
-   "move": "Up 1.8% from yesterday's close of 17.0.",
-   "why": "Up 1.8% from yesterday's close of 17.0.",
+   "price": 17.24,
+   "prev": 17.36,
+   "chg_pct": -0.7,
+   "move": "Down 0.7% from yesterday's close of 17.4.",
+   "why": "Down 0.7% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 84.57,
-   "prev": 81.49,
-   "chg_pct": 3.8,
-   "move": "Up 3.8% from yesterday's close of 81.49.",
+   "price": 81.67,
+   "prev": 83.81,
+   "chg_pct": -2.6,
+   "move": "Down 2.6% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 3.8% from yesterday's close of 81.49. Reuters: Oil prices up more than 3% on escalating Middle East attacks",
+   "why": "Down 2.6% from yesterday's close of 83.81. MT Newswires: Lower Oil Prices Help Boost European Bourses Higher Midday",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil prices up more than 3% on escalating Middle East attacks"
+    "source": "MT Newswires",
+    "title": "Lower Oil Prices Help Boost European Bourses Higher Midday"
    },
-   "means": "Oil and yields point different ways. Calls and puts both stay open. The box picks the side."
+   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
@@ -70,32 +70,32 @@
    "chg_bps": 0.1,
    "move": "10-year is 5.01%, flat."
   },
-  "asof": "2026-12-22T16:21:00-05:00"
+  "asof": "2026-12-23T07:00:52-05:00"
  },
  "market_news": [
   {
-   "title": "Citi is bullish on the S&P 500 for 2027. The damage beneath the surface says be careful.",
+   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
    "source": "Yahoo Finance",
-   "time": "Tue 11:44 AM",
-   "url": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html"
+   "time": "Wed 4:30 AM",
+   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html"
   },
   {
-   "title": "Consumer confidence plunges in largest monthly drop since 2020",
-   "source": "Yahoo Finance",
-   "time": "Tue 11:22 AM",
-   "url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html"
-  },
-  {
-   "title": "Could 2026 be the year for a Santa Claus Rally?",
+   "title": "Consumer confidence has biggest monthly drop since April 2020",
    "source": "Yahoo Finance Video",
-   "time": "Tue 9:45 AM",
-   "url": "https://finance.yahoo.com/video/could-2026-be-the-year-for-a-santa-claus-rally-144506824.html"
+   "time": "Tue 4:40 PM",
+   "url": "https://finance.yahoo.com/video/consumer-confidence-has-biggest-monthly-drop-since-april-2020-214103545.html"
   },
   {
-   "title": "The stock market's Santa Claus rally could finally return after 3 years of coal",
+   "title": "Uncertainty Limits Wall Street Pre-Bell; Asia Off, Europe Up",
+   "source": "MT Newswires",
+   "time": "Wed 6:12 AM",
+   "url": "https://finance.yahoo.com/markets/articles/uncertainty-limits-wall-street-pre-111209396.html"
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower",
    "source": "Yahoo Finance",
-   "time": "Tue 8:06 AM",
-   "url": "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html"
+   "time": "Tue 4:04 AM",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
   }
  ],
  "tickers": {
@@ -104,9 +104,10 @@
    "walls": {
     "Most calls": 740.0,
     "Most puts": 725.0,
+    "Most open": 730.0,
     "Busiest strike": 727.0
    },
-   "last": 728.68,
+   "last": 729.45,
    "pc": 728.68,
    "ph": 729.06,
    "pl": 724.55,
@@ -120,13 +121,13 @@
     "R2": 731.94,
     "R3": 734.82
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": 0.11,
+   "pmh": 729.9,
+   "pml": 728.8,
    "typ_box_pct": 0.481,
    "typ_box_usd": 3.5,
-   "trend5": 5.3,
-   "trend_days": 5,
+   "trend5": 3.7,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-17",
@@ -134,9 +135,9 @@
     "r": 26.8
    },
    "watch": [
-    "Break up: take 1/3 at R1 730.31, then R2 731.94. Prior-day high 729.06 is in the way.",
+    "Break up: take 1/3 at R1 730.31, then R2 731.94.",
     "Break down: take 1/3 at P 727.43, then S1 725.80.",
-    "Open interest (yesterday's close): most calls at 740, most puts at 725. Most open overall at 740. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 23.)"
+    "Open interest (yesterday's close): most calls at 740, most puts at 725. Most open overall at 730. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
@@ -147,7 +148,7 @@
     "Most puts": 660.0,
     "Busiest strike": 670.0
    },
-   "last": 669.23,
+   "last": 668.7,
    "pc": 669.23,
    "ph": 670.27,
    "pl": 663.36,
@@ -161,13 +162,13 @@
     "R2": 674.53,
     "R3": 678.79
    },
-   "gap_pct": null,
-   "pmh": null,
-   "pml": null,
+   "gap_pct": -0.08,
+   "pmh": 670.1,
+   "pml": 668.36,
    "typ_box_pct": 0.755,
    "typ_box_usd": 5.05,
-   "trend5": 5.3,
-   "trend_days": 5,
+   "trend5": 5.6,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-17",
@@ -177,7 +178,7 @@
    "watch": [
     "Break up: take 1/3 at R1 671.88, then R2 674.53. Prior-day high 670.27 is in the way.",
     "Break down: take 1/3 at P 667.62, then S1 664.97.",
-    "Open interest (yesterday's close): most calls at 680, most puts at 660. Most open overall at 660. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 23.)"
+    "Open interest (yesterday's close): most calls at 680, most puts at 660. Most open overall at 660. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
