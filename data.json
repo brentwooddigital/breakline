@@ -127,18 +127,18 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T09:41:00-05:00",
+  "asof": "2026-12-23T09:45:57-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.9% and the 10-year is up 0.9 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.2% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.9%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.9%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 3.2%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 3.2%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -152,12 +152,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.38,
+   "price": 81.12,
    "prev": 83.81,
-   "chg_pct": -2.9,
-   "move": "Down 2.9% from yesterday's close of 83.81.",
+   "chg_pct": -3.2,
+   "move": "Down 3.2% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 2.9% from yesterday's close of 83.81. Yahoo Finance Video: Oil prices fall after Trump's meeting with new Israeli prime minister",
+   "why": "Down 3.2% from yesterday's close of 83.81. Yahoo Finance Video: Oil prices fall after Trump's meeting with new Israeli prime minister",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "Oil prices fall after Trump's meeting with new Israeli prime minister"
@@ -166,9 +166,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.02,
-   "chg_bps": 0.9,
-   "move": "10-year is 5.02%, up 0.9 bp."
+   "price": 5.016,
+   "chg_bps": 0.5,
+   "move": "10-year is 5.02%, flat."
   }
  },
  "curve": [
@@ -439,15 +439,15 @@
   }
  ],
  "session": true,
- "next_check": "9:45 AM",
+ "next_check": "9:50 AM",
  "mode": "paper",
- "updated": "2026-12-23T09:40:58-05:00",
+ "updated": "2026-12-23T09:45:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "No trades yet. The box forms 9:30\u20139:45.",
+  "headline": "No trades yet.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -456,17 +456,94 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "waiting",
+   "label": "Wait for a break",
    "result": null,
-   "headline": "The box forms 9:30 to 9:45.",
-   "sub": "A trade needs a 5-minute close outside it.",
-   "chart": null,
+   "headline": "Waiting for a 5-minute close outside the SPY box.",
+   "sub": "Box $726.95 to $731.57. Entries allowed until 11:00.",
+   "chart": {
+    "symbol": "SPY",
+    "times": [
+     "9:30",
+     "9:35",
+     "9:40"
+    ],
+    "closes": [
+     728.49,
+     728.84,
+     731.31
+    ],
+    "box": {
+     "hi": 731.57,
+     "lo": 726.95
+    },
+    "lines": [],
+    "marks": [],
+    "prev_close": 728.68,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 728.48,
+      "h": 728.98,
+      "l": 726.95,
+      "c": 728.49,
+      "v": 349857.294206
+     },
+     {
+      "t": "9:35",
+      "o": 728.47,
+      "h": 728.94,
+      "l": 728.03,
+      "c": 728.84,
+      "v": 183607.0
+     },
+     {
+      "t": "9:40",
+      "o": 728.83,
+      "h": 731.57,
+      "l": 728.77,
+      "c": 731.31,
+      "v": 408060.0
+     }
+    ],
+    "opens": [
+     728.48,
+     728.47,
+     728.83
+    ],
+    "highs": [
+     728.98,
+     728.94,
+     731.57
+    ],
+    "lows": [
+     726.95,
+     728.03,
+     728.77
+    ],
+    "volumes": [
+     349857.294206,
+     183607.0,
+     408060.0
+    ],
+    "shadows": [],
+    "strategy_b": [],
+    "vwap": [
+     728.14,
+     728.2995,
+     729.2749
+    ]
+   },
    "levels": [
     [
      "Most calls",
      740.0,
      false
+    ],
+    [
+     "Range high",
+     731.57,
+     true
     ],
     [
      "Pre-market high",
@@ -499,6 +576,11 @@
      false
     ],
     [
+     "Range low",
+     726.95,
+     true
+    ],
+    [
      "S1 pivot",
      725.8,
      true
@@ -516,6 +598,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.64%",
+     "1.3x its normal \u00b7 wider than usual"
+    ],
     [
      "Normal box",
      "0.48%",
@@ -546,11 +633,19 @@
    "action": {
     "word": "WAIT",
     "tone": "wait",
-    "tile": "Wait",
+    "tile": "Wait for a break",
     "lines": [
      [
-      "When",
-      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
+      "Buy calls if",
+      "a 5-minute candle closes above 731.57"
+     ],
+     [
+      "Buy puts if",
+      "a 5-minute candle closes below 726.95"
+     ],
+     [
+      "Until",
+      "11:00. No break by then means no trade today."
      ]
     ]
    },
@@ -578,17 +673,101 @@
    }
   },
   "QQQ": {
-   "status": "pending",
-   "label": "Wait",
+   "status": "waiting",
+   "label": "Wait for a break",
    "result": null,
-   "headline": "The box forms 9:30 to 9:45.",
-   "sub": "A trade needs a 5-minute close outside it.",
-   "chart": null,
+   "headline": "Waiting for a 5-minute close outside the QQQ box.",
+   "sub": "Box $666.39 to $672.95. Entries allowed until 11:00.",
+   "chart": {
+    "symbol": "QQQ",
+    "times": [
+     "9:30",
+     "9:35",
+     "9:40"
+    ],
+    "closes": [
+     668.27,
+     668.89,
+     672.6
+    ],
+    "box": {
+     "hi": 672.95,
+     "lo": 666.39
+    },
+    "lines": [],
+    "marks": [],
+    "prev_close": 669.23,
+    "bars": [
+     {
+      "t": "9:30",
+      "o": 668.0,
+      "h": 668.91,
+      "l": 666.39,
+      "c": 668.27,
+      "v": 407832.61441
+     },
+     {
+      "t": "9:35",
+      "o": 668.25,
+      "h": 669.19,
+      "l": 667.74,
+      "c": 668.89,
+      "v": 226209.0
+     },
+     {
+      "t": "9:40",
+      "o": 668.85,
+      "h": 672.95,
+      "l": 668.66,
+      "c": 672.6,
+      "v": 393855.004652
+     }
+    ],
+    "opens": [
+     668.0,
+     668.25,
+     668.85
+    ],
+    "highs": [
+     668.91,
+     669.19,
+     672.95
+    ],
+    "lows": [
+     666.39,
+     667.74,
+     668.66
+    ],
+    "volumes": [
+     407832.61441,
+     226209.0,
+     393855.004652
+    ],
+    "shadows": [],
+    "strategy_b": [
+     {
+      "t": "09:40",
+      "price": 668.91,
+      "label": "B up",
+      "note": "Strategy B paper, open"
+     }
+    ],
+    "vwap": [
+     667.8567,
+     668.1242,
+     669.3807
+    ]
+   },
    "levels": [
     [
      "Most calls",
      680.0,
      false
+    ],
+    [
+     "Range high",
+     672.95,
+     true
     ],
     [
      "Busiest strike",
@@ -616,6 +795,11 @@
      false
     ],
     [
+     "Range low",
+     666.39,
+     true
+    ],
+    [
      "S1 pivot",
      664.97,
      true
@@ -633,6 +817,11 @@
    ],
    "plan": [],
    "measures": [
+    [
+     "Today's box",
+     "0.98%",
+     "1.3x its normal \u00b7 wider than usual"
+    ],
     [
      "Normal box",
      "0.76%",
@@ -663,11 +852,19 @@
    "action": {
     "word": "WAIT",
     "tone": "wait",
-    "tile": "Wait",
+    "tile": "Wait for a break",
     "lines": [
      [
-      "When",
-      "The opening range forms 9:30 to 9:45. Buy levels post at 9:45."
+      "Buy calls if",
+      "a 5-minute candle closes above 672.95"
+     ],
+     [
+      "Buy puts if",
+      "a 5-minute candle closes below 666.39"
+     ],
+     [
+      "Until",
+      "11:00. No break by then means no trade today."
      ]
     ]
    },
