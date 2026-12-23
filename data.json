@@ -127,37 +127,37 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T09:45:57-05:00",
+  "asof": "2026-12-23T09:50:58-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.2% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.9% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 3.2%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 3.2%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.9%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.9%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 17.36,
+   "price": 17.25,
    "prev": 17.36,
-   "chg_pct": 0.0,
-   "move": "Flat from yesterday's close of 17.4.",
-   "why": "Flat from yesterday's close of 17.4.",
+   "chg_pct": -0.6,
+   "move": "Down 0.6% from yesterday's close of 17.4.",
+   "why": "Down 0.6% from yesterday's close of 17.4.",
    "headline": null,
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "oil": {
    "name": "Crude",
-   "price": 81.12,
+   "price": 81.36,
    "prev": 83.81,
-   "chg_pct": -3.2,
-   "move": "Down 3.2% from yesterday's close of 83.81.",
+   "chg_pct": -2.9,
+   "move": "Down 2.9% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 3.2% from yesterday's close of 83.81. Yahoo Finance Video: Oil prices fall after Trump's meeting with new Israeli prime minister",
+   "why": "Down 2.9% from yesterday's close of 83.81. Yahoo Finance Video: Oil prices fall after Trump's meeting with new Israeli prime minister",
    "headline": {
     "source": "Yahoo Finance Video",
     "title": "Oil prices fall after Trump's meeting with new Israeli prime minister"
@@ -439,9 +439,9 @@
   }
  ],
  "session": true,
- "next_check": "9:50 AM",
+ "next_check": "9:55 AM",
  "mode": "paper",
- "updated": "2026-12-23T09:45:56-05:00",
+ "updated": "2026-12-23T09:50:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -466,12 +466,14 @@
     "times": [
      "9:30",
      "9:35",
-     "9:40"
+     "9:40",
+     "9:45"
     ],
     "closes": [
      728.49,
      728.84,
-     731.31
+     731.31,
+     731.04
     ],
     "box": {
      "hi": 731.57,
@@ -485,9 +487,9 @@
       "t": "9:30",
       "o": 728.48,
       "h": 728.98,
-      "l": 726.95,
+      "l": 726.94,
       "c": 728.49,
-      "v": 349857.294206
+      "v": 814510.294206
      },
      {
       "t": "9:35",
@@ -504,34 +506,47 @@
       "l": 728.77,
       "c": 731.31,
       "v": 408060.0
+     },
+     {
+      "t": "9:45",
+      "o": 731.3,
+      "h": 731.43,
+      "l": 730.35,
+      "c": 731.04,
+      "v": 320091.0
      }
     ],
     "opens": [
      728.48,
      728.47,
-     728.83
+     728.83,
+     731.3
     ],
     "highs": [
      728.98,
      728.94,
-     731.57
+     731.57,
+     731.43
     ],
     "lows": [
-     726.95,
+     726.94,
      728.03,
-     728.77
+     728.77,
+     730.35
     ],
     "volumes": [
-     349857.294206,
+     814510.294206,
      183607.0,
-     408060.0
+     408060.0,
+     320091.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
-     728.14,
-     728.2995,
-     729.2749
+     728.1367,
+     728.2225,
+     728.8979,
+     729.2766
     ]
    },
    "levels": [
@@ -563,11 +578,6 @@
     [
      "Prior-day high",
      729.06,
-     false
-    ],
-    [
-     "Busiest strike",
-     729.0,
      false
     ],
     [
@@ -651,8 +661,8 @@
    },
    "walls": {
     "expiration": "2026-12-23",
-    "price": 728.39,
-    "at": "2026-12-23T09:20:57-05:00",
+    "price": 731.04,
+    "at": "2026-12-23T09:50:58-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 20130
@@ -667,8 +677,48 @@
      "share": 8
     },
     "busiest": {
-     "strike": 729.0,
-     "vol": 8793
+     "strike": 730.0,
+     "vol": 111261
+    }
+   },
+   "odds": {
+    "at": "09:50",
+    "px": 731.04,
+    "h14": 727.39,
+    "e8": 729.4,
+    "e14": 728.79,
+    "relvol": 0.63,
+    "vix": 17.0,
+    "gex_sign": "positive",
+    "gex_date": "2026-12-22",
+    "up": {
+     "h14": true,
+     "e814": true,
+     "relvol": false,
+     "early": true,
+     "vixhi": false
+    },
+    "down": {
+     "h14": false,
+     "e814": false,
+     "relvol": false,
+     "early": true,
+     "vixhi": false
+    },
+    "dir": null,
+    "shadow": false,
+    "rates": {
+     "base": 30,
+     "0-2": 27,
+     "3": 30,
+     "4": 51,
+     "5": 11,
+     "4-5": 47,
+     "n": 711,
+     "n_0-2": 436,
+     "n_3": 194,
+     "n_4": 72,
+     "n_5": 9
     }
    }
   },
@@ -683,12 +733,14 @@
     "times": [
      "9:30",
      "9:35",
-     "9:40"
+     "9:40",
+     "9:45"
     ],
     "closes": [
-     668.27,
+     668.25,
      668.89,
-     672.6
+     672.6,
+     672.68
     ],
     "box": {
      "hi": 672.95,
@@ -703,8 +755,8 @@
       "o": 668.0,
       "h": 668.91,
       "l": 666.39,
-      "c": 668.27,
-      "v": 407832.61441
+      "c": 668.25,
+      "v": 744692.61441
      },
      {
       "t": "9:35",
@@ -721,27 +773,39 @@
       "l": 668.66,
       "c": 672.6,
       "v": 393855.004652
+     },
+     {
+      "t": "9:45",
+      "o": 672.5,
+      "h": 672.97,
+      "l": 671.24,
+      "c": 672.68,
+      "v": 221997.754767
      }
     ],
     "opens": [
      668.0,
      668.25,
-     668.85
+     668.85,
+     672.5
     ],
     "highs": [
      668.91,
      669.19,
-     672.95
+     672.95,
+     672.97
     ],
     "lows": [
      666.39,
      667.74,
-     668.66
+     668.66,
+     671.24
     ],
     "volumes": [
-     407832.61441,
+     744692.61441,
      226209.0,
-     393855.004652
+     393855.004652,
+     221997.754767
     ],
     "shadows": [],
     "strategy_b": [
@@ -753,9 +817,10 @@
      }
     ],
     "vwap": [
-     667.8567,
-     668.1242,
-     669.3807
+     667.85,
+     668.0263,
+     669.0009,
+     669.462
     ]
    },
    "levels": [
