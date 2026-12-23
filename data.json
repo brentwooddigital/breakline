@@ -127,26 +127,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-23T15:40:57-05:00",
+  "asof": "2026-12-23T15:45:57-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.9% and the 10-year is up 1.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.8% and the 10-year is up 1.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.9%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.9%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.8%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.8%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.85,
+   "price": 15.88,
    "prev": 17.36,
-   "chg_pct": -8.7,
-   "move": "Down 8.7% from yesterday's close of 17.4.",
-   "why": "Down 8.7% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+   "chg_pct": -8.5,
+   "move": "Down 8.5% from yesterday's close of 17.4.",
+   "why": "Down 8.5% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
@@ -155,12 +155,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 81.42,
+   "price": 81.45,
    "prev": 83.81,
-   "chg_pct": -2.9,
-   "move": "Down 2.9% from yesterday's close of 83.81.",
+   "chg_pct": -2.8,
+   "move": "Down 2.8% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 2.9% from yesterday's close of 83.81. Financial Post: Mark your calendar for these key 2027 policy deadlines for Canadian oil",
+   "why": "Down 2.8% from yesterday's close of 83.81. Financial Post: Mark your calendar for these key 2027 policy deadlines for Canadian oil",
    "headline": {
     "source": "Financial Post",
     "title": "Mark your calendar for these key 2027 policy deadlines for Canadian oil"
@@ -442,9 +442,9 @@
   }
  ],
  "session": true,
- "next_check": "3:45 PM",
+ "next_check": "3:50 PM",
  "mode": "paper",
- "updated": "2026-12-23T15:40:56-05:00",
+ "updated": "2026-12-23T15:45:56-05:00",
  "date": "Wed \u00b7 Dec 23",
  "day": {
   "pills": [
@@ -540,7 +540,8 @@
      "15:20",
      "15:25",
      "15:30",
-     "15:35"
+     "15:35",
+     "15:40"
     ],
     "closes": [
      728.49,
@@ -616,7 +617,8 @@
      733.24,
      733.1,
      733.15,
-     733.28
+     733.28,
+     733.01
     ],
     "box": {
      "hi": 731.57,
@@ -1211,7 +1213,7 @@
       "h": 733.28,
       "l": 733.05,
       "c": 733.1,
-      "v": 149539.0
+      "v": 291513.0
      },
      {
       "t": "15:30",
@@ -1228,6 +1230,14 @@
       "l": 733.1,
       "c": 733.28,
       "v": 153018.201
+     },
+     {
+      "t": "15:40",
+      "o": 733.28,
+      "h": 733.4,
+      "l": 732.98,
+      "c": 733.01,
+      "v": 375300.0
      }
     ],
     "opens": [
@@ -1304,7 +1314,8 @@
      733.16,
      733.23,
      733.09,
-     733.15
+     733.15,
+     733.28
     ],
     "highs": [
      728.98,
@@ -1380,7 +1391,8 @@
      733.25,
      733.28,
      733.17,
-     733.3
+     733.3,
+     733.4
     ],
     "lows": [
      726.94,
@@ -1456,7 +1468,8 @@
      733.02,
      733.05,
      732.77,
-     733.1
+     733.1,
+     732.98
     ],
     "volumes": [
      814510.294206,
@@ -1530,9 +1543,10 @@
      273790.0,
      259200.0,
      393624.0,
-     149539.0,
+     291513.0,
      320809.0,
-     153018.201
+     153018.201,
+     375300.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1608,9 +1622,10 @@
      730.7833,
      730.8213,
      730.8766,
-     730.8967,
-     730.9366,
-     730.9568
+     730.9155,
+     730.9546,
+     730.9745,
+     731.0198
     ]
    },
    "levels": [
@@ -1880,7 +1895,8 @@
      "15:20",
      "15:25",
      "15:30",
-     "15:35"
+     "15:35",
+     "15:40"
     ],
     "closes": [
      668.25,
@@ -1956,7 +1972,8 @@
      675.94,
      675.54,
      675.85,
-     675.78
+     675.78,
+     675.4
     ],
     "box": {
      "hi": 672.95,
@@ -2561,7 +2578,7 @@
       "h": 675.99,
       "l": 675.47,
       "c": 675.54,
-      "v": 115377.0
+      "v": 229033.0
      },
      {
       "t": "15:30",
@@ -2578,6 +2595,14 @@
       "l": 675.67,
       "c": 675.78,
       "v": 130728.468639
+     },
+     {
+      "t": "15:40",
+      "o": 675.77,
+      "h": 675.83,
+      "l": 675.39,
+      "c": 675.4,
+      "v": 180629.0
      }
     ],
     "opens": [
@@ -2654,7 +2679,8 @@
      675.7,
      675.93,
      675.53,
-     675.82
+     675.82,
+     675.77
     ],
     "highs": [
      668.91,
@@ -2730,7 +2756,8 @@
      675.99,
      675.99,
      675.87,
-     676.03
+     676.03,
+     675.83
     ],
     "lows": [
      666.39,
@@ -2806,7 +2833,8 @@
      675.56,
      675.47,
      675.14,
-     675.67
+     675.67,
+     675.39
     ],
     "volumes": [
      744692.61441,
@@ -2880,9 +2908,10 @@
      188804.0,
      205117.0,
      253318.0,
-     115377.0,
+     229033.0,
      137070.0,
-     130728.468639
+     130728.468639,
+     180629.0
     ],
     "shadows": [
      {
@@ -2972,9 +3001,10 @@
      672.4183,
      672.4742,
      672.5428,
-     672.5716,
-     672.6046,
-     672.6376
+     672.5994,
+     672.6319,
+     672.6643,
+     672.704
     ]
    },
    "levels": [
