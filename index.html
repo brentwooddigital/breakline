@@ -3925,16 +3925,14 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  const VX_REF_VIX3M=19.16;
  const vxBucket=v=>VX_BUCKETS.find(b=>v<b.hi)||VX_BUCKETS[VX_BUCKETS.length-1];
  const vxCurve=r=>r<0.95?VX_CURVE[0]:r<1?VX_CURVE[1]:VX_CURVE[2];
- function vxVix(){
-  const a=PLAN&&PLAN.tape&&PLAN.tape.vix, b=LAST&&LAST.tape&&LAST.tape.vix;
-  const v=(a&&a.price!=null)?a:b;
-  return v&&v.price!=null?v:null;
+ /* plan.json is written once in the morning, data.json every few minutes in the session: use whichever is newer.
+    VIX and VIX3M come from the same reading when it has both, so the curve never mixes two times of day. */
+ function vxTapes(){
+  const at=t=>Date.parse(t.asof)||0;
+  return [LAST&&LAST.tape,PLAN&&PLAN.tape].filter(t=>t&&t.vix&&t.vix.price!=null).sort((x,y)=>at(y)-at(x));
  }
- function vxVix3m(){
-  const a=PLAN&&PLAN.tape&&PLAN.tape.vix3m, b=LAST&&LAST.tape&&LAST.tape.vix3m;
-  const v=(a&&a.price!=null)?a:b;
-  return v&&v.price!=null?Number(v.price):null;
- }
+ function vxVix(){const t=vxTapes()[0];return t?t.vix:null}
+ function vxVix3m(){const t=vxTapes().find(t=>t.vix3m&&t.vix3m.price!=null);return t?Number(t.vix3m.price):null}
  function renderVixCard(){
   const card=$('vixCard'); if(!card)return;
   const v=vxVix(); if(!v){card.hidden=true;return}
