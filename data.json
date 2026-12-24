@@ -134,26 +134,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-24T11:30:35-05:00",
+  "asof": "2026-12-24T11:35:38-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 14.96,
+   "price": 14.95,
    "prev": 15.68,
-   "chg_pct": -4.6,
-   "move": "Down 4.6% from yesterday's close of 15.7.",
-   "why": "Down 4.6% from yesterday's close of 15.7. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+   "chg_pct": -4.7,
+   "move": "Down 4.7% from yesterday's close of 15.7.",
+   "why": "Down 4.7% from yesterday's close of 15.7. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
@@ -168,22 +168,19 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.97,
+   "price": 80.92,
    "prev": 80.84,
-   "chg_pct": 0.2,
-   "move": "Up 0.2% from yesterday's close of 80.84.",
+   "chg_pct": 0.1,
+   "move": "Up 0.1% from yesterday's close of 80.84.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.2% from yesterday's close of 80.84. Oilprice.com: Oil Gives Back War Premium After Tanker Attacks Spark Rally",
-   "headline": {
-    "source": "Oilprice.com",
-    "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally"
-   },
+   "why": "Up 0.1% from yesterday's close of 80.84.",
+   "headline": null,
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.028,
-   "chg_bps": 0.0,
+   "price": 5.03,
+   "chg_bps": 0.2,
    "move": "10-year is 5.03%, flat."
   }
  },
@@ -455,9 +452,9 @@
   }
  ],
  "session": true,
- "next_check": "11:35 AM",
+ "next_check": "11:40 AM",
  "mode": "paper",
- "updated": "2026-12-24T11:30:34-05:00",
+ "updated": "2026-12-24T11:35:34-05:00",
  "date": "Thu \u00b7 Dec 24",
  "day": {
   "pills": [
@@ -503,7 +500,8 @@
      "11:10",
      "11:15",
      "11:20",
-     "11:25"
+     "11:25",
+     "11:30"
     ],
     "closes": [
      737.38,
@@ -529,7 +527,8 @@
      740.08,
      740.0,
      740.27,
-     740.25
+     740.25,
+     740.23
     ],
     "box": {
      "hi": 739.06,
@@ -724,7 +723,7 @@
       "h": 740.21,
       "l": 739.92,
       "c": 740.0,
-      "v": 111239.0
+      "v": 242405.0
      },
      {
       "t": "11:20",
@@ -741,6 +740,14 @@
       "l": 740.18,
       "c": 740.25,
       "v": 239038.76783
+     },
+     {
+      "t": "11:30",
+      "o": 740.28,
+      "h": 740.42,
+      "l": 740.22,
+      "c": 740.23,
+      "v": 128257.0
      }
     ],
     "opens": [
@@ -767,7 +774,8 @@
      739.57,
      740.08,
      739.99,
-     740.26
+     740.26,
+     740.28
     ],
     "highs": [
      737.53,
@@ -793,7 +801,8 @@
      740.23,
      740.21,
      740.27,
-     740.43
+     740.43,
+     740.42
     ],
     "lows": [
      736.27,
@@ -819,7 +828,8 @@
      739.53,
      739.92,
      739.85,
-     740.18
+     740.18,
+     740.22
     ],
     "volumes": [
      1120654.946621,
@@ -843,9 +853,10 @@
      328675.0,
      204039.0,
      331026.02775,
-     111239.0,
+     242405.0,
      136640.0,
-     239038.76783
+     239038.76783,
+     128257.0
     ],
     "shadows": [
      {
@@ -878,14 +889,20 @@
      738.8724,
      738.8908,
      738.9322,
-     738.9467,
-     738.9653,
-     739.0008
+     738.9633,
+     738.9814,
+     739.0159,
+     739.0337
     ]
    },
    "levels": [
     [
      "Most calls",
+     750.0,
+     false
+    ],
+    [
+     "Busiest strike",
      740.0,
      false
     ],
@@ -996,11 +1013,11 @@
    },
    "walls": {
     "expiration": "2026-12-24",
-    "price": 739.9,
-    "at": "2026-12-24T11:00:37-05:00",
+    "price": 740.23,
+    "at": "2026-12-24T11:35:36-05:00",
     "call_wall": {
-     "strike": 740.0,
-     "oi": 26959
+     "strike": 750.0,
+     "oi": 23264
     },
     "put_wall": {
      "strike": 730.0,
@@ -1013,7 +1030,7 @@
     },
     "busiest": {
      "strike": 740.0,
-     "vol": 798957
+     "vol": 1128696
     }
    },
    "odds": {
@@ -1089,7 +1106,8 @@
      "11:10",
      "11:15",
      "11:20",
-     "11:25"
+     "11:25",
+     "11:30"
     ],
     "closes": [
      680.7,
@@ -1115,7 +1133,8 @@
      683.34,
      683.0,
      682.98,
-     682.87
+     682.87,
+     682.96
     ],
     "box": {
      "hi": 682.29,
@@ -1314,7 +1333,7 @@
       "h": 683.4,
       "l": 682.94,
       "c": 683.0,
-      "v": 98036.0
+      "v": 164586.0
      },
      {
       "t": "11:20",
@@ -1331,6 +1350,14 @@
       "l": 682.82,
       "c": 682.87,
       "v": 80959.0
+     },
+     {
+      "t": "11:30",
+      "o": 682.87,
+      "h": 683.11,
+      "l": 682.87,
+      "c": 682.96,
+      "v": 51135.0
      }
     ],
     "opens": [
@@ -1357,7 +1384,8 @@
      682.62,
      683.34,
      682.99,
-     682.97
+     682.97,
+     682.87
     ],
     "highs": [
      681.26,
@@ -1383,7 +1411,8 @@
      683.49,
      683.4,
      683.04,
-     683.26
+     683.26,
+     683.11
     ],
     "lows": [
      678.54,
@@ -1409,7 +1438,8 @@
      682.59,
      682.94,
      682.7,
-     682.82
+     682.82,
+     682.87
     ],
     "volumes": [
      718180.18488,
@@ -1433,9 +1463,10 @@
      229698.296,
      101896.106927,
      246586.0,
-     98036.0,
+     164586.0,
      80342.0,
-     80959.0
+     80959.0,
+     51135.0
     ],
     "shadows": [
      {
@@ -1468,9 +1499,10 @@
      681.9254,
      681.9398,
      681.9926,
-     682.0118,
-     682.0242,
-     682.0375
+     682.0245,
+     682.0366,
+     682.0496,
+     682.0575
     ]
    },
    "levels": [
@@ -1480,14 +1512,14 @@
      false
     ],
     [
+     "Busiest strike",
+     683.0,
+     false
+    ],
+    [
      "Range high",
      682.29,
      true
-    ],
-    [
-     "Busiest strike",
-     682.0,
-     false
     ],
     [
      "R1 pivot",
@@ -1591,8 +1623,8 @@
    },
    "walls": {
     "expiration": "2026-12-24",
-    "price": 682.62,
-    "at": "2026-12-24T11:00:39-05:00",
+    "price": 682.96,
+    "at": "2026-12-24T11:35:38-05:00",
     "call_wall": {
      "strike": 685.0,
      "oi": 20614
@@ -1604,11 +1636,11 @@
     "magnet": {
      "strike": 670.0,
      "oi": 21365,
-     "share": 9
+     "share": 8
     },
     "busiest": {
-     "strike": 682.0,
-     "vol": 394549
+     "strike": 683.0,
+     "vol": 521062
     }
    }
   }
