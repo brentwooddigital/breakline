@@ -1525,6 +1525,143 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  .rc-foot3 .fv{font-size:15px}
  .pseg button{padding:7px 10px;font-size:12.5px}
 }
+/* ---- VIX regime card & Learn cheat sheet ---- */
+.vx .num,.vx .vxn{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.vx-hd{display:flex;justify-content:space-between;align-items:baseline;gap:4px 10px;flex-wrap:wrap;margin:0 0 10px}
+.vx-hd h3{margin:0;font:500 var(--fs-cap)/1.2 var(--display);letter-spacing:0;text-transform:none;color:var(--faint)}
+.vx-hd .vx-src{font:400 var(--fs-cap)/1.3 var(--display);color:var(--faint)}
+.vx-k{font:500 var(--fs-cap)/1.2 var(--display);color:var(--dim)}
+.vx-tag{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;border:1px solid var(--line-2);font:500 var(--fs-cap)/1.2 var(--display);color:var(--dim);white-space:nowrap}
+
+#vixCard{margin:0 0 10px;padding:12px 14px}
+.vx-plan{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.25fr) minmax(0,1fr);gap:12px 22px;align-items:stretch}
+.vx-col{min-width:0;display:grid;gap:8px;align-content:start}
+.vx-col+.vx-col{border-left:1px solid var(--line);padding-left:22px}
+.vx-big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.vx-big .v{font:400 28px/1.05 var(--display);letter-spacing:-.035em;color:var(--text);font-variant-numeric:tabular-nums}
+.vx-big .c{font:500 var(--fs-sm)/1 var(--mono)}
+.vx-sub{font-size:var(--fs-sm);color:var(--dim);line-height:1.4}
+.vx-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 14px}
+.vx-st{display:grid;gap:3px;align-content:start;min-width:0}
+.vx-st .l{font-size:var(--fs-sm);line-height:1.3;color:var(--dim)}
+.vx-st .n{font:500 var(--fs-body)/1.2 var(--mono);color:var(--text);font-variant-numeric:tabular-nums}
+.vx-scale{display:grid;gap:4px}
+.vx-seg{display:flex;gap:2px;height:4px;border-radius:2px}
+.vx-seg i{display:block;height:100%;border-radius:2px;background:var(--line-2);position:relative}
+.vx-seg i.on{background:var(--silver-lo)}
+.vx-seg i.mk::after{content:"";position:absolute;top:-3px;bottom:-3px;left:var(--p);width:2px;margin-left:-1px;background:var(--text);border-radius:1px}
+.vx-labs{display:flex;justify-content:space-between;font:400 var(--fs-cap)/1 var(--mono);color:var(--faint)}
+.vx-curve{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.vx-curve .r{font:500 18px/1.1 var(--mono);color:var(--text);font-variant-numeric:tabular-nums}
+.vx-meter{position:relative;height:4px;border-radius:2px;display:flex;gap:2px;margin-top:6px}
+.vx-meter i{display:block;height:100%;border-radius:2px;background:var(--line-2)}
+.vx-meter .a{flex:60}
+.vx-meter .b{flex:10;background:color-mix(in srgb,var(--silver-lo) 40%,transparent)}
+.vx-meter .c{flex:30;background:color-mix(in srgb,var(--silver-lo) 65%,transparent)}
+.vx-meter .p{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--text);left:var(--p);border-radius:1px}
+.vx-ml{display:flex;justify-content:space-between;font:400 var(--fs-cap)/1 var(--mono);color:var(--faint);margin-top:5px}
+.vx-rule{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.vx-rule .f{font-size:var(--fs-sm);color:var(--dim)}
+.vx-rule .f b{font:500 var(--fs-body)/1.2 var(--mono);color:var(--text);font-weight:500}
+.vx-foot{margin:12px 0 0;padding-top:9px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;font-size:var(--fs-sm);color:var(--dim)}
+.vx-foot .pv{color:var(--faint)}
+:where(.phone) .vx-plan{grid-template-columns:minmax(0,1fr);gap:12px}
+:where(.phone) .vx-col+.vx-col{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:12px}
+
+#vixSheet .vx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+#vixSheet .vx-grid>.wide{grid-column:1/-1}
+.vx-p{padding:12px 14px;min-width:0}
+.vx-top{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 14px;margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.vx-top div{display:grid;gap:2px;min-width:0}
+.vx-top .n{font:400 22px/1.1 var(--display);letter-spacing:-.03em;color:var(--text);font-variant-numeric:tabular-nums}
+.vx-top .l{font-size:var(--fs-cap);line-height:1.3;color:var(--dim)}
+.vx-tw{overflow:visible;min-width:0}
+.vx-t{width:100%;min-width:0;border-collapse:collapse;font-size:var(--fs-sm)}
+.vx-t th{font:500 var(--fs-cap)/1.3 var(--display);letter-spacing:0;text-transform:none;color:var(--faint);text-align:right;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:bottom}
+.vx-t th:first-child{text-align:left;padding-left:8px}
+.vx-t td{padding:8px;text-align:right;border-bottom:1px solid var(--line);font:500 var(--fs-sm)/1.3 var(--mono);font-variant-numeric:tabular-nums;color:var(--text);white-space:nowrap;background:transparent}
+.vx-t td:first-child{text-align:left;padding-left:8px;font:500 var(--fs-sm)/1.3 var(--display)}
+.vx-t tr:last-child td{border-bottom:0}
+.vx-t tr.now td{background:color-mix(in srgb,var(--teal) 8%,transparent)}
+.vx-t tr.now td:first-child{color:var(--teal)}
+.vx-t tr.any td{color:var(--dim)}
+.vx-t tr.any td:first-child{font-weight:400}
+.vx-t .typ{color:var(--text)}
+.vx-t .rl{color:var(--dim)}
+.vx-t .sh{display:inline-flex;align-items:center;justify-content:flex-end;gap:8px;margin:0;flex-wrap:nowrap}
+.vx-t .sh i{display:inline-block;width:64px;height:4px;border-radius:2px;background:var(--line);position:relative;overflow:hidden}
+.vx-t .sh i::after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--w);background:var(--silver-lo);border-radius:2px}
+.vx-t tr.now .sh i::after{background:var(--teal)}
+.vx-now{font:500 var(--fs-cap)/1 var(--display);color:var(--teal);margin-left:6px}
+.vx-pct{margin-top:14px}
+.vx-pct .vx-k{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px}
+.vx-strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vx-strip div{display:grid;gap:2px;text-align:center;padding:7px 2px}
+.vx-strip .p{font:400 var(--fs-cap)/1 var(--mono);color:var(--faint)}
+.vx-strip .n{font:500 var(--fs-sm)/1.1 var(--mono);color:var(--text);font-variant-numeric:tabular-nums}
+.vx-key{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 0;font-size:var(--fs-sm);color:var(--dim)}
+.vx-key b{font-weight:500;color:var(--text)}
+.vx-c3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.vx-cs{display:grid;gap:3px;align-content:start;padding:10px 12px;border-radius:12px;border:1px solid var(--line);min-width:0}
+.vx-cs.now{border-color:color-mix(in srgb,var(--teal) 45%,transparent)}
+.vx-cs .nm{font:500 var(--fs-sm)/1.3 var(--display);color:var(--text)}
+.vx-cs.now .nm{color:var(--teal)}
+.vx-cs .rg{font:400 var(--fs-cap)/1.2 var(--mono);color:var(--faint)}
+.vx-cs .mv{font:400 20px/1.1 var(--display);letter-spacing:-.03em;color:var(--text);font-variant-numeric:tabular-nums;margin-top:3px}
+.vx-cs .ml{font-size:var(--fs-cap);color:var(--dim);line-height:1.3}
+.vx-cs .od{font-size:var(--fs-cap);color:var(--dim);line-height:1.3}
+.vx-cs .od b{font:500 var(--fs-cap)/1 var(--mono);color:var(--text)}
+.vx-cs .bar{height:4px;border-radius:2px;background:var(--line);overflow:hidden;margin-top:4px}
+.vx-cs .bar i{display:block;height:100%;width:var(--w);background:var(--silver-lo)}
+.vx-cs.now .bar i{background:var(--teal)}
+.vx-cs .shd{font:400 var(--fs-cap)/1.2 var(--mono);color:var(--faint)}
+.vx-spike{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 16px;align-items:center}
+.vx-spike .big{display:grid;gap:2px;padding-right:16px;border-right:1px solid var(--line)}
+.vx-spike .big .n{font:400 26px/1 var(--display);letter-spacing:-.03em;color:var(--text)}
+.vx-spike .big .l{font-size:var(--fs-cap);color:var(--dim);max-width:12ch;line-height:1.3}
+.vx-spk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.vx-spk div{display:grid;gap:2px}
+.vx-spk .n{font:500 var(--fs-body)/1.2 var(--mono);color:var(--text);font-variant-numeric:tabular-nums}
+.vx-spk .l{font-size:var(--fs-cap);color:var(--dim);line-height:1.3}
+.vx-asym{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;align-items:stretch;margin-top:4px}
+.vx-ab{display:grid;grid-template-rows:18px 70px 18px 30px;justify-items:center;min-width:0}
+.vx-ab .up{align-self:end;font:500 var(--fs-cap)/1 var(--mono);color:var(--dim);padding-bottom:3px}
+.vx-ab .dn{align-self:start;font:500 var(--fs-cap)/1 var(--mono);color:var(--dim);padding-top:3px}
+.vx-ab .col{position:relative;width:100%;display:flex;justify-content:center}
+.vx-ab .col::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line-2)}
+.vx-ab .col i{position:absolute;width:min(22px,70%);border-radius:2px}
+.vx-ab .col i.u{bottom:50%;background:var(--loss);opacity:.75}
+.vx-ab .col i.d{top:50%;background:var(--win);opacity:.75}
+.vx-ab .x{font:400 var(--fs-cap)/1.2 var(--mono);color:var(--dim);text-align:center;align-self:end;white-space:nowrap}
+.vxb{display:none}
+:where(.phone) .vx-ab{grid-template-rows:18px 70px 18px 28px}
+:where(.phone) .vxb{display:inline}
+.vx-sides{display:flex;justify-content:space-between;gap:8px;font-size:var(--fs-cap);color:var(--dim);margin-top:2px}
+.vx-sides b{font-weight:500;color:var(--text)}
+.vx-src2{margin:10px 0 0;font:400 var(--fs-cap)/1.4 var(--display);color:var(--faint)}
+:where(.phone) #vixSheet .vx-grid{grid-template-columns:minmax(0,1fr)}
+:where(.phone) .vx-top .l{font-size:11px}
+:where(.phone) .vx-t th{padding:6px 4px;font-size:11px}
+:where(.phone) .vx-t td{padding:8px 4px;font-size:12px}
+:where(.phone) .vx-t td:first-child{padding-left:6px;font-size:12px}
+:where(.phone) .vx-t th:first-child{padding-left:6px}
+:where(.phone) .vx-t .sh i{display:none}
+:where(.phone) .vx-t .hidep{display:none}
+:where(.phone) .vx-strip{grid-template-columns:repeat(4,minmax(0,1fr))}
+:where(.phone) .vx-c3{gap:6px}
+:where(.phone) .vx-cs{padding:9px 8px}
+:where(.phone) .vx-cs .mv{font-size:18px}
+:where(.phone) .vx-spike{grid-template-columns:minmax(0,1fr);gap:10px}
+:where(.phone) .vx-spike .big{border-right:0;padding-right:0;grid-auto-flow:column;justify-content:start;align-items:baseline;gap:8px}
+:where(.phone) .vx-spike .big .l{max-width:none}
+:where(.phone) .vx-spk{grid-template-columns:repeat(2,minmax(0,1fr))}
+:where(.phone) .vx-ab .x{font-size:9.5px;letter-spacing:-.03em}
+:where(.phone) .vx-ab .up,:where(.phone) .vx-ab .dn{font-size:11px}
+.vx-labs.lin,.vx-ml.lin{position:relative;height:14px;display:block}
+.vx-labs.lin span,.vx-ml.lin span{position:absolute;top:2px;transform:translateX(-50%);white-space:nowrap}
+.vx-labs.lin span:first-child,.vx-ml.lin span:first-child{transform:none}
+.vx-labs.lin span:last-child,.vx-ml.lin span:last-child{transform:translateX(-100%)}
+.vx-ml.lin{margin-top:5px}
 </style>
 </head>
 <body>
@@ -1574,6 +1711,11 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
     <div class="pflags" id="pFlags"></div>
     <ol class="tline" id="pTime"></ol>
     <div class="pgrid" id="pTick"></div>
+    <div class="panel vx" id="vixCard" aria-labelledby="vixCard-h">
+     <div class="vx-hd"><h3 id="vixCard-h">VIX regime &amp; curve</h3><span class="vx-src" id="vixAsOf"></span></div>
+     <div class="vx-plan" id="vixPlanBody"></div>
+     <p class="vx-foot"><span>SPY moves virtually the same % as SPX, so these SPX stats apply to SPY.</span><span class="pv" id="vixCurveNote"></span></p>
+    </div>
     <div class="panel box pnews" id="pNewsBox"><h3>Market headlines</h3><ul class="nlist" id="pNews"></ul></div>
    </div>
    <div id="planRhymeView" hidden>
@@ -1877,6 +2019,78 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   <div class="sh"><h2 id="facts-h">What your breakouts have done</h2><span class="meta" id="factsMeta"></span></div>
   <div class="panel lrn"><ul class="factlist" id="factsList"></ul>
    <p class="roadnote">Counts from paper trading so far, taken or skipped. A small sample, so expect these to move.</p></div>
+ </section>
+
+ <section id="vixSheet" class="vx" data-tab="how" aria-labelledby="vixSheet-h">
+  <div class="sh"><h2 id="vixSheet-h">VIX cheat sheet</h2><span class="meta">What each VIX level has meant for the next day &middot; 1990 to Dec 2026</span></div>
+  <div class="vx-grid">
+   <div class="panel vx-p wide">
+    <div class="vx-hd"><h3>What each level looks like</h3><span class="vx-src">9,312 trading days</span></div>
+    <div class="vx-top">
+     <div><span class="n">17.6</span><span class="l">Median</span></div>
+     <div><span class="n">19.4</span><span class="l">Average</span></div>
+     <div><span class="n">9.14</span><span class="l">Lowest close</span></div>
+     <div><span class="n">82.69</span><span class="l">Highest close</span></div>
+    </div>
+    <div class="vx-tw"><table class="vx-t" id="vxBuckets">
+     <thead><tr><th>VIX close</th><th>Share of days</th><th>Next day<br>typical</th><th>Moves<br>1%+</th><th>Moves<br>2%+</th><th class="hidep">Next month<br>realized</th></tr></thead>
+     <tbody></tbody>
+    </table></div>
+    <div class="vx-pct">
+     <div class="vx-k"><span>How high is high</span><span>% of all closes below</span></div>
+     <div class="vx-strip">
+      <div class="lo"><span class="p">5%</span><span class="n">11.5</span></div>
+      <div class="lo"><span class="p">10%</span><span class="n">12.2</span></div>
+      <div class="lo"><span class="p">25%</span><span class="n">14.0</span></div>
+      <div class="mid"><span class="p">50%</span><span class="n">17.6</span></div>
+      <div class="mid"><span class="p">75%</span><span class="n">22.7</span></div>
+      <div class="hi"><span class="p">90%</span><span class="n">28.5</span></div>
+      <div class="hi"><span class="p">95%</span><span class="n">32.9</span></div>
+      <div class="hi"><span class="p">99%</span><span class="n">46.8</span></div>
+     </div>
+    </div>
+    <p class="vx-key"><span><b class="typ">Typical</b> median next close-to-close move, up or down</span><span><b>1%+ / 2%+</b> share of next days that moved that much or more</span><span><b class="rl">Realized</b> median SPX vol over the next 21 sessions</span></p>
+   </div>
+
+   <div class="panel vx-p">
+    <div class="vx-hd"><h3>The curve: VIX / VIX3M</h3><span class="vx-src">Dec 2007 to Dec 2026</span></div>
+    <div class="vx-c3" id="vxCurve"></div>
+    <div class="vx-tw"><table class="vx-t" id="vxCurveT">
+     <thead><tr><th>Curve</th><th>Share of days</th><th>Next day<br>typical</th><th>Moves<br>2%+</th><th>VIX lower<br>1M later</th><th class="hidep">SPX higher<br>1M later</th></tr></thead>
+     <tbody></tbody>
+    </table></div>
+    <div class="vx-hd" style="margin-top:14px"><h3>When VIX jumps 20%+ in a day</h3><span class="vx-src">1990 to Dec 2026</span></div>
+    <div class="vx-spike">
+     <div class="big"><span class="n">135</span><span class="l">times &middot; median close 23.7</span></div>
+     <div class="vx-spk">
+      <div><span class="n">76%</span><span class="l">VIX lower 1 week later</span></div>
+      <div><span class="n">74%</span><span class="l">VIX lower 1 month later</span></div>
+      <div><span class="n">63%</span><span class="l">SPX higher 1 month later</span></div>
+      <div><span class="n">16%</span><span class="l">next day moved 2%+</span></div>
+     </div>
+    </div>
+   </div>
+
+   <div class="panel vx-p">
+    <div class="vx-hd"><h3>Rule of 16</h3><span class="vx-src">VIX / 16 = 1 day, 1 sigma</span></div>
+    <div class="vx-tw"><table class="vx-t" id="vxR16">
+     <thead><tr><th>VIX</th><th>1 day<br>VIX / &radic;252</th><th>1 week<br>VIX / &radic;52</th><th>1 month<br>VIX / &radic;12</th></tr></thead>
+     <tbody>
+      <tr style="--c:var(--win)"><td>12</td><td class="typ">&plusmn;0.8%</td><td>&plusmn;1.7%</td><td>&plusmn;3.5%</td></tr>
+      <tr style="--c:var(--win)"><td>16</td><td class="typ">&plusmn;1.0%</td><td>&plusmn;2.2%</td><td>&plusmn;4.6%</td></tr>
+      <tr style="--c:var(--win)"><td>20</td><td class="typ">&plusmn;1.3%</td><td>&plusmn;2.8%</td><td>&plusmn;5.8%</td></tr>
+      <tr style="--c:var(--warn)"><td>24</td><td class="typ">&plusmn;1.5%</td><td>&plusmn;3.3%</td><td>&plusmn;6.9%</td></tr>
+      <tr style="--c:var(--loss)"><td>32</td><td class="typ">&plusmn;2.0%</td><td>&plusmn;4.4%</td><td>&plusmn;9.2%</td></tr>
+      <tr style="--c:var(--loss)"><td>40</td><td class="typ">&plusmn;2.5%</td><td>&plusmn;5.5%</td><td>&plusmn;11.5%</td></tr>
+     </tbody>
+    </table></div>
+    <p class="vx-key"><span>The expected move options price is the ATM straddle, not VIX.</span></p>
+    <div class="vx-hd" style="margin:14px 0 6px"><h3>When SPX moves, what VIX does</h3><span class="vx-src">median VIX points</span></div>
+    <div class="vx-asym" id="vxAsym"></div>
+    <div class="vx-sides"><span class="s1"><b>SPX down</b> &rarr; VIX jumps</span><span class="s2"><b>SPX up</b> &rarr; VIX eases</span></div>
+   </div>
+  </div>
+  <p class="vx-src2">Reference data from @SPXVIX &middot; context only, not a trade signal</p>
  </section>
 
  <section id="learn" data-tab="how" aria-labelledby="learn-h">
@@ -3693,6 +3907,98 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  let PLAN=null, railNow=()=>{};
  function etParts(o){return Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(o).map(p=>[p.type,p.value]))}
  function inSession(){const n=etParts(new Date());const m=Number(n.hour)*60+Number(n.minute);const wd=new Date().toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short'});return !/Sat|Sun/.test(wd)&&m>=570&&m<closeMin(n.year+'-'+n.month+'-'+n.day)&&!(LAST&&LAST.session===false)}
+ /* ---- VIX regime card on Plan + cheat sheet on Learn ---- */
+ const VX_BUCKETS=[
+  {lo:0, hi:12, name:'Under 12', short:'<12', share:9, typ:'0.24%', m1:'4%', m2:'<1%', real:'8', c:'var(--win)'},
+  {lo:12, hi:15, name:'12 to 15', short:'12', share:23, typ:'0.35%', m1:'9%', m2:'<1%', real:'10', c:'var(--win)'},
+  {lo:15, hi:20, name:'15 to 20', short:'15', share:31, typ:'0.49%', m1:'22%', m2:'2%', real:'12', c:'var(--win)'},
+  {lo:20, hi:25, name:'20 to 25', short:'20', share:20, typ:'0.69%', m1:'35%', m2:'8%', real:'16', c:'var(--warn)'},
+  {lo:25, hi:30, name:'25 to 30', short:'25', share:9, typ:'0.94%', m1:'48%', m2:'16%', real:'20', c:'var(--warn)'},
+  {lo:30, hi:40, name:'30 to 40', short:'30', share:6, typ:'1.21%', m1:'56%', m2:'26%', real:'24', c:'var(--loss)'},
+  {lo:40, hi:999, name:'40 and up', short:'40', share:2, typ:'2.27%', m1:'78%', m2:'55%', real:'38', c:'var(--loss)'}
+ ];
+ const VX_CURVE=[
+  {k:'calm', name:'Calm', rg:'under .95', share:74, typ:'0.42%', m2:'3%', vl:'47%', sh:'65%', c:'var(--win)'},
+  {k:'flat', name:'Flat', rg:'.95 to .99', share:15, typ:'0.81%', m2:'13%', vl:'74%', sh:'66%', c:'var(--warn)'},
+  {k:'hot', name:'Inverted', rg:'1.00 and up', share:11, typ:'1.34%', m2:'33%', vl:'76%', sh:'64%', c:'var(--loss)'}
+ ];
+ const VX_REF_VIX3M=19.16;
+ const vxBucket=v=>VX_BUCKETS.find(b=>v<b.hi)||VX_BUCKETS[VX_BUCKETS.length-1];
+ const vxCurve=r=>r<0.95?VX_CURVE[0]:r<1?VX_CURVE[1]:VX_CURVE[2];
+ function vxVix(){
+  const a=PLAN&&PLAN.tape&&PLAN.tape.vix, b=LAST&&LAST.tape&&LAST.tape.vix;
+  const v=(a&&a.price!=null)?a:b;
+  return v&&v.price!=null?v:null;
+ }
+ function vxVix3m(){
+  const a=PLAN&&PLAN.tape&&PLAN.tape.vix3m, b=LAST&&LAST.tape&&LAST.tape.vix3m;
+  const v=(a&&a.price!=null)?a:b;
+  return v&&v.price!=null?Number(v.price):null;
+ }
+ function renderVixCard(){
+  const card=$('vixCard'); if(!card)return;
+  const v=vxVix(); if(!v){card.hidden=true;return}
+  card.hidden=false;
+  const px=Number(v.price), b=vxBucket(px), bi=VX_BUCKETS.indexOf(b);
+  const liveV3=vxVix3m(), v3=liveV3!=null?liveV3:VX_REF_VIX3M;
+  const ratio=px/Number(v3), cs=vxCurve(ratio);
+  card.style.setProperty('--vx-c',b.c);
+  const chg=v.chg_pct==null?'':('<span class="c '+(v.chg_pct>0?'neg':v.chg_pct<0?'pos':'flat')+'">'+(v.chg_pct>0?'+':v.chg_pct<0?'\u2212':'')+Math.abs(v.chg_pct).toFixed(1)+'%</span>');
+  $('vixAsOf').textContent=v.prev!=null?('prior close '+Number(v.prev).toFixed(2)):'';
+  const S0=8,S1=46,pos=v=>(Math.max(S0,Math.min(S1,v))-S0)/(S1-S0)*100;
+  const segs=VX_BUCKETS.map((x,i)=>{
+   const a=x.lo||S0, z=Math.min(x.hi,S1);
+   let mk='';
+   if(i===bi){const p=Math.max(6,Math.min(94,(px-a)/(z-a)*100));mk=' mk" style="--p:'+p.toFixed(0)+'%'}
+   return '<i class="'+(i===bi?'on':'')+mk+'" style="flex:'+(z-a)+';--c:'+x.c+'"></i>';
+  }).join('');
+  const labs='<div class="vx-labs lin" aria-hidden="true">'+[8,12,15,20,25,30,40].map(v=>'<span style="left:'+pos(v).toFixed(1)+'%">'+v+'</span>').join('')+'<span style="left:100%">46+</span></div>';
+  const mp=Math.max(1,Math.min(99,(ratio-0.65)/0.5*100));
+  const oneSig=(px/16).toFixed(2);
+  setH($('vixPlanBody'),
+   '<div class="vx-col">'
+    +'<span class="vx-k">VIX now</span>'
+    +'<div class="vx-big"><span class="v">'+px.toFixed(2)+'</span>'+chg+'<span class="vx-tag bk" style="--vx-c:'+b.c+'">'+esc(b.name)+'</span></div>'
+    +'<div class="vx-scale"><div class="vx-seg" aria-hidden="true">'+segs+'</div>'+labs+'</div>'
+    +'<span class="vx-sub">Bar = VIX level &middot; '+b.share+'% of days since 1990 closed in this bucket</span>'
+   +'</div>'
+   +'<div class="vx-col">'
+    +'<span class="vx-k">Next day, historically ('+esc(b.name)+')</span>'
+    +'<div class="vx-stats">'
+     +'<div class="vx-st"><span class="l">Typical SPY/SPX move</span><span class="n">'+b.typ+'</span></div>'
+     +'<div class="vx-st w"><span class="l">Moved 1%+</span><span class="n">'+b.m1+'</span></div>'
+     +'<div class="vx-st w"><span class="l">Moved 2%+</span><span class="n">'+b.m2+'</span></div>'
+    +'</div>'
+    +'<div class="vx-rule"><span class="vx-k">1-day 1&sigma;</span><span class="f">VIX / 16 = <b>&plusmn;'+oneSig+'%</b></span></div>'
+   +'</div>'
+   +'<div class="vx-col">'
+    +'<span class="vx-k">Curve &middot; VIX / VIX3M</span>'
+    +'<div class="vx-curve"><span class="r">'+ratio.toFixed(2)+'</span><span class="vx-tag '+cs.k+'">'+cs.name+'</span></div>'
+    +'<div><div class="vx-meter" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><span class="p" style="--p:'+mp.toFixed(1)+'%"></span></div>'
+    +'<div class="vx-ml lin" aria-hidden="true"><span style="left:0">.65</span><span style="left:60%">.95</span><span style="left:70%">1.00</span><span style="left:100%">1.15</span></div></div>'
+    +'<span class="vx-sub">VIX3M '+Number(v3).toFixed(2)+' &middot; '+cs.name.toLowerCase()+' days: typical next-day move '+cs.typ+', 2%+ on '+cs.m2+' of them</span>'
+   +'</div>');
+  $('vixCurveNote').textContent=liveV3!=null?'':'VIX3M '+Number(v3).toFixed(2)+' reference close (Dec 23) until live feed is wired';
+ }
+ function renderVixSheet(){
+  const tb=$('vxBuckets'); if(!tb)return;
+  const v=vxVix(), bi=v?VX_BUCKETS.indexOf(vxBucket(Number(v.price))):-1;
+  setH(tb.querySelector('tbody'),VX_BUCKETS.map((b,i)=>'<tr style="--c:'+b.c+'"'+(i===bi?' class="now"':'')+'><td>'+esc(b.name)+(i===bi?'<span class="vx-now">now</span>':'')+'</td>'
+   +'<td><span class="sh"><i style="--w:'+Math.round(b.share/31*100)+'%"></i>'+b.share+'%</span></td>'
+   +'<td class="typ">'+b.typ+'</td><td>'+b.m1+'</td><td>'+b.m2+'</td><td class="rl hidep">'+b.real+'</td></tr>').join('')
+   +'<tr class="any" style="--c:var(--info)"><td>Any day</td><td>100%</td><td class="typ">0.52%</td><td>26%</td><td>7%</td><td class="rl hidep">13</td></tr>');
+  let ck=-1;
+  if(v){const liveV3=vxVix3m(), v3=liveV3!=null?liveV3:VX_REF_VIX3M;ck=VX_CURVE.indexOf(vxCurve(Number(v.price)/Number(v3)))}
+  setH($('vxCurve'),VX_CURVE.map((c,i)=>'<div class="vx-cs'+(i===ck?' now':'')+'" style="--c:'+c.c+'"><span class="nm">'+c.name+(i===ck?'<span class="vx-now">now</span>':'')+'</span><span class="rg">'+c.rg+'</span>'
+   +'<span class="mv">'+c.typ+'</span><span class="ml">typical next day</span><span class="od"><b>'+c.m2+'</b> moved 2%+</span>'
+   +'<div class="bar"><i style="--w:'+c.share+'%"></i></div><span class="shd">'+c.share+'% of days</span></div>').join(''));
+  setH($('vxCurveT').querySelector('tbody'),VX_CURVE.map((c,i)=>'<tr style="--c:'+c.c+'"'+(i===ck?' class="now"':'')+'><td>'+c.name+'</td><td>'+c.share+'%</td><td class="typ">'+c.typ+'</td><td>'+c.m2+'</td><td>'+c.vl+'</td><td class="hidep">'+c.sh+'</td></tr>').join('')
+   +'<tr class="any" style="--c:var(--info)"><td>Any day</td><td>100%</td><td class="typ">0.52%</td><td>8%</td><td>54%</td><td class="hidep">65%</td></tr>');
+  const A=[['\u22123%+',5.7],['\u22122 to 3',2.7],['\u22121 to 2',1.5],['0 to \u22121',0.3],['0 to +1',-0.4],['+1 to 2',-1.3],['+2 to 3',-2.2],['+3%+',-3.5]].map(([x,y])=>[x.replace(' to ','<br class="vxb">to ').replace(/^(\S+) (to )/,(_,a,b)=>a+' '+b),y]);
+  setH($('vxAsym'),A.map(([x,y])=>{const h=(Math.abs(y)/5.7*32).toFixed(1);const up=y>0;
+   return '<div class="vx-ab"><span class="up">'+(up?'+'+y.toFixed(1):'')+'</span><span class="col"><i class="'+(up?'u':'d')+'" style="height:'+h+'px"></i></span><span class="dn">'+(up?'':'\u2212'+Math.abs(y).toFixed(1))+'</span><span class="x">'+x+'</span></div>'}).join(''));
+ }
+
  function renderPlan(){
   const P=PLAN, sec=$('gameplan');
   const n=etParts(new Date()), todayIso=n.year+'-'+n.month+'-'+n.day;
@@ -3736,6 +4042,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
   const mn=(P.market_news||[]).filter(x=>!isExplainerNews(x)).sort((p,q)=>nKey(p)-nKey(q));
   $('pNewsBox').hidden=!mn.length;
   setH($('pNews'),mn.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a><span class="src">'+esc(x.source)+' \u00b7 '+esc(x.time)+'</span></li>').join(''));
+  try{renderVixCard();renderVixSheet()}catch(e){console.error(e)}
  }
 
 
@@ -4024,7 +4331,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  let corrRT; addEventListener('resize',()=>{clearTimeout(corrRT);corrRT=setTimeout(()=>{if(CORR&&RC.sub==='rhyme')renderRC()},120)});
 
  const loadPlan=pre=>(pre||fetch('plan.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null)).then(p=>{PLAN=p;renderPlan();if(LAST)try{render(LAST)}catch(e){}}).catch(()=>{});
- const load=pre=>(pre||fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json())).then(d=>{d=fixDeep(d);LAST=d;applyLive(d);render(d)}).catch(()=>{if(!LAST){$('dayHead').textContent='Couldn’t load today’s data.';$('daySub').textContent='Refresh in a minute.'}});
+ const load=pre=>(pre||fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json())).then(d=>{d=fixDeep(d);LAST=d;applyLive(d);render(d);try{renderVixCard();renderVixSheet()}catch(e){console.error(e)}}).catch(()=>{if(!LAST){$('dayHead').textContent='Couldn’t load today’s data.';$('daySub').textContent='Refresh in a minute.'}});
  /* first paint waits for both files (fetched together), then the page shows in one go */
  const PRE=window.__pre||{}; window.__pre=null;
  Promise.allSettled([load(PRE.d),loadPlan(PRE.p),loadCorridor()]).then(()=>requestAnimationFrame(()=>document.documentElement.classList.remove('boot')));
