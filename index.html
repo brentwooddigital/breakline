@@ -1640,8 +1640,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
 .vx-sides b{font-weight:500;color:var(--text)}
 .vx-src2{margin:10px 0 0;font:400 var(--fs-cap)/1.4 var(--display);color:var(--faint)}
 :where(.phone) #vixSheet .vx-grid{grid-template-columns:minmax(0,1fr)}
-:where(.phone) .vx-top .l{font-size:11px}
-:where(.phone) .vx-t th{padding:6px 4px;font-size:11px}
+:where(.phone) .vx-t th{padding:6px 4px;font-size:12px}
 :where(.phone) .vx-t td{padding:8px 4px;font-size:12px}
 :where(.phone) .vx-t td:first-child{padding-left:6px;font-size:12px}
 :where(.phone) .vx-t th:first-child{padding-left:6px}
@@ -1655,8 +1654,7 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
 :where(.phone) .vx-spike .big{border-right:0;padding-right:0;grid-auto-flow:column;justify-content:start;align-items:baseline;gap:8px}
 :where(.phone) .vx-spike .big .l{max-width:none}
 :where(.phone) .vx-spk{grid-template-columns:repeat(2,minmax(0,1fr))}
-:where(.phone) .vx-ab .x{font-size:9.5px;letter-spacing:-.03em}
-:where(.phone) .vx-ab .up,:where(.phone) .vx-ab .dn{font-size:11px}
+:where(.phone) .vx-ab .x{font-size:12px;letter-spacing:-.05em}
 .vx-labs.lin,.vx-ml.lin{position:relative;height:14px;display:block}
 .vx-labs.lin span,.vx-ml.lin span{position:absolute;top:2px;transform:translateX(-50%);white-space:nowrap}
 .vx-labs.lin span:first-child,.vx-ml.lin span:first-child{transform:none}
@@ -3925,16 +3923,14 @@ html[data-skin=ember] .rc-expl{border-radius:18px}
  const VX_REF_VIX3M=19.16;
  const vxBucket=v=>VX_BUCKETS.find(b=>v<b.hi)||VX_BUCKETS[VX_BUCKETS.length-1];
  const vxCurve=r=>r<0.95?VX_CURVE[0]:r<1?VX_CURVE[1]:VX_CURVE[2];
- function vxVix(){
-  const a=PLAN&&PLAN.tape&&PLAN.tape.vix, b=LAST&&LAST.tape&&LAST.tape.vix;
-  const v=(a&&a.price!=null)?a:b;
-  return v&&v.price!=null?v:null;
+ /* plan.json is written once in the morning, data.json every few minutes in the session: use whichever is newer.
+    VIX and VIX3M come from the same reading when it has both, so the curve never mixes two times of day. */
+ function vxTapes(){
+  const at=t=>Date.parse(t.asof)||0;
+  return [LAST&&LAST.tape,PLAN&&PLAN.tape].filter(t=>t&&t.vix&&t.vix.price!=null).sort((x,y)=>at(y)-at(x));
  }
- function vxVix3m(){
-  const a=PLAN&&PLAN.tape&&PLAN.tape.vix3m, b=LAST&&LAST.tape&&LAST.tape.vix3m;
-  const v=(a&&a.price!=null)?a:b;
-  return v&&v.price!=null?Number(v.price):null;
- }
+ function vxVix(){const t=vxTapes()[0];return t?t.vix:null}
+ function vxVix3m(){const t=vxTapes().find(t=>t.vix3m&&t.vix3m.price!=null);return t?Number(t.vix3m.price):null}
  function renderVixCard(){
   const card=$('vixCard'); if(!card)return;
   const v=vxVix(); if(!v){card.hidden=true;return}
