@@ -134,26 +134,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-24T12:30:36-05:00",
+  "asof": "2026-12-24T12:35:36-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.4%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.4%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 14.97,
+   "price": 14.94,
    "prev": 15.68,
-   "chg_pct": -4.5,
-   "move": "Down 4.5% from yesterday's close of 15.7.",
-   "why": "Down 4.5% from yesterday's close of 15.7. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+   "chg_pct": -4.7,
+   "move": "Down 4.7% from yesterday's close of 15.7.",
+   "why": "Down 4.7% from yesterday's close of 15.7. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
@@ -162,18 +162,18 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.76,
+   "price": 18.74,
    "prev": 19.24,
-   "chg_pct": -2.5
+   "chg_pct": -2.6
   },
   "oil": {
    "name": "Crude",
-   "price": 81.08,
+   "price": 81.15,
    "prev": 80.84,
-   "chg_pct": 0.3,
-   "move": "Up 0.3% from yesterday's close of 80.84.",
+   "chg_pct": 0.4,
+   "move": "Up 0.4% from yesterday's close of 80.84.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.3% from yesterday's close of 80.84. Reuters: Oil slips as Trump eases Iran fears, but set for big annual gain",
+   "why": "Up 0.4% from yesterday's close of 80.84. Reuters: Oil slips as Trump eases Iran fears, but set for big annual gain",
    "headline": {
     "source": "Reuters",
     "title": "Oil slips as Trump eases Iran fears, but set for big annual gain"
@@ -182,9 +182,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.034,
-   "chg_bps": 0.6,
-   "move": "10-year is 5.03%, up 0.6 bp."
+   "price": 5.032,
+   "chg_bps": 0.4,
+   "move": "10-year is 5.03%, flat."
   }
  },
  "curve": [
@@ -455,9 +455,9 @@
   }
  ],
  "session": true,
- "next_check": "12:35 PM",
+ "next_check": "12:40 PM",
  "mode": "paper",
- "updated": "2026-12-24T12:30:35-05:00",
+ "updated": "2026-12-24T12:35:36-05:00",
  "date": "Thu \u00b7 Dec 24",
  "day": {
   "pills": [
@@ -515,7 +515,8 @@
      "12:10",
      "12:15",
      "12:20",
-     "12:25"
+     "12:25",
+     "12:30"
     ],
     "closes": [
      737.38,
@@ -553,7 +554,8 @@
      739.74,
      740.02,
      740.17,
-     740.23
+     740.23,
+     739.78
     ],
     "box": {
      "hi": 739.06,
@@ -842,9 +844,9 @@
       "t": "12:15",
       "o": 739.73,
       "h": 740.04,
-      "l": 739.7,
+      "l": 739.68,
       "c": 740.02,
-      "v": 124816.333752
+      "v": 223184.333752
      },
      {
       "t": "12:20",
@@ -861,6 +863,14 @@
       "l": 740.12,
       "c": 740.23,
       "v": 132912.0
+     },
+     {
+      "t": "12:30",
+      "o": 740.24,
+      "h": 740.29,
+      "l": 739.59,
+      "c": 739.78,
+      "v": 192689.0
      }
     ],
     "opens": [
@@ -899,7 +909,8 @@
      740.26,
      739.73,
      740.06,
-     740.19
+     740.19,
+     740.24
     ],
     "highs": [
      737.53,
@@ -937,7 +948,8 @@
      740.36,
      740.04,
      740.26,
-     740.47
+     740.47,
+     740.29
     ],
     "lows": [
      736.27,
@@ -973,9 +985,10 @@
      739.83,
      739.98,
      739.48,
-     739.7,
+     739.68,
      739.97,
-     740.12
+     740.12,
+     739.59
     ],
     "volumes": [
      1120654.946621,
@@ -1011,9 +1024,10 @@
      266493.0,
      345623.0,
      287687.070032,
-     124816.333752,
+     223184.333752,
      134209.0,
-     132912.0
+     132912.0,
+     192689.0
     ],
     "shadows": [
      {
@@ -1058,9 +1072,10 @@
      739.1702,
      739.2007,
      739.2166,
-     739.2239,
-     739.2339,
-     739.2451
+     739.2294,
+     739.2393,
+     739.2503,
+     739.2601
     ]
    },
    "levels": [
@@ -1286,7 +1301,8 @@
      "12:10",
      "12:15",
      "12:20",
-     "12:25"
+     "12:25",
+     "12:30"
     ],
     "closes": [
      680.7,
@@ -1324,7 +1340,8 @@
      681.85,
      681.85,
      681.96,
-     682.04
+     682.04,
+     681.34
     ],
     "box": {
      "hi": 682.29,
@@ -1619,7 +1636,7 @@
       "h": 682.06,
       "l": 681.76,
       "c": 681.85,
-      "v": 80849.0
+      "v": 148841.0
      },
      {
       "t": "12:20",
@@ -1636,6 +1653,14 @@
       "l": 681.84,
       "c": 682.04,
       "v": 86394.0
+     },
+     {
+      "t": "12:30",
+      "o": 682.05,
+      "h": 682.05,
+      "l": 681.06,
+      "c": 681.34,
+      "v": 162036.969932
      }
     ],
     "opens": [
@@ -1674,7 +1699,8 @@
      682.6,
      681.81,
      681.89,
-     681.97
+     681.97,
+     682.05
     ],
     "highs": [
      681.26,
@@ -1712,7 +1738,8 @@
      682.64,
      682.06,
      682.18,
-     682.24
+     682.24,
+     682.05
     ],
     "lows": [
      678.54,
@@ -1750,7 +1777,8 @@
      681.5,
      681.76,
      681.74,
-     681.84
+     681.84,
+     681.06
     ],
     "volumes": [
      718180.18488,
@@ -1786,9 +1814,10 @@
      137567.0,
      134619.79652,
      137891.0,
-     80849.0,
+     148841.0,
      70250.0,
-     86394.0
+     86394.0,
+     162036.969932
     ],
     "shadows": [
      {
@@ -1833,9 +1862,10 @@
      682.091,
      682.0995,
      682.0976,
-     682.0953,
-     682.094,
-     682.0934
+     682.0934,
+     682.0921,
+     682.0915,
+     682.0788
     ]
    },
    "levels": [
@@ -1979,6 +2009,14 @@
   }
  },
  "record": [
+  {
+   "date": "2026-12-24",
+   "symbol": "",
+   "call": "none",
+   "result": null,
+   "note": "No trade taken.",
+   "tag": ""
+  },
   {
    "date": "2026-12-23",
    "symbol": "",
