@@ -133,10 +133,349 @@
    "bets": 1
   }
  ],
- "review": null,
+ "review": {
+  "date": "2026-12-24",
+  "built_at": "2026-12-24T16:05:28-05:00",
+  "symbols": {
+   "SPY": {
+    "box": [
+     739.06,
+     736.28
+    ],
+    "recorded_through": "13:05",
+    "eod_recorded": false,
+    "day_high": 740.47,
+    "day_low": 736.27,
+    "last_close": 740.21,
+    "events": [
+     {
+      "kind": "morning_break",
+      "symbol": "SPY",
+      "time": "10:05",
+      "side": 1,
+      "dir": "calls",
+      "taken": false,
+      "skip_reason": "no fair value gap on the breakout candle",
+      "box": [
+       739.06,
+       736.28
+      ],
+      "stock_entry": 739.29,
+      "features": {
+       "vol_ratio60": 0.58,
+       "candle": "green candle",
+       "next_candle": "green candle",
+       "relvol_odds": 0.71,
+       "odds_for": 2,
+       "odds_against": null,
+       "vwap_dist_pct": -0.14,
+       "pmhi_dist_pct": -0.29,
+       "pmlo_dist_pct": -0.48,
+       "r1_dist_pct": -0.28,
+       "s1_dist_pct": -1.35,
+       "prevhi_dist_pct": -0.6,
+       "prevlo_dist_pct": -1.67,
+       "putwall_dist_pct": -1.26,
+       "callwall_dist_pct": 0.1
+      },
+      "outcome": {
+       "m30": 0.10144868725399103,
+       "eod": null,
+       "last": 0.12444372303157536,
+       "through": "13:05",
+       "option": {
+        "osi": "SPY261224C00739000",
+        "strike": 739.0,
+        "entry": 0.92,
+        "entry_bar": "10:05",
+        "last": 0.5,
+        "last_pct": -45.652173913043484,
+        "peak_pct": 63.043478260869556,
+        "through": "13:15"
+       }
+      },
+      "walls": {
+       "at": "09:50",
+       "price": 738.43,
+       "call_wall": 740.0,
+       "call_oi": 26959.0,
+       "put_wall": 730.0,
+       "put_oi": 14858.0,
+       "magnet": 730.0,
+       "busiest": 738.0,
+       "busiest_vol": 231641.0
+      },
+      "lines": [
+       "SPY 10:05 call break (close 739.29): SKIPPED (no fair value gap on the breakout candle).",
+       "Known at the time: candle: green candle; volume 0.6x prior-hour average; odds relvol 0.71, signs 2 for / 0 against; box 736.28\u2013739.06.",
+       "walls at 09:50: put wall 730 (14858 OI), call wall 740 (26959 OI), busiest strike 738.",
+       "Outcome: stock +0.10% 30 min after the break (with the break).",
+       "Recorded option replay (SPY261224C00739000, entered 0.92 at the 10:05 bar): -46% by 13:15, peak +63%. (provisional: recorder day not complete)"
+      ],
+      "grade": {
+       "grade": "time",
+       "time": "12:30",
+       "bar": 35,
+       "stock_pct": 0.13,
+       "target": [
+        "R3",
+        745.1
+       ],
+       "stop_level": 739.06,
+       "option_pct": 41.3
+      },
+      "iv": {
+       "iv": 0.0931,
+       "rv20": 0.2088,
+       "rv20_grade": "fair",
+       "rv_intraday": 0.1393,
+       "intraday_ratio": 0.67,
+       "intraday_grade": "fair"
+      },
+      "sweeps": {
+       "before": [
+        {
+         "bar": 1,
+         "time": "09:40",
+         "level": "R1",
+         "price": 737.22,
+         "dir": -1,
+         "vol_ratio": null,
+         "wall_dist_pct": 0.38,
+         "wall": "call wall"
+        }
+       ],
+       "during": [
+        {
+         "bar": 9,
+         "time": "10:20",
+         "level": "R2",
+         "price": 739.96,
+         "dir": 1,
+         "vol_ratio": 0.81,
+         "wall_dist_pct": 0.01,
+         "wall": "call wall"
+        },
+        {
+         "bar": 18,
+         "time": "11:05",
+         "level": "R2",
+         "price": 739.96,
+         "dir": 1,
+         "vol_ratio": 1.04,
+         "wall_dist_pct": 0.01,
+         "wall": "call wall"
+        },
+        {
+         "bar": 21,
+         "time": "11:20",
+         "level": "R2",
+         "price": 739.96,
+         "dir": -1,
+         "vol_ratio": 0.81,
+         "wall_dist_pct": 0.01,
+         "wall": "call wall"
+        }
+       ],
+       "base_rate": {
+        "events": 22171,
+        "closed_beyond_pct": 50.8,
+        "swept_back_pct": 47.8,
+        "period": "2018-01-01..2022-12-31",
+        "source": "data/cf_LSPY_5m.csv",
+        "method": "5-minute SPY candles 09:45-15:30 whose range reaches a key level from the previous close (prior-day floor pivots, prior-day high/low, pre-market high/low when the file has pre-market bars); share that close beyond the level vs back.",
+        "built": "2026-12-15"
+       },
+       "sweeps_before": 1,
+       "sweep_vol_ratio_max": null,
+       "sweep_near_wall": 0
+      },
+      "tags": {
+       "tag_rsi14": "89.4",
+       "tag_vol_ratio": "1.3",
+       "tag_pm_beyond": "1",
+       "tag_pm_side": "high",
+       "tag_box_vs_typ": "0.77",
+       "tag_both_same_dir": "1",
+       "tag_other_sym": "QQQ",
+       "tag_other_state": "up@09:55"
+      },
+      "site_lines": [
+       "Grade: Ran out of time at 12:30 (stock +0.13%, option +41%). Target was R3 745.10; stop was a close back inside the box (739.06).",
+       "Option price: IV 9% was 'fair' vs the 20-day number (21%) and 'fair' vs how much SPY really moves during the day (14%, ratio 0.67).",
+       "Sweep 09:40 (before the signal): poked below R1 pivot 737.22 and closed back, 0.4% from the call wall.",
+       "Sweep 10:20 (after the signal): poked above R2 pivot 739.96 and closed back, on 0.8\u00d7 prior-hour volume, 0.0% from the call wall.",
+       "Sweep 11:05 (after the signal): poked above R2 pivot 739.96 and closed back, on 1.0\u00d7 prior-hour volume, 0.0% from the call wall.",
+       "Sweep 11:20 (after the signal): poked below R2 pivot 739.96 and closed back, on 0.8\u00d7 prior-hour volume, 0.0% from the call wall.",
+       "For scale: on SPY 2018\u201322 a candle that pokes through a key level closes beyond it 51% of the time, so a sweep by itself is weak evidence."
+      ]
+     }
+    ]
+   },
+   "QQQ": {
+    "box": [
+     682.29,
+     678.54
+    ],
+    "recorded_through": "13:02",
+    "eod_recorded": false,
+    "day_high": 683.49,
+    "day_low": 678.54,
+    "last_close": 680.17,
+    "events": [
+     {
+      "kind": "morning_break",
+      "symbol": "QQQ",
+      "time": "09:55",
+      "side": 1,
+      "dir": "calls",
+      "taken": false,
+      "skip_reason": "no fair value gap on the breakout candle",
+      "box": [
+       682.29,
+       678.54
+      ],
+      "stock_entry": 682.49,
+      "features": {
+       "vol_ratio60": 0.74,
+       "candle": "green candle",
+       "next_candle": "Inside bar",
+       "relvol_odds": null,
+       "odds_for": null,
+       "odds_against": null,
+       "vwap_dist_pct": -0.16,
+       "pmhi_dist_pct": -0.28,
+       "pmlo_dist_pct": -0.67,
+       "r1_dist_pct": -0.19,
+       "s1_dist_pct": -1.85,
+       "prevhi_dist_pct": -0.7,
+       "prevlo_dist_pct": -2.36,
+       "putwall_dist_pct": -1.83,
+       "callwall_dist_pct": 0.37
+      },
+      "outcome": {
+       "m30": -0.004395668801004948,
+       "eod": null,
+       "last": -0.3399317206112973,
+       "through": "13:02",
+       "option": {
+        "osi": "QQQ261224C00682000",
+        "strike": 682.0,
+        "entry": 1.37,
+        "entry_bar": "09:55",
+        "last": 0.01,
+        "last_pct": -99.27007299270073,
+        "peak_pct": 27.00729927007299,
+        "through": "13:02"
+       }
+      },
+      "walls": {
+       "at": "09:50",
+       "price": 681.85,
+       "call_wall": 685.0,
+       "call_oi": 20614.0,
+       "put_wall": 670.0,
+       "put_oi": 12893.0,
+       "magnet": 670.0,
+       "busiest": 682.0,
+       "busiest_vol": 110678.0
+      },
+      "lines": [
+       "QQQ 09:55 call break (close 682.49): SKIPPED (no fair value gap on the breakout candle).",
+       "Known at the time: candle: green candle; volume 0.7x prior-hour average; box 678.54\u2013682.29.",
+       "walls at 09:50: put wall 670 (12893 OI), call wall 685 (20614 OI), busiest strike 682.",
+       "Outcome: stock -0.00% 30 min after the break (against the break).",
+       "Recorded option replay (QQQ261224C00682000, entered 1.37 at the 09:55 bar): -99% by 13:02, peak +27%. (provisional: recorder day not complete)"
+      ],
+      "grade": {
+       "grade": "stop",
+       "time": "10:00",
+       "bar": 5,
+       "stock_pct": -0.04,
+       "target": [
+        "R2",
+        685.14
+       ],
+       "stop_level": 682.29,
+       "option_pct": -13.14
+      },
+      "iv": {
+       "iv": 0.1515,
+       "rv20": 0.2943,
+       "rv20_grade": "fair",
+       "rv_intraday": 0.2061,
+       "intraday_ratio": 0.73,
+       "intraday_grade": "fair"
+      },
+      "sweeps": {
+       "before": [
+        {
+         "bar": 3,
+         "time": "09:50",
+         "level": "R1",
+         "price": 681.18,
+         "dir": -1,
+         "vol_ratio": 0.6,
+         "wall_dist_pct": 0.56,
+         "wall": "call wall"
+        },
+        {
+         "bar": 1,
+         "time": "09:40",
+         "level": "R1",
+         "price": 681.18,
+         "dir": 1,
+         "vol_ratio": null,
+         "wall_dist_pct": 0.56,
+         "wall": "call wall"
+        }
+       ],
+       "during": [],
+       "base_rate": {
+        "events": 22171,
+        "closed_beyond_pct": 50.8,
+        "swept_back_pct": 47.8,
+        "period": "2018-01-01..2022-12-31",
+        "source": "data/cf_LSPY_5m.csv",
+        "method": "5-minute SPY candles 09:45-15:30 whose range reaches a key level from the previous close (prior-day floor pivots, prior-day high/low, pre-market high/low when the file has pre-market bars); share that close beyond the level vs back.",
+        "built": "2026-12-15"
+       },
+       "sweeps_before": 2,
+       "sweep_vol_ratio_max": 0.6,
+       "sweep_near_wall": 0
+      },
+      "tags": {
+       "tag_rsi14": "89.3",
+       "tag_vol_ratio": "1.16",
+       "tag_pm_beyond": "1",
+       "tag_pm_side": "high",
+       "tag_box_vs_typ": "0.73",
+       "tag_both_same_dir": "0",
+       "tag_other_sym": "SPY",
+       "tag_other_state": "inside"
+      },
+      "site_lines": [
+       "Grade: Hit stop first at 10:00 (stock -0.04%, option -13%). Target was R2 685.14; stop was a close back inside the box (682.29).",
+       "Option price: IV 15% was 'fair' vs the 20-day number (29%) and 'fair' vs how much QQQ really moves during the day (21%, ratio 0.73).",
+       "Sweep 09:50 (before the signal): poked below R1 pivot 681.18 and closed back, on 0.6\u00d7 prior-hour volume, 0.6% from the call wall.",
+       "Sweep 09:40 (before the signal): poked above R1 pivot 681.18 and closed back, 0.6% from the call wall.",
+       "For scale: on SPY 2018\u201322 a candle that pokes through a key level closes beyond it 51% of the time, so a sweep by itself is weak evidence."
+      ]
+     }
+    ]
+   }
+  },
+  "caveat": "Features frozen at signal time (walls from walls_log snapshots, candle labels from the site tape definitions); outcomes joined after the close from recorded bars. Option replay = recorded trades, entered at the next bar's open \u2014 not a fill guarantee. One day is a hypothesis, not a rule.",
+  "sides": [
+   "Morning calls: 21 graded \u2014 target first 24%, stop first 71%, out of time 5%; recorded option avg +20%.",
+   "Morning puts: 14 graded \u2014 target first 29%, stop first 71%, out of time 0%; recorded option avg -86%.",
+   "After-11 calls: 14 graded \u2014 target first 86%, stop first 7%, out of time 7%; recorded option avg +101%.",
+   "After-11 puts: 11 graded \u2014 target first 45%, stop first 45%, out of time 9%; recorded option avg -30%."
+  ]
+ },
  "tape": {
   "ok": true,
-  "asof": "2026-12-24T15:55:34-05:00",
+  "asof": "2026-12-24T16:20:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
@@ -459,7 +798,7 @@
  "session": false,
  "next_check": null,
  "mode": "paper",
- "updated": "2026-12-24T15:55:33-05:00",
+ "updated": "2026-12-24T16:20:28-05:00",
  "date": "Thu \u00b7 Dec 24",
  "day": {
   "pills": [
@@ -1279,7 +1618,7 @@
    "walls": {
     "expiration": "2026-12-24",
     "price": 740.21,
-    "at": "2026-12-24T15:35:35-05:00",
+    "at": "2026-12-24T16:20:30-05:00",
     "busiest": {
      "strike": 740.0,
      "vol": 2085681
@@ -2136,7 +2475,7 @@
    "walls": {
     "expiration": "2026-12-24",
     "price": 680.84,
-    "at": "2026-12-24T15:35:37-05:00",
+    "at": "2026-12-24T16:20:31-05:00",
     "busiest": {
      "strike": 682.0,
      "vol": 802033
