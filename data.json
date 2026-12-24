@@ -136,7 +136,7 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-24T13:25:35-05:00",
+  "asof": "2026-12-24T13:30:36-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
   "strategy": "Calls and puts both stay open. Oil moved 0.4%, under the 1% line, so it does not pick a side.",
@@ -151,26 +151,26 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 14.9,
+   "price": 14.82,
    "prev": 15.68,
-   "chg_pct": -5.0,
-   "move": "Down 5.0% from yesterday's close of 15.7.",
-   "why": "Down 5.0% from yesterday's close of 15.7. Barchart: The VIX Butterfly Playbook for Volatility Spikes",
+   "chg_pct": -5.5,
+   "move": "Down 5.5% from yesterday's close of 15.7.",
+   "why": "Down 5.5% from yesterday's close of 15.7. Barchart: The VIX Butterfly Playbook for Volatility Spikes",
    "headline": {
     "source": "Barchart",
     "title": "The VIX Butterfly Playbook for Volatility Spikes"
    },
-   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
+   "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.74,
+   "price": 18.71,
    "prev": 19.24,
-   "chg_pct": -2.6
+   "chg_pct": -2.8
   },
   "oil": {
    "name": "Crude",
-   "price": 80.48,
+   "price": 80.52,
    "prev": 80.84,
    "chg_pct": -0.4,
    "move": "Down 0.4% from yesterday's close of 80.84.",
@@ -184,8 +184,8 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.03,
-   "chg_bps": 0.2,
+   "price": 5.028,
+   "chg_bps": 0.0,
    "move": "10-year is 5.03%, flat."
   }
  },
@@ -459,7 +459,7 @@
  "session": false,
  "next_check": null,
  "mode": "paper",
- "updated": "2026-12-24T13:25:34-05:00",
+ "updated": "2026-12-24T13:30:36-05:00",
  "date": "Thu \u00b7 Dec 24",
  "day": {
   "pills": [
