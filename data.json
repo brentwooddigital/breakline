@@ -136,26 +136,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-24T13:15:37-05:00",
+  "asof": "2026-12-24T13:20:35-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.2%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.3%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.3%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.2%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.2%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 14.77,
+   "price": 14.84,
    "prev": 15.68,
-   "chg_pct": -5.8,
-   "move": "Down 5.8% from yesterday's close of 15.7.",
-   "why": "Down 5.8% from yesterday's close of 15.7. Barchart: The VIX Butterfly Playbook for Volatility Spikes",
+   "chg_pct": -5.4,
+   "move": "Down 5.4% from yesterday's close of 15.7.",
+   "why": "Down 5.4% from yesterday's close of 15.7. Barchart: The VIX Butterfly Playbook for Volatility Spikes",
    "headline": {
     "source": "Barchart",
     "title": "The VIX Butterfly Playbook for Volatility Spikes"
@@ -164,18 +164,18 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.71,
+   "price": 18.72,
    "prev": 19.24,
-   "chg_pct": -2.8
+   "chg_pct": -2.7
   },
   "oil": {
    "name": "Crude",
-   "price": 80.57,
+   "price": 80.64,
    "prev": 80.84,
-   "chg_pct": -0.3,
-   "move": "Down 0.3% from yesterday's close of 80.84.",
+   "chg_pct": -0.2,
+   "move": "Down 0.2% from yesterday's close of 80.84.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.3% from yesterday's close of 80.84. Reuters: Oil slips as Trump eases Iran fears, but set for big annual gain",
+   "why": "Down 0.2% from yesterday's close of 80.84. Reuters: Oil slips as Trump eases Iran fears, but set for big annual gain",
    "headline": {
     "source": "Reuters",
     "title": "Oil slips as Trump eases Iran fears, but set for big annual gain"
@@ -184,8 +184,8 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.03,
-   "chg_bps": 0.2,
+   "price": 5.032,
+   "chg_bps": 0.4,
    "move": "10-year is 5.03%, flat."
   }
  },
@@ -459,7 +459,7 @@
  "session": false,
  "next_check": null,
  "mode": "paper",
- "updated": "2026-12-24T13:15:34-05:00",
+ "updated": "2026-12-24T13:20:34-05:00",
  "date": "Thu \u00b7 Dec 24",
  "day": {
   "pills": [
@@ -930,9 +930,9 @@
       "t": "13:00",
       "o": 740.21,
       "h": 740.32,
-      "l": 739.77,
+      "l": 739.73,
       "c": 740.21,
-      "v": 127070.0
+      "v": 1180838.0
      }
     ],
     "opens": [
@@ -1068,7 +1068,7 @@
      739.05,
      738.87,
      739.11,
-     739.77
+     739.73
     ],
     "volumes": [
      1120654.946621,
@@ -1113,7 +1113,7 @@
      397678.0,
      850759.955785,
      1850750.0,
-     127070.0
+     1180838.0
     ],
     "shadows": [
      {
@@ -1167,7 +1167,7 @@
      739.2868,
      739.2871,
      739.3435,
-     739.349
+     739.391
     ]
    },
    "levels": [
@@ -1810,9 +1810,9 @@
       "t": "13:00",
       "o": 680.84,
       "h": 681.3,
-      "l": 680.51,
+      "l": 680.5,
       "c": 680.84,
-      "v": 975927.0
+      "v": 668903.0
      }
     ],
     "opens": [
@@ -1948,7 +1948,7 @@
      680.01,
      680.0,
      679.4,
-     680.51
+     680.5
     ],
     "volumes": [
      718180.18488,
@@ -1993,7 +1993,7 @@
      347685.48138,
      350981.36504,
      934634.0,
-     975927.0
+     668903.0
     ],
     "shadows": [
      {
@@ -2047,7 +2047,7 @@
      681.8927,
      681.8449,
      681.7173,
-     681.6447
+     681.6659
     ]
    },
    "levels": [
