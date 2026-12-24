@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-23T16:20:50-05:00",
+ "built": "2026-12-24T00:31:27-05:00",
  "for": "2026-12-24",
  "for_label": "Thursday, Dec 24",
- "title": "Tomorrow's plan",
- "phase": "evening",
+ "title": "Today's plan",
+ "phase": "premarket",
  "flags": [
   {
    "tone": "warn",
@@ -16,7 +16,7 @@
   },
   {
    "tone": "info",
-   "text": "SPX gamma (Dec 22): positive, the usual state. Moves tend to be calmer. Context only."
+   "text": "SPX gamma (Dec 23): positive, the usual state. Moves tend to be calmer. Context only."
   }
  ],
  "timeline": [
@@ -39,31 +39,37 @@
  ],
  "tape": {
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 3.0% and the 10-year is up 1.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 3.6% and the 10-year is up 1.7 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 15.73,
+   "price": 15.68,
    "prev": 17.36,
-   "chg_pct": -9.4,
-   "move": "Down 9.4% from yesterday's close of 17.4.",
-   "why": "Down 9.4% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
+   "chg_pct": -9.7,
+   "move": "Down 9.7% from yesterday's close of 17.4.",
+   "why": "Down 9.7% from yesterday's close of 17.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today"
    },
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
+  "vix3m": {
+   "name": "VIX3M",
+   "price": 19.16,
+   "prev": 20.09,
+   "chg_pct": -4.6
+  },
   "oil": {
    "name": "Crude",
-   "price": 81.28,
+   "price": 80.83,
    "prev": 83.81,
-   "chg_pct": -3.0,
-   "move": "Down 3.0% from yesterday's close of 83.81.",
+   "chg_pct": -3.6,
+   "move": "Down 3.6% from yesterday's close of 83.81.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 3.0% from yesterday's close of 83.81. MT Newswires: Update: US Equity Indexes Rise as November Inflation Eases, Oil Prices Decline",
+   "why": "Down 3.6% from yesterday's close of 83.81. Investing.com: Oil holds losses as traders weigh Middle East risks against resilient supply",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Update: US Equity Indexes Rise as November Inflation Eases, Oil Prices Decline"
+    "source": "Investing.com",
+    "title": "Oil holds losses as traders weigh Middle East risks against resilient supply"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
@@ -73,7 +79,7 @@
    "chg_bps": 1.7,
    "move": "10-year is 5.03%, up 1.7 bp."
   },
-  "asof": "2026-12-23T16:21:00-05:00"
+  "asof": "2026-12-24T00:31:27-05:00"
  },
  "market_news": [
   {
@@ -89,16 +95,16 @@
    "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html"
   },
   {
-   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-   "source": "Yahoo Finance",
-   "time": "Wed 4:30 AM",
-   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html"
+   "title": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+   "source": "Investing.com",
+   "time": "Wed 10:32 PM",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-gain-u-china-033255628.html"
   },
   {
-   "title": "Tech leads stocks higher as Trump weighs China trade risks",
-   "source": "Yahoo Finance Video",
-   "time": "Wed 4:12 PM",
-   "url": "https://finance.yahoo.com/video/tech-leads-stocks-higher-as-trump-weighs-china-trade-risks-211212249.html"
+   "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+   "source": "Investing.com",
+   "time": "Wed 8:43 PM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html"
   }
  ],
  "tickers": {
@@ -129,8 +135,8 @@
    "pml": null,
    "typ_box_pct": 0.493,
    "typ_box_usd": 3.62,
-   "trend5": 4.2,
-   "trend_days": 5,
+   "trend5": 3.8,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-17",
@@ -140,7 +146,7 @@
    "watch": [
     "Break up: take 1/3 at R1 737.22, then R2 739.96. Prior-day high 734.82 is in the way.",
     "Break down: take 1/3 at P 732.08, then S1 729.34.",
-    "Open interest (yesterday's close): most calls at 740, most puts at 720. Most open overall at 725. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Thu Dec 24.)"
+    "Open interest (yesterday's close): most calls at 740, most puts at 720. Most open overall at 725. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   },
@@ -170,8 +176,8 @@
    "pml": null,
    "typ_box_pct": 0.76,
    "typ_box_usd": 5.15,
-   "trend5": 4.1,
-   "trend_days": 5,
+   "trend5": 5.6,
+   "trend_days": 8,
    "earnings": null,
    "last_result": {
     "date": "2026-12-17",
@@ -181,7 +187,7 @@
    "watch": [
     "Break up: take 1/3 at R1 681.18, then R2 685.14. Prior-day high 677.74 is in the way.",
     "Break down: take 1/3 at P 673.79, then S1 669.83.",
-    "Open interest (yesterday's close): most calls at 685, most puts at 670. Most open overall at 670. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Thu Dec 24.)"
+    "Open interest (yesterday's close): most calls at 685, most puts at 670. Most open overall at 670. Context only: these strikes have not held better than other levels in tests."
    ],
    "news": []
   }
