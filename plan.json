@@ -1,14 +1,14 @@
 {
  "v": 1,
- "built": "2026-12-25T16:20:27-05:00",
+ "built": "2026-12-27T16:20:28-05:00",
  "for": "2026-12-28",
  "for_label": "Monday, Dec 28",
- "title": "Plan for Monday",
+ "title": "Tomorrow's plan",
  "phase": "evening",
  "flags": [
   {
    "tone": "info",
-   "text": "Fri Dec 25: market closed (Christmas)."
+   "text": "Fri Jan 1: market closed (New Year's Day)."
   },
   {
    "tone": "info",
@@ -35,18 +35,15 @@
  ],
  "tape": {
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.3%, under the 1% line, so it does not pick a side.",
   "vix": {
    "name": "VIX",
    "price": 14.82,
    "prev": 15.68,
    "chg_pct": -5.5,
    "move": "Down 5.5% from yesterday's close of 15.7.",
-   "why": "Down 5.5% from yesterday's close of 15.7. 24/7 Wall St.: The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-   "headline": {
-    "source": "24/7 Wall St.",
-    "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990"
-   },
+   "why": "Down 5.5% from yesterday's close of 15.7.",
+   "headline": null,
    "means": "Fear eased. I shrink size at 35 or higher, and this print is under that, so size stays normal."
   },
   "vix3m": {
@@ -57,15 +54,15 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.93,
+   "price": 80.63,
    "prev": 80.84,
-   "chg_pct": 0.1,
-   "move": "Up 0.1% from yesterday's close of 80.84.",
+   "chg_pct": -0.3,
+   "move": "Down 0.3% from yesterday's close of 80.84.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Up 0.1% from yesterday's close of 80.84. Oilprice.com: Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+   "why": "Down 0.3% from yesterday's close of 80.84. BeInCrypto: Would a US Attack on Cuba Raise Oil Prices? Everything To Know",
    "headline": {
-    "source": "Oilprice.com",
-    "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?"
+    "source": "BeInCrypto",
+    "title": "Would a US Attack on Cuba Raise Oil Prices? Everything To Know"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
@@ -75,26 +72,32 @@
    "chg_bps": 0.0,
    "move": "10-year is 5.03%, flat."
   },
-  "asof": "2026-12-25T16:20:28-05:00"
+  "asof": "2026-12-27T16:20:29-05:00"
  },
  "market_news": [
   {
-   "title": "AI fears \u2018could boost London stock market\u2019",
-   "source": "The Telegraph",
-   "time": "Fri 5:00 AM",
-   "url": "https://uk.finance.yahoo.com/news/ai-fears-could-boost-london-100000383.html"
+   "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
+   "source": "Yahoo Finance",
+   "time": "Sun 9:00 AM",
+   "url": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html"
   },
   {
-   "title": "Mortgage Rates Above 7%, Slumping Home Sales and Squeezed Buyers: Why 2027 Could Be Another Tough Year for Housing",
-   "source": "Benzinga",
-   "time": "Fri 1:50 AM",
-   "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-above-7-slumping-065049459.html"
+   "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
+   "source": "Yahoo Finance",
+   "time": "Sun 7:00 AM",
+   "url": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-2027-trap-could-be-hiding-behind-the-sp-500-rally-120000644.html"
   },
   {
-   "title": "BC-Select Stock Indices",
-   "source": "Associated Press",
-   "time": "Thu 5:30 PM",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013167.html"
+   "title": "S&P 500\u2019s 751% shock winner backs Warren Buffett\u2019s will rule",
+   "source": "TheStreet",
+   "time": "Sun 2:03 PM",
+   "url": "https://www.thestreet.com/investing/stocks/sp-500-751-winner-moderna-warren-buffett-will-rule"
+  },
+  {
+   "title": "Is Pinnacle West Capital Stock Outperforming the Nasdaq?",
+   "source": "Barchart",
+   "time": "Sun 3:24 AM",
+   "url": "https://www.barchart.com/story/news/9445487/is-pinnacle-west-capital-stock-outperforming-the-nasdaq"
   }
  ],
  "tickers": {
