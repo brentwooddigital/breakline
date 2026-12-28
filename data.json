@@ -136,22 +136,22 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-28T15:50:39-05:00",
-  "lean": "quiet",
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
+  "asof": "2026-12-28T15:55:37-05:00",
+  "lean": "bullish",
+  "label": "Lean up",
+  "strategy": "Calls and puts both stay open. Oil is down 1.1% and the 10-year is up 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 1.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 1.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil is down 1.1%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.1%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.51,
+   "price": 15.52,
    "prev": 14.82,
    "chg_pct": 4.7,
    "move": "Up 4.7% from yesterday's close of 14.8.",
@@ -161,23 +161,23 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.36,
+   "price": 18.38,
    "prev": 18.71,
-   "chg_pct": -1.9
+   "chg_pct": -1.8
   },
   "oil": {
    "name": "Crude",
-   "price": 80.24,
+   "price": 80.17,
    "prev": 81.04,
-   "chg_pct": -1.0,
-   "move": "Down 1.0% from yesterday's close of 81.04.",
+   "chg_pct": -1.1,
+   "move": "Down 1.1% from yesterday's close of 81.04.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.0% from yesterday's close of 81.04. Reuters: Oil prices settle lower, shaking off US strike on Cuba",
+   "why": "Down 1.1% from yesterday's close of 81.04. Reuters: Oil prices settle lower, shaking off US strike on Cuba",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices settle lower, shaking off US strike on Cuba"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
@@ -480,9 +480,9 @@
   }
  ],
  "session": true,
- "next_check": "3:55 PM",
+ "next_check": "4:00 PM",
  "mode": "paper",
- "updated": "2026-12-28T15:50:37-05:00",
+ "updated": "2026-12-28T15:55:36-05:00",
  "date": "Mon \u00b7 Dec 28",
  "day": {
   "pills": [
@@ -580,7 +580,8 @@
      "15:30",
      "15:35",
      "15:40",
-     "15:45"
+     "15:45",
+     "15:50"
     ],
     "closes": [
      736.71,
@@ -658,7 +659,8 @@
      738.9,
      738.86,
      738.3,
-     738.03
+     738.03,
+     737.85
     ],
     "box": {
      "hi": 737.34,
@@ -1289,11 +1291,11 @@
      },
      {
       "t": "15:35",
-      "o": 738.88,
-      "h": 739.04,
+      "o": 738.89,
+      "h": 739.05,
       "l": 738.78,
       "c": 738.86,
-      "v": 221410.0
+      "v": 449104.0
      },
      {
       "t": "15:40",
@@ -1310,6 +1312,14 @@
       "l": 738.03,
       "c": 738.03,
       "v": 275955.0
+     },
+     {
+      "t": "15:50",
+      "o": 738.0,
+      "h": 738.1,
+      "l": 737.62,
+      "c": 737.85,
+      "v": 526184.81535
      }
     ],
     "opens": [
@@ -1386,9 +1396,10 @@
      738.87,
      739.03,
      738.56,
-     738.88,
+     738.89,
      738.85,
-     738.31
+     738.31,
+     738.0
     ],
     "highs": [
      737.34,
@@ -1464,9 +1475,10 @@
      739.12,
      739.04,
      738.93,
-     739.04,
+     739.05,
      738.86,
-     738.39
+     738.39,
+     738.1
     ],
     "lows": [
      736.09,
@@ -1544,7 +1556,8 @@
      738.56,
      738.78,
      738.3,
-     738.03
+     738.03,
+     737.62
     ],
     "volumes": [
      1047140.336639,
@@ -1620,9 +1633,10 @@
      234194.0,
      259504.33997,
      238374.0,
-     221410.0,
+     449104.0,
      205177.421533,
-     275955.0
+     275955.0,
+     526184.81535
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -1717,9 +1731,10 @@
      737.1744,
      737.1976,
      737.2193,
-     737.2401,
-     737.2544,
-     737.2679
+     737.2611,
+     737.2749,
+     737.288,
+     737.3037
     ]
    },
    "levels": [
@@ -2029,7 +2044,8 @@
      "15:30",
      "15:35",
      "15:40",
-     "15:45"
+     "15:45",
+     "15:50"
     ],
     "closes": [
      675.72,
@@ -2105,9 +2121,10 @@
      678.51,
      677.99,
      678.36,
-     678.3,
+     678.29,
      677.67,
-     677.57
+     677.57,
+     677.64
     ],
     "box": {
      "hi": 676.44,
@@ -2741,8 +2758,8 @@
       "o": 678.32,
       "h": 678.59,
       "l": 678.16,
-      "c": 678.3,
-      "v": 93266.056538
+      "c": 678.29,
+      "v": 154686.056538
      },
      {
       "t": "15:40",
@@ -2759,6 +2776,14 @@
       "l": 677.37,
       "c": 677.57,
       "v": 223277.122833
+     },
+     {
+      "t": "15:50",
+      "o": 677.58,
+      "h": 677.98,
+      "l": 677.05,
+      "c": 677.64,
+      "v": 413086.16882
      }
     ],
     "opens": [
@@ -2837,7 +2862,8 @@
      677.98,
      678.32,
      678.29,
-     677.68
+     677.68,
+     677.58
     ],
     "highs": [
      676.45,
@@ -2915,7 +2941,8 @@
      678.41,
      678.59,
      678.31,
-     677.83
+     677.83,
+     677.98
     ],
     "lows": [
      674.38,
@@ -2993,7 +3020,8 @@
      677.94,
      678.16,
      677.59,
-     677.37
+     677.37,
+     677.05
     ],
     "volumes": [
      892618.678112,
@@ -3069,9 +3097,10 @@
      135058.0,
      199549.0,
      184976.0,
-     93266.056538,
+     154686.056538,
      146090.0,
-     223277.122833
+     223277.122833,
+     413086.16882
     ],
     "option": {
      "contract": "QQQ 677 call",
@@ -3166,9 +3195,10 @@
      675.813,
      675.85,
      675.8841,
-     675.9018,
-     675.9235,
-     675.9513
+     675.9133,
+     675.9347,
+     675.9622,
+     676.0097
     ]
    },
    "levels": [
