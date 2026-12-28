@@ -136,43 +136,43 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-28T09:45:40-05:00",
+  "asof": "2026-12-28T09:50:41-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.88,
+   "price": 16.85,
    "prev": 14.82,
-   "chg_pct": 13.9,
-   "move": "Up 13.9% from yesterday's close of 14.8.",
-   "why": "Up 13.9% from yesterday's close of 14.8.",
+   "chg_pct": 13.7,
+   "move": "Up 13.7% from yesterday's close of 14.8.",
+   "why": "Up 13.7% from yesterday's close of 14.8.",
    "headline": null,
    "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.71,
-   "prev": 19.24,
-   "chg_pct": -2.8
+   "price": 19.34,
+   "prev": 18.71,
+   "chg_pct": 3.4
   },
   "oil": {
    "name": "Crude",
-   "price": 80.62,
+   "price": 80.48,
    "prev": 81.04,
-   "chg_pct": -0.5,
-   "move": "Down 0.5% from yesterday's close of 81.04.",
+   "chg_pct": -0.7,
+   "move": "Down 0.7% from yesterday's close of 81.04.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.5% from yesterday's close of 81.04. Reuters: Oil prices steady, shaking off US strike on Cuba",
+   "why": "Down 0.7% from yesterday's close of 81.04. Reuters: Oil prices steady, shaking off US strike on Cuba",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices steady, shaking off US strike on Cuba"
@@ -181,9 +181,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.021,
-   "chg_bps": -0.7,
-   "move": "10-year is 5.02%, down 0.7 bp."
+   "price": 5.018,
+   "chg_bps": -1.0,
+   "move": "10-year is 5.02%, down 1.0 bp."
   }
  },
  "curve": [
@@ -454,9 +454,9 @@
   }
  ],
  "session": true,
- "next_check": "9:50 AM",
+ "next_check": "9:55 AM",
  "mode": "paper",
- "updated": "2026-12-28T09:45:37-05:00",
+ "updated": "2026-12-28T09:50:37-05:00",
  "date": "Mon \u00b7 Dec 28",
  "day": {
   "pills": [
@@ -481,12 +481,14 @@
     "times": [
      "9:30",
      "9:35",
-     "9:40"
+     "9:40",
+     "9:45"
     ],
     "closes": [
      736.71,
      735.37,
-     734.92
+     734.92,
+     735.69
     ],
     "box": {
      "hi": 737.34,
@@ -498,11 +500,11 @@
     "bars": [
      {
       "t": "9:30",
-      "o": 736.53,
+      "o": 736.54,
       "h": 737.34,
       "l": 736.09,
       "c": 736.71,
-      "v": 452472.336639
+      "v": 1047140.336639
      },
      {
       "t": "9:35",
@@ -519,34 +521,47 @@
       "l": 734.78,
       "c": 734.92,
       "v": 226672.881965
+     },
+     {
+      "t": "9:45",
+      "o": 734.91,
+      "h": 735.82,
+      "l": 734.78,
+      "c": 735.69,
+      "v": 260013.0
      }
     ],
     "opens": [
-     736.53,
+     736.54,
      736.69,
-     735.44
+     735.44,
+     734.91
     ],
     "highs": [
      737.34,
      736.7,
-     735.58
+     735.58,
+     735.82
     ],
     "lows": [
      736.09,
      735.36,
+     734.78,
      734.78
     ],
     "volumes": [
-     452472.336639,
+     1047140.336639,
      217164.0,
-     226672.881965
+     226672.881965,
+     260013.0
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
      736.7133,
-     736.4204,
-     736.0848
+     736.5582,
+     736.3355,
+     736.201
     ]
    },
    "levels": [
@@ -661,8 +676,8 @@
    },
    "walls": {
     "expiration": "2026-12-28",
-    "price": 736.9,
-    "at": "2026-12-28T09:20:38-05:00",
+    "price": 735.69,
+    "at": "2026-12-28T09:50:39-05:00",
     "call_wall": {
      "strike": 741.0,
      "oi": 17137
@@ -678,7 +693,47 @@
     },
     "busiest": {
      "strike": 735.0,
-     "vol": 10724
+     "vol": 129817
+    }
+   },
+   "odds": {
+    "at": "09:50",
+    "px": 735.69,
+    "h14": 734.91,
+    "e8": 737.13,
+    "e14": 737.97,
+    "relvol": 0.7,
+    "vix": 14.82,
+    "gex_sign": "positive",
+    "gex_date": "2026-12-24",
+    "up": {
+     "h14": true,
+     "e814": false,
+     "relvol": false,
+     "early": true,
+     "vixhi": false
+    },
+    "down": {
+     "h14": false,
+     "e814": true,
+     "relvol": false,
+     "early": true,
+     "vixhi": false
+    },
+    "dir": null,
+    "shadow": false,
+    "rates": {
+     "base": 30,
+     "0-2": 27,
+     "3": 30,
+     "4": 51,
+     "5": 11,
+     "4-5": 47,
+     "n": 711,
+     "n_0-2": 436,
+     "n_3": 194,
+     "n_4": 72,
+     "n_5": 9
     }
    }
   },
@@ -693,12 +748,14 @@
     "times": [
      "9:30",
      "9:35",
-     "9:40"
+     "9:40",
+     "9:45"
     ],
     "closes": [
      675.72,
      673.7,
-     672.75
+     672.75,
+     673.69
     ],
     "box": {
      "hi": 676.44,
@@ -711,10 +768,10 @@
      {
       "t": "9:30",
       "o": 676.11,
-      "h": 676.44,
+      "h": 676.45,
       "l": 674.38,
       "c": 675.72,
-      "v": 525739.678112
+      "v": 892618.678112
      },
      {
       "t": "9:35",
@@ -731,34 +788,47 @@
       "l": 672.19,
       "c": 672.75,
       "v": 357455.908165
+     },
+     {
+      "t": "9:45",
+      "o": 672.72,
+      "h": 674.04,
+      "l": 672.42,
+      "c": 673.69,
+      "v": 320415.813825
      }
     ],
     "opens": [
      676.11,
      675.71,
-     673.7
+     673.7,
+     672.72
     ],
     "highs": [
-     676.44,
+     676.45,
      675.71,
-     674.12
+     674.12,
+     674.04
     ],
     "lows": [
      674.38,
      673.59,
-     672.19
+     672.19,
+     672.42
     ],
     "volumes": [
-     525739.678112,
+     892618.678112,
      290153.0,
-     357455.908165
+     357455.908165,
+     320415.813825
     ],
     "shadows": [],
     "strategy_b": [],
     "vwap": [
-     675.5133,
-     675.0937,
-     674.462
+     675.5167,
+     675.2264,
+     674.7143,
+     674.4851
     ]
    },
    "levels": [
@@ -776,11 +846,6 @@
      "R1 pivot",
      683.3733333333332,
      true
-    ],
-    [
-     "Busiest strike",
-     680.0,
-     false
     ],
     [
      "Prior-day low",
@@ -801,6 +866,11 @@
      "Range high",
      676.44,
      true
+    ],
+    [
+     "Busiest strike",
+     675.0,
+     false
     ],
     [
      "Pre-market low",
@@ -873,8 +943,8 @@
    },
    "walls": {
     "expiration": "2026-12-28",
-    "price": 676.3,
-    "at": "2026-12-28T09:20:40-05:00",
+    "price": 673.69,
+    "at": "2026-12-28T09:50:41-05:00",
     "call_wall": {
      "strike": 685.0,
      "oi": 7920
@@ -889,8 +959,8 @@
      "share": 11
     },
     "busiest": {
-     "strike": 680.0,
-     "vol": 3054
+     "strike": 675.0,
+     "vol": 58295
     }
    }
   }
