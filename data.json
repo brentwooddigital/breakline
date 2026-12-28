@@ -136,18 +136,18 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-28T13:50:41-05:00",
+  "asof": "2026-12-28T13:55:38-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is up 1.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.2% and the 10-year is up 1.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.4%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.4%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.2%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.2%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -161,18 +161,18 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.48,
+   "price": 18.49,
    "prev": 18.71,
    "chg_pct": -1.2
   },
   "oil": {
    "name": "Crude",
-   "price": 79.87,
+   "price": 80.08,
    "prev": 81.04,
-   "chg_pct": -1.4,
-   "move": "Down 1.4% from yesterday's close of 81.04.",
+   "chg_pct": -1.2,
+   "move": "Down 1.2% from yesterday's close of 81.04.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.4% from yesterday's close of 81.04. Stocktwits: RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade",
+   "why": "Down 1.2% from yesterday's close of 81.04. Stocktwits: RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade",
    "headline": {
     "source": "Stocktwits",
     "title": "RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade"
@@ -480,9 +480,9 @@
   }
  ],
  "session": true,
- "next_check": "1:55 PM",
+ "next_check": "2:00 PM",
  "mode": "paper",
- "updated": "2026-12-28T13:50:36-05:00",
+ "updated": "2026-12-28T13:55:37-05:00",
  "date": "Mon \u00b7 Dec 28",
  "day": {
   "pills": [
@@ -556,7 +556,8 @@
      "13:30",
      "13:35",
      "13:40",
-     "13:45"
+     "13:45",
+     "13:50"
     ],
     "closes": [
      736.71,
@@ -610,7 +611,8 @@
      738.27,
      738.3,
      738.5,
-     738.46
+     738.46,
+     738.17
     ],
     "box": {
      "hi": 737.34,
@@ -1048,7 +1050,7 @@
       "h": 738.52,
       "l": 738.15,
       "c": 738.3,
-      "v": 128257.150043
+      "v": 224519.150043
      },
      {
       "t": "13:40",
@@ -1065,6 +1067,14 @@
       "l": 738.36,
       "c": 738.46,
       "v": 74366.515
+     },
+     {
+      "t": "13:50",
+      "o": 738.46,
+      "h": 738.48,
+      "l": 738.16,
+      "c": 738.17,
+      "v": 81382.0
      }
     ],
     "opens": [
@@ -1119,7 +1129,8 @@
      737.89,
      738.27,
      738.29,
-     738.5
+     738.5,
+     738.46
     ],
     "highs": [
      737.34,
@@ -1173,7 +1184,8 @@
      738.4,
      738.52,
      738.56,
-     738.55
+     738.55,
+     738.48
     ],
     "lows": [
      736.09,
@@ -1227,7 +1239,8 @@
      737.83,
      738.15,
      738.19,
-     738.36
+     738.36,
+     738.16
     ],
     "volumes": [
      1047140.336639,
@@ -1279,9 +1292,10 @@
      226920.801206,
      222250.0,
      334035.0,
-     128257.150043,
+     224519.150043,
      111880.955539,
-     74366.515
+     74366.515,
+     81382.0
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -1352,9 +1366,10 @@
      736.6041,
      736.6254,
      736.6673,
-     736.6845,
-     736.6999,
-     736.7103
+     736.6971,
+     736.7123,
+     736.7226,
+     736.7324
     ]
    },
    "levels": [
@@ -1492,7 +1507,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-28",
     "planned_exit": "15:30",
-    "last_c": 738.46
+    "last_c": 738.17
    },
    "action": {
     "word": "SOLD -24%",
@@ -1640,7 +1655,8 @@
      "13:30",
      "13:35",
      "13:40",
-     "13:45"
+     "13:45",
+     "13:50"
     ],
     "closes": [
      675.72,
@@ -1694,7 +1710,8 @@
      677.29,
      677.4,
      677.82,
-     677.7
+     677.7,
+     677.28
     ],
     "box": {
      "hi": 676.44,
@@ -2128,11 +2145,11 @@
      },
      {
       "t": "13:35",
-      "o": 677.31,
+      "o": 677.3,
       "h": 677.72,
       "l": 677.18,
       "c": 677.4,
-      "v": 159183.0
+      "v": 245737.0
      },
      {
       "t": "13:40",
@@ -2149,6 +2166,14 @@
       "l": 677.56,
       "c": 677.7,
       "v": 59525.783313
+     },
+     {
+      "t": "13:50",
+      "o": 677.71,
+      "h": 677.71,
+      "l": 677.26,
+      "c": 677.28,
+      "v": 123506.0
      }
     ],
     "opens": [
@@ -2201,9 +2226,10 @@
      676.03,
      676.13,
      676.66,
-     677.31,
+     677.3,
      677.4,
-     677.82
+     677.82,
+     677.71
     ],
     "highs": [
      676.45,
@@ -2257,7 +2283,8 @@
      677.33,
      677.72,
      677.91,
-     677.87
+     677.87,
+     677.71
     ],
     "lows": [
      674.38,
@@ -2311,7 +2338,8 @@
      676.51,
      677.18,
      677.29,
-     677.56
+     677.56,
+     677.26
     ],
     "volumes": [
      892618.678112,
@@ -2363,9 +2391,10 @@
      139714.0,
      106313.0,
      233348.072319,
-     159183.0,
+     245737.0,
      77482.047625,
-     59525.783313
+     59525.783313,
+     123506.0
     ],
     "option": {
      "contract": "QQQ 677 call",
@@ -2436,9 +2465,10 @@
      675.1486,
      675.1638,
      675.2097,
-     675.2461,
-     675.2653,
-     675.28
+     675.2654,
+     675.2843,
+     675.2988,
+     675.3248
     ]
    },
    "levels": [
@@ -2576,7 +2606,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-28",
     "planned_exit": "15:30",
-    "last_c": 677.7
+    "last_c": 677.28
    },
    "action": {
     "word": "SOLD -21%",
