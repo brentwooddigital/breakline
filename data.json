@@ -136,54 +136,54 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-28T10:05:45-05:00",
+  "asof": "2026-12-28T10:10:54-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.7%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.7%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.7%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.8,
+   "price": 16.62,
    "prev": 14.82,
-   "chg_pct": 13.4,
-   "move": "Up 13.4% from yesterday's close of 14.8.",
-   "why": "Up 13.4% from yesterday's close of 14.8.",
+   "chg_pct": 12.1,
+   "move": "Up 12.1% from yesterday's close of 14.8.",
+   "why": "Up 12.1% from yesterday's close of 14.8.",
    "headline": null,
    "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 19.25,
+   "price": 19.19,
    "prev": 18.71,
-   "chg_pct": 2.9
+   "chg_pct": 2.6
   },
   "oil": {
    "name": "Crude",
-   "price": 80.32,
+   "price": 80.44,
    "prev": 81.04,
-   "chg_pct": -0.9,
-   "move": "Down 0.9% from yesterday's close of 81.04.",
+   "chg_pct": -0.7,
+   "move": "Down 0.7% from yesterday's close of 81.04.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.9% from yesterday's close of 81.04. Reuters: Oil prices steady, shaking off US strike on Cuba",
+   "why": "Down 0.7% from yesterday's close of 81.04. Associated Press: BC-Crude Oil Futures",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil prices steady, shaking off US strike on Cuba"
+    "source": "Associated Press",
+    "title": "BC-Crude Oil Futures"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.024,
-   "chg_bps": -0.4,
-   "move": "10-year is 5.02%, flat."
+   "price": 5.028,
+   "chg_bps": 0.0,
+   "move": "10-year is 5.03%, flat."
   }
  },
  "curve": [
@@ -454,9 +454,9 @@
   }
  ],
  "session": true,
- "next_check": "10:10 AM",
+ "next_check": "10:15 AM",
  "mode": "paper",
- "updated": "2026-12-28T10:05:44-05:00",
+ "updated": "2026-12-28T10:10:52-05:00",
  "date": "Mon \u00b7 Dec 28",
  "day": {
   "pills": [
@@ -485,7 +485,8 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      736.71,
@@ -494,7 +495,8 @@
      735.66,
      736.15,
      735.84,
-     736.01
+     736.01,
+     736.19
     ],
     "box": {
      "hi": 737.34,
@@ -538,11 +540,11 @@
      },
      {
       "t": "9:50",
-      "o": 735.64,
+      "o": 735.65,
       "h": 736.21,
       "l": 735.35,
       "c": 736.15,
-      "v": 185307.0
+      "v": 365229.0
      },
      {
       "t": "9:55",
@@ -559,6 +561,14 @@
       "l": 735.47,
       "c": 736.01,
       "v": 147911.741934
+     },
+     {
+      "t": "10:05",
+      "o": 736.03,
+      "h": 736.31,
+      "l": 735.77,
+      "c": 736.19,
+      "v": 96078.87832
      }
     ],
     "opens": [
@@ -566,9 +576,10 @@
      736.72,
      735.41,
      734.92,
-     735.64,
+     735.65,
      736.1,
-     735.82
+     735.82,
+     736.03
     ],
     "highs": [
      737.34,
@@ -577,7 +588,8 @@
      735.83,
      736.21,
      736.16,
-     736.05
+     736.05,
+     736.31
     ],
     "lows": [
      736.09,
@@ -586,16 +598,18 @@
      734.78,
      735.35,
      735.71,
-     735.47
+     735.47,
+     735.77
     ],
     "volumes": [
      1047140.336639,
      419537.0,
      475081.881965,
      501582.0,
-     185307.0,
+     365229.0,
      112670.177413,
-     147911.741934
+     147911.741934,
+     96078.87832
     ],
     "shadows": [],
     "strategy_b": [],
@@ -604,9 +618,10 @@
      736.4568,
      736.1232,
      735.9796,
-     735.9742,
-     735.9713,
-     735.9647
+     735.9696,
+     735.9671,
+     735.9611,
+     735.965
     ]
    },
    "levels": [
@@ -742,11 +757,11 @@
     }
    },
    "odds": {
-    "at": "10:05",
-    "px": 736.01,
+    "at": "10:10",
+    "px": 736.19,
     "h14": 734.91,
-    "e8": 736.52,
-    "e14": 737.28,
+    "e8": 736.45,
+    "e14": 737.13,
     "relvol": 0.7,
     "vix": 14.82,
     "gex_sign": "positive",
@@ -797,7 +812,8 @@
      "9:45",
      "9:50",
      "9:55",
-     "10:00"
+     "10:00",
+     "10:05"
     ],
     "closes": [
      675.72,
@@ -806,7 +822,8 @@
      673.69,
      674.84,
      674.77,
-     675.17
+     675.17,
+     675.33
     ],
     "box": {
      "hi": 676.44,
@@ -854,7 +871,7 @@
       "h": 675.17,
       "l": 673.12,
       "c": 674.84,
-      "v": 219038.0
+      "v": 316089.0
      },
      {
       "t": "9:55",
@@ -871,6 +888,14 @@
       "l": 674.31,
       "c": 675.17,
       "v": 194859.906439
+     },
+     {
+      "t": "10:05",
+      "o": 675.17,
+      "h": 675.58,
+      "l": 674.66,
+      "c": 675.33,
+      "v": 160559.0
      }
     ],
     "opens": [
@@ -880,7 +905,8 @@
      672.73,
      673.72,
      674.79,
-     674.65
+     674.65,
+     675.17
     ],
     "highs": [
      676.45,
@@ -889,7 +915,8 @@
      674.04,
      675.17,
      675.05,
-     675.21
+     675.21,
+     675.58
     ],
     "lows": [
      674.38,
@@ -898,16 +925,18 @@
      672.41,
      673.12,
      674.15,
-     674.31
+     674.31,
+     674.66
     ],
     "volumes": [
      892618.678112,
      487243.0,
      575546.908165,
      443485.813825,
-     219038.0,
+     316089.0,
      158589.898707,
-     194859.906439
+     194859.906439,
+     160559.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -916,9 +945,10 @@
      675.0988,
      674.4869,
      674.2823,
-     674.2902,
-     674.3111,
-     674.3495
+     674.2933,
+     674.3133,
+     674.3504,
+     674.3921
     ]
    },
    "levels": [
