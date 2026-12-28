@@ -136,54 +136,54 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-28T11:20:36-05:00",
+  "asof": "2026-12-28T11:25:36-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.7% and the 10-year is down 1.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is down 0.9 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.7%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.7%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.35,
+   "price": 16.33,
    "prev": 14.82,
-   "chg_pct": 10.3,
-   "move": "Up 10.3% from yesterday's close of 14.8.",
-   "why": "Up 10.3% from yesterday's close of 14.8.",
+   "chg_pct": 10.2,
+   "move": "Up 10.2% from yesterday's close of 14.8.",
+   "why": "Up 10.2% from yesterday's close of 14.8.",
    "headline": null,
    "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 19.05,
+   "price": 19.03,
    "prev": 18.71,
-   "chg_pct": 1.8
+   "chg_pct": 1.7
   },
   "oil": {
    "name": "Crude",
-   "price": 79.63,
+   "price": 79.81,
    "prev": 81.04,
-   "chg_pct": -1.7,
-   "move": "Down 1.7% from yesterday's close of 81.04.",
+   "chg_pct": -1.5,
+   "move": "Down 1.5% from yesterday's close of 81.04.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.7% from yesterday's close of 81.04. NY Post: Dow slips 190 points, oil prices raise slightly as US strikes Cuba",
+   "why": "Down 1.5% from yesterday's close of 81.04. Reuters: Oil prices steady, shaking off US strike on Cuba",
    "headline": {
-    "source": "NY Post",
-    "title": "Dow slips 190 points, oil prices raise slightly as US strikes Cuba"
+    "source": "Reuters",
+    "title": "Oil prices steady, shaking off US strike on Cuba"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.018,
-   "chg_bps": -1.0,
-   "move": "10-year is 5.02%, down 1.0 bp."
+   "price": 5.019,
+   "chg_bps": -0.9,
+   "move": "10-year is 5.02%, down 0.9 bp."
   }
  },
  "curve": [
@@ -480,9 +480,9 @@
   }
  ],
  "session": true,
- "next_check": "11:25 AM",
+ "next_check": "11:30 AM",
  "mode": "paper",
- "updated": "2026-12-28T11:20:35-05:00",
+ "updated": "2026-12-28T11:25:35-05:00",
  "date": "Mon \u00b7 Dec 28",
  "day": {
   "pills": [
@@ -526,7 +526,8 @@
      "11:00",
      "11:05",
      "11:10",
-     "11:15"
+     "11:15",
+     "11:20"
     ],
     "closes": [
      736.71,
@@ -550,7 +551,8 @@
      735.85,
      735.75,
      736.22,
-     736.31
+     736.31,
+     736.18
     ],
     "box": {
      "hi": 737.34,
@@ -739,11 +741,11 @@
      },
      {
       "t": "11:05",
-      "o": 735.85,
+      "o": 735.86,
       "h": 735.93,
       "l": 735.58,
       "c": 735.75,
-      "v": 71519.0
+      "v": 179145.0
      },
      {
       "t": "11:10",
@@ -760,6 +762,14 @@
       "l": 736.12,
       "c": 736.31,
       "v": 90662.641411
+     },
+     {
+      "t": "11:20",
+      "o": 736.31,
+      "h": 736.36,
+      "l": 736.05,
+      "c": 736.18,
+      "v": 174044.0
      }
     ],
     "opens": [
@@ -782,9 +792,10 @@
      736.6,
      736.33,
      736.1,
-     735.85,
+     735.86,
      735.75,
-     736.23
+     736.23,
+     736.31
     ],
     "highs": [
      737.34,
@@ -808,7 +819,8 @@
      736.2,
      735.93,
      736.29,
-     736.44
+     736.44,
+     736.36
     ],
     "lows": [
      736.09,
@@ -832,7 +844,8 @@
      735.72,
      735.58,
      735.74,
-     736.12
+     736.12,
+     736.05
     ],
     "volumes": [
      1047140.336639,
@@ -854,9 +867,10 @@
      169457.157244,
      113642.0,
      217161.513561,
-     71519.0,
+     179145.0,
      107047.0,
-     90662.641411
+     90662.641411,
+     174044.0
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -897,9 +911,10 @@
      736.3093,
      736.3051,
      736.2914,
-     736.2852,
-     736.2818,
-     736.2819
+     736.2761,
+     736.2728,
+     736.2731,
+     736.2711
     ]
    },
    "levels": [
@@ -1140,7 +1155,8 @@
      "11:00",
      "11:05",
      "11:10",
-     "11:15"
+     "11:15",
+     "11:20"
     ],
     "closes": [
      675.72,
@@ -1164,7 +1180,8 @@
      674.54,
      674.26,
      674.55,
-     674.58
+     674.58,
+     674.42
     ],
     "box": {
      "hi": 676.44,
@@ -1354,10 +1371,10 @@
      {
       "t": "11:05",
       "o": 674.55,
-      "h": 674.57,
+      "h": 674.58,
       "l": 674.0,
       "c": 674.26,
-      "v": 94467.998368
+      "v": 160647.998368
      },
      {
       "t": "11:10",
@@ -1374,6 +1391,14 @@
       "l": 674.28,
       "c": 674.58,
       "v": 57848.84722
+     },
+     {
+      "t": "11:20",
+      "o": 674.6,
+      "h": 674.63,
+      "l": 674.24,
+      "c": 674.42,
+      "v": 75792.0
      }
     ],
     "opens": [
@@ -1398,7 +1423,8 @@
      674.58,
      674.55,
      674.26,
-     674.52
+     674.52,
+     674.6
     ],
     "highs": [
      676.45,
@@ -1420,9 +1446,10 @@
      675.24,
      675.0,
      674.85,
-     674.57,
+     674.58,
      674.68,
-     674.77
+     674.77,
+     674.63
     ],
     "lows": [
      674.38,
@@ -1446,7 +1473,8 @@
      674.38,
      674.0,
      674.17,
-     674.28
+     674.28,
+     674.24
     ],
     "volumes": [
      892618.678112,
@@ -1468,9 +1496,10 @@
      115877.47383,
      131467.275555,
      176968.19838,
-     94467.998368,
+     160647.998368,
      62788.1347,
-     57848.84722
+     57848.84722,
+     75792.0
     ],
     "option": {
      "contract": "QQQ 677 call",
@@ -1511,9 +1540,10 @@
      674.9545,
      674.9465,
      674.9355,
-     674.9247,
-     674.9198,
-     674.9161
+     674.9175,
+     674.9127,
+     674.9092,
+     674.9032
     ]
    },
    "levels": [
