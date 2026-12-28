@@ -136,10 +136,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-28T13:30:37-05:00",
+  "asof": "2026-12-28T13:35:43-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is up 1.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is up 1.4 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -151,39 +151,39 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.83,
+   "price": 15.82,
    "prev": 14.82,
-   "chg_pct": 6.8,
-   "move": "Up 6.8% from yesterday's close of 14.8.",
-   "why": "Up 6.8% from yesterday's close of 14.8.",
+   "chg_pct": 6.7,
+   "move": "Up 6.7% from yesterday's close of 14.8.",
+   "why": "Up 6.7% from yesterday's close of 14.8.",
    "headline": null,
    "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.61,
+   "price": 18.59,
    "prev": 18.71,
-   "chg_pct": -0.5
+   "chg_pct": -0.6
   },
   "oil": {
    "name": "Crude",
-   "price": 79.94,
+   "price": 79.9,
    "prev": 81.04,
    "chg_pct": -1.4,
    "move": "Down 1.4% from yesterday's close of 81.04.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.4% from yesterday's close of 81.04. Reuters: Oil prices edge lower, shaking off US strike on Cuba",
+   "why": "Down 1.4% from yesterday's close of 81.04. Stocktwits: RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil prices edge lower, shaking off US strike on Cuba"
+    "source": "Stocktwits",
+    "title": "RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.044,
-   "chg_bps": 1.6,
-   "move": "10-year is 5.04%, up 1.6 bp."
+   "price": 5.042,
+   "chg_bps": 1.4,
+   "move": "10-year is 5.04%, up 1.4 bp."
   }
  },
  "curve": [
@@ -480,9 +480,9 @@
   }
  ],
  "session": true,
- "next_check": "1:35 PM",
+ "next_check": "1:40 PM",
  "mode": "paper",
- "updated": "2026-12-28T13:30:36-05:00",
+ "updated": "2026-12-28T13:35:41-05:00",
  "date": "Mon \u00b7 Dec 28",
  "day": {
   "pills": [
@@ -552,7 +552,8 @@
      "13:10",
      "13:15",
      "13:20",
-     "13:25"
+     "13:25",
+     "13:30"
     ],
     "closes": [
      736.71,
@@ -602,7 +603,8 @@
      737.3,
      737.32,
      737.43,
-     737.9
+     737.9,
+     738.27
     ],
     "box": {
      "hi": 737.34,
@@ -1008,7 +1010,7 @@
       "h": 737.46,
       "l": 737.23,
       "c": 737.32,
-      "v": 64376.0
+      "v": 151292.0
      },
      {
       "t": "13:20",
@@ -1025,6 +1027,14 @@
       "l": 737.4,
       "c": 737.9,
       "v": 109715.0
+     },
+     {
+      "t": "13:30",
+      "o": 737.89,
+      "h": 738.4,
+      "l": 737.83,
+      "c": 738.27,
+      "v": 198827.0
      }
     ],
     "opens": [
@@ -1075,7 +1085,8 @@
      737.08,
      737.28,
      737.31,
-     737.42
+     737.42,
+     737.89
     ],
     "highs": [
      737.34,
@@ -1125,7 +1136,8 @@
      737.42,
      737.46,
      737.57,
-     737.94
+     737.94,
+     738.4
     ],
     "lows": [
      736.09,
@@ -1175,7 +1187,8 @@
      737.07,
      737.23,
      737.29,
-     737.4
+     737.4,
+     737.83
     ],
     "volumes": [
      1047140.336639,
@@ -1223,9 +1236,10 @@
      109449.0,
      121297.567374,
      143788.0,
-     64376.0,
+     151292.0,
      103767.801206,
-     109715.0
+     109715.0,
+     198827.0
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -1292,9 +1306,10 @@
      736.5631,
      736.569,
      736.5778,
-     736.5821,
-     736.5898,
-     736.6007
+     736.5878,
+     736.5954,
+     736.6061,
+     736.6322
     ]
    },
    "levels": [
@@ -1432,7 +1447,7 @@
     "option": "calls, paper context only",
     "date": "2026-12-28",
     "planned_exit": "15:30",
-    "last_c": 737.9
+    "last_c": 738.27
    },
    "action": {
     "word": "SOLD -24%",
@@ -1576,7 +1591,8 @@
      "13:10",
      "13:15",
      "13:20",
-     "13:25"
+     "13:25",
+     "13:30"
     ],
     "closes": [
      675.72,
@@ -1626,7 +1642,8 @@
      675.91,
      676.02,
      676.16,
-     676.65
+     676.65,
+     677.29
     ],
     "box": {
      "hi": 676.44,
@@ -2027,7 +2044,7 @@
       "h": 676.13,
       "l": 675.81,
       "c": 676.02,
-      "v": 64060.0
+      "v": 96271.0
      },
      {
       "t": "13:20",
@@ -2044,6 +2061,14 @@
       "l": 676.11,
       "c": 676.65,
       "v": 78223.0
+     },
+     {
+      "t": "13:30",
+      "o": 676.66,
+      "h": 677.33,
+      "l": 676.51,
+      "c": 677.29,
+      "v": 148789.072319
      }
     ],
     "opens": [
@@ -2094,7 +2119,8 @@
      675.59,
      675.93,
      676.03,
-     676.13
+     676.13,
+     676.66
     ],
     "highs": [
      676.45,
@@ -2144,7 +2170,8 @@
      676.09,
      676.13,
      676.41,
-     676.68
+     676.68,
+     677.33
     ],
     "lows": [
      674.38,
@@ -2194,7 +2221,8 @@
      675.53,
      675.81,
      676.02,
-     676.11
+     676.11,
+     676.51
     ],
     "volumes": [
      892618.678112,
@@ -2242,9 +2270,10 @@
      58044.0,
      69179.0,
      122444.75477,
-     64060.0,
+     96271.0,
      82445.0,
-     78223.0
+     78223.0,
+     148789.072319
     ],
     "option": {
      "contract": "QQQ 677 call",
@@ -2311,9 +2340,10 @@
      675.1095,
      675.1134,
      675.1233,
-     675.1294,
-     675.1391,
-     675.1505
+     675.1325,
+     675.142,
+     675.1534,
+     675.1833
     ]
    },
    "levels": [
