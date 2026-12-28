@@ -136,43 +136,43 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-28T10:20:38-05:00",
+  "asof": "2026-12-28T10:25:54-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.7% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.7%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.7%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.62,
+   "price": 16.37,
    "prev": 14.82,
-   "chg_pct": 12.1,
-   "move": "Up 12.1% from yesterday's close of 14.8.",
-   "why": "Up 12.1% from yesterday's close of 14.8.",
+   "chg_pct": 10.5,
+   "move": "Up 10.5% from yesterday's close of 14.8.",
+   "why": "Up 10.5% from yesterday's close of 14.8.",
    "headline": null,
    "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 19.17,
+   "price": 19.02,
    "prev": 18.71,
-   "chg_pct": 2.5
+   "chg_pct": 1.7
   },
   "oil": {
    "name": "Crude",
-   "price": 79.79,
+   "price": 79.68,
    "prev": 81.04,
-   "chg_pct": -1.5,
-   "move": "Down 1.5% from yesterday's close of 81.04.",
+   "chg_pct": -1.7,
+   "move": "Down 1.7% from yesterday's close of 81.04.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.5% from yesterday's close of 81.04. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 1.7% from yesterday's close of 81.04. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -181,9 +181,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.03,
-   "chg_bps": 0.2,
-   "move": "10-year is 5.03%, flat."
+   "price": 5.024,
+   "chg_bps": -0.4,
+   "move": "10-year is 5.02%, flat."
   }
  },
  "curve": [
@@ -480,9 +480,9 @@
   }
  ],
  "session": true,
- "next_check": "10:25 AM",
+ "next_check": "10:30 AM",
  "mode": "paper",
- "updated": "2026-12-28T10:20:37-05:00",
+ "updated": "2026-12-28T10:25:43-05:00",
  "date": "Mon \u00b7 Dec 28",
  "day": {
   "pills": [
@@ -514,7 +514,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      736.71,
@@ -526,7 +527,8 @@
      736.05,
      736.19,
      737.53,
-     737.33
+     737.33,
+     736.82
     ],
     "box": {
      "hi": 737.34,
@@ -623,7 +625,7 @@
       "h": 736.31,
       "l": 735.77,
       "c": 736.19,
-      "v": 96078.87832
+      "v": 197303.87832
      },
      {
       "t": "10:10",
@@ -640,6 +642,14 @@
       "l": 737.09,
       "c": 737.33,
       "v": 148992.0
+     },
+     {
+      "t": "10:20",
+      "o": 737.3,
+      "h": 737.46,
+      "l": 736.68,
+      "c": 736.82,
+      "v": 138626.0
      }
     ],
     "opens": [
@@ -652,7 +662,8 @@
      735.82,
      736.03,
      736.21,
-     737.5
+     737.5,
+     737.3
     ],
     "highs": [
      737.34,
@@ -664,7 +675,8 @@
      736.05,
      736.31,
      737.57,
-     737.69
+     737.69,
+     737.46
     ],
     "lows": [
      736.09,
@@ -676,7 +688,8 @@
      735.47,
      735.77,
      736.21,
-     737.09
+     737.09,
+     736.68
     ],
     "volumes": [
      1047140.336639,
@@ -686,9 +699,10 @@
      365229.0,
      239088.177413,
      299872.741934,
-     96078.87832,
+     197303.87832,
      303263.0,
-     148992.0
+     148992.0,
+     138626.0
     ],
     "option": {
      "contract": "SPY 738 call",
@@ -717,9 +731,10 @@
      735.9696,
      735.9647,
      735.955,
-     735.9588,
-     736.0514,
-     736.1019
+     735.9625,
+     736.0524,
+     736.1016,
+     736.1312
     ]
    },
    "levels": [
@@ -759,13 +774,13 @@
      false
     ],
     [
-     "Pre-market low",
-     735.09,
+     "Busiest strike",
+     736.0,
      false
     ],
     [
-     "Busiest strike",
-     735.0,
+     "Pre-market low",
+     735.09,
      false
     ],
     [
@@ -869,8 +884,8 @@
    },
    "walls": {
     "expiration": "2026-12-28",
-    "price": 735.69,
-    "at": "2026-12-28T09:50:39-05:00",
+    "price": 736.82,
+    "at": "2026-12-28T10:25:48-05:00",
     "call_wall": {
      "strike": 741.0,
      "oi": 17137
@@ -885,8 +900,8 @@
      "share": 8
     },
     "busiest": {
-     "strike": 735.0,
-     "vol": 129817
+     "strike": 736.0,
+     "vol": 308187
     }
    },
    "odds": {
@@ -948,7 +963,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      675.72,
@@ -960,7 +976,8 @@
      675.17,
      675.33,
      677.01,
-     676.62
+     676.62,
+     675.74
     ],
     "box": {
      "hi": 676.44,
@@ -1053,11 +1070,11 @@
      },
      {
       "t": "10:05",
-      "o": 675.17,
+      "o": 675.18,
       "h": 675.58,
-      "l": 674.66,
+      "l": 674.64,
       "c": 675.33,
-      "v": 160559.0
+      "v": 230885.0
      },
      {
       "t": "10:10",
@@ -1074,6 +1091,14 @@
       "l": 676.26,
       "c": 676.62,
       "v": 205187.0
+     },
+     {
+      "t": "10:20",
+      "o": 676.62,
+      "h": 676.79,
+      "l": 675.41,
+      "c": 675.74,
+      "v": 129684.0
      }
     ],
     "opens": [
@@ -1084,9 +1109,10 @@
      673.72,
      674.79,
      674.65,
-     675.17,
+     675.18,
      675.34,
-     677.01
+     677.01,
+     676.62
     ],
     "highs": [
      676.45,
@@ -1098,7 +1124,8 @@
      675.21,
      675.58,
      677.12,
-     677.3
+     677.3,
+     676.79
     ],
     "lows": [
      674.38,
@@ -1108,9 +1135,10 @@
      673.12,
      674.13,
      674.31,
-     674.66,
+     674.64,
      675.34,
-     676.26
+     676.26,
+     675.41
     ],
     "volumes": [
      892618.678112,
@@ -1120,9 +1148,10 @@
      316089.0,
      244994.898707,
      269817.906439,
-     160559.0,
+     230885.0,
      293291.0,
-     205187.0
+     205187.0,
+     129684.0
     ],
     "option": {
      "contract": "QQQ 677 call",
@@ -1151,9 +1180,10 @@
      674.2933,
      674.3212,
      674.3692,
-     674.4081,
-     674.5739,
-     674.6875
+     674.4236,
+     674.585,
+     674.696,
+     674.7367
     ]
    },
    "levels": [
@@ -1303,8 +1333,8 @@
    },
    "walls": {
     "expiration": "2026-12-28",
-    "price": 673.69,
-    "at": "2026-12-28T09:50:41-05:00",
+    "price": 675.74,
+    "at": "2026-12-28T10:25:54-05:00",
     "call_wall": {
      "strike": 685.0,
      "oi": 7920
@@ -1320,7 +1350,7 @@
     },
     "busiest": {
      "strike": 675.0,
-     "vol": 58295
+     "vol": 155784
     }
    }
   }
