@@ -136,26 +136,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-28T09:20:40-05:00",
+  "asof": "2026-12-28T09:30:38-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.1%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.5%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.1%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.1%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.5%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.5%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 16.9,
+   "price": 16.85,
    "prev": 14.82,
-   "chg_pct": 14.0,
-   "move": "Up 14.0% from yesterday's close of 14.8.",
-   "why": "Up 14.0% from yesterday's close of 14.8.",
+   "chg_pct": 13.7,
+   "move": "Up 13.7% from yesterday's close of 14.8.",
+   "why": "Up 13.7% from yesterday's close of 14.8.",
    "headline": null,
    "means": "Fear picked up and VIX is still under 35, so size stays normal."
   },
@@ -167,12 +167,12 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.98,
+   "price": 80.67,
    "prev": 81.04,
-   "chg_pct": -0.1,
-   "move": "Down 0.1% from yesterday's close of 81.04.",
+   "chg_pct": -0.5,
+   "move": "Down 0.5% from yesterday's close of 81.04.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.1% from yesterday's close of 81.04. Reuters: Oil futures stabilise after spike from US strike on Cuba",
+   "why": "Down 0.5% from yesterday's close of 81.04. Reuters: Oil futures stabilise after spike from US strike on Cuba",
    "headline": {
     "source": "Reuters",
     "title": "Oil futures stabilise after spike from US strike on Cuba"
@@ -181,9 +181,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.019,
-   "chg_bps": -0.9,
-   "move": "10-year is 5.02%, down 0.9 bp."
+   "price": 5.026,
+   "chg_bps": -0.2,
+   "move": "10-year is 5.03%, flat."
   }
  },
  "curve": [
@@ -454,9 +454,9 @@
   }
  ],
  "session": true,
- "next_check": "9:25 AM",
+ "next_check": "9:35 AM",
  "mode": "paper",
- "updated": "2026-12-28T09:20:36-05:00",
+ "updated": "2026-12-28T09:30:36-05:00",
  "date": "Mon \u00b7 Dec 28",
  "day": {
   "pills": [
@@ -500,7 +500,7 @@
     ],
     [
      "Pre-market high",
-     737.02,
+     737.07,
      false
     ],
     [
