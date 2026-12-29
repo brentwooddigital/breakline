@@ -137,18 +137,18 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-29T12:00:39-05:00",
+  "asof": "2026-12-29T12:05:40-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.6% and the 10-year is up 2.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is up 3.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.6%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.6%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -165,29 +165,29 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.42,
+   "price": 18.44,
    "prev": 18.28,
-   "chg_pct": 0.8
+   "chg_pct": 0.9
   },
   "oil": {
    "name": "Crude",
-   "price": 79.6,
+   "price": 79.67,
    "prev": 80.9,
-   "chg_pct": -1.6,
-   "move": "Down 1.6% from yesterday's close of 80.90.",
+   "chg_pct": -1.5,
+   "move": "Down 1.5% from yesterday's close of 80.90.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.6% from yesterday's close of 80.90. MT Newswires: Oil Majors 'Best Way' to Gain Upstream Exposure Amid Expectations of Lower Crude Prices, TPH Says",
+   "why": "Down 1.5% from yesterday's close of 80.90. Oilprice.com: Hormuz Tensions Keep Brent Above $90 Into Year-End",
    "headline": {
-    "source": "MT Newswires",
-    "title": "Oil Majors 'Best Way' to Gain Upstream Exposure Amid Expectations of Lower Crude Prices, TPH Says"
+    "source": "Oilprice.com",
+    "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End"
    },
    "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.058,
-   "chg_bps": 2.2,
-   "move": "10-year is 5.06%, up 2.2 bp."
+   "price": 5.068,
+   "chg_bps": 3.2,
+   "move": "10-year is 5.07%, up 3.2 bp."
   }
  },
  "curve": [
@@ -501,9 +501,9 @@
   }
  ],
  "session": true,
- "next_check": "12:05 PM",
+ "next_check": "12:10 PM",
  "mode": "paper",
- "updated": "2026-12-29T12:00:38-05:00",
+ "updated": "2026-12-29T12:05:36-05:00",
  "date": "Tue \u00b7 Dec 29",
  "day": {
   "pills": [
@@ -555,7 +555,8 @@
      "11:40",
      "11:45",
      "11:50",
-     "11:55"
+     "11:55",
+     "12:00"
     ],
     "closes": [
      738.27,
@@ -587,7 +588,8 @@
      736.68,
      736.69,
      736.61,
-     736.5
+     736.5,
+     736.08
     ],
     "box": {
      "hi": 738.67,
@@ -846,10 +848,10 @@
      {
       "t": "11:45",
       "o": 736.67,
-      "h": 736.94,
+      "h": 736.95,
       "l": 736.67,
       "c": 736.69,
-      "v": 81803.54574
+      "v": 185704.54574
      },
      {
       "t": "11:50",
@@ -866,6 +868,14 @@
       "l": 736.47,
       "c": 736.5,
       "v": 78333.377164
+     },
+     {
+      "t": "12:00",
+      "o": 736.54,
+      "h": 736.54,
+      "l": 735.98,
+      "c": 736.08,
+      "v": 116420.0
      }
     ],
     "opens": [
@@ -898,7 +908,8 @@
      736.43,
      736.67,
      736.7,
-     736.62
+     736.62,
+     736.54
     ],
     "highs": [
      738.6,
@@ -928,9 +939,10 @@
      736.64,
      736.58,
      736.77,
-     736.94,
+     736.95,
      736.85,
-     736.67
+     736.67,
+     736.54
     ],
     "lows": [
      737.5,
@@ -962,7 +974,8 @@
      736.34,
      736.67,
      736.47,
-     736.47
+     736.47,
+     735.98
     ],
     "volumes": [
      681481.45505,
@@ -992,9 +1005,10 @@
      189267.059482,
      147565.0,
      164413.0,
-     81803.54574,
+     185704.54574,
      173526.0,
-     78333.377164
+     78333.377164,
+     116420.0
     ],
     "option": {
      "contract": "SPY 737 put",
@@ -1043,9 +1057,10 @@
      737.3472,
      737.3243,
      737.3049,
-     737.2979,
-     737.2802,
-     737.2713
+     737.2893,
+     737.2721,
+     737.2635,
+     737.245
     ]
    },
    "levels": [
@@ -1188,7 +1203,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-29",
     "planned_exit": "15:30",
-    "last_c": 736.5
+    "last_c": 736.08
    },
    "action": {
     "word": "SOLD +17%",
@@ -1215,8 +1230,8 @@
    },
    "walls": {
     "expiration": "2026-12-29",
-    "price": 736.58,
-    "at": "2026-12-29T11:30:40-05:00",
+    "price": 736.08,
+    "at": "2026-12-29T12:05:38-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 18756
@@ -1232,7 +1247,7 @@
     },
     "busiest": {
      "strike": 737.0,
-     "vol": 765389
+     "vol": 1006057
     }
    },
    "odds": {
@@ -1314,7 +1329,8 @@
      "11:40",
      "11:45",
      "11:50",
-     "11:55"
+     "11:55",
+     "12:00"
     ],
     "closes": [
      678.25,
@@ -1344,9 +1360,10 @@
      676.97,
      677.38,
      677.74,
-     677.63,
+     677.62,
      677.4,
-     677.28
+     677.28,
+     676.54
     ],
     "box": {
      "hi": 679.33,
@@ -1577,8 +1594,8 @@
       "o": 677.75,
       "h": 677.97,
       "l": 677.57,
-      "c": 677.63,
-      "v": 57300.69995
+      "c": 677.62,
+      "v": 82344.69995
      },
      {
       "t": "11:50",
@@ -1595,6 +1612,14 @@
       "l": 677.27,
       "c": 677.28,
       "v": 63215.0
+     },
+     {
+      "t": "12:00",
+      "o": 677.31,
+      "h": 677.31,
+      "l": 676.43,
+      "c": 676.54,
+      "v": 100583.0
      }
     ],
     "opens": [
@@ -1627,7 +1652,8 @@
      677.35,
      677.75,
      677.62,
-     677.38
+     677.38,
+     677.31
     ],
     "highs": [
      678.93,
@@ -1659,7 +1685,8 @@
      677.88,
      677.97,
      677.81,
-     677.48
+     677.48,
+     677.31
     ],
     "lows": [
      676.38,
@@ -1691,7 +1718,8 @@
      677.18,
      677.57,
      677.17,
-     677.27
+     677.27,
+     676.43
     ],
     "volumes": [
      547813.562154,
@@ -1721,9 +1749,10 @@
      132016.307256,
      84269.67195,
      104024.955021,
-     57300.69995,
+     82344.69995,
      46253.0,
-     63215.0
+     63215.0,
+     100583.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1755,9 +1784,10 @@
      678.0229,
      678.0099,
      678.0012,
-     677.998,
-     677.993,
-     677.9849
+     677.9966,
+     677.9916,
+     677.9836,
+     677.9599
     ]
    },
    "levels": [
@@ -1864,8 +1894,8 @@
    },
    "walls": {
     "expiration": "2026-12-29",
-    "price": 677.42,
-    "at": "2026-12-29T11:30:42-05:00",
+    "price": 676.54,
+    "at": "2026-12-29T12:05:40-05:00",
     "call_wall": {
      "strike": 680.0,
      "oi": 8356
@@ -1877,11 +1907,11 @@
     "magnet": {
      "strike": 670.0,
      "oi": 42896,
-     "share": 22
+     "share": 21
     },
     "busiest": {
      "strike": 678.0,
-     "vol": 426610
+     "vol": 535894
     }
    }
   }
