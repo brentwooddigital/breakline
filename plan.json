@@ -1,10 +1,10 @@
 {
  "v": 1,
- "built": "2026-12-29T09:15:28-05:00",
- "for": "2026-12-29",
- "for_label": "Tuesday, Dec 29",
- "title": "Today's plan",
- "phase": "premarket",
+ "built": "2026-12-29T16:20:28-05:00",
+ "for": "2026-12-30",
+ "for_label": "Wednesday, Dec 30",
+ "title": "Tomorrow's plan",
+ "phase": "evening",
  "flags": [
   {
    "tone": "info",
@@ -34,111 +34,115 @@
   ]
  ],
  "tape": {
-  "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
+  "label": "Lean up",
+  "strategy": "Calls and puts both stay open. Oil is down 2.7% and the 10-year is up 2.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "vix": {
    "name": "VIX",
-   "price": 15.73,
+   "price": 15.52,
    "prev": 15.43,
-   "chg_pct": 1.9,
-   "move": "Up 1.9% from yesterday's close of 15.4.",
-   "why": "Up 1.9% from yesterday's close of 15.4.",
-   "headline": null,
+   "chg_pct": 0.6,
+   "move": "Up 0.6% from yesterday's close of 15.4.",
+   "why": "Up 0.6% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "headline": {
+    "source": "24/7 Wall St.",
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
+   },
    "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.25,
-   "prev": 18.71,
-   "chg_pct": -2.5
+   "price": 18.44,
+   "prev": 18.28,
+   "chg_pct": 0.9
   },
   "oil": {
    "name": "Crude",
-   "price": 80.15,
+   "price": 78.73,
    "prev": 80.9,
-   "chg_pct": -0.9,
-   "move": "Down 0.9% from yesterday's close of 80.90.",
+   "chg_pct": -2.7,
+   "move": "Down 2.7% from yesterday's close of 80.90.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.9% from yesterday's close of 80.90. Reuters: Oil prices steady, though Hormuz tanker attacks revive supply concerns",
+   "why": "Down 2.7% from yesterday's close of 80.90. Simply Wall St.: Is BP (LSE:BP.) Below Fair Value As Oil Prices Support Shares?",
    "headline": {
-    "source": "Reuters",
-    "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns"
+    "source": "Simply Wall St.",
+    "title": "Is BP (LSE:BP.) Below Fair Value As Oil Prices Support Shares?"
    },
-   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
+   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.062,
-   "chg_bps": 2.6,
-   "move": "10-year is 5.06%, up 2.6 bp."
+   "price": 5.064,
+   "chg_bps": 2.8,
+   "move": "10-year is 5.06%, up 2.8 bp."
   },
-  "asof": "2026-12-29T09:15:29-05:00"
+  "asof": "2026-12-29T16:20:38-05:00"
  },
  "market_news": [
   {
-   "title": "The biggest stock winners of 2026",
+   "title": "Buying the dip could be a dangerous stock market habit in 2027",
+   "source": "Yahoo Finance",
+   "time": "Tue 11:56 AM",
+   "url": "https://finance.yahoo.com/markets/article/buying-the-dip-could-be-a-dangerous-stock-market-habit-in-2027-165614039.html"
+  },
+  {
+   "title": "Investors who panicked in November may be kicking themselves in 2027",
+   "source": "Yahoo Finance",
+   "time": "Tue 10:43 AM",
+   "url": "https://finance.yahoo.com/markets/article/investors-who-panicked-in-november-may-be-kicking-themselves-in-2027-154341241.html"
+  },
+  {
+   "title": "S&P 500 breaks below its 50-Day moving average: Is it time to buy?",
    "source": "Yahoo Finance Video",
-   "time": "Tue 9:09 AM",
-   "url": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html"
+   "time": "Tue 10:13 AM",
+   "url": "https://finance.yahoo.com/video/sp-500-breaks-below-its-50-day-moving-average-is-it-time-to-buy-151343532.html"
   },
   {
-   "title": "Why Cuba isn\u2019t moving markets",
+   "title": "Stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears",
    "source": "Yahoo Finance Video",
-   "time": "Tue 8:59 AM",
-   "url": "https://finance.yahoo.com/video/why-cuba-isnt-moving-markets-135929636.html"
-  },
-  {
-   "title": "Update: US Equity Futures Drop Slightly Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba",
-   "source": "MT Newswires",
-   "time": "Tue 8:49 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-slightly-134904039.html"
-  },
-  {
-   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
-   "source": "MT Newswires",
-   "time": "Tue 8:41 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html"
+   "time": "Tue 10:04 AM",
+   "url": "https://finance.yahoo.com/video/stock-markets-geopolitical-blind-spots-a-holiday-sanity-check-and-crypto-traders-fears-150431611.html"
   }
  ],
  "tickers": {
   "SPY": {
    "night": null,
    "walls": {
-    "Most calls": 740.0,
-    "Most puts": 730.0,
-    "Most open": 738.0
+    "Most calls": 745.0,
+    "Most puts": 729.0,
+    "Most open": 738.0,
+    "Busiest strike": 736.0
    },
-   "last": 738.52,
-   "pc": 738.65,
-   "ph": 739.12,
-   "pl": 734.78,
-   "prior_day": "2026-12-28",
+   "last": 736.25,
+   "pc": 736.25,
+   "ph": 738.67,
+   "pl": 734.55,
+   "prior_day": "2026-12-29",
    "piv": {
-    "S3": 731.57,
-    "S2": 733.18,
-    "S1": 735.91,
-    "P": 737.52,
-    "R1": 740.25,
-    "R2": 741.86,
-    "R3": 744.59
+    "S3": 730.19,
+    "S2": 732.37,
+    "S1": 734.31,
+    "P": 736.49,
+    "R1": 738.43,
+    "R2": 740.61,
+    "R3": 742.55
    },
-   "gap_pct": -0.02,
-   "pmh": 738.8,
-   "pml": 737.43,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
    "typ_box_pct": 0.493,
-   "typ_box_usd": 3.64,
-   "trend5": 6.8,
-   "trend_days": 8,
+   "typ_box_usd": 3.63,
+   "trend5": 1.0,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
-    "date": "2026-12-28",
-    "dir": "calls",
-    "r": -23.8
+    "date": "2026-12-29",
+    "dir": "puts",
+    "r": 16.9
    },
    "watch": [
-    "Break up: take 1/3 at R1 740.25, then R2 741.86. Prior-day high 739.12 is in the way.",
-    "Break down: take 1/3 at P 737.52, then S1 735.91.",
-    "Open interest (yesterday's close): most calls at 740, most puts at 730. Most open overall at 738. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at P 736.49, then R1 738.43.",
+    "Break down: take 1/3 at S1 734.31, then S2 732.37. Prior-day low 734.55 is in the way.",
+    "Open interest (yesterday's close): most calls at 745, most puts at 729. Most open overall at 738. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 30.)"
    ],
    "news": []
   },
@@ -146,30 +150,30 @@
    "night": null,
    "walls": {
     "Most calls": 680.0,
-    "Most puts": 670.0,
-    "Busiest strike": 692.0
+    "Most puts": 660.0,
+    "Busiest strike": 675.0
    },
-   "last": 677.41,
-   "pc": 678.72,
-   "ph": 679.38,
-   "pl": 672.19,
-   "prior_day": "2026-12-28",
+   "last": 674.69,
+   "pc": 674.69,
+   "ph": 679.33,
+   "pl": 673.29,
+   "prior_day": "2026-12-29",
    "piv": {
-    "S3": 666.96,
-    "S2": 669.57,
-    "S1": 674.15,
-    "P": 676.76,
-    "R1": 681.34,
-    "R2": 683.95,
-    "R3": 688.53
+    "S3": 666.17,
+    "S2": 669.73,
+    "S1": 672.21,
+    "P": 675.77,
+    "R1": 678.25,
+    "R2": 681.81,
+    "R3": 684.29
    },
-   "gap_pct": -0.19,
-   "pmh": 679.48,
-   "pml": 675.77,
+   "gap_pct": null,
+   "pmh": null,
+   "pml": null,
    "typ_box_pct": 0.76,
-   "typ_box_usd": 5.16,
-   "trend5": 6.8,
-   "trend_days": 8,
+   "typ_box_usd": 5.13,
+   "trend5": 0.7,
+   "trend_days": 5,
    "earnings": null,
    "last_result": {
     "date": "2026-12-28",
@@ -177,9 +181,9 @@
     "r": -20.9
    },
    "watch": [
-    "Break up: take 1/3 at R1 681.34, then R2 683.95. Prior-day high 679.38 is in the way.",
-    "Break down: take 1/3 at P 676.76, then S1 674.15.",
-    "Open interest (yesterday's close): most calls at 680, most puts at 670. Most open overall at 670. Context only: these strikes have not held better than other levels in tests."
+    "Break up: take 1/3 at P 675.77, then R1 678.25.",
+    "Break down: take 1/3 at S1 672.21, then S2 669.73. Prior-day low 673.29 is in the way.",
+    "Open interest (yesterday's close): most calls at 680, most puts at 660. Most open overall at 660. Context only: these strikes have not held better than other levels in tests. (Nearest expiry Wed Dec 30.)"
    ],
    "news": []
   }
