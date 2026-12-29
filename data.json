@@ -34,26 +34,26 @@
   "checks": [
    {
     "name": "Paper trades",
-    "value": "4 of 100",
+    "value": "5 of 100",
     "ok": false,
-    "progress": 0.04,
+    "progress": 0.05,
     "need": "50-trade check-in, then 100"
    },
    {
     "name": "Profit factor",
-    "value": "0.55",
+    "value": "0.90",
     "need": "\u2265 1.2, judged at 100 trades",
     "ok": false
    },
    {
     "name": "Average trade",
-    "value": "-5%",
+    "value": "-1%",
     "need": "> 0%, judged at 100 trades",
     "ok": false
    },
    {
     "name": "95% CI lower",
-    "value": "-42.4%",
+    "value": "-28.8%",
     "need": "> 0%, judged at 100 trades",
     "ok": false
    },
@@ -70,7 +70,7 @@
     "ok": false
    }
   ],
-  "scope": "These count only the rules in use now (v6, since Dec 5): 4 trades, 2 separate bets. All versions together: 24 trades, profit factor 0.32. Interim check-in at 50 trades; full gate at 100."
+  "scope": "These count only the rules in use now (v6, since Dec 5): 5 trades, 3 separate bets. All versions together: 25 trades, profit factor 0.36. Interim check-in at 50 trades; full gate at 100."
  },
  "versions": [
   {
@@ -127,36 +127,36 @@
    "ver": "v6",
    "since": "2026-12-05",
    "note": "sweep exit: sell all when a 5-min candle pokes through a key level and closes back (first day 2026-12-07)",
-   "n": 4,
-   "wins": 1,
-   "avg": -5.4,
-   "pf": 0.55,
-   "bets": 2
+   "n": 5,
+   "wins": 2,
+   "avg": -1.0,
+   "pf": 0.9,
+   "bets": 3
   }
  ],
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-29T10:20:43-05:00",
+  "asof": "2026-12-29T10:24:32-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.9%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.9%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.9%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.54,
+   "price": 15.58,
    "prev": 15.43,
-   "chg_pct": 0.7,
-   "move": "Up 0.7% from yesterday's close of 15.4.",
-   "why": "Up 0.7% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 15.4.",
+   "why": "Up 1.0% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
@@ -165,18 +165,18 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.33,
+   "price": 18.36,
    "prev": 18.28,
-   "chg_pct": 0.3
+   "chg_pct": 0.4
   },
   "oil": {
    "name": "Crude",
-   "price": 80.25,
+   "price": 80.19,
    "prev": 80.9,
-   "chg_pct": -0.8,
-   "move": "Down 0.8% from yesterday's close of 80.90.",
+   "chg_pct": -0.9,
+   "move": "Down 0.9% from yesterday's close of 80.90.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 0.8% from yesterday's close of 80.90. MT Newswires: Oil Prices Stable  Tuesday Morning Despite Attacks on Oil Tankers in The Middle East",
+   "why": "Down 0.9% from yesterday's close of 80.90. MT Newswires: Oil Prices Stable  Tuesday Morning Despite Attacks on Oil Tankers in The Middle East",
    "headline": {
     "source": "MT Newswires",
     "title": "Oil Prices Stable  Tuesday Morning Despite Attacks on Oil Tankers in The Middle East"
@@ -185,9 +185,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.068,
-   "chg_bps": 3.2,
-   "move": "10-year is 5.07%, up 3.2 bp."
+   "price": 5.064,
+   "chg_bps": 2.8,
+   "move": "10-year is 5.06%, up 2.8 bp."
   }
  },
  "curve": [
@@ -286,10 +286,27 @@
   {
    "date": "2026-12-28",
    "acct": -11.67
+  },
+  {
+   "date": "2026-12-29",
+   "acct": -11.07
   }
  ],
  "max_dd": 11.67,
  "days": [
+  {
+   "date": "2026-12-29",
+   "n": 1,
+   "wins": 1,
+   "acct": 0.68,
+   "items": [
+    {
+     "symbol": "SPY",
+     "dir": "puts",
+     "result": 17
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "n": 2,
@@ -486,13 +503,13 @@
  "session": true,
  "next_check": "10:25 AM",
  "mode": "paper",
- "updated": "2026-12-29T10:20:37-05:00",
+ "updated": "2026-12-29T10:24:29-05:00",
  "date": "Tue \u00b7 Dec 29",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "1 trade: 1 open.",
+  "headline": "1 trade: 1 won.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -501,11 +518,11 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "down",
-   "label": "Holding puts",
-   "result": null,
-   "headline": "SPY broke down at 10:15. Puts.",
-   "sub": "5-minute close 736.94 below the box (737.50). Paper trade is open.",
+   "status": "win",
+   "label": "Sold +17%",
+   "result": 17,
+   "headline": "SPY broke down at 10:15. Closed +17%.",
+   "sub": "Puts from the 10:15 close at 736.94. Paper result on the option, whole trade.",
    "chart": {
     "symbol": "SPY",
     "times": [
@@ -551,6 +568,16 @@
       "i": 8,
       "kind": "buy",
       "label": "BUY"
+     },
+     {
+      "i": 9,
+      "kind": "sell",
+      "label": "SELL"
+     },
+     {
+      "i": 9,
+      "kind": "sell",
+      "label": "SELL"
      }
     ],
     "prev_close": 738.65,
@@ -691,9 +718,15 @@
        "t": "10:15",
        "px": 0.71,
        "label": "Buy"
+      },
+      {
+       "t": "10:24",
+       "px": 0.83,
+       "label": "Exit"
       }
      ],
-     "best_pct": 15.5
+     "best_pct": 42.3,
+     "trade_pct": 16.9
     },
     "shadows": [],
     "strategy_b": [],
@@ -776,7 +809,7 @@
     [
      "Stop",
      "A 5-min close back over 737.50, or -50%, or a 20% drop from the option's best (trailing), or a sweep of a key level (pokes through, closes back)",
-     false
+     true
     ],
     [
      "S1",
@@ -817,8 +850,8 @@
     ],
     [
      "Paper record",
-     "9 trades",
-     "11% win \u00b7 avg -22% \u00b7 best +27%"
+     "10 trades",
+     "20% win \u00b7 avg -18% \u00b7 best +27%"
     ],
     [
      "Skipped breaks",
@@ -833,21 +866,25 @@
    ],
    "late": null,
    "action": {
-    "word": "HOLD PUTS",
-    "tone": "hold",
-    "tile": "Holding puts",
+    "word": "SOLD +17%",
+    "tone": "win",
+    "tile": "Sold +17%",
     "lines": [
      [
       "Bought",
       "SPY 737 put at $0.71 (10:15)"
      ],
      [
-      "Take profit",
-      "1/3 at 735.91, 1/3 at 733.18"
+      "Sold",
+      "the rest at $0.83 (10:24)"
      ],
      [
-      "Sell all if",
-      "a 5-minute candle closes back over 737.50, or the option drops to $0.35"
+      "Why it ended",
+      "locking in profit: it was up +42%, now +17%"
+     ],
+     [
+      "Result",
+      "+17% on the whole trade (paper)"
      ]
     ]
    },
@@ -1233,6 +1270,16 @@
   }
  },
  "record": [
+  {
+   "date": "2026-12-29",
+   "symbol": "SPY",
+   "call": "SPY puts",
+   "result": 17,
+   "note": "Profit lock: best was +42%, now +17% (floor +27%).",
+   "best": 42,
+   "worst": -8,
+   "tag": ""
+  },
   {
    "date": "2026-12-28",
    "symbol": "SPY",
