@@ -137,26 +137,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-29T13:40:38-05:00",
+  "asof": "2026-12-29T13:45:40-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 2.3% and the 10-year is up 3.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 2.4% and the 10-year is up 3.0 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 2.3%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 2.3%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 2.4%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 2.4%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.81,
+   "price": 15.89,
    "prev": 15.43,
-   "chg_pct": 2.5,
-   "move": "Up 2.5% from yesterday's close of 15.4.",
-   "why": "Up 2.5% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "chg_pct": 3.0,
+   "move": "Up 3.0% from yesterday's close of 15.4.",
+   "why": "Up 3.0% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
@@ -165,18 +165,18 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.56,
+   "price": 18.61,
    "prev": 18.28,
-   "chg_pct": 1.5
+   "chg_pct": 1.8
   },
   "oil": {
    "name": "Crude",
-   "price": 79.02,
+   "price": 78.96,
    "prev": 80.9,
-   "chg_pct": -2.3,
-   "move": "Down 2.3% from yesterday's close of 80.90.",
+   "chg_pct": -2.4,
+   "move": "Down 2.4% from yesterday's close of 80.90.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 2.3% from yesterday's close of 80.90. Reuters: Oil prices lower despite Gulf tanker attacks",
+   "why": "Down 2.4% from yesterday's close of 80.90. Reuters: Oil prices lower despite Gulf tanker attacks",
    "headline": {
     "source": "Reuters",
     "title": "Oil prices lower despite Gulf tanker attacks"
@@ -185,9 +185,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.068,
-   "chg_bps": 3.2,
-   "move": "10-year is 5.07%, up 3.2 bp."
+   "price": 5.066,
+   "chg_bps": 3.0,
+   "move": "10-year is 5.07%, up 3.0 bp."
   }
  },
  "curve": [
@@ -501,9 +501,9 @@
   }
  ],
  "session": true,
- "next_check": "1:45 PM",
+ "next_check": "1:50 PM",
  "mode": "paper",
- "updated": "2026-12-29T13:40:37-05:00",
+ "updated": "2026-12-29T13:45:36-05:00",
  "date": "Tue \u00b7 Dec 29",
  "day": {
   "pills": [
@@ -575,7 +575,8 @@
      "13:20",
      "13:25",
      "13:30",
-     "13:35"
+     "13:35",
+     "13:40"
     ],
     "closes": [
      738.27,
@@ -627,7 +628,8 @@
      735.69,
      735.43,
      735.1,
-     734.94
+     734.94,
+     734.65
     ],
     "box": {
      "hi": 738.67,
@@ -1049,7 +1051,7 @@
       "h": 735.75,
       "l": 735.35,
       "c": 735.43,
-      "v": 104482.0
+      "v": 242482.0
      },
      {
       "t": "13:30",
@@ -1066,6 +1068,14 @@
       "l": 734.61,
       "c": 734.94,
       "v": 223299.345866
+     },
+     {
+      "t": "13:40",
+      "o": 734.93,
+      "h": 734.98,
+      "l": 734.55,
+      "c": 734.65,
+      "v": 134300.933055
      }
     ],
     "opens": [
@@ -1118,7 +1128,8 @@
      735.77,
      735.7,
      735.44,
-     735.1
+     735.1,
+     734.93
     ],
     "highs": [
      738.6,
@@ -1170,7 +1181,8 @@
      735.77,
      735.75,
      735.48,
-     735.12
+     735.12,
+     734.98
     ],
     "lows": [
      737.5,
@@ -1222,7 +1234,8 @@
      735.6,
      735.35,
      735.02,
-     734.61
+     734.61,
+     734.55
     ],
     "volumes": [
      681481.45505,
@@ -1272,9 +1285,10 @@
      170880.0,
      207482.212841,
      141084.754149,
-     104482.0,
+     242482.0,
      208697.0,
-     223299.345866
+     223299.345866,
+     134300.933055
     ],
     "option": {
      "contract": "SPY 737 put",
@@ -1343,9 +1357,10 @@
      736.9026,
      736.8764,
      736.8588,
-     736.8442,
-     736.8095,
-     736.767
+     736.8254,
+     736.7915,
+     736.75,
+     736.7238
     ]
    },
    "levels": [
@@ -1391,7 +1406,7 @@
     ],
     [
      "Busiest strike",
-     737.0,
+     736.0,
      false
     ],
     [
@@ -1488,7 +1503,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-29",
     "planned_exit": "15:30",
-    "last_c": 734.94
+    "last_c": 734.65
    },
    "action": {
     "word": "SOLD +17%",
@@ -1515,8 +1530,8 @@
    },
    "walls": {
     "expiration": "2026-12-29",
-    "price": 736.04,
-    "at": "2026-12-29T13:10:40-05:00",
+    "price": 734.65,
+    "at": "2026-12-29T13:45:38-05:00",
     "call_wall": {
      "strike": 740.0,
      "oi": 18756
@@ -1531,8 +1546,8 @@
      "share": 9
     },
     "busiest": {
-     "strike": 737.0,
-     "vol": 1254999
+     "strike": 736.0,
+     "vol": 1363305
     }
    },
    "odds": {
@@ -1634,7 +1649,8 @@
      "13:20",
      "13:25",
      "13:30",
-     "13:35"
+     "13:35",
+     "13:40"
     ],
     "closes": [
      678.25,
@@ -1686,7 +1702,8 @@
      675.52,
      675.12,
      674.59,
-     674.49
+     674.49,
+     674.2
     ],
     "box": {
      "hi": 679.33,
@@ -2080,11 +2097,11 @@
      },
      {
       "t": "13:25",
-      "o": 675.52,
+      "o": 675.53,
       "h": 675.57,
       "l": 675.05,
       "c": 675.12,
-      "v": 98829.0
+      "v": 148562.0
      },
      {
       "t": "13:30",
@@ -2101,6 +2118,14 @@
       "l": 673.94,
       "c": 674.49,
       "v": 158015.552615
+     },
+     {
+      "t": "13:40",
+      "o": 674.47,
+      "h": 674.69,
+      "l": 674.12,
+      "c": 674.2,
+      "v": 92322.0
      }
     ],
     "opens": [
@@ -2151,9 +2176,10 @@
      676.11,
      675.62,
      675.59,
-     675.52,
+     675.53,
      675.13,
-     674.59
+     674.59,
+     674.47
     ],
     "highs": [
      678.93,
@@ -2205,7 +2231,8 @@
      675.6,
      675.57,
      675.16,
-     674.63
+     674.63,
+     674.69
     ],
     "lows": [
      676.38,
@@ -2257,7 +2284,8 @@
      675.31,
      675.05,
      674.41,
-     673.94
+     673.94,
+     674.12
     ],
     "volumes": [
      547813.562154,
@@ -2307,9 +2335,10 @@
      88348.0,
      65072.0,
      116133.0,
-     98829.0,
+     148562.0,
      164136.0,
-     158015.552615
+     158015.552615,
+     92322.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -2361,9 +2390,10 @@
      677.5799,
      677.5604,
      677.5251,
-     677.4927,
-     677.4287,
-     677.3619
+     677.4767,
+     677.4136,
+     677.3476,
+     677.3101
     ]
    },
    "levels": [
@@ -2394,7 +2424,7 @@
     ],
     [
      "Busiest strike",
-     678.0,
+     677.0,
      false
     ],
     [
@@ -2470,7 +2500,7 @@
     "option": "puts, paper context only",
     "date": "2026-12-29",
     "planned_exit": "15:30",
-    "last_c": 674.49
+    "last_c": 674.2
    },
    "action": {
     "word": "NO TRADE",
@@ -2485,8 +2515,8 @@
    },
    "walls": {
     "expiration": "2026-12-29",
-    "price": 676.09,
-    "at": "2026-12-29T13:10:42-05:00",
+    "price": 674.2,
+    "at": "2026-12-29T13:45:40-05:00",
     "call_wall": {
      "strike": 680.0,
      "oi": 8356
@@ -2501,8 +2531,8 @@
      "share": 21
     },
     "busiest": {
-     "strike": 678.0,
-     "vol": 628785
+     "strike": 677.0,
+     "vol": 668059
     }
    }
   }
