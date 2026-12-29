@@ -137,26 +137,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-29T10:10:54-05:00",
+  "asof": "2026-12-29T10:15:49-05:00",
   "lean": "quiet",
   "label": "Oil quiet",
-  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
+  "strategy": "Calls and puts both stay open. Oil moved 0.8%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil moved 1.0%, so the tape is not picking a side.",
-  "agree_puts": "Oil moved 1.0%, so the tape is not picking a side.",
+  "agree_calls": "Oil moved 0.8%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 0.8%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.51,
+   "price": 15.59,
    "prev": 15.43,
-   "chg_pct": 0.5,
-   "move": "Up 0.5% from yesterday's close of 15.4.",
-   "why": "Up 0.5% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "chg_pct": 1.0,
+   "move": "Up 1.0% from yesterday's close of 15.4.",
+   "why": "Up 1.0% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
@@ -165,29 +165,29 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.33,
+   "price": 18.37,
    "prev": 18.28,
-   "chg_pct": 0.3
+   "chg_pct": 0.5
   },
   "oil": {
    "name": "Crude",
-   "price": 80.1,
+   "price": 80.25,
    "prev": 80.9,
-   "chg_pct": -1.0,
-   "move": "Down 1.0% from yesterday's close of 80.90.",
+   "chg_pct": -0.8,
+   "move": "Down 0.8% from yesterday's close of 80.90.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.0% from yesterday's close of 80.90. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 0.8% from yesterday's close of 80.90. MT Newswires: Oil Prices Stable  Tuesday Morning Despite Attacks on Oil Tankers in The Middle East",
    "headline": {
-    "source": "Associated Press",
-    "title": "BC-Crude Oil Futures"
+    "source": "MT Newswires",
+    "title": "Oil Prices Stable  Tuesday Morning Despite Attacks on Oil Tankers in The Middle East"
    },
    "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.06,
-   "chg_bps": 2.4,
-   "move": "10-year is 5.06%, up 2.4 bp."
+   "price": 5.064,
+   "chg_bps": 2.8,
+   "move": "10-year is 5.06%, up 2.8 bp."
   }
  },
  "curve": [
@@ -484,15 +484,15 @@
   }
  ],
  "session": true,
- "next_check": "10:15 AM",
+ "next_check": "10:20 AM",
  "mode": "paper",
- "updated": "2026-12-29T10:10:51-05:00",
+ "updated": "2026-12-29T10:15:47-05:00",
  "date": "Tue \u00b7 Dec 29",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "No trades yet.",
+  "headline": "1 trade: 1 open.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -501,11 +501,11 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "waiting",
-   "label": "Wait for a break",
+   "status": "down",
+   "label": "Holding puts",
    "result": null,
-   "headline": "Waiting for a 5-minute close outside the SPY box.",
-   "sub": "Box $737.50 to $738.67. Entries allowed until 11:00.",
+   "headline": "SPY broke down at 10:15. Puts.",
+   "sub": "5-minute close 736.94 below the box (737.50). Paper trade is open.",
    "chart": {
     "symbol": "SPY",
     "times": [
@@ -516,7 +516,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      738.27,
@@ -524,16 +525,32 @@
      738.39,
      737.93,
      737.84,
-     738.37,
+     738.35,
      738.23,
-     737.76
+     737.76,
+     736.94
     ],
     "box": {
      "hi": 738.67,
      "lo": 737.5
     },
-    "lines": [],
-    "marks": [],
+    "lines": [
+     {
+      "name": "S1",
+      "price": 735.91
+     },
+     {
+      "name": "S2",
+      "price": 733.18
+     }
+    ],
+    "marks": [
+     {
+      "i": 8,
+      "kind": "buy",
+      "label": "BUY"
+     }
+    ],
     "prev_close": 738.65,
     "bars": [
      {
@@ -581,8 +598,8 @@
       "o": 737.84,
       "h": 738.63,
       "l": 737.84,
-      "c": 738.37,
-      "v": 116394.0
+      "c": 738.35,
+      "v": 225210.0
      },
      {
       "t": "10:00",
@@ -599,6 +616,14 @@
       "l": 737.65,
       "c": 737.76,
       "v": 117525.0
+     },
+     {
+      "t": "10:10",
+      "o": 737.76,
+      "h": 737.76,
+      "l": 736.92,
+      "c": 736.94,
+      "v": 197442.7
      }
     ],
     "opens": [
@@ -609,7 +634,8 @@
      737.95,
      737.84,
      738.34,
-     738.24
+     738.24,
+     737.76
     ],
     "highs": [
      738.6,
@@ -619,7 +645,8 @@
      738.05,
      738.63,
      738.44,
-     738.25
+     738.25,
+     737.76
     ],
     "lows": [
      737.5,
@@ -629,7 +656,8 @@
      737.57,
      737.84,
      737.91,
-     737.65
+     737.65,
+     736.92
     ],
     "volumes": [
      681481.45505,
@@ -637,10 +665,22 @@
      217746.0,
      243232.0,
      188610.0,
-     116394.0,
+     225210.0,
      113730.0,
-     117525.0
+     117525.0,
+     197442.7
     ],
+    "option": {
+     "contract": "SPY 737 put",
+     "points": [
+      {
+       "t": "10:15",
+       "px": 0.71,
+       "label": "Buy"
+      }
+     ],
+     "best_pct": 0.0
+    },
     "shadows": [],
     "strategy_b": [],
     "vwap": [
@@ -649,9 +689,10 @@
      738.2358,
      738.2039,
      738.1582,
-     738.1666,
-     738.1682,
-     738.1511
+     738.1725,
+     738.1738,
+     738.1572,
+     738.0734
     ]
    },
    "levels": [
@@ -716,7 +757,28 @@
      false
     ]
    ],
-   "plan": [],
+   "plan": [
+    [
+     "Entry",
+     "SPY 737 puts at the 10:15 close",
+     true
+    ],
+    [
+     "Stop",
+     "A 5-min close back over 737.50, or -50%, or a 20% drop from the option's best (trailing), or a sweep of a key level (pokes through, closes back)",
+     false
+    ],
+    [
+     "S1",
+     "Sell a third at 735.91. Stop to break-even",
+     false
+    ],
+    [
+     "S2",
+     "Sell a third at 733.18",
+     false
+    ]
+   ],
    "measures": [
     [
      "Today's box",
@@ -732,6 +794,16 @@
      "20-day volatility",
      "20%",
      "annualized, from daily closes"
+    ],
+    [
+     "Option at the break",
+     "IV 12%",
+     "vs 20% realized \u00b7 fair"
+    ],
+    [
+     "Option spread",
+     "1%",
+     "of mid at entry (max 15%)"
     ],
     [
      "Paper record",
@@ -751,21 +823,21 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait for a break",
+    "word": "HOLD PUTS",
+    "tone": "hold",
+    "tile": "Holding puts",
     "lines": [
      [
-      "Buy calls if",
-      "a 5-minute candle closes above 738.67"
+      "Bought",
+      "SPY 737 put at $0.71 (10:15)"
      ],
      [
-      "Buy puts if",
-      "a 5-minute candle closes below 737.50"
+      "Take profit",
+      "1/3 at 735.91, 1/3 at 733.18"
      ],
      [
-      "Until",
-      "11:00. No break by then means no trade today."
+      "Sell all if",
+      "a 5-minute candle closes back over 737.50, or the option drops to $0.35"
      ]
     ]
    },
@@ -792,11 +864,11 @@
     }
    },
    "odds": {
-    "at": "10:10",
-    "px": 737.76,
+    "at": "10:15",
+    "px": 736.94,
     "h14": 736.82,
-    "e8": 738.13,
-    "e14": 738.22,
+    "e8": 737.86,
+    "e14": 738.05,
     "relvol": 0.41,
     "vix": 15.43,
     "gex_sign": "positive",
@@ -815,7 +887,7 @@
      "early": false,
      "vixhi": false
     },
-    "dir": null,
+    "dir": -1,
     "shadow": false,
     "rates": {
      "base": 30,
@@ -848,7 +920,8 @@
      "9:50",
      "9:55",
      "10:00",
-     "10:05"
+     "10:05",
+     "10:10"
     ],
     "closes": [
      678.25,
@@ -858,7 +931,8 @@
      677.66,
      678.39,
      678.25,
-     677.76
+     677.76,
+     677.44
     ],
     "box": {
      "hi": 679.33,
@@ -914,7 +988,7 @@
       "h": 678.72,
       "l": 677.6,
       "c": 678.39,
-      "v": 156989.0
+      "v": 215331.0
      },
      {
       "t": "10:00",
@@ -931,6 +1005,14 @@
       "l": 677.45,
       "c": 677.76,
       "v": 89102.466
+     },
+     {
+      "t": "10:10",
+      "o": 677.75,
+      "h": 677.92,
+      "l": 677.2,
+      "c": 677.44,
+      "v": 106730.29629
      }
     ],
     "opens": [
@@ -941,7 +1023,8 @@
      677.86,
      677.67,
      678.36,
-     678.24
+     678.24,
+     677.75
     ],
     "highs": [
      678.93,
@@ -951,7 +1034,8 @@
      677.93,
      678.72,
      678.4,
-     678.26
+     678.26,
+     677.92
     ],
     "lows": [
      676.38,
@@ -961,7 +1045,8 @@
      677.33,
      677.6,
      677.73,
-     677.45
+     677.45,
+     677.2
     ],
     "volumes": [
      547813.562154,
@@ -969,9 +1054,10 @@
      368634.56379,
      284882.050599,
      227390.38594,
-     156989.0,
+     215331.0,
      78801.27825,
-     89102.466
+     89102.466,
+     106730.29629
     ],
     "shadows": [],
     "strategy_b": [],
@@ -981,9 +1067,10 @@
      678.2849,
      678.2319,
      678.1514,
-     678.1587,
-     678.1574,
-     678.1425
+     678.1611,
+     678.1598,
+     678.1452,
+     678.1143
     ]
    },
    "levels": [
