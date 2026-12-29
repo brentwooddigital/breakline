@@ -137,26 +137,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-29T10:45:40-05:00",
-  "lean": "bullish",
-  "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.0% and the 10-year is up 2.4 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "asof": "2026-12-29T10:50:38-05:00",
+  "lean": "quiet",
+  "label": "Oil quiet",
+  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.0%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.0%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil moved 1.0%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 1.0%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.58,
+   "price": 15.56,
    "prev": 15.43,
-   "chg_pct": 1.0,
-   "move": "Up 1.0% from yesterday's close of 15.4.",
-   "why": "Up 1.0% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "chg_pct": 0.8,
+   "move": "Up 0.8% from yesterday's close of 15.4.",
+   "why": "Up 0.8% from yesterday's close of 15.4. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
@@ -171,7 +171,7 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 80.07,
+   "price": 80.13,
    "prev": 80.9,
    "chg_pct": -1.0,
    "move": "Down 1.0% from yesterday's close of 80.90.",
@@ -181,13 +181,13 @@
     "source": "MT Newswires",
     "title": "Oil Prices Stable  Tuesday Morning Despite Attacks on Oil Tankers in The Middle East"
    },
-   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
+   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.06,
-   "chg_bps": 2.4,
-   "move": "10-year is 5.06%, up 2.4 bp."
+   "price": 5.062,
+   "chg_bps": 2.6,
+   "move": "10-year is 5.06%, up 2.6 bp."
   }
  },
  "curve": [
@@ -501,9 +501,9 @@
   }
  ],
  "session": true,
- "next_check": "10:50 AM",
+ "next_check": "10:55 AM",
  "mode": "paper",
- "updated": "2026-12-29T10:45:39-05:00",
+ "updated": "2026-12-29T10:50:37-05:00",
  "date": "Tue \u00b7 Dec 29",
  "day": {
   "pills": [
@@ -540,7 +540,8 @@
      "10:25",
      "10:30",
      "10:35",
-     "10:40"
+     "10:40",
+     "10:45"
     ],
     "closes": [
      738.27,
@@ -557,7 +558,8 @@
      737.37,
      737.22,
      737.43,
-     737.17
+     737.17,
+     737.11
     ],
     "box": {
      "hi": 738.67,
@@ -691,10 +693,10 @@
      {
       "t": "10:30",
       "o": 737.37,
-      "h": 737.5,
+      "h": 737.51,
       "l": 737.14,
       "c": 737.22,
-      "v": 110437.384844
+      "v": 216744.384844
      },
      {
       "t": "10:35",
@@ -711,6 +713,14 @@
       "l": 736.95,
       "c": 737.17,
       "v": 111127.0
+     },
+     {
+      "t": "10:45",
+      "o": 737.18,
+      "h": 737.26,
+      "l": 736.86,
+      "c": 737.11,
+      "v": 96562.0
      }
     ],
     "opens": [
@@ -728,7 +738,8 @@
      737.03,
      737.37,
      737.23,
-     737.44
+     737.44,
+     737.18
     ],
     "highs": [
      738.6,
@@ -743,9 +754,10 @@
      737.59,
      737.28,
      737.52,
-     737.5,
+     737.51,
      737.59,
-     737.45
+     737.45,
+     737.26
     ],
     "lows": [
      737.5,
@@ -762,7 +774,8 @@
      736.97,
      737.14,
      737.18,
-     736.95
+     736.95,
+     736.86
     ],
     "volumes": [
      681481.45505,
@@ -777,9 +790,10 @@
      232108.0,
      275816.0,
      218377.533073,
-     110437.384844,
+     216744.384844,
      119987.0,
-     111127.0
+     111127.0,
+     96562.0
     ],
     "option": {
      "contract": "SPY 737 put",
@@ -813,9 +827,10 @@
      737.9442,
      737.859,
      737.8212,
-     737.804,
-     737.7903,
-     737.772
+     737.7886,
+     737.7758,
+     737.7584,
+     737.7414
     ]
    },
    "levels": [
@@ -1049,7 +1064,8 @@
      "10:25",
      "10:30",
      "10:35",
-     "10:40"
+     "10:40",
+     "10:45"
     ],
     "closes": [
      678.25,
@@ -1064,9 +1080,10 @@
      678.21,
      678.11,
      678.49,
-     678.3,
+     678.32,
      678.92,
-     678.79
+     678.79,
+     678.6
     ],
     "box": {
      "hi": 679.33,
@@ -1174,11 +1191,11 @@
      },
      {
       "t": "10:30",
-      "o": 678.53,
+      "o": 678.51,
       "h": 678.68,
       "l": 678.13,
-      "c": 678.3,
-      "v": 109907.0
+      "c": 678.32,
+      "v": 145947.0
      },
      {
       "t": "10:35",
@@ -1195,6 +1212,14 @@
       "l": 678.37,
       "c": 678.79,
       "v": 105244.563217
+     },
+     {
+      "t": "10:45",
+      "o": 678.85,
+      "h": 678.99,
+      "l": 678.25,
+      "c": 678.6,
+      "v": 80138.0
      }
     ],
     "opens": [
@@ -1210,9 +1235,10 @@
      677.45,
      678.28,
      678.09,
-     678.53,
+     678.51,
      678.23,
-     678.92
+     678.92,
+     678.85
     ],
     "highs": [
      678.93,
@@ -1229,7 +1255,8 @@
      678.65,
      678.68,
      679.2,
-     679.0
+     679.0,
+     678.99
     ],
     "lows": [
      676.38,
@@ -1246,7 +1273,8 @@
      678.02,
      678.13,
      678.21,
-     678.37
+     678.37,
+     678.25
     ],
     "volumes": [
      547813.562154,
@@ -1261,9 +1289,10 @@
      179926.0,
      225498.0,
      157481.29495,
-     109907.0,
+     145947.0,
      133868.0,
-     105244.563217
+     105244.563217,
+     80138.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1280,9 +1309,10 @@
      678.1041,
      678.0911,
      678.1075,
-     678.1173,
-     678.146,
-     678.165
+     678.1207,
+     678.1489,
+     678.1676,
+     678.1784
     ]
    },
    "levels": [
