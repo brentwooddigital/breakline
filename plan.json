@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-30T07:00:28-05:00",
+ "built": "2026-12-30T07:15:28-05:00",
  "for": "2026-12-30",
  "for_label": "Wednesday, Dec 30",
  "title": "Today's plan",
@@ -33,7 +33,50 @@
    "Anything still open is sold"
   ]
  ],
- "tape": null,
+ "tape": {
+  "label": "Lean up",
+  "strategy": "Calls and puts both stay open. Oil is down 1.6% and the 10-year is up 2.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "vix": {
+   "name": "VIX",
+   "price": 15.63,
+   "prev": 15.55,
+   "chg_pct": 0.5,
+   "move": "Up 0.5% from yesterday's close of 15.6.",
+   "why": "Up 0.5% from yesterday's close of 15.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "headline": {
+    "source": "24/7 Wall St.",
+    "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
+   },
+   "means": "VIX is close to yesterday. Size stays normal until it reaches 35."
+  },
+  "vix3m": {
+   "name": "VIX3M",
+   "price": 18.45,
+   "prev": 18.28,
+   "chg_pct": 0.9
+  },
+  "oil": {
+   "name": "Crude",
+   "price": 76.72,
+   "prev": 78.0,
+   "chg_pct": -1.6,
+   "move": "Down 1.6% from yesterday's close of 78.00.",
+   "range": "Inside the last month, 75.57 to 88.09.",
+   "why": "Down 1.6% from yesterday's close of 78.00. MT Newswires: Easing Oil Bills, Tech Optimism Lift European Bourses Midday",
+   "headline": {
+    "source": "MT Newswires",
+    "title": "Easing Oil Bills, Tech Optimism Lift European Bourses Midday"
+   },
+   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
+  },
+  "yield": {
+   "name": "10-year",
+   "price": 5.064,
+   "chg_bps": 2.8,
+   "move": "10-year is 5.06%, up 2.8 bp."
+  },
+  "asof": "2026-12-30T07:15:28-05:00"
+ },
  "market_news": [
   {
    "title": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
@@ -54,10 +97,10 @@
    "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html"
   },
   {
-   "title": "Will the Santa Claus rally show up for Wall Street this year?",
+   "title": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
    "source": "Investing.com",
-   "time": "Wed 5:14 AM",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-show-wall-101423844.html"
+   "time": "Tue 7:35 PM",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html"
   }
  ],
  "tickers": {
@@ -68,7 +111,7 @@
     "Most puts": 730.0,
     "Most open": 736.0
    },
-   "last": 737.14,
+   "last": 737.34,
    "pc": 736.25,
    "ph": 738.67,
    "pl": 734.55,
@@ -82,8 +125,8 @@
     "R2": 740.61,
     "R3": 742.55
    },
-   "gap_pct": 0.12,
-   "pmh": 737.24,
+   "gap_pct": 0.15,
+   "pmh": 737.52,
    "pml": 736.09,
    "typ_box_pct": 0.493,
    "typ_box_usd": 3.63,
@@ -109,7 +152,7 @@
     "Most puts": 670.0,
     "Most open": 675.0
    },
-   "last": 677.88,
+   "last": 677.91,
    "pc": 674.69,
    "ph": 679.33,
    "pl": 673.29,
@@ -123,8 +166,8 @@
     "R2": 681.81,
     "R3": 684.29
    },
-   "gap_pct": 0.47,
-   "pmh": 678.12,
+   "gap_pct": 0.48,
+   "pmh": 678.35,
    "pml": 676.15,
    "typ_box_pct": 0.76,
    "typ_box_usd": 5.13,
