@@ -138,10 +138,10 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-30T10:25:38-05:00",
+  "asof": "2026-12-30T10:30:50-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is up 0.6 bp, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
@@ -153,11 +153,11 @@
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.43,
+   "price": 15.38,
    "prev": 15.55,
-   "chg_pct": -0.8,
-   "move": "Down 0.8% from yesterday's close of 15.6.",
-   "why": "Down 0.8% from yesterday's close of 15.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "chg_pct": -1.1,
+   "move": "Down 1.1% from yesterday's close of 15.6.",
+   "why": "Down 1.1% from yesterday's close of 15.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
@@ -166,9 +166,9 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.39,
+   "price": 18.36,
    "prev": 18.41,
-   "chg_pct": -0.1
+   "chg_pct": -0.3
   },
   "oil": {
    "name": "Crude",
@@ -186,9 +186,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.068,
-   "chg_bps": 0.4,
-   "move": "10-year is 5.07%, flat."
+   "price": 5.07,
+   "chg_bps": 0.6,
+   "move": "10-year is 5.07%, up 0.6 bp."
   }
  },
  "curve": [
@@ -502,9 +502,9 @@
   }
  ],
  "session": true,
- "next_check": "10:30 AM",
+ "next_check": "10:35 AM",
  "mode": "paper",
- "updated": "2026-12-30T10:25:36-05:00",
+ "updated": "2026-12-30T10:30:45-05:00",
  "date": "Wed \u00b7 Dec 30",
  "day": {
   "pills": [
@@ -519,11 +519,11 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "waiting",
-   "label": "Wait for a break",
+   "status": "skip",
+   "label": "Passed",
    "result": null,
-   "headline": "Waiting for a 5-minute close outside the SPY box.",
-   "sub": "Box $735.76 to $736.87. Entries allowed until 11:00.",
+   "headline": "SPY broke down at 10:30, but we skipped it.",
+   "sub": "Reason: no fair value gap on the breakout candle. It's tracked silently so we learn whether the skip was right.",
    "chart": {
     "symbol": "SPY",
     "times": [
@@ -537,7 +537,8 @@
      "10:05",
      "10:10",
      "10:15",
-     "10:20"
+     "10:20",
+     "10:25"
     ],
     "closes": [
      735.85,
@@ -548,16 +549,32 @@
      736.18,
      735.76,
      736.05,
-     736.11,
+     736.12,
      736.25,
-     736.31
+     736.31,
+     735.25
     ],
     "box": {
      "hi": 736.87,
      "lo": 735.76
     },
-    "lines": [],
-    "marks": [],
+    "lines": [
+     {
+      "name": "S1",
+      "price": 734.31
+     },
+     {
+      "name": "S2",
+      "price": 732.37
+     }
+    ],
+    "marks": [
+     {
+      "i": 11,
+      "label": "passed",
+      "kind": "skip"
+     }
+    ],
     "prev_close": 736.25,
     "bars": [
      {
@@ -626,11 +643,11 @@
      },
      {
       "t": "10:10",
-      "o": 736.04,
+      "o": 736.05,
       "h": 736.13,
-      "l": 735.77,
-      "c": 736.11,
-      "v": 63896.158741
+      "l": 735.76,
+      "c": 736.12,
+      "v": 136806.158741
      },
      {
       "t": "10:15",
@@ -647,6 +664,14 @@
       "l": 736.1,
       "c": 736.31,
       "v": 82925.0
+     },
+     {
+      "t": "10:25",
+      "o": 736.32,
+      "h": 736.33,
+      "l": 735.19,
+      "c": 735.25,
+      "v": 133104.0
      }
     ],
     "opens": [
@@ -658,9 +683,10 @@
      736.23,
      736.19,
      735.78,
-     736.04,
+     736.05,
      736.11,
-     736.25
+     736.25,
+     736.32
     ],
     "highs": [
      736.87,
@@ -673,7 +699,8 @@
      736.15,
      736.13,
      736.35,
-     736.6
+     736.6,
+     736.33
     ],
     "lows": [
      735.76,
@@ -684,9 +711,10 @@
      736.04,
      735.59,
      735.66,
-     735.77,
+     735.76,
      736.03,
-     736.1
+     736.1,
+     735.19
     ],
     "volumes": [
      708559.74881,
@@ -697,11 +725,19 @@
      329793.51685,
      284841.363,
      175010.0,
-     63896.158741,
+     136806.158741,
      98219.0,
-     82925.0
+     82925.0,
+     133104.0
     ],
-    "shadows": [],
+    "shadows": [
+     {
+      "t": "10:30",
+      "price": 735.25,
+      "label": "passed",
+      "note": "no fair value gap on the breakout candle"
+     }
+    ],
     "strategy_b": [],
     "vwap": [
      736.16,
@@ -712,9 +748,10 @@
      736.3309,
      736.2826,
      736.262,
-     736.2562,
-     736.2547,
-     736.2569
+     736.2499,
+     736.2486,
+     736.251,
+     736.2239
     ]
    },
    "levels": [
@@ -792,6 +829,16 @@
      "annualized, from daily closes"
     ],
     [
+     "Option at the break",
+     "IV 12%",
+     "vs 20% realized \u00b7 fair"
+    ],
+    [
+     "Option spread",
+     "1%",
+     "of mid at entry (max 15%)"
+    ],
+    [
      "Paper record",
      "10 trades",
      "20% win \u00b7 avg -18% \u00b7 best +27%"
@@ -809,28 +856,24 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait for a break",
+    "word": "NO BUY",
+    "tone": "none",
+    "tile": "Passed",
     "lines": [
      [
-      "Buy calls if",
-      "a 5-minute candle closes above 736.87"
+      "What happened",
+      "It broke down at 10:30."
      ],
      [
-      "Buy puts if",
-      "a 5-minute candle closes below 735.76"
-     ],
-     [
-      "Until",
-      "11:00. No break by then means no trade today."
+      "Why we passed",
+      "no fair value gap on the breakout candle"
      ]
     ]
    },
    "walls": {
     "expiration": "2026-12-30",
-    "price": 736.22,
-    "at": "2026-12-30T09:55:44-05:00",
+    "price": 735.25,
+    "at": "2026-12-30T10:30:47-05:00",
     "call_wall": {
      "strike": 737.0,
      "oi": 18053
@@ -846,35 +889,35 @@
     },
     "busiest": {
      "strike": 736.0,
-     "vol": 166680
+     "vol": 418624
     }
    },
    "odds": {
-    "at": "10:25",
-    "px": 736.31,
-    "h14": 736.33,
-    "e8": 736.19,
-    "e14": 736.16,
+    "at": "10:30",
+    "px": 735.25,
+    "h14": 736.19,
+    "e8": 735.98,
+    "e14": 736.04,
     "relvol": 0.42,
     "vix": 15.55,
     "gex_sign": "positive",
     "gex_date": "2026-12-29",
     "up": {
      "h14": false,
-     "e814": true,
+     "e814": false,
      "relvol": false,
      "early": false,
      "vixhi": false
     },
     "down": {
      "h14": true,
-     "e814": false,
+     "e814": true,
      "relvol": false,
      "early": false,
      "vixhi": false
     },
-    "dir": null,
-    "shadow": false,
+    "dir": -1,
+    "shadow": true,
     "rates": {
      "base": 30,
      "0-2": 27,
@@ -909,7 +952,8 @@
      "10:05",
      "10:10",
      "10:15",
-     "10:20"
+     "10:20",
+     "10:25"
     ],
     "closes": [
      675.49,
@@ -922,7 +966,8 @@
      676.32,
      676.06,
      676.11,
-     676.51
+     676.51,
+     675.35
     ],
     "box": {
      "hi": 677.36,
@@ -1002,7 +1047,7 @@
       "h": 676.65,
       "l": 675.86,
       "c": 676.06,
-      "v": 106640.0
+      "v": 142754.0
      },
      {
       "t": "10:15",
@@ -1019,6 +1064,14 @@
       "l": 676.04,
       "c": 676.51,
       "v": 111808.0
+     },
+     {
+      "t": "10:25",
+      "o": 676.55,
+      "h": 676.56,
+      "l": 675.21,
+      "c": 675.35,
+      "v": 105367.0
      }
     ],
     "opens": [
@@ -1032,7 +1085,8 @@
      676.52,
      676.3,
      676.07,
-     676.08
+     676.08,
+     676.55
     ],
     "highs": [
      677.4,
@@ -1045,7 +1099,8 @@
      676.74,
      676.65,
      676.56,
-     676.87
+     676.87,
+     676.56
     ],
     "lows": [
      675.23,
@@ -1058,7 +1113,8 @@
      676.04,
      675.86,
      675.91,
-     676.04
+     676.04,
+     675.21
     ],
     "volumes": [
      637439.0,
@@ -1069,9 +1125,10 @@
      148934.0,
      223321.0,
      109063.0,
-     106640.0,
+     142754.0,
      112088.0,
-     111808.0
+     111808.0,
+     105367.0
     ],
     "shadows": [],
     "strategy_b": [],
@@ -1084,9 +1141,10 @@
      676.297,
      676.3381,
      676.3394,
-     676.3331,
-     676.3271,
-     676.3331
+     676.3311,
+     676.3253,
+     676.3312,
+     676.3084
     ]
    },
    "levels": [
@@ -1201,8 +1259,8 @@
    },
    "walls": {
     "expiration": "2026-12-30",
-    "price": 676.9,
-    "at": "2026-12-30T09:55:51-05:00",
+    "price": 675.35,
+    "at": "2026-12-30T10:30:50-05:00",
     "call_wall": {
      "strike": 680.0,
      "oi": 10133
@@ -1218,7 +1276,7 @@
     },
     "busiest": {
      "strike": 677.0,
-     "vol": 105343
+     "vol": 218854
     }
    }
   }
