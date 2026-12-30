@@ -35,26 +35,26 @@
   "checks": [
    {
     "name": "Paper trades",
-    "value": "5 of 100",
+    "value": "6 of 100",
     "ok": false,
-    "progress": 0.05,
+    "progress": 0.06,
     "need": "50-trade check-in, then 100"
    },
    {
     "name": "Profit factor",
-    "value": "0.90",
+    "value": "1.12",
     "need": "\u2265 1.2, judged at 100 trades",
     "ok": false
    },
    {
     "name": "Average trade",
-    "value": "-1%",
+    "value": "+1%",
     "need": "> 0%, judged at 100 trades",
     "ok": false
    },
    {
     "name": "95% CI lower",
-    "value": "-28.8%",
+    "value": "-20.7%",
     "need": "> 0%, judged at 100 trades",
     "ok": false
    },
@@ -71,7 +71,7 @@
     "ok": false
    }
   ],
-  "scope": "These count only the rules in use now (v6, since Dec 5): 5 trades, 3 separate bets. All versions together: 25 trades, profit factor 0.36. Interim check-in at 50 trades; full gate at 100."
+  "scope": "These count only the rules in use now (v6, since Dec 5): 6 trades, 4 separate bets. All versions together: 26 trades, profit factor 0.38. Interim check-in at 50 trades; full gate at 100."
  },
  "versions": [
   {
@@ -128,28 +128,28 @@
    "ver": "v6",
    "since": "2026-12-05",
    "note": "sweep exit: sell all when a 5-min candle pokes through a key level and closes back (first day 2026-12-07)",
-   "n": 5,
-   "wins": 2,
-   "avg": -1.0,
-   "pf": 0.9,
-   "bets": 3
+   "n": 6,
+   "wins": 3,
+   "avg": 1.0,
+   "pf": 1.12,
+   "bets": 4
   }
  ],
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-30T10:35:44-05:00",
+  "asof": "2026-12-30T10:38:31-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is up 0.8 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.4%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.4%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
@@ -166,18 +166,18 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.33,
+   "price": 18.34,
    "prev": 18.41,
    "chg_pct": -0.4
   },
   "oil": {
    "name": "Crude",
-   "price": 76.86,
+   "price": 76.88,
    "prev": 78.0,
-   "chg_pct": -1.5,
-   "move": "Down 1.5% from yesterday's close of 78.00.",
+   "chg_pct": -1.4,
+   "move": "Down 1.4% from yesterday's close of 78.00.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.5% from yesterday's close of 78.00. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 1.4% from yesterday's close of 78.00. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -186,9 +186,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.072,
-   "chg_bps": 0.8,
-   "move": "10-year is 5.07%, up 0.8 bp."
+   "price": 5.068,
+   "chg_bps": 0.4,
+   "move": "10-year is 5.07%, flat."
   }
  },
  "curve": [
@@ -291,10 +291,27 @@
   {
    "date": "2026-12-29",
    "acct": -11.07
+  },
+  {
+   "date": "2026-12-30",
+   "acct": -10.7
   }
  ],
  "max_dd": 11.67,
  "days": [
+  {
+   "date": "2026-12-30",
+   "n": 1,
+   "wins": 1,
+   "acct": 0.42,
+   "items": [
+    {
+     "symbol": "QQQ",
+     "dir": "puts",
+     "result": 10
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "n": 1,
@@ -504,13 +521,13 @@
  "session": true,
  "next_check": "10:40 AM",
  "mode": "paper",
- "updated": "2026-12-30T10:35:40-05:00",
+ "updated": "2026-12-30T10:38:29-05:00",
  "date": "Wed \u00b7 Dec 30",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "1 trade: 1 open.",
+  "headline": "1 trade: 1 won.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -860,8 +877,8 @@
     ],
     [
      "Skipped breaks",
-     "9",
-     "would have averaged -12%"
+     "10",
+     "would have averaged +0%"
     ],
     [
      "Backtest",
@@ -949,11 +966,11 @@
    }
   },
   "QQQ": {
-   "status": "down",
-   "label": "Holding puts",
-   "result": null,
-   "headline": "QQQ broke down at 10:35. Puts.",
-   "sub": "5-minute close 673.69 below the box (674.95). Paper trade is open.",
+   "status": "win",
+   "label": "Sold +10%",
+   "result": 10,
+   "headline": "QQQ broke down at 10:35. Closed +10%.",
+   "sub": "Puts from the 10:35 close at 673.69. Paper result on the option, whole trade.",
    "chart": {
     "symbol": "QQQ",
     "times": [
@@ -1005,6 +1022,16 @@
       "i": 12,
       "kind": "buy",
       "label": "BUY"
+     },
+     {
+      "i": 12,
+      "kind": "sell",
+      "label": "SELL"
+     },
+     {
+      "i": 12,
+      "kind": "sell",
+      "label": "SELL"
      }
     ],
     "prev_close": 674.69,
@@ -1181,9 +1208,15 @@
        "t": "10:35",
        "px": 2.0,
        "label": "Buy"
+      },
+      {
+       "t": "10:38",
+       "px": 2.21,
+       "label": "Exit"
       }
      ],
-     "best_pct": 4.5
+     "best_pct": 49.5,
+     "trade_pct": 10.5
     },
     "shadows": [],
     "strategy_b": [],
@@ -1269,7 +1302,7 @@
     [
      "Stop",
      "A 5-min close back over 674.95, or -50%, or a 20% drop from the option's best (trailing), or a sweep of a key level (pokes through, closes back)",
-     false
+     true
     ],
     [
      "S1",
@@ -1310,8 +1343,8 @@
     ],
     [
      "Paper record",
-     "8 trades",
-     "25% win \u00b7 avg -13% \u00b7 best +9%"
+     "9 trades",
+     "33% win \u00b7 avg -10% \u00b7 best +10%"
     ],
     [
      "Skipped breaks",
@@ -1326,21 +1359,25 @@
    ],
    "late": null,
    "action": {
-    "word": "HOLD PUTS",
-    "tone": "hold",
-    "tile": "Holding puts",
+    "word": "SOLD +10%",
+    "tone": "win",
+    "tile": "Sold +10%",
     "lines": [
      [
       "Bought",
       "QQQ 674 put at $2.00 (10:35)"
      ],
      [
-      "Take profit",
-      "1/3 at 672.21, 1/3 at 669.73"
+      "Sold",
+      "the rest at $2.21 (10:38)"
      ],
      [
-      "Sell all if",
-      "a 5-minute candle closes back over 674.95, or the option drops to $1.00"
+      "Why it ended",
+      "locking in profit: it was up +50%, now +10%"
+     ],
+     [
+      "Result",
+      "+10% on the whole trade (paper)"
      ]
     ]
    },
@@ -1369,6 +1406,16 @@
   }
  },
  "record": [
+  {
+   "date": "2026-12-30",
+   "symbol": "QQQ",
+   "call": "QQQ puts",
+   "result": 10,
+   "note": "Profit lock: best was +50%, now +10% (floor +32%).",
+   "best": 50,
+   "worst": 0,
+   "tag": ""
+  },
   {
    "date": "2026-12-29",
    "symbol": "SPY",
