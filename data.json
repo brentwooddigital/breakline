@@ -138,26 +138,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-30T09:20:42-05:00",
-  "lean": "bullish",
-  "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.1% and the 10-year is up 1.2 bp, which is my lean toward calls. The opening-range close still picks the side.",
+  "asof": "2026-12-30T09:30:40-05:00",
+  "lean": "quiet",
+  "label": "Oil quiet",
+  "strategy": "Calls and puts both stay open. Oil moved 1.0%, under the 1% line, so it does not pick a side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.1%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.1%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil moved 1.0%, so the tape is not picking a side.",
+  "agree_puts": "Oil moved 1.0%, so the tape is not picking a side.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.61,
+   "price": 15.59,
    "prev": 15.55,
-   "chg_pct": 0.4,
-   "move": "Up 0.4% from yesterday's close of 15.6.",
-   "why": "Up 0.4% from yesterday's close of 15.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "chg_pct": 0.3,
+   "move": "Up 0.3% from yesterday's close of 15.6.",
+   "why": "Up 0.3% from yesterday's close of 15.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
@@ -172,23 +172,23 @@
   },
   "oil": {
    "name": "Crude",
-   "price": 77.15,
+   "price": 77.22,
    "prev": 78.0,
-   "chg_pct": -1.1,
-   "move": "Down 1.1% from yesterday's close of 78.00.",
+   "chg_pct": -1.0,
+   "move": "Down 1.0% from yesterday's close of 78.00.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.1% from yesterday's close of 78.00. Reuters: Oil falls more than 2% on rising US inventories",
+   "why": "Down 1.0% from yesterday's close of 78.00. Reuters: Oil falls more than 2% on rising US inventories",
    "headline": {
     "source": "Reuters",
     "title": "Oil falls more than 2% on rising US inventories"
    },
-   "means": "A down oil day is my lean toward calls on SPY and QQQ. Calls and puts both stay open. The box picks the side."
+   "means": "A move under 1% does not pick a side. Calls and puts both stay open."
   },
   "yield": {
    "name": "10-year",
-   "price": 5.076,
-   "chg_bps": 1.2,
-   "move": "10-year is 5.08%, up 1.2 bp."
+   "price": 5.08,
+   "chg_bps": 1.6,
+   "move": "10-year is 5.08%, up 1.6 bp."
   }
  },
  "curve": [
@@ -502,9 +502,9 @@
   }
  ],
  "session": true,
- "next_check": "9:25 AM",
+ "next_check": "9:35 AM",
  "mode": "paper",
- "updated": "2026-12-30T09:20:36-05:00",
+ "updated": "2026-12-30T09:30:40-05:00",
  "date": "Wed \u00b7 Dec 30",
  "day": {
   "pills": [
