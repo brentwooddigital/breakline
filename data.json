@@ -138,26 +138,26 @@
  "review": null,
  "tape": {
   "ok": true,
-  "asof": "2026-12-30T10:50:40-05:00",
+  "asof": "2026-12-30T10:55:38-05:00",
   "lean": "bullish",
   "label": "Lean up",
-  "strategy": "Calls and puts both stay open. Oil is down 1.5% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
+  "strategy": "Calls and puts both stay open. Oil is down 1.4% and the 10-year is flat, which is my lean toward calls. The opening-range close still picks the side.",
   "block_calls": false,
   "block_puts": false,
   "vix_small": false,
   "size_note": "",
   "skip_calls": "",
   "skip_puts": "",
-  "agree_calls": "Oil is down 1.5%, so my lean is up. This call goes with that.",
-  "agree_puts": "Oil is down 1.5%, so my lean is up. This put is still the opening-range break.",
+  "agree_calls": "Oil is down 1.4%, so my lean is up. This call goes with that.",
+  "agree_puts": "Oil is down 1.4%, so my lean is up. This put is still the opening-range break.",
   "note": "Context only. Oil 1% and the 10-year 5 bp describe the lean. VIX 35 is a size note. Neither one blocks a call or a put.",
   "vix": {
    "name": "VIX",
-   "price": 15.91,
+   "price": 15.89,
    "prev": 15.55,
-   "chg_pct": 2.3,
-   "move": "Up 2.3% from yesterday's close of 15.6.",
-   "why": "Up 2.3% from yesterday's close of 15.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "chg_pct": 2.2,
+   "move": "Up 2.2% from yesterday's close of 15.6.",
+   "why": "Up 2.2% from yesterday's close of 15.6. 24/7 Wall St.: VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
    "headline": {
     "source": "24/7 Wall St.",
     "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell"
@@ -166,18 +166,18 @@
   },
   "vix3m": {
    "name": "VIX3M",
-   "price": 18.65,
+   "price": 18.7,
    "prev": 18.41,
-   "chg_pct": 1.3
+   "chg_pct": 1.6
   },
   "oil": {
    "name": "Crude",
-   "price": 76.81,
+   "price": 76.9,
    "prev": 78.0,
-   "chg_pct": -1.5,
-   "move": "Down 1.5% from yesterday's close of 78.00.",
+   "chg_pct": -1.4,
+   "move": "Down 1.4% from yesterday's close of 78.00.",
    "range": "Inside the last month, 75.57 to 88.09.",
-   "why": "Down 1.5% from yesterday's close of 78.00. Associated Press: BC-Crude Oil Futures",
+   "why": "Down 1.4% from yesterday's close of 78.00. Associated Press: BC-Crude Oil Futures",
    "headline": {
     "source": "Associated Press",
     "title": "BC-Crude Oil Futures"
@@ -186,9 +186,9 @@
   },
   "yield": {
    "name": "10-year",
-   "price": 5.064,
-   "chg_bps": 0.0,
-   "move": "10-year is 5.06%, flat."
+   "price": 5.066,
+   "chg_bps": 0.2,
+   "move": "10-year is 5.07%, flat."
   }
  },
  "curve": [
@@ -519,9 +519,9 @@
   }
  ],
  "session": true,
- "next_check": "10:55 AM",
+ "next_check": "11:00 AM",
  "mode": "paper",
- "updated": "2026-12-30T10:50:38-05:00",
+ "updated": "2026-12-30T10:55:37-05:00",
  "date": "Wed \u00b7 Dec 30",
  "day": {
   "pills": [
@@ -559,7 +559,8 @@
      "10:30",
      "10:35",
      "10:40",
-     "10:45"
+     "10:45",
+     "10:50"
     ],
     "closes": [
      735.85,
@@ -575,8 +576,9 @@
      736.3,
      735.23,
      734.44,
-     734.0,
+     734.02,
      733.12,
+     733.72,
      733.72
     ],
     "box": {
@@ -710,9 +712,9 @@
       "t": "10:35",
       "o": 734.47,
       "h": 734.47,
-      "l": 733.11,
-      "c": 734.0,
-      "v": 361687.0
+      "l": 733.1,
+      "c": 734.02,
+      "v": 665635.0
      },
      {
       "t": "10:40",
@@ -729,6 +731,14 @@
       "l": 732.97,
       "c": 733.72,
       "v": 126340.652438
+     },
+     {
+      "t": "10:50",
+      "o": 733.72,
+      "h": 734.16,
+      "l": 733.63,
+      "c": 733.72,
+      "v": 130800.0
      }
     ],
     "opens": [
@@ -747,7 +757,8 @@
      735.25,
      734.47,
      734.02,
-     733.12
+     733.12,
+     733.72
     ],
     "highs": [
      736.87,
@@ -765,7 +776,8 @@
      735.27,
      734.47,
      734.02,
-     733.81
+     733.81,
+     734.16
     ],
     "lows": [
      735.76,
@@ -781,9 +793,10 @@
      736.1,
      735.19,
      734.43,
-     733.11,
+     733.1,
      732.97,
-     732.97
+     732.97,
+     733.63
     ],
     "volumes": [
      708559.74881,
@@ -799,9 +812,10 @@
      149405.0,
      220175.0,
      435081.0,
-     361687.0,
+     665635.0,
      154768.219263,
-     126340.652438
+     126340.652438,
+     130800.0
     ],
     "shadows": [
      {
@@ -826,9 +840,10 @@
      736.2516,
      736.2093,
      736.043,
-     735.8583,
-     735.7714,
-     735.7084
+     735.7262,
+     735.6491,
+     735.5933,
+     735.5473
     ]
    },
    "levels": [
@@ -1034,7 +1049,8 @@
      "10:30",
      "10:35",
      "10:40",
-     "10:45"
+     "10:45",
+     "10:50"
     ],
     "closes": [
      675.49,
@@ -1052,7 +1068,8 @@
      673.69,
      673.56,
      672.13,
-     673.1
+     673.1,
+     673.31
     ],
     "box": {
      "hi": 677.36,
@@ -1197,7 +1214,7 @@
       "h": 673.69,
       "l": 671.74,
       "c": 673.56,
-      "v": 395680.0
+      "v": 572853.0
      },
      {
       "t": "10:40",
@@ -1214,6 +1231,14 @@
       "l": 671.93,
       "c": 673.1,
       "v": 138940.557445
+     },
+     {
+      "t": "10:50",
+      "o": 673.09,
+      "h": 674.05,
+      "l": 672.97,
+      "c": 673.31,
+      "v": 156080.0
      }
     ],
     "opens": [
@@ -1232,7 +1257,8 @@
      675.38,
      673.69,
      673.53,
-     672.1
+     672.1,
+     673.09
     ],
     "highs": [
      677.4,
@@ -1250,7 +1276,8 @@
      675.4,
      673.69,
      673.57,
-     673.3
+     673.3,
+     674.05
     ],
     "lows": [
      675.23,
@@ -1268,7 +1295,8 @@
      673.67,
      671.74,
      671.87,
-     671.93
+     671.93,
+     672.97
     ],
     "volumes": [
      637439.0,
@@ -1284,9 +1312,10 @@
      151178.0,
      151550.0,
      328509.0,
-     395680.0,
+     572853.0,
      222263.0,
-     138940.557445
+     138940.557445,
+     156080.0
     ],
     "option": {
      "contract": "QQQ 674 put",
@@ -1321,9 +1350,10 @@
      676.3313,
      676.2998,
      676.0981,
-     675.769,
-     675.5864,
-     675.4909
+     675.6432,
+     675.4752,
+     675.3874,
+     675.3188
     ]
    },
    "levels": [
