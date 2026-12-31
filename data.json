@@ -504,15 +504,15 @@
   }
  ],
  "session": true,
- "next_check": "10:25 AM",
+ "next_check": "10:30 AM",
  "mode": "paper",
- "updated": "2026-12-31T10:20:35-05:00",
+ "updated": "2026-12-31T10:25:39-05:00",
  "date": "Thu \u00b7 Dec 31",
  "day": {
   "pills": [
    "Paper"
   ],
-  "headline": "No trades yet.",
+  "headline": "2 trades: 2 open.",
   "sub": "Tap a ticker to see its box, levels and numbers."
  },
  "symbols": [
@@ -521,11 +521,11 @@
  ],
  "stocks": {
   "SPY": {
-   "status": "waiting",
-   "label": "Wait for a break",
+   "status": "down",
+   "label": "Holding puts",
    "result": null,
-   "headline": "Waiting for a 5-minute close outside the SPY box.",
-   "sub": "Box $725.23 to $729.18. Entries allowed until 11:00.",
+   "headline": "SPY broke down at 10:25. Puts.",
+   "sub": "5-minute close 724.62 below the box (725.23). Paper trade is open.",
    "chart": {
     "symbol": "SPY",
     "times": [
@@ -538,7 +538,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      726.81,
@@ -548,16 +549,32 @@
      725.98,
      727.32,
      726.43,
-     726.77,
+     726.74,
      726.63,
-     725.89
+     725.89,
+     724.62
     ],
     "box": {
      "hi": 729.18,
      "lo": 725.23
     },
-    "lines": [],
-    "marks": [],
+    "lines": [
+     {
+      "name": "S2",
+      "price": 721.12
+     },
+     {
+      "name": "S3",
+      "price": 715.3
+     }
+    ],
+    "marks": [
+     {
+      "i": 10,
+      "kind": "buy",
+      "label": "BUY"
+     }
+    ],
     "prev_close": 729.59,
     "bars": [
      {
@@ -620,9 +637,9 @@
       "t": "10:05",
       "o": 726.44,
       "h": 727.28,
-      "l": 726.4,
-      "c": 726.77,
-      "v": 146177.0
+      "l": 726.38,
+      "c": 726.74,
+      "v": 306379.0
      },
      {
       "t": "10:10",
@@ -639,6 +656,14 @@
       "l": 725.73,
       "c": 725.89,
       "v": 159309.69095
+     },
+     {
+      "t": "10:20",
+      "o": 725.9,
+      "h": 726.09,
+      "l": 724.55,
+      "c": 724.62,
+      "v": 225588.0
      }
     ],
     "opens": [
@@ -651,7 +676,8 @@
      727.32,
      726.44,
      726.73,
-     726.63
+     726.63,
+     725.9
     ],
     "highs": [
      729.18,
@@ -663,7 +689,8 @@
      727.32,
      727.28,
      727.11,
-     726.7
+     726.7,
+     726.09
     ],
     "lows": [
      726.66,
@@ -673,9 +700,10 @@
      725.19,
      725.41,
      726.4,
-     726.4,
+     726.38,
      726.46,
-     725.73
+     725.73,
+     724.55
     ],
     "volumes": [
      967445.94843,
@@ -685,10 +713,22 @@
      438939.0,
      551397.0,
      451407.248562,
-     146177.0,
+     306379.0,
      122920.0,
-     159309.69095
+     159309.69095,
+     225588.0
     ],
+    "option": {
+     "contract": "SPY 725 put",
+     "points": [
+      {
+       "t": "10:25",
+       "px": 1.94,
+       "label": "Buy"
+      }
+     ],
+     "best_pct": 0.0
+    },
     "shadows": [],
     "strategy_b": [],
     "vwap": [
@@ -699,17 +739,13 @@
      726.3773,
      726.4447,
      726.477,
-     726.4896,
-     726.4969,
-     726.4822
+     726.5011,
+     726.5078,
+     726.4933,
+     726.4245
     ]
    },
    "levels": [
-    [
-     "Most calls",
-     740.0,
-     false
-    ],
     [
      "Prior-day high",
      736.98,
@@ -719,6 +755,16 @@
      "R1 pivot",
      735.4033333333333,
      true
+    ],
+    [
+     "Most calls",
+     735.0,
+     false
+    ],
+    [
+     "Most open",
+     730.0,
+     false
     ],
     [
      "Range high",
@@ -761,7 +807,28 @@
      false
     ]
    ],
-   "plan": [],
+   "plan": [
+    [
+     "Entry",
+     "SPY 725 puts at the 10:25 close",
+     true
+    ],
+    [
+     "Stop",
+     "A 5-min close back over 725.23, or -50%, or a 20% drop from the option's best (trailing), or a sweep of a key level (pokes through, closes back)",
+     false
+    ],
+    [
+     "S2",
+     "Sell a third at 721.12. Stop to break-even",
+     false
+    ],
+    [
+     "S3",
+     "Sell a third at 715.30",
+     false
+    ]
+   ],
    "measures": [
     [
      "Today's box",
@@ -777,6 +844,16 @@
      "20-day volatility",
      "20%",
      "annualized, from daily closes"
+    ],
+    [
+     "Option at the break",
+     "IV 24%",
+     "vs 20% realized \u00b7 elevated"
+    ],
+    [
+     "Option spread",
+     "under 1%",
+     "of mid at entry (max 15%)"
     ],
     [
      "Paper record",
@@ -796,52 +873,52 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait for a break",
+    "word": "HOLD PUTS",
+    "tone": "hold",
+    "tile": "Holding puts",
     "lines": [
      [
-      "Buy calls if",
-      "a 5-minute candle closes above 729.18"
+      "Bought",
+      "SPY 725 put at $1.94 (10:25)"
      ],
      [
-      "Buy puts if",
-      "a 5-minute candle closes below 725.23"
+      "Take profit",
+      "1/3 at 721.12, 1/3 at 715.30"
      ],
      [
-      "Until",
-      "11:00. No break by then means no trade today."
+      "Sell all if",
+      "a 5-minute candle closes back over 725.23, or the option drops to $0.97"
      ]
     ]
    },
    "walls": {
     "expiration": "2026-12-31",
-    "price": 725.67,
-    "at": "2026-12-31T09:50:39-05:00",
+    "price": 724.62,
+    "at": "2026-12-31T10:25:42-05:00",
     "call_wall": {
-     "strike": 740.0,
-     "oi": 51739
+     "strike": 735.0,
+     "oi": 23811
     },
     "put_wall": {
      "strike": 720.0,
      "oi": 29342
     },
     "magnet": {
-     "strike": 740.0,
-     "oi": 55982,
-     "share": 10
+     "strike": 730.0,
+     "oi": 55821,
+     "share": 11
     },
     "busiest": {
      "strike": 725.0,
-     "vol": 102176
+     "vol": 236923
     }
    },
    "odds": {
-    "at": "10:20",
-    "px": 725.89,
+    "at": "10:25",
+    "px": 724.62,
     "h14": 732.67,
-    "e8": 726.6,
-    "e14": 727.02,
+    "e8": 726.16,
+    "e14": 726.7,
     "relvol": 0.63,
     "vix": 16.82,
     "gex_sign": "positive",
@@ -860,7 +937,7 @@
      "early": false,
      "vixhi": false
     },
-    "dir": null,
+    "dir": -1,
     "shadow": false,
     "rates": {
      "base": 30,
@@ -878,11 +955,11 @@
    }
   },
   "QQQ": {
-   "status": "waiting",
-   "label": "Wait for a break",
+   "status": "down",
+   "label": "Holding puts",
    "result": null,
-   "headline": "Waiting for a 5-minute close outside the QQQ box.",
-   "sub": "Box $664.67 to $669.53. Entries allowed until 11:00.",
+   "headline": "QQQ broke down at 10:25. Puts.",
+   "sub": "5-minute close 663.50 below the box (664.67). Paper trade is open.",
    "chart": {
     "symbol": "QQQ",
     "times": [
@@ -895,7 +972,8 @@
      "10:00",
      "10:05",
      "10:10",
-     "10:15"
+     "10:15",
+     "10:20"
     ],
     "closes": [
      666.49,
@@ -907,14 +985,30 @@
      665.95,
      665.92,
      666.02,
-     665.05
+     665.05,
+     663.5
     ],
     "box": {
      "hi": 669.53,
      "lo": 664.67
     },
-    "lines": [],
-    "marks": [],
+    "lines": [
+     {
+      "name": "S2",
+      "price": 658.45
+     },
+     {
+      "name": "S3",
+      "price": 651.47
+     }
+    ],
+    "marks": [
+     {
+      "i": 10,
+      "kind": "buy",
+      "label": "BUY"
+     }
+    ],
     "prev_close": 669.5,
     "bars": [
      {
@@ -975,11 +1069,11 @@
      },
      {
       "t": "10:05",
-      "o": 665.9,
+      "o": 665.98,
       "h": 666.79,
       "l": 665.9,
       "c": 665.92,
-      "v": 153853.739
+      "v": 233499.739
      },
      {
       "t": "10:10",
@@ -996,6 +1090,14 @@
       "l": 664.96,
       "c": 665.05,
       "v": 98845.202283
+     },
+     {
+      "t": "10:20",
+      "o": 665.04,
+      "h": 665.31,
+      "l": 663.45,
+      "c": 663.5,
+      "v": 181143.0
      }
     ],
     "opens": [
@@ -1006,9 +1108,10 @@
      665.18,
      665.73,
      667.24,
-     665.9,
+     665.98,
      665.94,
-     665.94
+     665.94,
+     665.04
     ],
     "highs": [
      669.53,
@@ -1020,7 +1123,8 @@
      667.24,
      666.79,
      666.68,
-     666.22
+     666.22,
+     665.31
     ],
     "lows": [
      666.26,
@@ -1032,7 +1136,8 @@
      665.9,
      665.9,
      665.75,
-     664.96
+     664.96,
+     663.45
     ],
     "volumes": [
      669274.719554,
@@ -1042,10 +1147,22 @@
      276285.763356,
      454610.069481,
      278531.07524,
-     153853.739,
+     233499.739,
      105196.337889,
-     98845.202283
+     98845.202283,
+     181143.0
     ],
+    "option": {
+     "contract": "QQQ 663 put",
+     "points": [
+      {
+       "t": "10:25",
+       "px": 1.96,
+       "label": "Buy"
+      }
+     ],
+     "best_pct": 0.0
+    },
     "shadows": [],
     "strategy_b": [],
     "vwap": [
@@ -1056,9 +1173,10 @@
      665.9458,
      666.0431,
      666.0692,
-     666.075,
-     666.0771,
-     666.0597
+     666.0778,
+     666.0798,
+     666.0626,
+     665.9739
     ]
    },
    "levels": [
@@ -1123,7 +1241,28 @@
      false
     ]
    ],
-   "plan": [],
+   "plan": [
+    [
+     "Entry",
+     "QQQ 663 puts at the 10:25 close",
+     true
+    ],
+    [
+     "Stop",
+     "A 5-min close back over 664.67, or -50%, or a 20% drop from the option's best (trailing), or a sweep of a key level (pokes through, closes back)",
+     false
+    ],
+    [
+     "S2",
+     "Sell a third at 658.45. Stop to break-even",
+     false
+    ],
+    [
+     "S3",
+     "Sell a third at 651.47",
+     false
+    ]
+   ],
    "measures": [
     [
      "Today's box",
@@ -1139,6 +1278,16 @@
      "20-day volatility",
      "27%",
      "annualized, from daily closes"
+    ],
+    [
+     "Option at the break",
+     "IV 32%",
+     "vs 27% realized \u00b7 elevated"
+    ],
+    [
+     "Option spread",
+     "under 1%",
+     "of mid at entry (max 15%)"
     ],
     [
      "Paper record",
@@ -1158,28 +1307,28 @@
    ],
    "late": null,
    "action": {
-    "word": "WAIT",
-    "tone": "wait",
-    "tile": "Wait for a break",
+    "word": "HOLD PUTS",
+    "tone": "hold",
+    "tile": "Holding puts",
     "lines": [
      [
-      "Buy calls if",
-      "a 5-minute candle closes above 669.53"
+      "Bought",
+      "QQQ 663 put at $1.96 (10:25)"
      ],
      [
-      "Buy puts if",
-      "a 5-minute candle closes below 664.67"
+      "Take profit",
+      "1/3 at 658.45, 1/3 at 651.47"
      ],
      [
-      "Until",
-      "11:00. No break by then means no trade today."
+      "Sell all if",
+      "a 5-minute candle closes back over 664.67, or the option drops to $0.98"
      ]
     ]
    },
    "walls": {
     "expiration": "2026-12-31",
-    "price": 665.12,
-    "at": "2026-12-31T09:50:41-05:00",
+    "price": 663.5,
+    "at": "2026-12-31T10:25:44-05:00",
     "call_wall": {
      "strike": 680.0,
      "oi": 25189
@@ -1195,7 +1344,7 @@
     },
     "busiest": {
      "strike": 665.0,
-     "vol": 56821
+     "vol": 132182
     }
    }
   }
